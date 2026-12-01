@@ -4,6 +4,8 @@
 
 # Tradução Semântica Anotada
 
+<sub>uma iniciativa do <a href="https://hap.aprodrigues.com"><b>HAP – Entendendo Melhor as Profecias Bíblicas</b></a></sub>
+
 ### Daniel e Apocalipse, do texto original ao português, palavra por palavra e com o método à vista
 
 <br>
