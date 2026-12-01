@@ -1,0 +1,575 @@
+[[tsa-ap12]]
+== Apocalipse 12
+
+[[trad-ap12-divisao]]
+=== A Divisão do Texto e as Vozes
+
+Depois da sétima trombeta e do santuário aberto (11:19), aparecem dois sinais no céu: uma mulher e um dragão. O capítulo vai do céu à terra:
+
+. **12:1–6**, a mulher, o dragão e o filho; a mulher foge para o deserto;
+. **12:7–9**, a guerra no céu; o dragão é lançado na terra;
+. **12:10–12**, uma voz grande no céu;
+. **12:13–17**, o dragão persegue a mulher na terra e vai fazer guerra com os demais da semente dela.
+
+O v. 18, "E ficou de pé° sobre a areia do mar", está com o capítulo 13 (ver <<trad-ap12-v18,12:18>>), porque abre a visão da fera que sobe do mar.
+
+João narra; só em 12:10 diz "ouvi". A única fala é a da voz grande no céu (12:10–12), que diz "nosso Deus" e "nossos irmãos", sem dizer de quem é.
+
+[[trad-ap12-estruturas]]
+=== O Grego de Apocalipse 12
+
+[[trad-ap12-tempos]]
+==== Tempos e aspectos
+
+Sobre os aspectos do verbo grego, ver <<trad-ap13-tempos,Tempos e aspectos>> de Apocalipse 13. Em Apocalipse 12:
+
+* **12:2, um presente entre particípios:** "estando grávida, clama, em dores de parto". RP tem o imperfeito, "clamava".
+* **12:4, um presente, um aoristo e um perfeito:** "a sua cauda arrasta… e lançou-as… e o dragão está de pé°" (ἕστηκεν). O arrastar se descreve em curso; o lançar, como fato; o estar de pé°, como estado.
+* **12:5, μέλλω:** o filho "está para apascentar todas as nações". O que ele fará é dito antes de ser arrebatado.
+* **12:6 e 12:14, presentes:** a mulher "tem ali lugar" e "é alimentada ali". RP tem o subjuntivo em 12:14.
+* **12:10, "agora aconteceu":** ἄρτι, "agora", com o aoristo. O que a voz anuncia já aconteceu, neste momento.
+* **12:10, um particípio presente:** "o que os acusa… dia e noite". O acusar se apresenta como contínuo.
+
+[[trad-ap12-passivos]]
+==== Passivos e sujeitos e objetos não expressos
+
+* **Passivos sem agente:** "foi visto", duas vezes (12:1, 3); "foi arrebatado" (12:5); "foi achado" (12:8); "foi lançado", cinco vezes (12:9 [3], 10, 13); "foram dadas" as asas (12:14).
+* **12:6,** "um lugar preparado da parte de Deus": aqui o agente vem dito, com ἀπό, "da parte de". RP tem ὑπό, "por".
+* **12:6,** "para que ali a alimentem": plural sem sujeito. Em 12:14, no passivo: "onde é alimentada".
+
+A tradução não supre o agente, nem o sujeito.
+
+[[trad-ap12-genero]]
+==== Gênero e número
+
+* **12:4–5 e 12:13,** "o seu filho", duas vezes, é τέκνον, neutro; "um filho, macho" (12:5) é υἱός, masculino, com o adjetivo ἄρσεν no neutro; em 12:13, "o macho" está no masculino (τὸν ἄρσενα). RP tem o masculino também em 12:5. O português não mostra o neutro. Ver a nota a 12:5.
+* **12:8,** "e não prevaleceu": o verbo está no singular, depois de "o dragão… e os seus anjos" (12:7). Treg tem o plural. RP tem "o lugar dele" em lugar de "o lugar deles".
+* **12:9,** o dragão, a serpente, o diabo, o Satanás: o texto passa de um nome a outro, e em 12:13–16 alterna "o dragão" e "a serpente". "Serpente" é feminino em português, e ὄφις é masculino em grego.
+* **12:12,** "ó céus": οὐρανοί, no plural, a única vez no livro. A tradução conserva o plural.
+
+[[trad-ap12-gramatica]]
+==== Construções que infringem a gramática
+
+Segundo a regra exposta em <<tsa-ap-lingua,O grego do Apocalipse>>:
+
+* **12:5,** "um filho, macho": o adjetivo ἄρσεν, "macho", está no neutro, depois do masculino υἱόν, "filho". RP tem o masculino. Ver a nota.
+* **12:7,** "Miguel e os seus anjos guerrearam com o dragão": o grego diz "Miguel e os seus anjos do guerrear com o dragão", com o infinitivo e o artigo, sem verbo principal, à maneira do hebraico. A tradução usa a construção portuguesa.
+* **12:9,** "o dragão, o grande, a serpente, a do princípio, o que se chama…, o que extravia… — foi lançado na terra": a série de nomes interrompe a frase, e o verbo se repete depois dela. A construção produz sentido, e a tradução a conserva, com o travessão do SBLGNT.
+* **12:12,** "ai da terra e do mar": οὐαί, "ai", com o acusativo, como em 8:13. RP tem o dativo.
+
+[[trad-ap12-glossario]]
+=== Glossário de Apocalipse 12
+
+As palavras são as do vocabulário fixo do livro (ver <<tsa-ap-vocabulario,O vocabulário fixo>>). Aqui ficam as que pesam no capítulo, com os lugares em que aparecem. As contagens são do texto do SBLGNT.
+
+[[trad-ap12-termos]]
+==== Termos-chave
+
+[.trad-glossario,cols="2,2,2,5",options="header"]
+|===
+|Grego |Português |Em Ap 12 |Observação
+|σημεῖον |**sinal** |12:1, 3 |
+|γυνή |**mulher** |12:1, 4, 6, 13, 14, 15, 16, 17 |
+|περιβάλλω |**envolver** |12:1 |
+|στέφανος, διάδημα |**coroa**, **diadema** |12:1; 12:3 |A mulher tem coroa; o dragão, diademas.
+|τίκτω, ὠδίνω |**dar à luz**, **estar em dores de parto** |12:2, 4 (2), 5, 13; 12:2 |
+|βασανίζω |**atormentar** |12:2 |Como em 9:5; 11:10.
+|δράκων |**dragão** |12:3, 4, 7 (2), 9, 13, 16, 17 |
+|πυρρός |**cor de fogo** |12:3 |A cor do cavalo de 6:4.
+|κεφαλή, κέρας |**cabeça**, **chifre** |12:3 (2) |"Dez chifres", como em Dn 7:7.
+|τὸ τρίτον |**a terça ⸢parte⸣** |12:4 |Como em 8:7–12.
+|βάλλω |**lançar** |12:4, 9 (3), 10, 13, 15, 16 |Ver a nota a 12:4.
+|τέκνον, υἱός |**filho** |12:4, 5; 12:5 |Duas palavras, uma em português. Ver a nota a 12:5.
+|ἄρσην |**macho** |12:5, 13 |
+|ποιμαίνω, ῥάβδος |**apascentar**, **vara** |12:5 |"Com vara de ferro", como em 2:27; 19:15.
+|ἔρημος, τόπος |**deserto**, **lugar** |12:6, 14; 12:6, 8, 14 |
+|ἑτοιμάζω, τρέφω |**preparar**, **alimentar** |12:6; 12:6, 14 |
+|πόλεμος, πολεμέω |**guerra**, **guerrear** |12:7, 17; 12:7 (2) |
+|ἰσχύω |**prevalecer** |12:8 |Como o aramaico יְכִל de Dn 7:21. Ver a nota.
+|ὄφις, ἀρχαῖος |**serpente**, **do princípio** |12:9, 14, 15; 12:9 |Ver a nota a 12:9.
+|διάβολος, Σατανᾶς |**diabo**, **Satanás** |12:9, 12; 12:9 |
+|πλανάω |**extraviar** |12:9 |
+|σωτηρία, δύναμις, βασιλεία, ἐξουσία |**salvação**, **poder**, **reino**, **domínio** |12:10 |
+|χριστός |**Cristo** |12:10 |Como em 11:15.
+|κατήγωρ, κατηγορέω |**acusador**, **acusar** |12:10 |
+|νικάω |**vencer** |12:11 |
+|ψυχή |**alma** |12:11 |Ver a nota.
+|σκηνόω |**armar tenda** |12:12 |Como em 7:15.
+|θυμός |**fúria** |12:12 |Distinta de ὀργή, "ira". Ver a nota.
+|καιρός |**tempo** |12:12, 14 (3) |Como o aramaico עִדָּן (Dn 7:25).
+|ἀετός, πτέρυξ |**águia**, **asa** |12:14 |
+|ὀργίζομαι |**irar-se** |12:17 |Como em 11:18.
+|σπέρμα, ἐντολή |**semente**, **mandamento** |12:17 |
+|μαρτυρία |**testemunho** |12:11, 17 |
+|===
+
+[[trad-ap12-texto]]
+=== O Texto de Apocalipse 12
+
+[[trad-ap12-mulher]]
+==== A mulher, o dragão e o filho (12:1–6)
+
+[[trad-ap12-v1]]
+[discrete]
+==== 12:1
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ σημεῖον μέγα ὤφθη ἐν τῷ οὐρανῷ, γυνὴ περιβεβλημένη τὸν ἥλιον, καὶ ἡ σελήνη ὑποκάτω τῶν ποδῶν αὐτῆς, καὶ ἐπὶ τῆς κεφαλῆς αὐτῆς στέφανος ἀστέρων δώδεκα,
+
+|TB (1917)
+|Foi visto um grande sinal no céu: uma mulher vestida do sol, tendo a lua debaixo dos seus pés, e uma coroa de doze estrelas sobre a sua cabeça,
+
+|Tradução
+|[.trad-nossa]
+**E grande sinal foi visto no céu: uma mulher envolta no sol, e a lua debaixo dos seus pés, e sobre a sua cabeça coroa de doze estrelas;**
+
+|Notas
+|
+. "Foi visto": ὤφθη, o verbo de 11:19, "foi vista a arca". Sem agente.
+. σημεῖον, "sinal": a primeira vez que o livro usa a palavra para o que João vê. Volta em 12:3 e 15:1, "outro sinal no céu, grande e maravilhoso". Em 13:13–14; 16:14; 19:20, os sinais são os que a fera e os espíritos fazem.
+. "Envolta no sol": περιβάλλω, "envolver", como em 10:1, "envolto em nuvem". O sol, a lua e as estrelas: cf. Gn 37:9, o sonho de José, em que "o sol, e a lua, e onze estrelas" se prostram diante dele.
+. "Coroa de doze estrelas": στέφανος, "coroa", distinta do diadema do dragão (v. 3). "Doze", como as tribos (7:5–8; 21:12) e os apóstolos (21:14).
+|===
+
+[[trad-ap12-v2]]
+[discrete]
+==== 12:2
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἐν γαστρὶ ἔχουσα· καὶ κράζει ὠδίνουσα καὶ βασανιζομένη τεκεῖν.
+
+|TB (1917)
+|e estando grávida, gritava com as dores do parto e sofria tormentos para dar à luz.
+
+|Tradução
+|[.trad-nossa]
+**e, estando grávida, clama, em dores de parto e atormentada para dar à luz.**
+
+|Notas
+|
+. "Estando grávida": ἐν γαστρὶ ἔχουσα, "tendo no ventre", a expressão grega comum para a gravidez.
+. "E clama": κράζω, "clamar", no presente (ver <<trad-ap12-tempos,Tempos e aspectos>>). WH e NA28 têm "e clama", com um "e" que o português não precisa; Treg, "clama"; RP, "clamava".
+. ὠδίνω, "estar em dores de parto", só aqui no livro. "Atormentada": βασανίζω, "atormentar", como em 9:5 e 11:10.
+. Cf. Is 66:7, de Sião: "Antes que ela estivesse de parto, deu à luz; antes que lhe viessem as dores, nasceu-lhe um filho varão" (TB). Em Isaías, o parto vem sem dores; aqui, com elas.
+|===
+
+[[trad-ap12-v3]]
+[discrete]
+==== 12:3
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ὤφθη ἄλλο σημεῖον ἐν τῷ οὐρανῷ, καὶ ἰδοὺ δράκων μέγας πυρρός, ἔχων κεφαλὰς ἑπτὰ καὶ κέρατα δέκα καὶ ἐπὶ τὰς κεφαλὰς αὐτοῦ ἑπτὰ διαδήματα,
+
+|TB (1917)
+|Foi visto também outro sinal no céu; eis um grande dragão vermelho com sete cabeças e dez chifres e nas suas cabeças sete diademas,
+
+|Tradução
+|[.trad-nossa]
+**E foi visto outro sinal no céu, e eis um dragão grande, cor de fogo, tendo sete cabeças e dez chifres, e sobre as suas cabeças sete diademas;**
+
+|Notas
+|
+. δράκων, "dragão": a primeira vez no livro. Em 12:9 é nomeado: "a serpente, a do princípio, o que se chama Diabo e o Satanás". Volta em 13:2, 4, 11; 16:13; 20:2.
+. "Cor de fogo": πυρρός, a cor do cavalo de 6:4 (ver a nota a <<trad-ap6-v4,6:4>>). Treg e RP têm outra ordem, "cor de fogo, grande".
+. "Sete cabeças e dez chifres": a fera de 13:1 tem "dez chifres e sete cabeças", e a de 17:3, "sete cabeças e dez chifres". Cf. Dn 7:7, a quarta fera: "e dez chifres ⸢eram⸣ dela" (ver <<trad-dn7-v7,7:7>> de Daniel). As quatro feras de Daniel 7 têm, somadas, sete cabeças, porque a terceira tem quatro (Dn 7:6). Ver o Esclarecimento ao v. 17.
+. "Sete diademas": διάδημα, "diadema", a insígnia do rei, distinta de στέφανος, "coroa" (v. 1). Em 13:1, os diademas estão sobre os chifres; em 19:12, o que está sentado sobre o cavalo branco tem "muitos diademas".
+|===
+
+[[trad-ap12-v4]]
+[discrete]
+==== 12:4
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἡ οὐρὰ αὐτοῦ σύρει τὸ τρίτον τῶν ἀστέρων τοῦ οὐρανοῦ, καὶ ἔβαλεν αὐτοὺς εἰς τὴν γῆν. καὶ ὁ δράκων ἕστηκεν ἐνώπιον τῆς γυναικὸς τῆς μελλούσης τεκεῖν, ἵνα ὅταν τέκῃ τὸ τέκνον αὐτῆς καταφάγῃ.
+
+|TB (1917)
+|e a sua cauda arrastava a terça parte das estrelas do céu, e lançou-as sobre a terra. O dragão parou em frente da mulher que estava para dar à luz, a fim de devorar ao filho dela, logo que ela o tivesse dado à luz.
+
+|Tradução
+|[.trad-nossa]
+**e a sua cauda arrasta a terça ⸢parte⸣ das estrelas do céu, e lançou-as na terra. E o dragão está de pé° diante da mulher que está para dar à luz, para que, quando der à luz, devore o seu [.enl.enl-w-filho.enl-coincid]#^2^filho^2^#.**
+
+|Notas
+|
+. "Arrasta… e lançou-as": o presente e o aoristo (ver <<trad-ap12-tempos,Tempos e aspectos>>). σύρω, "arrastar", só aqui no livro. οὐρά, "cauda", como em 9:10, 19.
+. "A terça ⸢parte⸣ das estrelas": cf. 8:12, "a terça ⸢parte⸣ das estrelas" ferida pela quarta trombeta. Cf. Dn 8:10, do chifre pequeno: "E cresceu até o exército dos céus; e fez cair por terra ⸢alguns⸣ do exército e das estrelas, e pisoteou-os" (ver <<trad-dn8-v10,8:10>> de Daniel). Em Dn 8:10 o hebraico tem "fez cair"; o grego tem βάλλω, "lançar", que corresponde ao verbo hebraico de Dn 8:7, 11, 12, "lançou-o por terra", "lançava por terra ⸢a⸣ verdade" (שָׁלַךְ).
+. "Está de pé°": ἕστηκεν, perfeito de ἵστημι, um estado. ἐνώπιον, "diante de".
+. "Devore": κατεσθίω, "devorar", como em 10:9; 11:5. "O seu filho": τέκνον (ver a nota ao v. 5).
+|===
+
+[[trad-ap12-v5]]
+[discrete]
+==== 12:5
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἔτεκεν υἱόν, ἄρσεν, ὃς μέλλει ποιμαίνειν πάντα τὰ ἔθνη ἐν ῥάβδῳ σιδηρᾷ· καὶ ἡρπάσθη τὸ τέκνον αὐτῆς πρὸς τὸν θεὸν καὶ πρὸς τὸν θρόνον αὐτοῦ.
+
+|TB (1917)
+|Ela deu à luz um filho varão, que há de reger todas as nações com uma vara de ferro; e o seu filho foi arrebatado para Deus e para o seu trono.
+
+|Tradução
+|[.trad-nossa]
+**E deu à luz um [.enl.enl-w-filho.enl-coincid]#^2^filho^2^#, [.enl.enl-w-macho.enl-disputa]#macho^1^#, que está para apascentar todas as nações com vara de ferro; e o seu filho foi arrebatado para Deus e para o seu trono.**
+
+|Notas
+|
+. "Um filho, macho": υἱόν, "filho", com o adjetivo ἄρσεν, "macho", no neutro (ver <<trad-ap12-gramatica,Construções que infringem a gramática>>). Cf. Is 66:7, "nasceu-lhe um filho varão" (TB; o hebraico זָכָר, "macho"). A tradução diz "macho", e não "varão", porque nesta obra "varão" é o aramaico גְּבַר de Daniel (Dn 2:25; 3:8).
+. "Que está para apascentar todas as nações com vara de ferro": cf. Sl 2:9, "Tu as quebrarás com uma vara de ferro" (TB). Em 2:27, a promessa é dada "ao que vence"; em 19:15, ao que está sentado sobre o cavalo branco. ποιμαίνω, "apascentar" (ver a nota a <<trad-ap2-v27,2:27>>).
+. "O seu filho": de novo τέκνον. O grego alterna τέκνον (v. 4 e aqui) e υἱός (no começo deste versículo), duas palavras que o português traduz por "filho" (ver <<trad-ap12-genero,Gênero e número>>).
+. "Foi arrebatado": ἁρπάζω, "arrebatar", só aqui no livro; sem agente. O texto passa do nascimento ao arrebatamento sem dizer o que há entre um e outro.
+|===
+
+[[trad-ap12-v6]]
+[discrete]
+==== 12:6
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἡ γυνὴ ἔφυγεν εἰς τὴν ἔρημον, ὅπου ἔχει ἐκεῖ τόπον ἡτοιμασμένον ἀπὸ τοῦ θεοῦ, ἵνα ἐκεῖ τρέφωσιν αὐτὴν ἡμέρας χιλίας διακοσίας ἑξήκοντα.
+
+|TB (1917)
+|A mulher fugiu para o deserto, onde Deus lhe havia preparado um lugar, para ser ali alimentada durante mil e duzentos e sessenta dias.
+
+|Tradução
+|[.trad-nossa]
+**E a mulher fugiu para o deserto, onde tem ali lugar preparado da parte de Deus, para que ali a alimentem mil duzentos e sessenta dias.**
+
+|Notas
+|
+. "Fugiu": φεύγω, "fugir", como em 9:6. ἔρημος, "deserto": volta em 12:14 e em 17:3, onde João vê outra mulher, sentada sobre uma fera.
+. "Onde tem ali": o grego repete o lugar (ὅπου… ἐκεῖ), à maneira hebraica, e a tradução também; o português o admite.
+. "Preparado da parte de Deus": ἑτοιμάζω, "preparar" (ver a nota a <<trad-ap8-v6,8:6>>), com o agente dito (ver <<trad-ap12-passivos,Passivos e sujeitos e objetos não expressos>>).
+. "Para que ali a alimentem": τρέφω, "alimentar", no plural, sem sujeito. RP tem ἐκτρέφωσιν, do mesmo verbo; Treg tem o indicativo.
+. "Mil duzentos e sessenta dias": como em 11:3. Ver o Esclarecimento a <<trad-ap11-v14,11:14>>.
+|===
+
+[[trad-ap12-guerra]]
+==== A guerra no céu (12:7–9)
+
+[[trad-ap12-v7]]
+[discrete]
+==== 12:7
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ ἐγένετο πόλεμος ἐν τῷ οὐρανῷ, ὁ Μιχαὴλ καὶ οἱ ἄγγελοι αὐτοῦ τοῦ πολεμῆσαι μετὰ τοῦ δράκοντος. καὶ ὁ δράκων ἐπολέμησεν καὶ οἱ ἄγγελοι αὐτοῦ,
+
+|TB (1917)
+|Houve no céu uma guerra, pelejando Miguel e seus anjos contra o dragão. O dragão e seus anjos pelejaram,
+
+|Tradução
+|[.trad-nossa]
+**E aconteceu guerra no céu: Miguel e os seus anjos guerrearam com o dragão. E o dragão guerreou, e os seus anjos,**
+
+|Notas
+|
+. "Miguel": cf. Dn 10:13, "Miguel, um dos príncipes principais, veio para me ajudar"; 10:21, "Miguel, o vosso príncipe"; e 12:1, "naquele tempo se erguerá° Miguel, o grande príncipe, o que está de pé° sobre os filhos do teu povo" (ver <<trad-dn12-v1,12:1>> de Daniel). Daniel diz "príncipe"; o Apocalipse diz que Miguel tem anjos.
+. "Guerrearam": a construção do grego (ver <<trad-ap12-gramatica,Construções que infringem a gramática>>). RP não tem o artigo. πολεμέω, "guerrear", e πόλεμος, "guerra", como em Dn 7:21, "fazendo guerra com os santos".
+. "E os seus anjos": o dragão também tem anjos (v. 9). O grego põe "e os seus anjos" depois do verbo, como acréscimo.
+|===
+
+[[trad-ap12-v8]]
+[discrete]
+==== 12:8
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ οὐκ ἴσχυσεν, οὐδὲ τόπος εὑρέθη αὐτῶν ἔτι ἐν τῷ οὐρανῷ.
+
+|TB (1917)
+|e não prevaleceram; nem o seu lugar se achou mais no céu.
+
+|Tradução
+|[.trad-nossa]
+**e não [.enl.enl-w-prevalecer.enl-disputa]#^3^prevaleceu^2^#, nem o lugar deles foi achado mais no céu.**
+
+|Notas
+|
+. "Não prevaleceu": ἰσχύω, só aqui no livro. Cf. Dn 7:21, "aquele chifre fazendo guerra com os santos, e prevalecendo sobre eles" (ver <<trad-dn7-v21,7:21>> de Daniel). A guerra e o prevalecer vêm juntos nos dois lugares, e por isso ἰσχύω recebe a palavra de Daniel. Em Daniel, o chifre prevalece; aqui, o dragão não prevalece. ἰσχύω é da família de ἰσχύς, "força", e de ἰσχυρός, "forte" (10:1), parentesco que o português não mostra.
+. "Nem o lugar deles foi achado": cf. Dn 2:35, a estátua esmigalhada, "e levou-os o vento, e nenhum lugar foi achado para eles" (ver <<trad-dn2-v35,2:35>> de Daniel). Em 20:11, da terra e do céu: "e lugar não foi achado para eles".
+. O singular "prevaleceu": ver <<trad-ap12-genero,Gênero e número>>.
+|===
+
+[[trad-ap12-v9]]
+[discrete]
+==== 12:9
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἐβλήθη ὁ δράκων ὁ μέγας, ὁ ὄφις ὁ ἀρχαῖος, ὁ καλούμενος Διάβολος καὶ ὁ Σατανᾶς, ὁ πλανῶν τὴν οἰκουμένην ὅλην— ἐβλήθη εἰς τὴν γῆν, καὶ οἱ ἄγγελοι αὐτοῦ μετ’ αὐτοῦ ἐβλήθησαν.
+
+|TB (1917)
+|Foi precipitado o grande dragão, a antiga serpente, que se chama Diabo e Satanás, aquele que engana todo o mundo; sim, foi precipitado na terra, e precipitados com ele os seus anjos.
+
+|Tradução
+|[.trad-nossa]
+**E foi lançado o dragão, o grande, a serpente, a [.enl.enl-w-princ.enl-disputa]#do princípio^1^#, o que se chama Diabo e o Satanás, o que extravia o mundo habitado inteiro — foi lançado na terra, e os seus anjos foram lançados com ele.**
+
+|Notas
+|
+. "Foi lançado", três vezes, sem agente. βάλλω, "lançar" (ver a nota ao v. 4). A construção: ver <<trad-ap12-gramatica,Construções que infringem a gramática>>.
+. "A serpente, a do princípio": ὄφις, "serpente" (9:19), e ἀρχαῖος, da família de ἀρχή, "princípio" (3:14; 21:6; 22:13): a que é desde o princípio. Cf. Gn 3:1, "a serpente" (הַנָּחָשׁ) do jardim. A tradução não diz "antiga", porque nesta obra "antigo" é o aramaico עַתִּיק, "o antigo dos dias" (Dn 7:9, 13, 22). Volta em 20:2.
+. διάβολος, "diabo", o acusador, o caluniador (2:10; 12:12; 20:2, 10); Σατανᾶς, "Satanás", o adversário, nome hebraico (2:9, 13, 24; 3:9; 20:2, 7). Em Zc 3:1, "Satanás que estava à mão direita dele para ser o seu adversário" (TB). WH, Treg e NA28 têm "o Satanás", com artigo; RP não o tem.
+. "O que extravia o mundo habitado inteiro": πλανάω, "extraviar" (2:20; 13:14; 19:20; 20:3, 8, 10). οἰκουμένη, "o mundo habitado", como em 3:10 e 16:14.
+|===
+
+[[trad-ap12-voz]]
+==== A voz no céu (12:10–12)
+
+[[trad-ap12-v10]]
+[discrete]
+==== 12:10
+
+[.trad-voz]
+__Quem fala:__ João, que narra; depois, uma voz grande no céu.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ ἤκουσα φωνὴν μεγάλην ἐν τῷ οὐρανῷ λέγουσαν· Ἄρτι ἐγένετο ἡ σωτηρία καὶ ἡ δύναμις καὶ ἡ βασιλεία τοῦ θεοῦ ἡμῶν καὶ ἡ ἐξουσία τοῦ χριστοῦ αὐτοῦ, ὅτι ἐβλήθη ὁ κατήγωρ τῶν ἀδελφῶν ἡμῶν, ὁ κατηγορῶν αὐτοὺς ἐνώπιον τοῦ θεοῦ ἡμῶν ἡμέρας καὶ νυκτός.
+
+|TB (1917)
+|Ouvi uma grande voz no céu dizendo: Agora é vinda a salvação e o poder e o reino do nosso Deus e a autoridade do seu Cristo, porque foi precipitado o acusador de nossos irmãos, que os acusava de dia e de noite diante do nosso Deus.
+
+|Tradução
+|[.trad-nossa]
+**E ouvi voz grande no céu, dizendo: Agora aconteceu a salvação, e o poder, e o reino do nosso Deus, e o [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# do seu Cristo, porque foi lançado o acusador dos nossos irmãos, o que os acusa diante do nosso Deus dia e noite.**
+
+|Notas
+|
+. "Agora aconteceu": ἄρτι com o aoristo (ver <<trad-ap12-tempos,Tempos e aspectos>>). Em 14:13, "desde agora".
+. "A salvação": σωτηρία, como em 7:10 e 19:1. "O poder, e o reino… e o domínio": cf. Dn 7:14, "E a ele foi dado domínio, e honra, e reino" (ver <<trad-dn7-v14,7:14>> de Daniel), e 7:27. "Do seu Cristo": como em 11:15 (ver a nota a <<trad-ap11-v15,11:15>>).
+. "O acusador": κατήγωρ, forma rara do grego, que já se explicou como reflexo do aramaico; Treg e RP têm κατήγορος, a forma comum, com o mesmo sentido. "O que os acusa": κατηγορέω, "acusar". Cf. Zc 3:1 (ver a nota ao v. 9). RP tem "o que os acusa" com o genitivo.
+. "Dos nossos irmãos": ἀδελφός, "irmão", como em 1:9; 6:11; 19:10; 22:9. A voz fala de "nossos irmãos" e não diz quem são os que falam.
+. "Dia e noite": como em 4:8; 7:15; 14:11; 20:10.
+|===
+
+[[trad-ap12-v11]]
+[discrete]
+==== 12:11
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ αὐτοὶ ἐνίκησαν αὐτὸν διὰ τὸ αἷμα τοῦ ἀρνίου καὶ διὰ τὸν λόγον τῆς μαρτυρίας αὐτῶν, καὶ οὐκ ἠγάπησαν τὴν ψυχὴν αὐτῶν ἄχρι θανάτου·
+
+|TB (1917)
+|Eles o venceram pelo sangue do Cordeiro e pela palavra do seu testemunho; e não amaram as suas vidas até a morte.
+
+|Tradução
+|[.trad-nossa]
+**E eles o [.enl.enl-w-vencer.enl-disputa]#venceram^1^# por causa do sangue do cordeiro e por causa da palavra do seu testemunho, e não amaram a sua alma até a morte.**
+
+|Notas
+|
+. "Venceram": νικάω, "vencer", o verbo das promessas "ao que vence" (2:7 etc.) e de 5:5. Em 11:7 e 13:7, é a fera que vence.
+. "Por causa do sangue do cordeiro": διά com o acusativo, "por causa de". A TB tem "pelo".
+. "A palavra do seu testemunho": λόγος, "palavra", e μαρτυρία, "testemunho", como em 1:2, 9; 6:9.
+. "Não amaram a sua alma": ψυχή, "alma", no singular, é aqui a vida, como em 8:9 (ver a nota a <<trad-ap8-v9,8:9>>). "Até a morte" diz o sentido. ἀγαπάω, "amar".
+|===
+
+[[trad-ap12-v12]]
+[discrete]
+==== 12:12
+
+[.trad-voz]
+__Quem fala:__ A voz grande no céu.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+διὰ τοῦτο εὐφραίνεσθε, οἱ οὐρανοὶ καὶ οἱ ἐν αὐτοῖς σκηνοῦντες. οὐαὶ τὴν γῆν καὶ τὴν θάλασσαν, ὅτι κατέβη ὁ διάβολος πρὸς ὑμᾶς, ἔχων θυμὸν μέγαν, εἰδὼς ὅτι ὀλίγον καιρὸν ἔχει.
+
+|TB (1917)
+|Por isso exultai, ó céus, e vós que neles habitais; ai da terra e do mar, porque desceu a vós o Diabo cheio de grande ira, sabendo que pouco tempo lhe resta.
+
+|Tradução
+|[.trad-nossa]
+**Por isso regozijai-vos, ó céus, e os que neles armam tenda. Ai da terra e do mar, porque o diabo desceu a vós, tendo grande [.enl.enl-w-furia.enl-disputa]#fúria^1^#, sabendo que pouco [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# tem.**
+
+|Notas
+|
+. "Regozijai-vos": εὐφραίνω, "regozijar-se", como em 11:10, onde são os que habitam sobre a terra que se regozijam, e em 18:20. "Ó céus": o plural (ver <<trad-ap12-genero,Gênero e número>>). NA28 tem o artigo antes de "céus".
+. "Os que neles armam tenda": σκηνόω, "armar tenda", como em 7:15 e 21:3. Em 13:6, a fera blasfema "os que armam tenda no céu".
+. "Ai da terra e do mar": o acusativo (ver <<trad-ap12-gramatica,Construções que infringem a gramática>>). É o último "ai" antes do capítulo 18. Ver a nota a <<trad-ap11-v14,11:14>>.
+. "Grande fúria": θυμός, "fúria", distinta de ὀργή, "ira" (11:18; 12:17). Volta em 14:8, 10, 19; 15:1, 7; 16:1, 19; 18:3; 19:15; em 16:19 e 19:15, as duas palavras juntas, "a fúria da sua ira". A tradução não usa "furor", porque nesta obra "furor" é o hebraico חֵמָה (Dn 8:6; 11:44) e o aramaico חֱמָא (Dn 3:13, 19); nem "cólera", que é o aramaico רְגַז (Dn 3:13).
+. "Pouco tempo": ὀλίγον καιρόν. καιρός, "tempo", a palavra do v. 14, "um tempo, e tempos, e metade de um tempo".
+|===
+
+[[trad-ap12-perseguicao]]
+==== O dragão persegue a mulher (12:13–17)
+
+[[trad-ap12-v13]]
+[discrete]
+==== 12:13
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ ὅτε εἶδεν ὁ δράκων ὅτι ἐβλήθη εἰς τὴν γῆν, ἐδίωξεν τὴν γυναῖκα ἥτις ἔτεκεν τὸν ἄρσενα.
+
+|TB (1917)
+|Quando o dragão se viu precipitado na terra, perseguiu a mulher que dera à luz o filho varão.
+
+|Tradução
+|[.trad-nossa]
+**E, quando o dragão viu que foi lançado na terra, perseguiu a mulher que deu à luz o [.enl.enl-w-macho.enl-disputa]#macho^1^#.**
+
+|Notas
+|
+. διώκω, "perseguir", só aqui no livro.
+. "O macho": τὸν ἄρσενα, o adjetivo como substantivo, no masculino (ver a nota ao v. 5).
+|===
+
+[[trad-ap12-v14]]
+[discrete]
+==== 12:14
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἐδόθησαν τῇ γυναικὶ αἱ δύο πτέρυγες τοῦ ἀετοῦ τοῦ μεγάλου, ἵνα πέτηται εἰς τὴν ἔρημον εἰς τὸν τόπον αὐτῆς, ὅπου τρέφεται ἐκεῖ καιρὸν καὶ καιροὺς καὶ ἥμισυ καιροῦ ἀπὸ προσώπου τοῦ ὄφεως.
+
+|TB (1917)
+|Foram dadas à mulher as duas asas da grande águia, a fim de voar para o deserto, ao seu lugar, onde é alimentada um tempo, dois tempos e a metade de um tempo, fora da presença da serpente.
+
+|Tradução
+|[.trad-nossa]
+**E foram dadas à mulher as duas asas da águia, a grande, para que voasse para o deserto, para o seu lugar, onde é alimentada ali um [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^#, e tempos, e metade de um tempo, fora do rosto da serpente.**
+
+|Notas
+|
+. "Foram dadas": sem agente. "As duas asas da águia, a grande": com artigo, como se a águia fosse conhecida. Cf. Êx 19:4, "de que modo vos trouxe sobre asas de águias e vos cheguei a mim" (TB). ἀετός, "águia", como em 4:7; 8:13. RP não tem o artigo antes de "duas".
+. "Para que voasse": πέτομαι, "voar", como em 4:7; 8:13.
+. "Onde é alimentada ali": τρέφω, no presente passivo (ver o v. 6). RP tem "para que seja alimentada".
+. "Um tempo, e tempos, e metade de um tempo": καιρός, "tempo", as palavras de Dn 7:25, "até um tempo, e tempos, e metade de um tempo" (ver <<trad-dn7-v25,7:25>> de Daniel). Cf. Dn 12:7, "para um prazo marcado, prazos marcados e metade", com outro termo hebraico (מוֹעֵד). É o mesmo intervalo dos mil duzentos e sessenta dias do v. 6? O texto não diz. Ver o Esclarecimento a <<trad-ap11-v14,11:14>>.
+. "Fora do rosto da serpente": ἀπὸ προσώπου, "do rosto", como em 6:16, "escondei-nos do rosto do que está sentado sobre o trono". O dragão é aqui "a serpente".
+|===
+
+[[trad-ap12-v15]]
+[discrete]
+==== 12:15
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἔβαλεν ὁ ὄφις ἐκ τοῦ στόματος αὐτοῦ ὀπίσω τῆς γυναικὸς ὕδωρ ὡς ποταμόν, ἵνα αὐτὴν ποταμοφόρητον ποιήσῃ.
+
+|TB (1917)
+|A serpente lançou da sua boca, atrás da mulher, água como um rio, para fazer que ela fosse arrebatada pela corrente.
+
+|Tradução
+|[.trad-nossa]
+**E a serpente lançou da sua boca, atrás da mulher, água como rio, para que a fizesse levada pelo rio.**
+
+|Notas
+|
+. "Lançou… água como rio": βάλλω, "lançar". A TB tem "lançou".
+. "Levada pelo rio": ποταμοφόρητος, uma palavra só em grego, da família de ποταμός, "rio". Só aqui no livro.
+|===
+
+[[trad-ap12-v16]]
+[discrete]
+==== 12:16
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἐβοήθησεν ἡ γῆ τῇ γυναικί, καὶ ἤνοιξεν ἡ γῆ τὸ στόμα αὐτῆς καὶ κατέπιεν τὸν ποταμὸν ὃν ἔβαλεν ὁ δράκων ἐκ τοῦ στόματος αὐτοῦ·
+
+|TB (1917)
+|Mas a terra ajudou à mulher; abriu a terra a sua boca e enguliu o rio que o dragão tinha vomitado da sua boca.
+
+|Tradução
+|[.trad-nossa]
+**E a terra socorreu a mulher, e a terra abriu a sua boca e engoliu o rio que o dragão lançou da sua boca.**
+
+|Notas
+|
+. βοηθέω, "socorrer", e καταπίνω, "engolir", só aqui no livro.
+. "A terra abriu a sua boca": cf. Nm 16:32, "e a terra abriu a sua boca e os engoliu", na revolta de Coré (וַתִּפְתַּח הָאָרֶץ אֶת־פִּיהָ וַתִּבְלַע אֹתָם).
+. A boca da terra engole o que saiu da boca do dragão: o grego repete "boca", e a tradução também.
+|===
+
+[[trad-ap12-v17]]
+[discrete]
+==== 12:17
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ὠργίσθη ὁ δράκων ἐπὶ τῇ γυναικί, καὶ ἀπῆλθεν ποιῆσαι πόλεμον μετὰ τῶν λοιπῶν τοῦ σπέρματος αὐτῆς, τῶν τηρούντων τὰς ἐντολὰς τοῦ θεοῦ καὶ ἐχόντων τὴν μαρτυρίαν Ἰησοῦ·
+
+|TB (1917)
+|O dragão irou-se contra a mulher e foi fazer guerra ao restante dos filhos dela, que guardam os mandamentos de Deus e mantêm o testemunho de Jesus;
+
+|Tradução
+|[.trad-nossa]
+**E o dragão irou-se contra a mulher, e foi-se fazer guerra com os demais da semente dela, os que guardam os mandamentos de Deus e têm o testemunho de Jesus.**
+
+|Notas
+|
+. "Irou-se": ὀργίζομαι, "irar-se", como em 11:18, "as nações iraram-se".
+. "Foi-se fazer guerra": ἀπέρχομαι, "ir-se" (ver a nota a <<trad-ap9-v12,9:12>>). "Fazer guerra com", como em 11:7; 13:7, e Dn 7:21.
+. "Os demais da semente dela": λοιπός, "demais", e σπέρμα, "semente", só aqui no livro. Cf. Gn 3:15, "entre a tua semente e a semente dela" (זַרְעָהּ), dito à serpente. O texto não diz quem é o restante da semente.
+. "Os que guardam os mandamentos de Deus": τηρέω, "guardar", e ἐντολή, "mandamento", como em 14:12. "E têm o testemunho de Jesus": como em 1:2, 9; 19:10; 20:4. Ver a nota a <<trad-ap1-v2,1:2>>.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Daniel em Apocalipse 12
+****
+Apocalipse 12 retoma Daniel em vários pontos. As palavras lado a lado (Daniel na TSA):
+
+[cols="1,1",options="header"]
+|===
+|Apocalipse 12 |Daniel
+|"um dragão grande, cor de fogo, tendo sete cabeças e dez chifres" (v. 3) |"e dez chifres ⸢eram⸣ dela" (Dn 7:7); "e quatro cabeças ⸢eram⸣ da fera" (Dn 7:6)
+|"a sua cauda arrasta a terça ⸢parte⸣ das estrelas do céu, e lançou-as na terra" (v. 4) |"e fez cair por terra ⸢alguns⸣ do exército e das estrelas, e pisoteou-os" (Dn 8:10)
+|"Miguel e os seus anjos guerrearam com o dragão" (v. 7) |"Miguel, um dos príncipes principais, veio para me ajudar" (Dn 10:13); "se erguerá° Miguel, o grande príncipe" (Dn 12:1)
+|"e o dragão guerreou… e não prevaleceu" (vv. 7–8) |"aquele chifre fazendo guerra com os santos, e prevalecendo sobre eles" (Dn 7:21)
+|"nem o lugar deles foi achado mais no céu" (v. 8) |"e nenhum lugar foi achado para eles" (Dn 2:35)
+|"um tempo, e tempos, e metade de um tempo" (v. 14) |"até um tempo, e tempos, e metade de um tempo" (Dn 7:25)
+|"e foi-se fazer guerra com os demais da semente dela" (v. 17) |"fazendo guerra com os santos" (Dn 7:21)
+|===
+
+Em Daniel, o chifre faz guerra com os santos e prevalece. No Apocalipse, o dragão faz guerra no céu e não prevalece; lançado na terra, vai fazer guerra com os demais da semente da mulher, e em 13:7 à fera "foi dado fazer guerra com os santos e vencê-los".
+
+A mulher, o filho e o dragão também retomam outros livros: a serpente e a sua semente (Gn 3:1, 15), o sol, a lua e as estrelas (Gn 37:9), o filho que nasce (Is 66:7) e a vara de ferro (Sl 2:9). O texto não diz quem é a mulher. Já se leu nela o povo de Deus, Israel, a igreja, ou Maria; e no filho, o messias, por causa da vara de ferro (Sl 2:9; Ap 19:15).
+****

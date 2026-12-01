@@ -1,0 +1,1264 @@
+[[tsa-ap21-22]]
+== Apocalipse 21–22
+
+[[trad-ap21-22-divisao]]
+=== A Divisão do Texto e as Vozes
+
+Depois do juízo diante do grande trono branco (20:11–15), João vê um céu novo e uma terra nova, e a cidade santa que desce do céu. O livro termina com as palavras finais do anjo, de Jesus e de João.
+
+. **21:1–8**, o céu novo e a terra nova:
+.. 21:1–2, a visão;
+.. 21:3–4, a voz do trono;
+.. 21:5–8, as palavras do que está sentado sobre o trono;
+. **21:9–27**, a cidade santa, a noiva do cordeiro:
+.. 21:9–14, os muros, os portões e os fundamentos;
+.. 21:15–21, as medidas e as pedras;
+.. 21:22–27, a cidade sem santuário e sem noite;
+. **22:1–5**, o rio da água da vida e o lenho da vida;
+. **22:6–21**, o fim do livro:
+.. 22:6–9, "Estas palavras ⸢são⸣ fiéis e verdadeiras" e a prostração de João;
+.. 22:10–15, "Não seles";
+.. 22:16–17, "Eu, Jesus" e "Vem";
+.. 22:18–21, o testemunho final e a graça.
+
+João narra; o que ele ouve vem em discurso direto. Falam uma voz grande do trono (21:3–4), o que está sentado sobre o trono (21:5–8), um dos sete anjos das taças (21:9; 22:6–11), Jesus (22:12–16, 20), o espírito e a noiva (22:17) e João (22:8, 20–21). Em 22:6–16, a passagem de uma voz a outra nem sempre vem marcada; as rubricas "Quem fala" dizem onde o texto marca, e as notas, onde não.
+
+[[trad-ap21-22-estruturas]]
+=== O Grego de Apocalipse 21–22
+
+[[trad-ap21-22-tempos]]
+==== Tempos e aspectos
+
+Sobre os aspectos do verbo grego, ver <<trad-ap13-tempos,Tempos e aspectos>> de Apocalipse 13. Em Apocalipse 21–22:
+
+* **21:1, 4, "foram-se":** aoristo. "O mar não é mais", presente.
+* **21:5, "Eis que faço novas todas as coisas":** presente.
+* **21:6, "Aconteceram":** perfeito, como "Aconteceu" em 16:17.
+* **21:24–26, "andarão… trazem… trarão":** futuro, presente e futuro.
+* **22:11, imperativos de terceira pessoa:** "cause dano ainda", "torne-se imundo ainda", "faça justiça ainda", "seja santificado ainda".
+* **22:7, 12, 20, "venho depressa":** presente, três vezes.
+
+[[trad-ap21-22-passivos]]
+==== Passivos e sujeitos não expressos
+
+* **Passivos sem agente:** "preparada… adornada" (21:2); "inscritos" (21:12); "adornados" (21:19); "de modo nenhum serão fechados" (21:25); "os escritos" (21:27); "seja santificado" (22:11).
+* **22:8–9, "E diz-me":** o anjo; ver a nota a 22:9.
+* **22:12–16:** quem diz "Eis que venho depressa" (22:7, 12) só se nomeia em 22:16, "Eu, Jesus".
+
+A tradução não supre o agente, nem o sujeito.
+
+[[trad-ap21-22-genero]]
+==== Gênero e número
+
+* **21:3, "povos dele serão":** λαοί, plural, com WH, Treg e NA28; RP tem o singular, "povo". NA28 acrescenta "o Deus deles".
+* **21:9, "a noiva, a mulher do cordeiro":** γυνή é "mulher" e "esposa", como em 19:7.
+* **21:16, "estádios":** o grego usa "doze mil" com o genitivo de "milhar".
+* **22:3–4, "o seu trono… os seus servos… o seu rosto… o seu nome":** o singular, depois de "Deus e o cordeiro"; o texto não diz de qual dos dois.
+
+[[trad-ap21-22-gramatica]]
+==== Construções que infringem a gramática
+
+Segundo a regra exposta em <<tsa-ap-lingua,O grego do Apocalipse>>:
+
+* **21:9, "das sete taças, as cheias":** o particípio está no genitivo, concordando com "taças" pelo sentido de "anjos"; RP tem o acusativo. A tradução usa a construção portuguesa.
+* **21:12, 14, "tendo":** o particípio muda de caso e de gênero ("tendo… tendo", 21:11–12, ἔχουσαν, ἔχουσα; 21:14, ἔχων, masculino, com "o muro", neutro). A tradução usa a construção portuguesa.
+* **21:27, "e o que faz abominação":** sem o artigo, no masculino, depois do neutro "coisa alguma comum". WH, Treg e NA28 têm o artigo; RP, o neutro.
+* **22:2, "fazendo… rendendo":** os particípios estão no neutro, concordando com "lenho"; Treg e RP têm o masculino.
+* **22:14, "para que seja… e entrem":** o futuro e o subjuntivo depois do mesmo ἵνα, como em 14:13.
+
+[[trad-ap21-22-glossario]]
+=== Glossário de Apocalipse 21–22
+
+As palavras são as do vocabulário fixo do livro (ver <<tsa-ap-vocabulario,O vocabulário fixo>>). Aqui ficam as que pesam nos dois capítulos, com os lugares em que aparecem. As contagens são do texto do SBLGNT.
+
+[[trad-ap21-22-termos]]
+==== Termos-chave
+
+[.trad-glossario,cols="2,2,2,5",options="header"]
+|===
+|Grego |Português |Em Ap 21–22 |Observação
+|καινός |**novo** |21:1 (2), 2, 5 |"Um cântico novo" (5:9; 14:3); "a nova Jerusalém" (3:12).
+|πόλις, ἅγιος |**cidade**, **santo** |21:2, 10, 14–16, 18–19, 21, 23; 22:14, 19 |"A cidade, a santa" (21:2, 10; 22:19); cf. 11:2.
+|νύμφη, γυνή |**noiva**, **mulher** |21:2, 9; 22:17; 21:9 |
+|σκηνή, σκηνόω |**tenda**, **armar tenda** |21:3 (2) |Cf. 7:15; 13:6; 15:5.
+|πηγή, ὕδωρ, ζωή |**fonte**, **água**, **vida** |21:6; 22:1, 17 |"A água da vida".
+|τεῖχος, πυλών, θεμέλιος |**muro**, **portão**, **fundamento** |21:12–21; 22:14 |Doze portões, doze fundamentos.
+|μετρέω, μέτρον, κάλαμος |**medir**, **medida**, **cana** |21:15–17 |Cf. 11:1–2.
+|λίθος τίμιος, μαργαρίτης |**pedra preciosa**, **pérola** |21:11, 19, 21 |Como em 17:4; 18:12, 16.
+|χρυσίον, καθαρός, ὕαλος |**ouro**, **puro**, **vidro** |21:18, 21 |
+|ναός |**santuário** |21:22 (2) |"Santuário não vi nela".
+|φῶς, λύχνος, φωτίζω |**luz**, **lâmpada**, **iluminar** |21:23–24; 22:5 |
+|ξύλον τῆς ζωῆς |**lenho da vida** |22:2 (2), 14, 19 |Como em 2:7.
+|λόγος, προφητεία, βιβλίον |**palavra**, **profecia**, **livro** |22:6–10, 18–19 |"As palavras da profecia deste livro".
+|σφραγίζω, καιρός |**selar**, **tempo** |22:10 |O inverso de Dn 12:4, 9.
+|ἔρχομαι |**vir** |22:7, 12, 17 (3), 20 (2) |"Vem" (ἔρχου), distinto de δεῦρο, "Vem cá" (21:9).
+|===
+
+[[trad-ap21-22-texto]]
+=== O Texto de Apocalipse 21–22
+
+[[trad-ap21-22-novo]]
+==== O céu novo e a terra nova (21:1–8)
+
+[[trad-ap21-v1]]
+[discrete]
+==== 21:1
+
+[.trad-voz]
+__Quem fala:__ João.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ εἶδον οὐρανὸν καινὸν καὶ γῆν καινήν· ὁ γὰρ πρῶτος οὐρανὸς καὶ ἡ πρώτη γῆ ἀπῆλθαν, καὶ ἡ θάλασσα οὐκ ἔστιν ἔτι.
+
+|TB (1917)
+|Vi um novo céu e uma nova terra: porque o primeiro céu e a primeira terra já se foram, e o mar já não é.
+
+|Tradução
+|[.trad-nossa]
+**E vi um céu novo e uma terra nova; porque o primeiro céu e a primeira terra foram-se, e o mar não é mais.**
+
+|Notas
+|
+. "Um céu novo e uma terra nova": καινός, "novo". Cf. Is 65:17, "Pois eis que crio uns céus novos e uma terra nova" (TB).
+. "Foram-se": ἀπέρχομαι, "ir-se", como em 9:12 e 11:14, "o ai se foi". Cf. 20:11, "fugiram a terra e o céu".
+. "O mar não é mais": o mar de onde subiu a fera (13:1). O texto não diz o que é o mar que deixa de ser.
+|===
+
+[[trad-ap21-v2]]
+[discrete]
+==== 21:2
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ τὴν πόλιν τὴν ἁγίαν Ἰερουσαλὴμ καινὴν εἶδον καταβαίνουσαν ἐκ τοῦ οὐρανοῦ ἀπὸ τοῦ θεοῦ, ἡτοιμασμένην ὡς νύμφην κεκοσμημένην τῷ ἀνδρὶ αὐτῆς.
+
+|TB (1917)
+|Vi também a cidade santa, a nova Jerusalém, descendo do céu da parte de Deus, preparada como uma noiva adornada para seu noivo.
+
+|Tradução
+|[.trad-nossa]
+**E a cidade, a [.enl.enl-w-santo.enl-disputa]#^3^santa^2^#, Jerusalém nova, vi descendo do céu, da parte de Deus, preparada como noiva adornada para o seu marido.**
+
+|Notas
+|
+. "A cidade, a santa": como em 11:2, a cidade que as nações pisoteiam. "Jerusalém nova": cf. 3:12, "a nova Jerusalém, a que desce do céu da parte do meu Deus".
+. "Preparada": ἑτοιμάζω, como a mulher do cordeiro em 19:7, "preparou-se a si mesma". "Adornada": κοσμέω, enfeitar. "Para o seu marido": ἀνήρ, "homem, marido".
+|===
+
+[[trad-ap21-v3]]
+[discrete]
+==== 21:3
+
+[.trad-voz]
+__Quem fala:__ João; depois, uma voz grande do trono, até o v. 4.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἤκουσα φωνῆς μεγάλης ἐκ τοῦ θρόνου λεγούσης· Ἰδοὺ ἡ σκηνὴ τοῦ θεοῦ μετὰ τῶν ἀνθρώπων, καὶ σκηνώσει μετ’ αὐτῶν, καὶ αὐτοὶ λαοὶ αὐτοῦ ἔσονται, καὶ αὐτὸς ὁ θεὸς μετ’ αὐτῶν ἔσται,
+
+|TB (1917)
+|Ouvi uma grande voz, vinda do trono, dizendo: Eis o tabernáculo de Deus está com os homens e ele habitará com eles; eles serão o seu povo e Deus mesmo estará com eles,
+
+|Tradução
+|[.trad-nossa]
+**E ouvi uma voz grande do trono, dizendo: Eis a tenda de Deus com os homens, e armará tenda com eles, e eles serão povos dele, e o próprio Deus estará com eles,**
+
+|Notas
+|
+. "A tenda de Deus… armará tenda com eles": σκηνή e σκηνόω, como em 7:15, "armará tenda sobre eles". Cf. Lv 26:11–12; Ez 37:27.
+. "Povos dele": ver <<trad-ap21-22-genero,Gênero e número>>. Treg e RP têm "do céu" em lugar de "do trono".
+|===
+
+[[trad-ap21-v4]]
+[discrete]
+==== 21:4
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἐξαλείψει πᾶν δάκρυον ἐκ τῶν ὀφθαλμῶν αὐτῶν, καὶ ὁ θάνατος οὐκ ἔσται ἔτι· οὔτε πένθος οὔτε κραυγὴ οὔτε πόνος οὐκ ἔσται ἔτι. τὰ πρῶτα ἀπῆλθαν.
+
+|TB (1917)
+|e enxugará toda a lágrima dos olhos deles. Não haverá mais morte, nem haverá mais pranto, nem choro, nem dor, porque as primeiras coisas são passadas.
+
+|Tradução
+|[.trad-nossa]
+**e apagará toda lágrima dos seus olhos, e a morte não será mais, nem [.enl.enl-w-luto.enl-disputa]#luto^2^#, nem clamor, nem dor será mais. As primeiras coisas foram-se.**
+
+|Notas
+|
+. "Apagará toda lágrima dos seus olhos": as palavras de 7:17. Cf. Is 25:8.
+. "Nem luto, nem clamor, nem dor": πένθος, "luto", o de Babilônia em 18:7–8; κραυγή, "clamor", da família de κράζω, "clamar"; πόνος, "dor", como em 16:10–11.
+. "Foram-se": WH tem o ponto antes; Treg, NA28 e RP leem "porque as primeiras coisas foram-se".
+|===
+
+[[trad-ap21-v5]]
+[discrete]
+==== 21:5
+
+[.trad-voz]
+__Quem fala:__ João; depois, o que está sentado sobre o trono, até o v. 8.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ εἶπεν ὁ καθήμενος ἐπὶ τῷ θρόνῳ· Ἰδοὺ καινὰ ποιῶ πάντα. καὶ λέγει· Γράψον, ὅτι οὗτοι οἱ λόγοι πιστοὶ καὶ ἀληθινοί εἰσιν.
+
+|TB (1917)
+|Disse aquele que estava sentado sobre o trono: Eis que faço novas todas as coisas. Disse-me ele também: Escreve, porque estas palavras são fiéis e verdadeiras.
+
+|Tradução
+|[.trad-nossa]
+**E disse o que está sentado sobre o trono: Eis que faço novas todas as coisas. E diz: Escreve, porque estas palavras são fiéis e verdadeiras.**
+
+|Notas
+|
+. "O que está sentado sobre o trono": é a primeira vez que ele fala no livro. Cf. Is 43:19, onde Deus diz que faz uma coisa nova.
+. "E diz": o texto não diz se é o mesmo que está sentado sobre o trono ou outro. "Fiéis e verdadeiras": cf. 19:9; 22:6.
+|===
+
+[[trad-ap21-v6]]
+[discrete]
+==== 21:6
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ εἶπέν μοι· Γέγοναν. ἐγὼ τὸ Ἄλφα καὶ τὸ Ὦ, ἡ ἀρχὴ καὶ τὸ τέλος. ἐγὼ τῷ διψῶντι δώσω ἐκ τῆς πηγῆς τοῦ ὕδατος τῆς ζωῆς δωρεάν.
+
+|TB (1917)
+|Disse-me ainda: Tudo está cumprido. Eu sou o Alfa e o Ômega, o princípio e o fim. Àquele que tem sede, eu lhe darei a beber gratuitamente da fonte da água da vida.
+
+|Tradução
+|[.trad-nossa]
+**E disse-me: Aconteceram. Eu, o Alfa e o Ômega, o princípio e o fim. Eu, ao que tem sede, darei da fonte da água da vida gratuitamente.**
+
+|Notas
+|
+. "Aconteceram": γέγοναν, o perfeito de γίνομαι, "acontecer", no plural: as palavras, ou todas as coisas. Cf. 16:17, "Aconteceu". Treg e NA28 têm "Aconteceram. Eu sou o Alfa"; RP tem γέγονα, "Eu me tornei".
+. "O Alfa e o Ômega": a primeira e a última letra do alfabeto grego, como em 1:8; 22:13. "O princípio e o fim": ἀρχή e τέλος.
+. "Ao que tem sede… gratuitamente": δωρεάν, "de graça". Cf. Is 55:1; 22:17.
+|===
+
+[[trad-ap21-v7]]
+[discrete]
+==== 21:7
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+ὁ νικῶν κληρονομήσει ταῦτα, καὶ ἔσομαι αὐτῷ θεὸς καὶ αὐτὸς ἔσται μοι υἱός.
+
+|TB (1917)
+|O vencedor herdará estas coisas; eu serei o seu Deus, e ele será meu filho.
+
+|Tradução
+|[.trad-nossa]
+**O que [.enl.enl-w-vencer.enl-disputa]#vence^1^# herdará estas coisas, e serei para ele Deus, e ele será para mim [.enl.enl-w-filho.enl-coincid]#^2^filho^2^#.**
+
+|Notas
+|
+. "O que vence": como nas sete cartas (2:7, 11, 17, 26; 3:5, 12, 21). "Herdará": κληρονομέω, só aqui no livro.
+. "Serei para ele Deus, e ele será para mim filho": cf. 2 Sm 7:14, a promessa a Davi sobre o seu descendente, com "pai" em lugar de "Deus".
+|===
+
+[[trad-ap21-v8]]
+[discrete]
+==== 21:8
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+τοῖς δὲ δειλοῖς καὶ ἀπίστοις καὶ ἐβδελυγμένοις καὶ φονεῦσι καὶ πόρνοις καὶ φαρμάκοις καὶ εἰδωλολάτραις καὶ πᾶσι τοῖς ψευδέσιν τὸ μέρος αὐτῶν ἐν τῇ λίμνῃ τῇ καιομένῃ πυρὶ καὶ θείῳ, ὅ ἐστιν ὁ θάνατος ὁ δεύτερος.
+
+|TB (1917)
+|Mas quanto aos medrosos, e aos incrédulos, e aos abomináveis, e aos homicidas, e aos fornicários, e aos feiticeiros, e aos idólatras, e a todos os mentirosos, sua parte será no lago que arde com fogo e enxofre, que é a segunda morte.
+
+|Tradução
+|[.trad-nossa]
+**Mas aos covardes, e incrédulos, e que se tornaram abomináveis, e homicidas, e prostitutos, e feiticeiros, e idólatras, e a todos os mentirosos, a parte deles ⸢será⸣ no lago que arde com fogo e enxofre, que é a morte, a segunda.**
+
+|Notas
+|
+. "Covardes, e incrédulos": δειλός e ἄπιστος, o contrário de "fiel" (πιστός, v. 5). RP acrescenta "e pecadores".
+. "Que se tornaram abomináveis": βδελύσσομαι, da família de βδέλυγμα, "abominação" (17:4–5). "Homicidas": φονεύς, da família de "homicídios" (9:21). "Prostitutos": πόρνος, da família de "prostituição". "Feiticeiros": φάρμακος, como em 22:15. "Idólatras": εἰδωλολάτρης, da família de εἴδωλον, "ídolo". "Mentirosos": ψευδής, como em 2:2.
+. "A parte deles": μέρος, como em 20:6, "o que tem parte na ressurreição". "A morte, a segunda": como em 20:14.
+|===
+
+[[trad-ap21-22-cidade]]
+==== A cidade santa (21:9–27)
+
+[[trad-ap21-v9]]
+[discrete]
+==== 21:9
+
+[.trad-voz]
+__Quem fala:__ João; depois, um dos sete anjos.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ ἦλθεν εἷς ἐκ τῶν ἑπτὰ ἀγγέλων τῶν ἐχόντων τὰς ἑπτὰ φιάλας, τῶν γεμόντων τῶν ἑπτὰ πληγῶν τῶν ἐσχάτων, καὶ ἐλάλησεν μετ’ ἐμοῦ λέγων· Δεῦρο, δείξω σοι τὴν νύμφην τὴν γυναῖκα τοῦ ἀρνίου.
+
+|TB (1917)
+|Veio um dos sete anjos que tinham as sete taças, cheias das sete últimas pragas e falou comigo: Vem cá, e mostrar-te-ei a noiva, a esposa do Cordeiro.
+
+|Tradução
+|[.trad-nossa]
+**E veio um dos sete anjos que tinham as sete taças, as cheias das sete chagas, as últimas, e falou comigo, dizendo: Vem cá, mostrar-te-ei a noiva, a mulher do cordeiro.**
+
+|Notas
+|
+. As palavras de 17:1, "E veio um dos sete anjos que tinham as sete taças, e falou comigo, dizendo: Vem cá, mostrar-te-ei o juízo da prostituta". Lá, a prostituta; aqui, a noiva.
+. "Vem cá": δεῦρο, "para cá", distinto de ἔρχου, "Vem" (22:17, 20). "As cheias": ver <<trad-ap21-22-gramatica,Construções que infringem a gramática>>.
+|===
+
+[[trad-ap21-v10]]
+[discrete]
+==== 21:10
+
+[.trad-voz]
+__Quem fala:__ João.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἀπήνεγκέν με ἐν πνεύματι ἐπὶ ὄρος μέγα καὶ ὑψηλόν, καὶ ἔδειξέν μοι τὴν πόλιν τὴν ἁγίαν Ἰερουσαλὴμ καταβαίνουσαν ἐκ τοῦ οὐρανοῦ ἀπὸ τοῦ θεοῦ,
+
+|TB (1917)
+|Levou-me pelo Espírito a um grande e alto monte, e mostrou-me a santa cidade de Jerusalém, descendo do céu da parte de Deus,
+
+|Tradução
+|[.trad-nossa]
+**E levou-me em espírito a um monte grande e alto, e mostrou-me a cidade, a [.enl.enl-w-santo.enl-disputa]#^3^santa^2^#, Jerusalém, descendo do céu, da parte de Deus,**
+
+|Notas
+|
+. "Levou-me em espírito": como em 17:3, "levou-me em espírito a um deserto". Lá, o deserto; aqui, o monte. Cf. Ez 40:2. RP tem "a cidade, a grande, a santa Jerusalém".
+|===
+
+[[trad-ap21-v11]]
+[discrete]
+==== 21:11
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+ἔχουσαν τὴν δόξαν τοῦ θεοῦ· ὁ φωστὴρ αὐτῆς ὅμοιος λίθῳ τιμιωτάτῳ, ὡς λίθῳ ἰάσπιδι κρυσταλλίζοντι·
+
+|TB (1917)
+|e tendo a glória de Deus. O seu brilho era semelhante a uma pedra preciosíssima, como pedra de jaspe cristalina.
+
+|Tradução
+|[.trad-nossa]
+**tendo a glória de Deus; o seu luzeiro, semelhante a pedra preciosíssima, como pedra de jaspe cristalina;**
+
+|Notas
+|
+. "O seu luzeiro": φωστήρ, o que dá luz, o astro.
+. "Jaspe": como o que está sentado sobre o trono em 4:3, "semelhante, à vista, a pedra de jaspe". "Cristalina": κρυσταλλίζω, da família de κρύσταλλος, "cristal" (4:6; 22:1).
+|===
+
+[[trad-ap21-v12]]
+[discrete]
+==== 21:12
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+ἔχουσα τεῖχος μέγα καὶ ὑψηλόν, ἔχουσα πυλῶνας δώδεκα, καὶ ἐπὶ τοῖς πυλῶσιν ἀγγέλους δώδεκα, καὶ ὀνόματα ἐπιγεγραμμένα ἅ ἐστιν τῶν δώδεκα φυλῶν υἱῶν Ἰσραήλ·
+
+|TB (1917)
+|Tinha um muro grande e alto. Tinha doze portas e junto às portas doze anjos, e sobre elas nomes escritos que são os da doze tribos dos filhos de Israel.
+
+|Tradução
+|[.trad-nossa]
+**tendo muro grande e alto, tendo doze portões, e sobre os portões doze anjos, e nomes inscritos, que são os das doze tribos dos [.enl.enl-w-filho.enl-coincid]#^2^filhos^2^# de Israel;**
+
+|Notas
+|
+. "Muro": τεῖχος. "Portões": πυλών, a porta grande. Cf. Ez 48:31–34, os doze portões com os nomes das tribos.
+. "Que são os das doze tribos": Treg e NA28 acrescentam "os nomes". Cf. 7:4–8.
+|===
+
+[[trad-ap21-v13]]
+[discrete]
+==== 21:13
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+ἀπὸ ἀνατολῆς πυλῶνες τρεῖς, καὶ ἀπὸ βορρᾶ πυλῶνες τρεῖς, καὶ ἀπὸ νότου πυλῶνες τρεῖς, καὶ ἀπὸ δυσμῶν πυλῶνες τρεῖς·
+
+|TB (1917)
+|Três portas estavam ao oriente, três portas ao norte, três portas ao sul e três portas ao ocidente.
+
+|Tradução
+|[.trad-nossa]
+**do nascente, três portões; e do norte, três portões; e do sul, três portões; e do poente, três portões.**
+
+|Notas
+|
+. "Do nascente": ἀνατολή, como em 7:2; 16:12. A ordem é a de Ez 48:31–34 em outra sequência.
+|===
+
+[[trad-ap21-v14]]
+[discrete]
+==== 21:14
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ τὸ τεῖχος τῆς πόλεως ἔχων θεμελίους δώδεκα, καὶ ἐπ’ αὐτῶν δώδεκα ὀνόματα τῶν δώδεκα ἀποστόλων τοῦ ἀρνίου.
+
+|TB (1917)
+|O muro da cidade tinha doze fundamentos e sobre estes os doze nomes dos doze apóstolos do Cordeiro.
+
+|Tradução
+|[.trad-nossa]
+**E o muro da cidade tendo doze fundamentos, e sobre eles doze nomes dos doze apóstolos do cordeiro.**
+
+|Notas
+|
+. "Fundamentos": θεμέλιος. "Apóstolos": como em 18:20; cf. 2:2.
+. As doze tribos nos portões (v. 12) e os doze apóstolos nos fundamentos.
+|===
+
+[[trad-ap21-v15]]
+[discrete]
+==== 21:15
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ ὁ λαλῶν μετ’ ἐμοῦ εἶχεν μέτρον κάλαμον χρυσοῦν, ἵνα μετρήσῃ τὴν πόλιν καὶ τοὺς πυλῶνας αὐτῆς καὶ τὸ τεῖχος αὐτῆς.
+
+|TB (1917)
+|O que falava comigo tinha uma cana de ouro, que servia de medida, para medir a cidade, as suas portas e o seu muro.
+
+|Tradução
+|[.trad-nossa]
+**E o que falava comigo tinha uma medida, cana de ouro, para medir a cidade, e os seus portões, e o seu muro.**
+
+|Notas
+|
+. "Para medir": μετρέω, como em 11:1–2, onde João mede o santuário e não mede o átrio. Cf. Ez 40:3.
+|===
+
+[[trad-ap21-v16]]
+[discrete]
+==== 21:16
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἡ πόλις τετράγωνος κεῖται, καὶ τὸ μῆκος αὐτῆς ὅσον τὸ πλάτος. καὶ ἐμέτρησεν τὴν πόλιν τῷ καλάμῳ ἐπὶ σταδίους δώδεκα χιλιάδων· τὸ μῆκος καὶ τὸ πλάτος καὶ τὸ ὕψος αὐτῆς ἴσα ἐστίν.
+
+|TB (1917)
+|A cidade é quadrangular, de comprimento igual à largura. Ele mediu a cidade com a cana, e tinha doze mil estádios; o seu comprimento e a sua largura e a sua altura são iguais.
+
+|Tradução
+|[.trad-nossa]
+**E a cidade está posta em quadrado, e o seu comprimento ⸢é⸣ tanto quanto a largura. E mediu a cidade com a cana: doze mil estádios; o comprimento, e a largura, e a altura dela são iguais.**
+
+|Notas
+|
+. "Está posta": κεῖμαι, como o trono "estava posto" (4:2). "Em quadrado": τετράγωνος. "Largura": πλάτος, como em 20:9.
+. "Doze mil estádios": cerca de dois mil e duzentos quilômetros. Doze vezes mil, como os doze milhares de cada tribo (7:5–8). RP tem "doze mil… doze".
+. "O comprimento, e a largura, e a altura… iguais": um cubo, como o lugar santíssimo (1 Rs 6:20).
+|===
+
+[[trad-ap21-v17]]
+[discrete]
+==== 21:17
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἐμέτρησεν τὸ τεῖχος αὐτῆς ἑκατὸν τεσσεράκοντα τεσσάρων πηχῶν, μέτρον ἀνθρώπου, ὅ ἐστιν ἀγγέλου.
+
+|TB (1917)
+|Mediu também o seu muro, e ele tinha cento e quarenta e quatro cúbitos, segundo a medida de homem, isto é, de anjo.
+
+|Tradução
+|[.trad-nossa]
+**E mediu o seu muro: cento e quarenta e quatro côvados, medida de homem, que é ⸢a⸣ de anjo.**
+
+|Notas
+|
+. "Cento e quarenta e quatro côvados": doze vezes doze; πῆχυς, "côvado", cerca de meio metro. O texto não diz se é a altura ou a espessura do muro. Cf. os cento e quarenta e quatro milhares (7:4; 14:1).
+. "Medida de homem, que é ⸢a⸣ de anjo": o anjo mede com a medida dos homens.
+|===
+
+[[trad-ap21-v18]]
+[discrete]
+==== 21:18
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἡ ἐνδώμησις τοῦ τείχους αὐτῆς ἴασπις, καὶ ἡ πόλις χρυσίον καθαρὸν ὅμοιον ὑάλῳ καθαρῷ·
+
+|TB (1917)
+|O muro era construído de jaspe, e a cidade era de ouro semelhante a vidro puro.
+
+|Tradução
+|[.trad-nossa]
+**E a construção do seu muro ⸢era⸣ jaspe, e a cidade, [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# puro, semelhante a vidro puro.**
+
+|Notas
+|
+. "A construção": ἐνδώμησις, só aqui; o material ou a estrutura do muro. "Vidro": ὕαλος, da família de ὑάλινος, "de vidro" (4:6; 15:2).
+|===
+
+[[trad-ap21-v19]]
+[discrete]
+==== 21:19
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+οἱ θεμέλιοι τοῦ τείχους τῆς πόλεως παντὶ λίθῳ τιμίῳ κεκοσμημένοι· ὁ θεμέλιος ὁ πρῶτος ἴασπις, ὁ δεύτερος σάπφιρος, ὁ τρίτος χαλκηδών, ὁ τέταρτος σμάραγδος,
+
+|TB (1917)
+|Os fundamentos do muro da cidade eram adornados com toda a espécie de pedras preciosas: o primeiro fundamento era de jaspe; o segundo, de safira; o terceiro, de calcedônia; o quarto, de esmeralda;
+
+|Tradução
+|[.trad-nossa]
+**Os fundamentos do muro da cidade, adornados com toda pedra preciosa: o primeiro fundamento, jaspe; o segundo, safira; o terceiro, calcedônia; o quarto, esmeralda;**
+
+|Notas
+|
+. "Adornados": κοσμέω, como a noiva (v. 2). Os nomes das pedras são os gregos; a identificação de algumas com as pedras de hoje não é certa. Cf. Ex 28:17–20, as doze pedras do peitoral do sumo sacerdote, e Is 54:11–12.
+|===
+
+[[trad-ap21-v20]]
+[discrete]
+==== 21:20
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+ὁ πέμπτος σαρδόνυξ, ὁ ἕκτος σάρδιον, ὁ ἕβδομος χρυσόλιθος, ὁ ὄγδοος βήρυλλος, ὁ ἔνατος τοπάζιον, ὁ δέκατος χρυσόπρασος, ὁ ἑνδέκατος ὑάκινθος, ὁ δωδέκατος ἀμέθυστος·
+
+|TB (1917)
+|o quinto, de sardônio; o sexto, de sárdio; o sétimo, de crisólito; o oitavo, de berilo; o nono, de topázio; o décimo, de crisópraso; o undécimo, de jacinto; e o duodécimo, de ametista.
+
+|Tradução
+|[.trad-nossa]
+**o quinto, sardônica; o sexto, sárdio; o sétimo, crisólito; o oitavo, berilo; o nono, topázio; o décimo, crisópraso; o undécimo, jacinto; o duodécimo, ametista.**
+
+|Notas
+|
+. "Sárdio": como em 4:3. "Jacinto": ὑάκινθος, da cor das couraças de 9:17, "de jacinto".
+|===
+
+[[trad-ap21-v21]]
+[discrete]
+==== 21:21
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ οἱ δώδεκα πυλῶνες δώδεκα μαργαρῖται, ἀνὰ εἷς ἕκαστος τῶν πυλώνων ἦν ἐξ ἑνὸς μαργαρίτου· καὶ ἡ πλατεῖα τῆς πόλεως χρυσίον καθαρὸν ὡς ὕαλος διαυγής.
+
+|TB (1917)
+|As doze portas eram doze pérolas; e cada uma das portas era feita de uma só pérola. A rua da cidade era de ouro puro como vidro transparente.
+
+|Tradução
+|[.trad-nossa]
+**E os doze portões, doze pérolas; cada um dos portões era de uma ⸢só⸣ pérola. E a praça da cidade, [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# puro como vidro transparente.**
+
+|Notas
+|
+. "Pérolas": μαργαρίτης, como as de Babilônia (17:4; 18:12, 16).
+. "A praça da cidade": πλατεῖα, como em 11:8, "a praça da cidade, a grande", onde ficaram os cadáveres das duas testemunhas. "Transparente": διαυγής, só aqui.
+|===
+
+[[trad-ap21-v22]]
+[discrete]
+==== 21:22
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ ναὸν οὐκ εἶδον ἐν αὐτῇ, ὁ γὰρ κύριος, ὁ θεός, ὁ παντοκράτωρ, ναὸς αὐτῆς ἐστιν, καὶ τὸ ἀρνίον.
+
+|TB (1917)
+|Não vi nela santuário, porque o Senhor Deus Todo-poderoso e o Cordeiro são o seu santuário.
+
+|Tradução
+|[.trad-nossa]
+**E santuário não vi nela, porque o Senhor, o Deus, o Soberano de tudo, é o seu santuário, e o cordeiro.**
+
+|Notas
+|
+. "Santuário não vi nela": ναός, a palavra de 11:1, 19; 14:15, 17; 15:5–8; 16:1, 17. O livro inteiro fala do santuário; aqui, não há.
+|===
+
+[[trad-ap21-v23]]
+[discrete]
+==== 21:23
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἡ πόλις οὐ χρείαν ἔχει τοῦ ἡλίου οὐδὲ τῆς σελήνης, ἵνα φαίνωσιν αὐτῇ, ἡ γὰρ δόξα τοῦ θεοῦ ἐφώτισεν αὐτήν, καὶ ὁ λύχνος αὐτῆς τὸ ἀρνίον.
+
+|TB (1917)
+|A cidade não precisa do sol nem da lua para a iluminar; porque a glória de Deus a iluminou, e o Cordeiro é a sua candeia.
+
+|Tradução
+|[.trad-nossa]
+**E a cidade não tem necessidade do sol, nem da lua, para que brilhem nela, porque a glória de Deus a iluminou, e a sua lâmpada ⸢é⸣ o cordeiro.**
+
+|Notas
+|
+. Cf. Is 60:19–20. "Brilhem": φαίνω, "brilhar", como em 18:23. "Iluminou": φωτίζω, como em 18:1, "a terra foi iluminada pela sua glória".
+. "A sua lâmpada": λύχνος, a lâmpada que não brilha mais em Babilônia (18:23).
+|===
+
+[[trad-ap21-v24]]
+[discrete]
+==== 21:24
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ περιπατήσουσιν τὰ ἔθνη διὰ τοῦ φωτὸς αὐτῆς· καὶ οἱ βασιλεῖς τῆς γῆς φέρουσιν τὴν δόξαν αὐτῶν εἰς αὐτήν·
+
+|TB (1917)
+|As nações caminharão à sua luz, e os reis da terra lhe trarão a sua glória.
+
+|Tradução
+|[.trad-nossa]
+**E andarão as nações por meio da sua luz; e os reis da terra trazem a sua glória para ela;**
+
+|Notas
+|
+. Cf. Is 60:3, 11. "As nações… os reis da terra": os que se prostituíram com Babilônia (18:3, 9) e se reuniram para a guerra (16:14; 19:19). O texto não diz como entram aqui.
+. RP tem "trazem-lhe glória e honra das nações".
+|===
+
+[[trad-ap21-v25]]
+[discrete]
+==== 21:25
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ οἱ πυλῶνες αὐτῆς οὐ μὴ κλεισθῶσιν ἡμέρας, νὺξ γὰρ οὐκ ἔσται ἐκεῖ,
+
+|TB (1917)
+|As suas portas não se fecharão de dia, porque noite não haverá ali.
+
+|Tradução
+|[.trad-nossa]
+**e os seus portões de modo nenhum serão fechados de dia, porque noite não haverá ali;**
+
+|Notas
+|
+. "De modo nenhum serão fechados": οὐ μή, e κλείω, "fechar". Cf. Is 60:11. "De dia… noite não haverá": as portas se fechavam de noite; aqui não há noite. Cf. 22:5.
+|===
+
+[[trad-ap21-v26]]
+[discrete]
+==== 21:26
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ οἴσουσιν τὴν δόξαν καὶ τὴν τιμὴν τῶν ἐθνῶν εἰς αὐτήν.
+
+|TB (1917)
+|A ela trarão a glória e a honra das nações.
+
+|Tradução
+|[.trad-nossa]
+**e trarão a glória e a honra das nações para ela.**
+
+|Notas
+|
+. "Trarão": o texto não diz quem; podem ser os reis do v. 24.
+|===
+
+[[trad-ap21-v27]]
+[discrete]
+==== 21:27
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ οὐ μὴ εἰσέλθῃ εἰς αὐτὴν πᾶν κοινὸν καὶ ποιῶν βδέλυγμα καὶ ψεῦδος, εἰ μὴ οἱ γεγραμμένοι ἐν τῷ βιβλίῳ τῆς ζωῆς τοῦ ἀρνίου.
+
+|TB (1917)
+|Nela não entrará coisa alguma impura, nem o que pratica abominação e mentira, mas somente os que estão escritos no livro da vida do Cordeiro.
+
+|Tradução
+|[.trad-nossa]
+**E de modo nenhum entrará nela coisa alguma comum, e o que faz abominação e mentira, senão os escritos no livro da vida do cordeiro.**
+
+|Notas
+|
+. "Comum": κοινός, o que não é consagrado, o profano. "Abominação": βδέλυγμα, como no cálice da prostituta (17:4). "Mentira": ψεῦδος, como em 14:5; 22:15.
+. "Os escritos no livro da vida do cordeiro": cf. 13:8; 20:15, e Dn 12:1, "todo o que for achado escrito no livro" (ver <<trad-dn12-v1,12:1>> de Daniel).
+|===
+
+[[trad-ap21-22-rio]]
+==== O rio e o lenho da vida (22:1–5)
+
+[[trad-ap22-v1]]
+[discrete]
+==== 22:1
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ ἔδειξέν μοι ποταμὸν ὕδατος ζωῆς λαμπρὸν ὡς κρύσταλλον, ἐκπορευόμενον ἐκ τοῦ θρόνου τοῦ θεοῦ καὶ τοῦ ἀρνίου
+
+|TB (1917)
+|Mostrou-me um rio da água da vida, resplandecente como cristal, saindo do trono de Deus e do Cordeiro.
+
+|Tradução
+|[.trad-nossa]
+**E mostrou-me um rio de água da vida, resplandecente como cristal, saindo do trono de Deus e do cordeiro,**
+
+|Notas
+|
+. "Um rio… saindo do trono": cf. Ez 47:1–12, a água que sai do templo, e Zc 14:8. Em Dn 7:10, "um rio de fogo corria e saía de diante dele" (ver <<trad-dn7-v10,7:10>> de Daniel). RP acrescenta "puro".
+. "Resplandecente": λαμπρός, como em 15:6; 19:8. "Saindo": ἐκπορεύομαι, como em 1:16; 4:5.
+|===
+
+[[trad-ap22-v2]]
+[discrete]
+==== 22:2
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+ἐν μέσῳ τῆς πλατείας αὐτῆς· καὶ τοῦ ποταμοῦ ἐντεῦθεν καὶ ἐκεῖθεν ξύλον ζωῆς ποιοῦν καρποὺς δώδεκα, κατὰ μῆνα ἕκαστον ἀποδιδοῦν τὸν καρπὸν αὐτοῦ, καὶ τὰ φύλλα τοῦ ξύλου εἰς θεραπείαν τῶν ἐθνῶν.
+
+|TB (1917)
+|No meio da sua rua, e de um e de outro lado do rio, achava-se a árvore da vida, que dava doze frutos, produzindo em cada mês o seu fruto; e as folhas da árvore servem para a cura das nações.
+
+|Tradução
+|[.trad-nossa]
+**no meio da sua praça. E do rio, de um lado e do outro, lenho da vida, fazendo doze frutos, rendendo o seu fruto a cada mês; e as folhas do lenho ⸢são⸣ para cura das nações.**
+
+|Notas
+|
+. "No meio da sua praça. E do rio": a pontuação não é certa. "No meio da sua praça" pode ir com o v. 1, "saindo… no meio da praça", ou com o que segue, "no meio da praça e do rio".
+. "Lenho da vida": ξύλον, "lenho", como em 2:7, "dar-lhe-ei comer do lenho da vida, que está no paraíso de Deus". Cf. Gn 2:9; 3:22–24; Ez 47:12. "De um lado e do outro": um lenho só, nos dois lados, ou árvores de uma espécie.
+. "Rendendo": ἀποδίδωμι, que em 18:6 e 22:12 é "retribuir"; aqui, dar o fruto devido. "Para cura": θεραπεία, da família de θεραπεύω, "curar" (13:3, 12).
+|===
+
+[[trad-ap22-v3]]
+[discrete]
+==== 22:3
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ πᾶν κατάθεμα οὐκ ἔσται ἔτι. καὶ ὁ θρόνος τοῦ θεοῦ καὶ τοῦ ἀρνίου ἐν αὐτῇ ἔσται, καὶ οἱ δοῦλοι αὐτοῦ λατρεύσουσιν αὐτῷ,
+
+|TB (1917)
+|Não haverá jamais maldição. O trono de Deus e do Cordeiro estará nela, e os seus servos o servirão,
+
+|Tradução
+|[.trad-nossa]
+**E todo anátema não haverá mais. E o trono de Deus e do cordeiro estará nela, e os seus servos lhe prestarão culto,**
+
+|Notas
+|
+. "Anátema": κατάθεμα, o que está votado à destruição. Cf. Zc 14:11.
+. "Os seus servos lhe prestarão culto": λατρεύω, como em 7:15. "Seus… lhe": ver <<trad-ap21-22-genero,Gênero e número>>.
+|===
+
+[[trad-ap22-v4]]
+[discrete]
+==== 22:4
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ὄψονται τὸ πρόσωπον αὐτοῦ, καὶ τὸ ὄνομα αὐτοῦ ἐπὶ τῶν μετώπων αὐτῶν.
+
+|TB (1917)
+|e verão a sua face; e o seu nome estará nas testas deles.
+
+|Tradução
+|[.trad-nossa]
+**e verão o seu rosto, e o seu nome ⸢estará⸣ sobre as suas frontes.**
+
+|Notas
+|
+. "Verão o seu rosto": πρόσωπον, "rosto". Cf. 6:16, onde os reis da terra se escondem "do rosto do que está sentado sobre o trono"; 20:11.
+. "O seu nome… sobre as suas frontes": como em 3:12; 14:1. Cf. 13:16, a marca da fera.
+|===
+
+[[trad-ap22-v5]]
+[discrete]
+==== 22:5
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ νὺξ οὐκ ἔσται ἔτι, καὶ οὐκ ἔχουσιν χρείαν φωτὸς λύχνου καὶ φῶς ἡλίου, ὅτι κύριος ὁ θεὸς φωτίσει ἐπ’ αὐτούς, καὶ βασιλεύσουσιν εἰς τοὺς αἰῶνας τῶν αἰώνων.
+
+|TB (1917)
+|Não haverá mais noite; nem precisam mais da luz da candeia, nem da luz do sol, porque o Senhor Deus os iluminará, e eles reinarão pelos séculos dos séculos.
+
+|Tradução
+|[.trad-nossa]
+**E noite não haverá mais, e não têm necessidade de luz de lâmpada e de luz de sol, porque o Senhor Deus iluminará sobre eles; e reinarão pelos séculos dos séculos.**
+
+|Notas
+|
+. "Iluminará sobre eles": φωτίζω, como em 21:23. Cf. Nm 6:25.
+. "E reinarão pelos séculos dos séculos": cf. 20:4, 6, "mil anos", e Dn 7:18, "E receberão o reino os santos do Altíssimo, e possuirão o reino até a eternidade, e até a eternidade das eternidades" (ver <<trad-dn7-v18,7:18>> de Daniel); 7:27.
+|===
+
+[[trad-ap21-22-fim]]
+==== O fim do livro (22:6–21)
+
+[[trad-ap22-v6]]
+[discrete]
+==== 22:6
+
+[.trad-voz]
+__Quem fala:__ João; depois, o anjo.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ εἶπέν μοι· Οὗτοι οἱ λόγοι πιστοὶ καὶ ἀληθινοί, καὶ ὁ κύριος, ὁ θεὸς τῶν πνευμάτων τῶν προφητῶν, ἀπέστειλεν τὸν ἄγγελον αὐτοῦ δεῖξαι τοῖς δούλοις αὐτοῦ ἃ δεῖ γενέσθαι ἐν τάχει·
+
+|TB (1917)
+|Disse-me ainda: Estas palavras são fiéis e verdadeiras, e o Senhor Deus dos espíritos dos profetas enviou o seu anjo para mostrar aos seus servos o que deve acontecer brevemente.
+
+|Tradução
+|[.trad-nossa]
+**E disse-me: Estas palavras ⸢são⸣ fiéis e verdadeiras; e o Senhor, o Deus dos espíritos dos profetas, enviou o seu anjo para mostrar aos seus servos as coisas que é preciso que aconteçam em breve.**
+
+|Notas
+|
+. "Disse-me": o anjo de 21:9, 15; 22:1. "Fiéis e verdadeiras": como em 21:5.
+. "Enviou o seu anjo para mostrar aos seus servos as coisas que é preciso que aconteçam em breve": as palavras de 1:1. Cf. Dn 2:28, "fez conhecer ao rei Nabucodonosor o que há de ser no termo dos dias", e 2:45 (ver <<trad-dn2-v28,2:28>> de Daniel). "Enviou": ἀποστέλλω, "enviar".
+|===
+
+[[trad-ap22-v7]]
+[discrete]
+==== 22:7
+
+[.trad-voz]
+__Quem fala:__ Alguém em primeira pessoa; o texto não diz quem (cf. 22:16).
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἰδοὺ ἔρχομαι ταχύ· μακάριος ὁ τηρῶν τοὺς λόγους τῆς προφητείας τοῦ βιβλίου τούτου.
+
+|TB (1917)
+|Eis que venho à pressa. Bem-aventurado o que guarda as palavras da profecia deste livro.
+
+|Tradução
+|[.trad-nossa]
+**E eis que venho depressa. Bem-aventurado o que guarda as palavras da profecia deste livro.**
+
+|Notas
+|
+. "Venho depressa": ταχύ, "depressa", como em 2:16; 3:11. "Bem-aventurado o que guarda": a sexta das sete bem-aventuranças; cf. 1:3.
+|===
+
+[[trad-ap22-v8]]
+[discrete]
+==== 22:8
+
+[.trad-voz]
+__Quem fala:__ João.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Κἀγὼ Ἰωάννης ὁ ἀκούων καὶ βλέπων ταῦτα. καὶ ὅτε ἤκουσα καὶ ἔβλεψα, ἔπεσα προσκυνῆσαι ἔμπροσθεν τῶν ποδῶν τοῦ ἀγγέλου τοῦ δεικνύοντός μοι ταῦτα.
+
+|TB (1917)
+|Eu, João, sou o que ouvi e vi estas coisas. Quando as ouvi e vi, prostrei-me para adorar ante os pés do anjo que mas mostrava.
+
+|Tradução
+|[.trad-nossa]
+**E eu, João, ⸢sou⸣ o que ouve e vê estas coisas. E, quando ouvi e vi, caí para me prostrar diante dos pés do anjo que me mostrava estas coisas.**
+
+|Notas
+|
+. "Eu, João": como em 1:9. "Caí para me prostrar": como em 19:10.
+|===
+
+[[trad-ap22-v9]]
+[discrete]
+==== 22:9
+
+[.trad-voz]
+__Quem fala:__ João; depois, o anjo.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ λέγει μοι· Ὅρα μή· σύνδουλός σού εἰμι καὶ τῶν ἀδελφῶν σου τῶν προφητῶν καὶ τῶν τηρούντων τοὺς λόγους τοῦ βιβλίου τούτου· τῷ θεῷ προσκύνησον.
+
+|TB (1917)
+|Ele me disse: Vê não faças tal; sou servo contigo, com teus irmãos, os profetas, e com todos aqueles que guardam as palavras deste livro; adora a Deus.
+
+|Tradução
+|[.trad-nossa]
+**E diz-me: Vê, não ⸢o faças⸣! Sou teu conservo, e dos teus irmãos, os profetas, e dos que guardam as palavras deste livro. Prostra-te diante de Deus.**
+
+|Notas
+|
+. As palavras de 19:10, com "os profetas" e "os que guardam as palavras deste livro" em lugar de "os que têm o testemunho de Jesus".
+|===
+
+[[trad-ap22-v10]]
+[discrete]
+==== 22:10
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ λέγει μοι· Μὴ σφραγίσῃς τοὺς λόγους τῆς προφητείας τοῦ βιβλίου τούτου, ὁ καιρὸς γὰρ ἐγγύς ἐστιν.
+
+|TB (1917)
+|Disse-me também: Não seles as palavras da profecia deste livro, porque o tempo está próximo.
+
+|Tradução
+|[.trad-nossa]
+**E diz-me: Não seles as palavras da profecia deste livro, porque o [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# está próximo.**
+
+|Notas
+|
+. "Não seles as palavras… porque o tempo está próximo": o inverso de Dn 12:4, "E tu, Daniel, cerra as palavras e sela o livro até o tempo do fim" (ver <<trad-dn12-v4,12:4>> de Daniel), e 12:9. σφραγίζω, "selar", e καιρός, "tempo", como em 1:3, "porque o tempo ⸢está⸣ próximo". Cf. 10:4, onde João recebe a ordem de selar o que os sete trovões falaram.
+|===
+
+[[trad-ap22-v11]]
+[discrete]
+==== 22:11
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+ὁ ἀδικῶν ἀδικησάτω ἔτι, καὶ ὁ ῥυπαρὸς ῥυπαρευθήτω ἔτι, καὶ ὁ δίκαιος δικαιοσύνην ποιησάτω ἔτι, καὶ ὁ ἅγιος ἁγιασθήτω ἔτι.
+
+|TB (1917)
+|Quem faz injustiça, faça-a ainda; quem está sujo, suje-se ainda; quem é justo, justifique-se ainda; e quem é santo, santifique-se ainda.
+
+|Tradução
+|[.trad-nossa]
+**O que causa dano, cause dano ainda; e o imundo, torne-se imundo ainda; e o justo, faça justiça ainda; e o [.enl.enl-w-santo.enl-disputa]#^3^santo^2^#, seja santificado ainda.**
+
+|Notas
+|
+. "O que causa dano": ἀδικέω, "causar dano" (2:11; 6:6; 7:2–3), aqui no sentido moral, agir com injustiça. "Imundo": ῥυπαρός, a sujeira, distinto de ἀκάθαρτος, "impuro". WH, Treg e NA28 têm ῥυπανθήτω, outra forma do mesmo verbo.
+. Cf. Dn 12:10, "Purificar-se-ão, e branquear-se-ão, e serão refinados muitos; e os ímpios agirão impiamente" (ver <<trad-dn12-v10,12:10>> de Daniel). As palavras são outras; o par de justos e ímpios é o mesmo.
+. "Seja santificado": ἁγιάζω, da família de ἅγιος, "santo". O texto não diz se as frases são permissão, sentença ou ironia; já se leram dos três modos.
+|===
+
+[[trad-ap22-v12]]
+[discrete]
+==== 22:12
+
+[.trad-voz]
+__Quem fala:__ Alguém em primeira pessoa, que no v. 16 se nomeia: Jesus.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Ἰδοὺ ἔρχομαι ταχύ, καὶ ὁ μισθός μου μετ’ ἐμοῦ, ἀποδοῦναι ἑκάστῳ ὡς τὸ ἔργον ἐστὶν αὐτοῦ.
+
+|TB (1917)
+|Eis que venho à pressa; e está comigo a minha recompensa para retribuir a cada um segundo as suas obras.
+
+|Tradução
+|[.trad-nossa]
+**Eis que venho depressa, e a minha recompensa ⸢está⸣ comigo, para retribuir a cada um conforme é a sua obra.**
+
+|Notas
+|
+. "A minha recompensa": μισθός, como em 11:18. "Retribuir": ἀποδίδωμι, como em 18:6. Cf. 2:23, "dar-vos-ei a cada um segundo as vossas obras"; Is 40:10; 62:11. RP tem "conforme será".
+|===
+
+[[trad-ap22-v13]]
+[discrete]
+==== 22:13
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+ἐγὼ τὸ Ἄλφα καὶ τὸ Ὦ, ὁ πρῶτος καὶ ὁ ἔσχατος, ἡ ἀρχὴ καὶ τὸ τέλος.
+
+|TB (1917)
+|Eu sou o Alfa e o Ômega, o primeiro e o último, o princípio e o fim.
+
+|Tradução
+|[.trad-nossa]
+**Eu, o Alfa e o Ômega, o primeiro e o último, o princípio e o fim.**
+
+|Notas
+|
+. "O Alfa e o Ômega": o título de Deus em 1:8 e 21:6. "O primeiro e o último": o do semelhante a filho de homem em 1:17; 2:8. Os três pares se juntam aqui.
+|===
+
+[[trad-ap22-v14]]
+[discrete]
+==== 22:14
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Μακάριοι οἱ πλύνοντες τὰς στολὰς αὐτῶν, ἵνα ἔσται ἡ ἐξουσία αὐτῶν ἐπὶ τὸ ξύλον τῆς ζωῆς καὶ τοῖς πυλῶσιν εἰσέλθωσιν εἰς τὴν πόλιν.
+
+|TB (1917)
+|Bem-aventurados os que lavam as suas vestiduras, para que tenham o direito de se chegarem à árvore da vida, e para que entrem pelas portas na cidade.
+
+|Tradução
+|[.trad-nossa]
+**Bem-aventurados os que lavam as suas túnicas, para que seja o seu [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# sobre o lenho da vida, e pelos portões entrem na cidade.**
+
+|Notas
+|
+. "Os que lavam as suas túnicas": como em 7:14, "lavaram as suas túnicas e as embranqueceram no sangue do cordeiro". RP tem "os que fazem os seus mandamentos". A sétima das bem-aventuranças.
+. "O seu domínio sobre o lenho da vida": ἐξουσία, "domínio", aqui o direito de chegar a ele. Cf. Gn 3:22–24.
+|===
+
+[[trad-ap22-v15]]
+[discrete]
+==== 22:15
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+ἔξω οἱ κύνες καὶ οἱ φάρμακοι καὶ οἱ πόρνοι καὶ οἱ φονεῖς καὶ οἱ εἰδωλολάτραι καὶ πᾶς φιλῶν καὶ ποιῶν ψεῦδος.
+
+|TB (1917)
+|Fora acham-se os cães, os feiticeiros, os fornicários, os homicidas, os idólatras e todo aquele que ama e pratica a mentira.
+
+|Tradução
+|[.trad-nossa]
+**Fora os cães, e os feiticeiros, e os prostitutos, e os homicidas, e os idólatras, e todo o que quer bem à mentira e ⸢a⸣ faz.**
+
+|Notas
+|
+. "Os cães": κύων. O texto não diz quem são. Cf. a lista de 21:8.
+. "Quer bem": φιλέω, "querer bem", como em 3:19, "a quantos quero bem".
+|===
+
+[[trad-ap22-v16]]
+[discrete]
+==== 22:16
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Ἐγὼ Ἰησοῦς ἔπεμψα τὸν ἄγγελόν μου μαρτυρῆσαι ὑμῖν ταῦτα ἐπὶ ταῖς ἐκκλησίαις. ἐγώ εἰμι ἡ ῥίζα καὶ τὸ γένος Δαυίδ, ὁ ἀστὴρ ὁ λαμπρός, ὁ πρωϊνός.
+
+|TB (1917)
+|Eu, Jesus, enviei o meu anjo para vos testificar estas coisas a favor das igrejas. Eu sou a raiz e a geração de Davi, a estrela brilhante, e da manhã.
+
+|Tradução
+|[.trad-nossa]
+**Eu, Jesus, mandei o meu anjo para vos testemunhar estas coisas sobre as igrejas. Eu sou a raiz e a linhagem de Davi, a estrela, a resplandecente, a matutina.**
+
+|Notas
+|
+. "Mandei o meu anjo": πέμπω, "mandar", ao lado de ἀποστέλλω, "enviar", no v. 6. "Sobre as igrejas": ἐπί, que pode ser "a respeito das igrejas", "às igrejas" ou "para as igrejas".
+. "A raiz e a linhagem de Davi": γένος, "linhagem, descendência". Cf. 5:5, "a raiz de Davi"; Is 11:1, 10.
+. "A estrela, a resplandecente, a matutina": cf. 2:28, "dar-lhe-ei a estrela matutina", e Nm 24:17.
+|===
+
+[[trad-ap22-v17]]
+[discrete]
+==== 22:17
+
+[.trad-voz]
+__Quem fala:__ O espírito e a noiva; o texto não marca onde a fala termina.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ τὸ πνεῦμα καὶ ἡ νύμφη λέγουσιν· Ἔρχου· καὶ ὁ ἀκούων εἰπάτω· Ἔρχου· καὶ ὁ διψῶν ἐρχέσθω, ὁ θέλων λαβέτω ὕδωρ ζωῆς δωρεάν.
+
+|TB (1917)
+|O Espírito e a noiva dizem: Vem. Quem ouve, diga: Vem. O que tem sede, venha; e quem quiser, receba de graça a água da vida.
+
+|Tradução
+|[.trad-nossa]
+**E o espírito e a noiva dizem: [.enl.enl-w-vem.enl-disputa]#Vem^2^#. E o que ouve, diga: Vem. E o que tem sede, venha; o que quer, tome a água da vida gratuitamente.**
+
+|Notas
+|
+. "Vem": ἔρχου, o imperativo de "vir", como o dos viventes em 6:1–7. O texto não diz a quem se diz o "Vem" do espírito e da noiva; a resposta do v. 20 é "vem, Senhor Jesus".
+. "Tome": λαμβάνω, "tomar", porque o sujeito toma por ação sua. "Gratuitamente": como em 21:6.
+|===
+
+[[trad-ap22-v18]]
+[discrete]
+==== 22:18
+
+[.trad-voz]
+__Quem fala:__ Alguém em primeira pessoa; o v. 20 chama-o "o que testemunha estas coisas".
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Μαρτυρῶ ἐγὼ παντὶ τῷ ἀκούοντι τοὺς λόγους τῆς προφητείας τοῦ βιβλίου τούτου· ἐάν τις ἐπιθῇ ἐπ’ αὐτά, ἐπιθήσει ὁ θεὸς ἐπ’ αὐτὸν τὰς πληγὰς τὰς γεγραμμένας ἐν τῷ βιβλίῳ τούτῳ·
+
+|TB (1917)
+|Eu testifico a todos os que ouvem as palavras da profecia deste livro: Se alguém lhes acrescentar alguma coisa, Deus lhe acrescentará as pragas escritas neste livro;
+
+|Tradução
+|[.trad-nossa]
+**Testemunho eu a todo o que ouve as palavras da profecia deste livro: Se alguém puser ⸢algo⸣ sobre elas, Deus porá sobre ele as chagas escritas neste livro;**
+
+|Notas
+|
+. "Puser ⸢algo⸣ sobre elas… porá sobre ele": ἐπιτίθημι, "pôr sobre", duas vezes: o que acrescenta recebe acréscimo. Cf. Dt 4:2; 12:32 [hebr. 13:1].
+|===
+
+[[trad-ap22-v19]]
+[discrete]
+==== 22:19
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἐάν τις ἀφέλῃ ἀπὸ τῶν λόγων τοῦ βιβλίου τῆς προφητείας ταύτης, ἀφελεῖ ὁ θεὸς τὸ μέρος αὐτοῦ ἀπὸ τοῦ ξύλου τῆς ζωῆς καὶ ἐκ τῆς πόλεως τῆς ἁγίας, τῶν γεγραμμένων ἐν τῷ βιβλίῳ τούτῳ.
+
+|TB (1917)
+|e se alguém tirar qualquer coisa das palavras do livro desta profecia, Deus lhe tirará a sua parte da árvore da vida e da cidade santa, que estão escritas neste livro.
+
+|Tradução
+|[.trad-nossa]
+**e, se alguém tirar das palavras do livro desta profecia, Deus tirará a sua parte do lenho da vida e da cidade, a [.enl.enl-w-santo.enl-disputa]#^3^santa^2^#, das coisas escritas neste livro.**
+
+|Notas
+|
+. "Tirar… tirará": ἀφαιρέω, duas vezes, como "pôr sobre" no v. 18. "A sua parte": μέρος, como em 21:8.
+|===
+
+[[trad-ap22-v20]]
+[discrete]
+==== 22:20
+
+[.trad-voz]
+__Quem fala:__ O que testemunha estas coisas; depois, João.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Λέγει ὁ μαρτυρῶν ταῦτα· Ναί· ἔρχομαι ταχύ. Ἀμήν· ἔρχου, κύριε Ἰησοῦ.
+
+|TB (1917)
+|O que testifica estas coisas diz: Certamente que venho à pressa. Amém; vem, Senhor Jesus.
+
+|Tradução
+|[.trad-nossa]
+**Diz o que testemunha estas coisas: Sim, venho depressa. Amém; [.enl.enl-w-vem.enl-disputa]#vem^2^#, Senhor Jesus.**
+
+|Notas
+|
+. "Sim… Amém": ναί e ἀμήν, juntos como em 1:7. "Vem, Senhor Jesus": a resposta ao "venho depressa". RP tem "Sim, vem".
+|===
+
+[[trad-ap22-v21]]
+[discrete]
+==== 22:21
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Ἡ χάρις τοῦ κυρίου Ἰησοῦ μετὰ πάντων.
+
+|TB (1917)
+|A graça do Senhor Jesus seja com todos.
+
+|Tradução
+|[.trad-nossa]
+**A graça do Senhor Jesus ⸢seja⸣ com todos.**
+
+|Notas
+|
+. "A graça": χάρις, como em 1:4, "graça a vós e paz". O livro começa e termina como uma carta.
+. "Com todos": com NA28. WH e Treg têm "com os santos"; RP, "com todos os santos. Amém". WH e RP têm também "Jesus Cristo".
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Daniel em Apocalipse 21–22
+****
+Apocalipse 21–22 retoma Daniel em poucos pontos, e um deles pelo avesso. As palavras lado a lado (Daniel na TSA):
+
+[cols="1,1",options="header"]
+|===
+|Apocalipse 21–22 |Daniel
+|"Não seles as palavras da profecia deste livro, porque o tempo está próximo" (22:10) |"E tu, Daniel, cerra as palavras e sela o livro até o tempo do fim" (Dn 12:4); "cerradas e seladas ⸢estão⸣ as palavras até o tempo do fim" (Dn 12:9)
+|"O que causa dano, cause dano ainda… e o santo, seja santificado ainda" (22:11) |"Purificar-se-ão, e branquear-se-ão, e serão refinados muitos; e os ímpios agirão impiamente" (Dn 12:10)
+|"senão os escritos no livro da vida do cordeiro" (21:27) |"todo o que for achado escrito no livro" (Dn 12:1)
+|"e reinarão pelos séculos dos séculos" (22:5) |"e possuirão o reino até a eternidade, e até a eternidade das eternidades" (Dn 7:18)
+|"um rio de água da vida… saindo do trono de Deus e do cordeiro" (22:1) |"Um rio de fogo corria e saía de diante dele" (Dn 7:10)
+|"as coisas que é preciso que aconteçam em breve" (22:6) |"o que há de ser no termo dos dias" (Dn 2:28)
+|===
+
+Em Daniel, as palavras se selam porque o tempo do fim está longe; no Apocalipse, não se selam porque o tempo está próximo. O texto põe as duas ordens uma contra a outra, sem dizer o que mudou entre elas; já se leu a diferença como a de dois momentos, como a de dois livros e como a de duas partes de uma mesma revelação.
+
+Em Daniel 7:10, o rio é de fogo e sai de diante do trono do juízo; em Apocalipse 22:1, é de água da vida e sai do trono de Deus e do cordeiro. As duas cenas têm o rio e o trono; o texto não as liga de outro modo.
+****

@@ -1,0 +1,361 @@
+:yhwh: YHWH
+
+[[tsa-ap]]
+== O Apocalipse: a Língua e o Texto
+
+O Apocalipse foi escrito em grego, na língua comum do mundo mediterrâneo do século I, a __koiné__. Este capítulo reúne o que vale para todo o livro. O que é próprio de cada capítulo vem antes do texto de cada um.
+
+[[tsa-ap-lingua]]
+=== O grego do Apocalipse
+
+O grego do Apocalipse não é o de nenhum outro livro do Novo Testamento. O vocabulário é simples, mas a construção das frases segue muitas vezes o hebraico: as orações se encadeiam por "e", o genitivo faz as vezes de adjetivo ("nomes de blasfêmia", 13:1), o pronome retoma o relativo ("de quem não está escrito o seu nome", 13:8). Além disso, o texto infringe a gramática grega em lugares em que um escritor de grego comum não a infringiria. O exemplo mais conhecido está na saudação de 1:4:
+
+[.grc]
+χάρις ὑμῖν καὶ εἰρήνη ἀπὸ ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος
+
+A preposição ἀπό, "da parte de", exige o genitivo, e o texto põe o título de Deus no nominativo. Dentro do título, "o era" (ὁ ἦν) dá artigo a um verbo pessoal, o que o grego não admite. O título fica sem declinar, como um nome que não se altera.
+
+Para essas construções, a tradução segue uma regra:
+
+* onde a infração produz sentido, a tradução a conserva, e a nota explica o que o português mostra e o que o grego mostra;
+* onde é apenas reflexo do hebraico ou uso da __koiné__, sem função no texto, a tradução usa a construção portuguesa normal, e a nota registra a forma grega.
+
+[[tsa-ap-texto]]
+=== O texto grego e as suas fontes
+
+Em Daniel há um texto de base natural, o de um códice, com a pontuação e a vocalização dos massoretas. No Apocalipse não há. O livro chegou em manuscritos que divergem entre si, e as edições modernas reconstroem o texto comparando-os. O texto grego desta obra é o do __SBL Greek New Testament__ (SBLGNT), publicado em 2010 pela Society of Biblical Literature e pela Logos Bible Software, com a análise morfológica do projeto MorphGNT (https://github.com/morphgnt/sblgnt[]).
+
+As divergências entre os manuscritos são registradas nas notas só quando mudam o sentido. Para cada uma, a nota diz quais edições leem o quê, segundo o aparato do SBLGNT, que compara o seu texto com estas edições:
+
+* **WH**: a edição de Westcott e Hort (1881);
+* **Treg**: a edição de Tregelles;
+* **NIV**: o texto grego subjacente à __New International Version__;
+* **NA28**: a 28.ª edição de Nestle-Aland (2012), a edição crítica de referência;
+* **RP**: a edição de Robinson e Pierpont, que reproduz o texto bizantino, o da maioria dos manuscritos medievais.
+
+Onde a nota cita um manuscrito ou um autor antigo que o aparato do SBLGNT não registra, diz a fonte.
+
+O grego também tem a sua "vocalização". Os manuscritos antigos escrevem em maiúsculas, sem separar as palavras, sem acentos e quase sem pontuação. A divisão das palavras, os acentos e a pontuação das edições são obra dos editores. As tabelas trazem o texto com a pontuação do SBLGNT. Onde outra pontuação muda o sentido, a nota a mostra, e a tradução procura não decidir.
+
+A Tradução Brasileira (TB) do Apocalipse é citada, como a de Daniel, na transcrição do Wikisource (https://pt.wikisource.org/wiki/Tradução_Brasileira_da_Bíblia/Apocalipse[]).
+
+[[tsa-ap-alusoes]]
+=== As alusões a Daniel e o vocabulário
+
+O Apocalipse não cita o Antigo Testamento com fórmulas como "está escrito". Retoma as suas palavras e imagens sem dizer de onde vêm. Daniel é um dos livros mais retomados: as feras que sobem do mar, os chifres, a boca que fala coisas grandes, a guerra com os santos, o domínio que "foi dado", o livro em que estão escritos os nomes, o tempo, os tempos e a metade de um tempo.
+
+Para que o leitor português perceba essas retomadas, a tradução segue uma regra de precedência:
+
+* **onde o Apocalipse retoma Daniel**, e a palavra grega corresponde à de Daniel, a tradução usa a palavra portuguesa já fixada para Daniel nesta obra. Essa palavra passa a ser a do termo grego em todo o Apocalipse, salvo onde distorceria o sentido;
+* **fora das retomadas**, vale o sentido no próprio Apocalipse. Uma palavra grega que não corresponde à de Daniel não recebe a palavra de Daniel, ainda que o lugar seja paralelo;
+* **nos lugares que retomam Daniel**, uma palavra grega também não pode ter a mesma palavra portuguesa que Daniel dá a outro termo, pois o leitor veria ali um vínculo que o grego não tem. Nesse caso ela recebe outra palavra, e a recebe no livro inteiro, para que o termo fique constante;
+* **quando a mesma palavra grega retoma dois termos de Daniel**, prevalece o lugar em que o Apocalipse repete a fórmula de Daniel sobre o lugar que só alude a ela. No outro lugar, a palavra fica a mesma, e a nota mostra o termo de Daniel.
+
+Assim, θηρίον é "fera", como o aramaico חֵיוָה (Dn 7), e ἐξουσία é "domínio", como o aramaico שָׁלְטָן (Dn 7:6, 14). Mas νικάω, "vencer", palavra-chave do Apocalipse, não se torna "prevalecer" em 13:7, porque o aramaico de Dn 7:21 tem outro verbo, de outro sentido. A nota registra o paralelo.
+
+E χρόνος é "espaço", e não "prazo": nesta obra, "prazo" é o aramaico זְמַן de Dn 7, e "prazo marcado" é o hebraico מוֹעֵד de Dn 12:7, que 10:5–7 retoma. E καιρός é "tempo" também em 11:18, que alude a Dn 7:22, onde Daniel diz "prazo": em 12:14, o Apocalipse repete a fórmula de Dn 7:25, "um tempo, e tempos, e metade de um tempo", e ela prevalece.
+
+O caminho inverso também conta. O grego tem às vezes uma só palavra onde o hebraico tem duas, e a distinção que a tradução de Daniel conserva não pode ser projetada sobre o grego sem aviso. Quando isso acontece, a nota o diz.
+
+[[tsa-ap-vocabulario]]
+=== O vocabulário fixo
+
+As palavras desta tabela valem para todo o Apocalipse: o mesmo termo grego recebe sempre a mesma palavra portuguesa, salvo onde ela distorceria o sentido, e então a nota o diz. O glossário de cada capítulo mostra onde elas aparecem nele. As contagens são do texto do SBLGNT.
+
+[.trad-glossario,cols="2,2,2,5",options="header"]
+|===
+|Grego |Transliteração |Português |Observação
+|ἄβυσσος |__abyssos__ |**abismo** |"O poço do abismo" (9:1–2). 7 vezes.
+|ἀγαλλιάω |__agalliaō__ |**exultar** |19:7. Distinto de χαίρω, "alegrar-se".
+|ἀγαπάω, ἀγάπη, φιλέω |__agapaō__, __agapē__, __phileō__ |**amar**, **amor**, **querer bem** |Duas famílias, duas palavras (3:9, 19).
+|ἄγγελος |__angelos__ |**anjo** |Significa "mensageiro"; no livro designa quase sempre seres celestes. 67 vezes. Ver o Esclarecimento a <<trad-ap1-v20,1:20>>.
+|ἁγιάζω |__hagiazō__ |**santificar** |22:11. Da família de ἅγιος, "santo".
+|ἅγιοι |__hagioi__ |**santos** |Como o aramaico קַדִּישִׁין (Dn 7:18–27).
+|ἀδελφός |__adelphos__ |**irmão** |1:9; 6:11; 12:10; 19:10; 22:9.
+|ἀδικέω |__adikeō__ |**causar dano**; passivo: **sofrer dano** |
+|ᾄδω, ᾠδή |__adō__, __ōdē__ |**cantar**, **cântico** |"Um cântico novo" (5:9; 14:3).
+|αἰνέω |__aineō__ |**louvar** |19:5. "Aleluia" (ἁλληλουϊά) é "louvai a Yah".
+|αἰών |__aiōn__ |**século** |"Pelos séculos dos séculos", 12 vezes, e uma sem os artigos (14:11).
+|αἰώνιος |__aiōnios__ |**eterno** |14:6. Da família de αἰών, "século"; ver a nota a <<trad-ap14-v6,14:6>>.
+|ἀκάθαρτος |__akathartos__ |**impuro** |17:4; 18:2. "Espírito impuro" (16:13; 18:2).
+|ἀκολουθέω |__akoloutheō__ |**seguir** |6:8; 14:4; 19:14.
+|ἄκρατος |__akratos__ |**sem mistura** |14:10. Distinto de καθαρός, "puro".
+|ἀληθινός |__alēthinos__ |**verdadeiro** |10 vezes.
+|ἁλληλουϊά |__hallēlouia__ |**Aleluia** |19:1, 3, 4, 6. Do hebraico הַלְלוּ־יָהּ.
+|ἅλυσις, δέω |__halysis__, __deō__ |**cadeia**, **atar** |9:14; 20:1–3. δέω é o contrário de λύω, "desatar".
+|ἄμωμος |__amōmos__ |**sem defeito** |14:5. Da família de μῶμος, "defeito".
+|ἀναβαίνω |__anabainō__ |**subir** |Como o aramaico סְלֵק (Dn 7:3).
+|ἀναπαύω, ἀνάπαυσις |__anapauō__, __anapausis__ |**descansar**, **descanso** |4:8; 6:11; 14:11, 13.
+|ἀνάστασις |__anastasis__ |**ressurreição** |20:5–6.
+|ἀνατολή |__anatolē__ |**nascente** |"Do nascente do sol" (7:2; 16:12).
+|ἄνεμος |__anemos__ |**vento** |"Os quatro ventos" (7:1), como em Dn 7:2.
+|ἀπαρχή |__aparchē__ |**primícias** |14:4.
+|ἀπέρχομαι, ὑπάγω |__aperchomai__, __hypagō__ |**ir-se**, **ir** |Dois verbos, duas palavras. "O primeiro ai se foi" (9:12; 11:14); 21:1, 4; "Vai" (10:8).
+|ἄπιστος, δειλός |__apistos__, __deilos__ |**incrédulo**, **covarde** |21:8. ἄπιστος é o contrário de πιστός, "fiel".
+|ἀποκάλυψις |__apokalypsis__ |**revelação** |O nome do livro. Só em 1:1.
+|ἀποκτείνω |__apokteinō__ |**matar** |15 vezes.
+|ἀποστέλλω, πέμπω |__apostellō__, __pempō__ |**enviar**, **mandar** |Dois verbos, duas palavras. Juntos em 22:6, 16.
+|ἀπώλεια, ἀπόλλυμι |__apōleia__, __apollymi__ |**perdição**, **perder** |17:8, 11; 18:14. Distintas de διαφθείρω, "destruir".
+|ἀριθμέω |__arithmeō__ |**numerar** |Da família de ἀριθμός, "número" (7:9).
+|ἀριθμός, ψηφίζω, ψῆφος |__arithmos__, __psēphizō__, __psēphos__ |**número**, **calcular**, **seixo** |Ver a nota a <<trad-ap2-v17,2:17>>.
+|ἀρνίον |__arnion__ |**cordeiro** |29 vezes. O livro não usa outra palavra para "cordeiro".
+|ἁρπάζω |__harpazō__ |**arrebatar** |12:5.
+|ἄρσην |__arsēn__ |**macho** |12:5, 13. "Varão" é nesta obra o aramaico גְּבַר (Dn 2:25).
+|ἀρχαῖος |__archaios__ |**do princípio** |"A serpente, a do princípio" (12:9; 20:2). Da família de ἀρχή, "princípio". "Antigo" é nesta obra o aramaico עַתִּיק (Dn 7:9).
+|ἀρχή |__archē__ |**princípio** |3:14; 21:6; 22:13.
+|ἀστήρ |__astēr__ |**estrela** |
+|ἀσχημοσύνη |__aschēmosynē__ |**indecência** |16:15. Distinta de αἰσχύνη, "vergonha" (3:18).
+|ἀφαιρέω, ἐπιτίθημι |__aphaireō__, __epitithēmi__ |**tirar**, **pôr sobre** |22:18–19.
+|ἀφίημι |__aphiēmi__ |**deixar** |"Deixas ⸢estar⸣" (2:20).
+|βάλλω |__ballō__ |**lançar** |
+|βάπτω |__baptō__ |**tingir** |19:13.
+|βασανίζω, βασανισμός |__basanizō__, __basanismos__ |**atormentar**, **tormento** |9:5; 11:10; 12:2; 14:10–11; 18:7, 10, 15; 20:10.
+|βασιλεία |__basileia__ |**reino** |
+|βασιλεύω |__basileuō__ |**reinar** |Da família de βασιλεία, "reino".
+|βαστάζω |__bastazō__ |**suportar** |Carregar e tolerar.
+|βδέλυγμα |__bdelygma__ |**abominação** |17:4, 5; 21:27. Ver a nota a <<trad-ap17-v4,17:4>>.
+|βδελύσσομαι |__bdelyssomai__ |**tornar-se abominável** |21:8. Da família de βδέλυγμα, "abominação".
+|βιβλαρίδιον |__biblaridion__ |**livrinho** |O diminutivo de βιβλίον, "livro" (10:2, 9–10).
+|βιβλίον, βίβλος |__biblion__, __biblos__ |**livro** |Também "livro da vida" (13:8 etc.; βίβλος em 3:5; 20:15). Cf. Dn 7:10; 12:1.
+|βλασφημία, βλασφημέω |__blasphēmia__, __blasphēmeō__ |**blasfêmia**, **blasfemar** |
+|βλέπω, ὁράω |__blepō__, __horaō__ |**ver** |Funcionam como um só verbo: βλέπω no presente, as formas de ὁράω nos outros tempos.
+|βροντή, ἀστραπή |__brontē__, __astrapē__ |**trovão**, **relâmpago** |Juntos em 4:5; 8:5; 11:19; 16:18.
+|βύσσινος |__byssinos__ |**linho fino** |18:12, 16; 19:8, 14.
+|γάμος, δεῖπνον |__gamos__, __deipnon__ |**boda**, **ceia** |19:7, 9, 17.
+|γίνομαι |__ginomai__ |**acontecer**; ἐγενόμην, **estive**; com εἰς ou predicativo, **tornar-se** |"Estive" em 1:9, 10, 18; 4:2. "Tornou-se" (6:12; 16:3–4, 10, 19). Na fórmula de Dn 12:1, "houve" (16:18).
+|γινώσκω, οἶδα |__ginōskō__, __oida__ |**conhecer**, **saber** |
+|γνώμη |__gnōmē__ |**intento** |17:13, 17.
+|γρηγορέω |__grēgoreō__ |**vigiar** |
+|δαιμόνιον, εἴδωλον |__daimonion__, __eidōlon__ |**demônio**, **ídolo** |9:20; 16:14; 18:2.
+|δεῖ |__dei__ |**é preciso** |Necessidade, não probabilidade: "as coisas que é preciso que aconteçam" (1:1; 4:1; 22:6).
+|δείκνυμι |__deiknymi__ |**mostrar** |
+|τὸ δέκατον |__to dekaton__ |**a décima ⸢parte⸣** |11:13.
+|δεσπότης |__despotēs__ |**Amo** |Só em 6:10. Distinto de κύριος, "Senhor", e de παντοκράτωρ, "Soberano de tudo".
+|δεῦρο |__deuro__ |**vem cá** |17:1; 21:9. Distinto de ἔρχου, "vem".
+|διάβολος, Σατανᾶς |__diabolos__, __Satanas__ |**diabo**, **Satanás** |
+|διάδημα |__diadēma__ |**diadema** |Distinto de στέφανος, "coroa" (12:1).
+|διαθήκη, κιβωτός |__diathēkē__, __kibōtos__ |**aliança**, **arca** |11:19. διαθήκη como o hebraico בְּרִית (Dn 9:27; 11:28).
+|διαφθείρω |__diaphtheirō__ |**destruir** |8:9; 11:18.
+|δίδωμι |__didōmi__ |**dar**; passivo: **ser dado** |"Foi dado" (ἐδόθη), sem agente, 21 vezes, como em Dn 7.
+|δικαιοσύνη, δικαίωμα |__dikaiosynē__, __dikaiōma__ |**justiça**, **ato justo** |19:8, 11; 15:4; 22:11.
+|διώκω |__diōkō__ |**perseguir** |12:13.
+|δόξα, τιμή |__doxa__, __timē__ |**glória**, **honra** |τιμή como o aramaico יְקָר (Dn 7:14).
+|δοῦλος |__doulos__ |**servo** |Como o hebraico עֶבֶד.
+|δράκων |__drakōn__ |**dragão** |
+|δρέπανον, θερίζω, θερισμός |__drepanon__, __therizō__, __therismos__ |**foice**, **ceifar**, **ceifa** |14:14–19.
+|δύναμις |__dynamis__ |**poder** |Distinto de ἐξουσία, "domínio", e de κράτος, "soberania".
+|δωρεάν |__dōrean__ |**gratuitamente** |21:6; 22:17.
+|εἰδωλολάτρης, φονεύς, πόρνος |__eidōlolatrēs__, __phoneus__, __pornos__ |**idólatra**, **homicida**, **prostituto** |21:8; 22:15.
+|εἰκών |__eikōn__ |**imagem** |
+|ἐκδικέω |__ekdikeō__ |**vingar** |6:10; 19:2.
+|ἐκκλησία |__ekklēsia__ |**igreja** |A comunidade reunida. 20 vezes, nos caps. 1–3 e em 22:16.
+|ἐκχέω |__ekcheō__ |**derramar** |As sete taças (16:1–17).
+|ἐλεύθερος |__eleutheros__ |**livre** |6:15; 13:16; 19:18.
+|ἕλκος |__helkos__ |**úlcera** |16:2, 11.
+|ἔμπορος, πλουτέω, πλοῦτος |__emporos__, __plouteō__, __ploutos__ |**mercador**, **enriquecer**, **riqueza** |3:17–18; 18:3, 11, 15, 17, 19, 23.
+|ἐν τάχει |__en tachei__ |**em breve** |1:1; 22:6.
+|ἐντολή |__entolē__ |**mandamento** |12:17; 14:12.
+|ἐξαλείφω |__exaleiphō__ |**apagar** |
+|ἐξουσία |__exousia__ |**domínio** |Como o aramaico שָׁלְטָן (Dn 7:6, 14). 21 vezes.
+|ἔργον |__ergon__ |**obra** |
+|ἔρημος |__erēmos__ |**deserto** |12:6, 14; 17:3.
+|ἐρημόω |__erēmoō__ |**desolar** |Da família de ἔρημος, "deserto". 17:16; 18:17, 19. Ver a nota a <<trad-ap17-v16,17:16>>.
+|ἔρχομαι, ἥκω |__erchomai__, __hēkō__ |**vir**, **chegar** |"O que vem" (1:4, 8; 4:8). Dois verbos, duas palavras (2:25; 3:3, 9).
+|ἐσθίω, κατεσθίω |__esthiō__, __katesthiō__ |**comer**, **devorar** |Dois verbos, duas palavras (10:9–10).
+|ἑτοιμάζω |__hetoimazō__ |**preparar** |7 vezes.
+|εὐαγγελίζω, εὐαγγέλιον |__euangelizō__, __euangelion__ |**anunciar a boa-nova**, **boa-nova** |10:7; 14:6.
+|εὐλογία, εὐχαριστία |__eulogia__, __eucharistia__ |**bênção**, **ação de graças** |
+|ζάω |__zaō__ |**viver** |"Aquele que vive pelos séculos dos séculos" (4:9–10; 10:6). Cf. Dn 12:7.
+|ζῷον |__zōon__ |**vivente** |Da família de ζάω, "viver". Distinto de θηρίον, "fera". Ver a nota a <<trad-ap4-v6,4:6>>.
+|θάλασσα, γῆ |__thalassa__, __gē__ |**mar**, **terra** |
+|θάνατος, ᾅδης |__thanatos__, __hadēs__ |**morte**, **Hades** |θάνατος também onde designa a peste (2:23; 6:8).
+|θαυμάζω |__thaumazō__ |**maravilhar-se** |
+|θαυμαστός |__thaumastos__ |**maravilhoso** |15:1, 3. Da família de θαυμάζω, "maravilhar-se".
+|θεῖον |__theion__ |**enxofre** |"O lago de fogo e enxofre" (20:10). 6 vezes.
+|θεραπεύω |__therapeuō__ |**curar** |
+|θεωρέω |__theōreō__ |**contemplar** |11:11–12. Distinto de βλέπω, ὁράω, "ver".
+|θηρίον |__thērion__ |**fera** |Como o aramaico חֵיוָה (Dn 7). Neutro em grego. 39 vezes.
+|θλῖψις |__thlipsis__ |**tribulação** |
+|θρόνος |__thronos__ |**trono** |
+|θυμός |__thymos__ |**fúria** |10 vezes. Distinta de ὀργή, "ira", e do "furor" (חֵמָה), da "cólera" (רְגַז) e da "indignação" (זַעַם) de Daniel.
+|θυσιαστήριον |__thysiastērion__ |**altar** |8 vezes.
+|ἱερεύς |__hiereus__ |**sacerdote** |
+|ἱμάτιον |__himation__ |**veste** |
+|ἵππος |__hippos__ |**cavalo** |16 vezes. As cores: λευκός **branco**, πυρρός **cor de fogo** (também 12:3), μέλας **negro** (também 6:12), χλωρός **verde** (também 8:7; 9:4).
+|ἶρις, νεφέλη |__iris__, __nephelē__ |**arco-íris**, **nuvem** |4:3; 10:1.
+|ἵστημι |__histēmi__ |**ficar de pé°**, **estar de pé°**; causativo: **pôr de pé°** |O verbo-eixo, como עָמַד e קוּם em Daniel. 21 vezes.
+|ἰσχύς, ἰσχυρός |__ischys__, __ischyros__ |**força**, **forte** |Distinta de δύναμις, "poder", e de κράτος, "soberania".
+|ἰσχύω |__ischyō__ |**prevalecer** |Só em 12:8, como o aramaico יְכִל de Dn 7:21.
+|καθαρός |__katharos__ |**puro** |15:6; 19:8, 14; 21:18, 21.
+|κάθημαι, καθίζω |__kathēmai__, __kathizō__ |**estar sentado**, **assentar-se** |"O que está sentado sobre o trono" (4:2 etc.). καθίζω como o aramaico יְתִב, "assentar-se" (Dn 7:9), que 20:4 retoma (3:21; 20:4).
+|καιρός |__kairos__ |**tempo** |Como o aramaico עִדָּן em "um tempo, e tempos, e metade de um tempo" (12:14; Dn 7:25).
+|καίω, κατακαίω |__kaiō__, __katakaiō__ |**arder**, **queimar** |Dois verbos, duas palavras.
+|κάλαμος, ῥάβδος |__kalamos__, __rhabdos__ |**cana**, **vara** |11:1; 21:15–16. "Vara de ferro" (2:27; 12:5; 19:15).
+|κάμινος |__kaminos__ |**fornalha** |1:15; 9:2.
+|καπνός |__kapnos__ |**fumaça** |12 vezes.
+|κατάθεμα |__katathema__ |**anátema** |22:3.
+|κατήγωρ, κατηγορέω |__katēgōr__, __katēgoreō__ |**acusador**, **acusar** |12:10.
+|κατοικέω |__katoikeō__ |**habitar** |"Os que habitam sobre a terra".
+|καυματίζω, καῦμα |__kaumatizō__, __kauma__ |**abrasar**, **calor** |7:16; 16:8–9.
+|κεράννυμι, ποτήριον |__kerannymi__, __potērion__ |**misturar**, **cálice** |14:10; 17:4; 18:6.
+|κέρας, κεφαλή |__keras__, __kephalē__ |**chifre**, **cabeça** |
+|κιθάρα, φιάλη, θυμίαμα |__kithara__, __phialē__, __thymiama__ |**cítara**, **taça**, **incenso** |
+|κιθαρῳδός, κιθαρίζω |__kitharōdos__, __kitharizō__ |**citaredo**, **tocar cítara** |14:2; 18:22. Da família de κιθάρα, "cítara".
+|κινέω |__kineō__ |**mover** |2:5; 6:14.
+|κλαίω |__klaiō__ |**chorar** |5:4–5; 18:9, 11, 15, 19. Distinto de κόπτομαι, "lamentar-se", e de πενθέω, "estar de luto".
+|κλείς |__kleis__ |**chave** |1:18; 3:7; 9:1; 20:1.
+|κλείω |__kleiō__ |**fechar** |3:7–8; 11:6; 20:3; 21:25.
+|κληρονομέω |__klēronomeō__ |**herdar** |21:7.
+|κοινός |__koinos__ |**comum** |21:27. O que não é consagrado.
+|κόκκινος |__kokkinos__ |**escarlate** |17:3–4; 18:12, 16.
+|κόπτομαι |__koptomai__ |**lamentar-se** |Bater no peito em sinal de luto.
+|κοσμέω |__kosmeō__ |**adornar** |21:2, 19.
+|κράζω |__krazō__ |**clamar** |11 vezes.
+|κρατέω |__krateō__ |**reter** |Da raiz de κράτος, "soberania".
+|κράτος |__kratos__ |**soberania** |1:6; 5:13.
+|κραυγή |__kraugē__ |**clamor** |21:4. Da família de κράζω, "clamar".
+|κρίμα, κρίσις |__krima__, __krisis__ |**juízo**, **julgamento** |κρίμα como o aramaico דִּין (Dn 7:22), que 20:4 retoma; κρίσις, da família de κρίνω, "julgar".
+|κτίζω, κτίσις, κτίσμα |__ktizō__, __ktisis__, __ktisma__ |**criar**, **criação**, **criatura** |
+|κυκλόθεν, κύκλῳ |__kyklothen__, __kyklō__ |**ao redor**, **em roda** |
+|λαλέω, λέγω |__laleō__, __legō__ |**falar**, **dizer** |
+|λαμβάνω |__lambanō__ |**receber**; onde o sujeito toma por ação sua, **tomar** |3:11; 5:7–9.
+|λαμπάς |__lampas__ |**tocha** |Como o hebraico לַפִּיד (Dn 10:6). Distinta de λύχνος, "lâmpada".
+|λαμπρός |__lampros__ |**resplandecente** |15:6; 18:14; 19:8; 22:1, 16.
+|λατρεύω |__latreuō__ |**prestar culto** |7:15; 22:3. Distinto de δοῦλος, "servo", e de προσκυνέω, "prostrar-se".
+|ληνός |__lēnos__ |**lagar** |14:19–20; 19:15.
+|λιβανωτός |__libanōtos__ |**turíbulo** |8:3, 5. Da família de λίβανος, "olíbano" (18:13).
+|λίμνη |__limnē__ |**lago** |"O lago do fogo" (19:20; 20:10, 14–15; 21:8).
+|λίνον, στῆθος, ζώνη |__linon__, __stēthos__, __zōnē__ |**linho**, **peito**, **cinto** |15:6. λίνον como o hebraico בַּד (Dn 10:5). Distinto de βύσσινος, "linho fino".
+|λόγος |__logos__ |**palavra** |
+|λοιπός |__loipos__ |**demais** |8 vezes.
+|λυχνία, λύχνος |__lychnia__, __lychnos__ |**candelabro**, **lâmpada** |
+|λύω |__lyō__ |**desatar** |
+|μακάριος |__makarios__ |**bem-aventurado** |Sete vezes.
+|μαρτυρέω, μαρτυρία, μάρτυς |__martyreō__, __martyria__, __martys__ |**testemunhar**, **testemunho**, **testemunha** |
+|μαρτύριον |__martyrion__ |**testemunho** |"A tenda do testemunho" (15:5). Da família de μαρτυρία, "testemunho".
+|μαστός |__mastos__ |**seio** |1:13. Distinto de στῆθος, "peito" (15:6).
+|μάχαιρα |__machaira__ |**espada** |Distinta de ῥομφαία, "gládio".
+|μεγιστάν, χιλίαρχος |__megistan__, __chiliarchos__ |**magnata**, **chefe de milhar** |6:15; 18:23; 19:18. Distinto de μέγας, "grande"; χιλίαρχος da família de χιλιάς, "milhar".
+|μεθύω, οἶνος |__methyō__, __oinos__ |**embriagar-se**, **vinho** |17:2, 6; 14:8, 10; 18:3.
+|μεσουράνημα |__mesouranēma__ |**zênite** |8:13; 14:6; 19:17. Distinto de ἐν μέσῳ, "no meio".
+|μετανοέω |__metanoeō__ |**arrepender-se** |
+|μετρέω |__metreō__ |**medir** |11:1–2; 21:15–17.
+|μέτωπον |__metōpon__ |**fronte** |
+|μίγνυμι |__mignymi__ |**mesclar** |8:7; 15:2. Distinto de κεράννυμι, "misturar".
+|μισθός |__misthos__ |**recompensa** |11:18; 22:12.
+|μύλος |__mylos__ |**mó** |18:21–22.
+|μυριάς, χιλιάς |__myrias__, __chilias__ |**miríade**, **milhar** |Como em Dn 7:10.
+|μυστήριον |__mystērion__ |**mistério** |
+|ναός |__naos__ |**santuário** |
+|νικάω |__nikaō__ |**vencer** |Palavra-chave do livro. Dn 7:21, "prevalecer", traduz outro verbo.
+|νύμφη, νυμφίος |__nymphē__, __nymphios__ |**noiva**, **noivo** |18:23; 21:2, 9; 22:17.
+|ξηραίνω |__xērainō__ |**secar** |14:15; 16:12.
+|ξύλον, δένδρον |__xylon__, __dendron__ |**lenho**, **árvore** |"O lenho da vida" (2:7; 22:2, 14, 19).
+|οἰκουμένη |__oikoumenē__ |**mundo habitado** |3:10; 12:9; 16:14.
+|ὄμνυμι |__omnymi__ |**jurar** |10:6, como em Dn 12:7.
+|ὅμοιος, ὡς |__homoios__, __hōs__ |**semelhante**, **como** |
+|ὁμοίωμα |__homoiōma__ |**semelhança** |Da família de ὅμοιος, "semelhante" (9:7).
+|ὅρασις |__horasis__ |**vista** |Distinta de ὄψις, "aspecto".
+|ὀργή |__orgē__ |**ira** |6 vezes.
+|ὀργίζομαι |__orgizomai__ |**irar-se** |Da família de ὀργή, "ira" (11:18; 12:17).
+|ὅσιος |__hosios__ |**piedoso** |15:4; 16:5. Distinto de ἅγιος, "santo"; ver a nota a <<trad-ap15-v4,15:4>>.
+|οὐ μή |__ou mē__ |**de modo nenhum** |A negação mais forte do grego.
+|οὐαί |__ouai__ |**ai** |14 vezes.
+|ὄφις |__ophis__ |**serpente** |9:19; 12:9, 14–15; 20:2.
+|ὄχλος |__ochlos__ |**multidão** |
+|ὄψις, πρόσωπον |__opsis__, __prosōpon__ |**aspecto**, **rosto** |
+|παντοκράτωρ |__pantokratōr__ |**Soberano de tudo** |Da raiz de κράτος. 9 vezes.
+|παρθένος |__parthenos__ |**virgem** |14:4.
+|πατάσσω |__patassō__ |**golpear** |11:6; 19:15. Distinto de πλήσσω, "ferir", e de παίω, "picar".
+|πατέω |__pateō__ |**pisotear** |Como o hebraico מִרְמָס, "pisoteio" (Dn 8:13), e רְפַס, "pisotear" (Dn 7:7, 19). 11:2; 14:20; 19:15.
+|πειράζω, πειρασμός |__peirazō__, __peirasmos__ |**pôr à prova**, **prova** |
+|πελεκίζω |__pelekizō__ |**decapitar** |20:4. Distinto de σφάζω, "degolar".
+|πένθος, πενθέω |__penthos__, __pentheō__ |**luto**, **estar de luto** |18:7–8, 11, 15, 19; 21:4. Distintos de κόπτομαι, "lamentar-se".
+|περιβάλλω, ἐνδύω |__periballō__, __endyō__ |**envolver**, **vestir** |Dois verbos, duas palavras.
+|πέτομαι, πτέρυξ |__petomai__, __pteryx__ |**voar**, **asa** |4:7–8; 8:13; 9:9; 12:14; 14:6; 19:17.
+|πηγή, ποταμός |__pēgē__, __potamos__ |**fonte**, **rio** |7:17; 8:10; 14:7; 16:4, 12.
+|πιάζω |__piazō__ |**prender** |19:20.
+|πικραίνω, ἄψινθος |__pikrainō__, __apsinthos__ |**amargar**, **absinto** |8:11; 10:9–10.
+|πίπτω |__piptō__ |**cair** |
+|πίστις, πιστός |__pistis__, __pistos__ |**fé**, **fiel** |
+|πλανάω |__planaō__ |**extraviar** |
+|πληγή |__plēgē__ |**chaga** |
+|πλήσσω, παίω |__plēssō__, __paiō__ |**ferir**, **picar** |Só em 8:12 e 9:5. πλήσσω é da família de πληγή, "chaga".
+|πνεῦμα |__pneuma__ |**espírito** |Como o aramaico רוּחַ (Dn 7:15).
+|ποιέω |__poieō__ |**fazer** |
+|ποιμαίνω |__poimainō__ |**apascentar** |2:27; 7:17; 12:5; 19:15.
+|πόλεμος, πολεμέω |__polemos__, __polemeō__ |**guerra**, **guerrear** |"Fazer guerra com", como em Dn 7:21.
+|πονηρός |__ponēros__ |**perverso** |16:2. Distinto de κακός, "mau".
+|πορνεύω, πορνεία, πόρνη |__porneuō__, __porneia__, __pornē__ |**prostituir-se**, **prostituição**, **prostituta** |A mesma família nas três palavras.
+|πορφύρα, πορφυροῦς |__porphyra__, __porphyrous__ |**púrpura**, **de púrpura** |17:4; 18:12, 16.
+|ποτίζω |__potizō__ |**dar a beber** |14:8.
+|πρεσβύτερος |__presbyteros__ |**ancião** |Os vinte e quatro (4:4 etc.).
+|προσευχή |__proseuchē__ |**oração** |5:8; 8:3–4.
+|προσκυνέω |__proskyneō__ |**prostrar-se** diante de |
+|προφητεία |__prophēteia__ |**profecia** |
+|προφητεύω, προφήτης |__prophēteuō__, __prophētēs__ |**profetizar**, **profeta** |Da família de προφητεία, "profecia".
+|πτῶμα |__ptōma__ |**cadáver** |11:8–9.
+|ῥομφαία |__rhomphaia__ |**gládio** |Distinto de μάχαιρα, "espada". 6 vezes.
+|ῥυπαρός |__rhyparos__ |**imundo** |22:11. Distinto de ἀκάθαρτος, "impuro".
+|σάλπιγξ, σαλπίζω |__salpinx__, __salpizō__ |**trombeta**, **tocar a trombeta** |6 e 10 vezes.
+|σεισμός, σείω |__seismos__, __seiō__ |**abalo**, **abalar** |O terremoto e outros abalos. 6:12–13; 8:5; 11:13, 19; 16:18.
+|σημεῖον, σημαίνω |__sēmeion__, __sēmainō__ |**sinal**, **significar** |
+|σκηνή, σκηνόω |__skēnē__, __skēnoō__ |**tenda**, **armar tenda** |
+|σκοτίζομαι, σκοτόομαι |__skotizomai__, __skotoomai__ |**escurecer-se**, **entenebrecer-se** |8:12; 9:2; 16:10. Dois verbos, duas palavras.
+|σοφία, νοῦς |__sophia__, __nous__ |**sabedoria**, **inteligência** |
+|σπέρμα |__sperma__ |**semente** |12:17. Cf. Gn 3:15.
+|στέφανος |__stephanos__ |**coroa** |Distinta de διάδημα, "diadema".
+|στολή |__stolē__ |**túnica** |Distinta de ἱμάτιον, "veste". 6:11; 7:9, 13–14; 22:14.
+|στράτευμα |__strateuma__ |**exército** |9:16; 19:14, 19.
+|στρῆνος, στρηνιάω |__strēnos__, __strēniaō__ |**luxúria**, **luxuriar** |18:3, 7, 9.
+|στῦλος |__stylos__ |**coluna** |3:12; 10:1.
+|συνάγω |__synagō__ |**reunir** |16:14, 16; 19:17, 19; 20:8.
+|σύνδουλος |__syndoulos__ |**conservo** |Da família de δοῦλος, "servo" (6:11; 19:10; 22:9).
+|σφάζω |__sphazō__ |**degolar** |
+|σφραγίς, σφραγίζω |__sphragis__, __sphragizō__ |**selo**, **selar** |Como o hebraico חָתַם (Dn 12:4, 9).
+|σωτηρία |__sōtēria__ |**salvação** |7:10; 12:10; 19:1.
+|ταχύ |__tachy__ |**depressa** |Distinto de ἐν τάχει, "em breve".
+|τεῖχος, πυλών, θεμέλιος |__teichos__, __pylōn__, __themelios__ |**muro**, **portão**, **fundamento** |21:12–21; 22:14.
+|τέκνον, υἱός |__teknon__, __huios__ |**filho** |Duas palavras, uma em português; ver a nota a <<trad-ap12-v5,12:5>>.
+|τελέω |__teleō__ |**consumar** |Como o hebraico כָּלָה (Dn 12:7; 9:27; 11:36). 10:7; 11:7; 15:1, 8; 17:17; 20:3, 5, 7.
+|τηρέω |__tēreō__ |**guardar** |
+|τίκτω, ὠδίνω |__tiktō__, __ōdinō__ |**dar à luz**, **estar em dores de parto** |12:2, 4–5, 13.
+|τρέφω |__trephō__ |**alimentar** |12:6, 14.
+|τὸ τρίτον |__to triton__ |**a terça ⸢parte⸣** |Como "a quarta ⸢parte⸣" (τὸ τέταρτον, 6:8). 15 vezes: 14 nos caps. 8–9, e 12:4.
+|τρυγάω, ἄμπελος, σταφυλή |__trygaō__, __ampelos__, __staphylē__ |**vindimar**, **videira**, **uva** |14:18–19.
+|υἱὸς ἀνθρώπου |__huios anthrōpou__ |**filho de homem** |Sem artigo (1:13; 14:14), como em Dn 7:13.
+|ὑπομονή |__hypomonē__ |**perseverança** |
+|φαίνω |__phainō__ |**brilhar** |1:16; 8:12; 18:23; 21:23.
+|φάρμακον, φαρμακεία, φάρμακος |__pharmakon__, __pharmakeia__, __pharmakos__ |**feitiço**, **feitiçaria**, **feiticeiro** |9:21; 18:23; 21:8; 22:15.
+|φεύγω |__pheugō__ |**fugir** |9:6; 12:6; 16:20; 20:11.
+|φθείρω |__phtheirō__ |**corromper** |19:2. Distinto de διαφθείρω, "destruir" (8:9; 11:18).
+|φλόξ |__phlox__ |**chama** |
+|φόβος, ἔμφοβος, φοβέομαι |__phobos__, __emphobos__, __phobeomai__ |**temor**, **atemorizado**, **temer** |
+|φρέαρ |__phrear__ |**poço** |Só no cap. 9.
+|φυλακή |__phylakē__ |**prisão** |2:10; 18:2 (3); 20:7.
+|φυλή, λαός, γλῶσσα, ἔθνος |__phylē__, __laos__, __glōssa__, __ethnos__ |**tribo**, **povo**, **língua**, **nação** |"Povos, nações e línguas", como em Dn 3:7 e 7:14.
+|φωνή |__phōnē__ |**voz** |
+|φωστήρ, φωτίζω |__phōstēr__, __phōtizō__ |**luzeiro**, **iluminar** |18:1; 21:11, 23; 22:5.
+|χαίρω, εὐφραίνω |__chairō__, __euphrainō__ |**alegrar-se**, **regozijar-se** |11:10; 12:12; 18:20; 19:7.
+|χάλαζα |__chalaza__ |**saraiva** |8:7; 11:19; 16:21.
+|χαλκολίβανον |__chalkolibanon__ |**calcolíbano** |1:15; 2:18.
+|χάραγμα |__charagma__ |**marca** |
+|χάρις |__charis__ |**graça** |1:4; 22:21.
+|χίλιοι |__chilioi__ |**mil** |"Mil anos", seis vezes (20:2–7). Da família de χιλιάς, "milhar".
+|χριστός |__christos__ |**Cristo** |O ungido; "o seu Cristo" (11:15; 12:10), cf. Sl 2:2.
+|χρόνος |__chronos__ |**espaço** |Distinto de καιρός, "tempo", e do "prazo" (זְמַן) e "prazo marcado" (מוֹעֵד) de Daniel.
+|χρυσός, χρυσίον |__chrysos__, __chrysion__ |**ouro** |Duas palavras, uma em português; ver a nota a <<trad-ap17-v4,17:4>>.
+|ψευδοπροφήτης |__pseudoprophētēs__ |**falso profeta** |16:13; 19:20; 20:10. Da família de προφήτης, "profeta".
+|ψεῦδος |__pseudos__ |**mentira** |14:5. Da família de ψεύδομαι, "mentir" (3:9).
+|ψυχή |__psychē__ |**alma** |
+|===
+
+[[tsa-ap-convencoes]]
+=== Convenções
+
+Valem no Apocalipse as convenções de toda a obra (ver <<tsa-convencoes,Convenções>>), com uma extensão: ° marca também as formas do verbo grego ἵστημι (__histēmi__), "ficar de pé, pôr-se de pé", que corresponde a עָמַד e קוּם de Daniel. O Apocalipse o usa 21 vezes, e algumas retomam Daniel diretamente: o anjo que João vê "de pé°" sobre o mar e sobre a terra levanta a mão direita ao céu e jura por aquele que vive pelos séculos dos séculos (10:5–6), como o homem vestido de linhos acima das águas do rio (Dn 12:7), ao lado de quem outros dois estavam de pé° (Dn 12:5).
+
+[[tsa-ap-numeracao]]
+=== Numeração
+
+Os versículos são citados pela numeração das edições críticas. Onde a numeração das Bíblias em português varia, a nota o registra. O caso mais visível é 12:18: em parte das edições e das traduções, a oração de 12:18 abre 13:1, e com outro sujeito (ver a nota a 12:18).

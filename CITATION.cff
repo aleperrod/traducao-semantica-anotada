@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Se usar esta tradução, cite-a assim."
+title: "Tradução Semântica Anotada: Daniel e Apocalipse"
+type: dataset
+authors:
+  - family-names: Rodrigues
+    given-names: A. P.
+year: 2026
+license: CC-BY-NC-SA-4.0
+url: "https://hap.aprodrigues.com"
+repository-code: "https://github.com/aleperrod/traducao-semantica-anotada"
+keywords:
+  - Daniel
+  - Apocalipse
+  - tradução semântica
+  - hebraico
+  - aramaico
+  - grego
+  - profecia

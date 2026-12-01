@@ -1,0 +1,1023 @@
+[[tsa-dn4]]
+== Daniel 4
+
+[[trad-dn4-divisao]]
+=== A Divisão do Texto e as Vozes
+
+Daniel 4 está todo em aramaico. Nas Bíblias em português, o capítulo tem 37 versículos; no texto aramaico, começa em 3:31 e vai até 4:34. Aqui se usa a numeração portuguesa, com a aramaica entre colchetes (ver <<tsa-convencoes,Convenções>>). O capítulo tem cinco partes:
+
+. **4:1–3** [aram. 3:31–33], o cabeçalho de uma carta do rei e um louvor;
+. **4:4–18** [aram. 4:1–15], o sonho, contado pelo rei:
+.. 4:4–9, o sonho, os sábios e Daniel;
+.. 4:10–17, a árvore e o vigia;
+.. 4:18, o pedido a Daniel;
+. **4:19–27** [aram. 4:16–24], a interpretação de Daniel;
+. **4:28–33** [aram. 4:25–30], o cumprimento;
+. **4:34–37** [aram. 4:31–34], a volta do rei e o seu louvor.
+
+O Códice de Leningrado não abre parágrafo entre 4:3 e 4:4, onde a divisão em capítulos corta o texto aramaico de outro modo que a portuguesa. Abre parágrafo depois de 4:28 [aram. 4:25], "Tudo ⸢isso⸣ chegou sobre Nabucodonosor, o rei", e no fim do capítulo.
+
+O capítulo é uma carta do rei, e quem fala muda no meio dela. Em 4:1–18, Nabucodonosor fala em primeira pessoa: "Eu, Nabucodonosor, estava tranquilo na minha casa". Em 4:19–33, o relato passa para a terceira pessoa ("o rei", "Nabucodonosor"), e é nessa parte que Daniel interpreta e que o sonho se cumpre. Em 4:34–37, o rei volta à primeira pessoa: "E ao fim dos dias, eu, Nabucodonosor". Dentro da narrativa falam ainda o vigia (4:14–17), Daniel (4:19–27) e a voz que cai dos céus (4:31–32). As rubricas "Quem fala" marcam as mudanças.
+
+[[trad-dn4-estruturas]]
+=== O Aramaico de Daniel 4
+
+[[trad-dn4-tempos]]
+==== Tempos e aspectos
+
+Sobre os tempos do aramaico, ver <<trad-dn7-tempos,Tempos e aspectos>> de Daniel 7. Em Daniel 4:
+
+* **A visão é narrada como em Dn 7:** "eu estava vendo, e eis" (4:10, 13). O que a árvore faz vem no perfeito ("cresceu… e tornou-se forte") e no imperfeito, que descreve o que durava ("a sua altura chegava aos céus").
+* **Particípios na narrativa:** os sábios "entravam", o rei "dizia" (4:7); o rei "andava" sobre o palácio (4:29); "o meu conhecimento sobre mim voltava" (4:34, 36), no imperfeito.
+* **O decreto do vigia e a voz dos céus falam no imperfeito,** que aponta para o futuro: "sete tempos transcorrerão sobre ele" (4:16, 23, 25, 32).
+* **Particípios para o que está por acontecer:** "a ti expulsarão", "a ti darão a comer", "a ti molharão" (4:25, 32). O aramaico usa o particípio também para o futuro próximo e certo.
+
+[[trad-dn4-passivos]]
+==== Passivos e plurais impessoais
+
+Daniel 4 tem muitas ações cujo autor o texto não nomeia:
+
+* **plurais sem sujeito:** "Cortai… decepai… sacudi… espalhai… deixai" (4:14–15, 23), sem dizer a quem o vigia fala; "o seu coração mudem" (4:16); "a ti expulsarão… a ti darão a comer… a ti molharão" (4:25, 32); "e quanto a terem dito que se deixasse" (4:26); "a ti dizem" (4:31), como em 3:4, "a vós dizem";
+* **passivos:** "coração de fera lhe seja dado" (4:16); "de entre os homens foi expulso" (4:33); "fui restabelecido", "me foi acrescentada" (4:36).
+
+A tradução não supre o agente. Em 4:17 o próprio texto dá a origem da sentença, "por decisão dos vigias"; em 4:24, a mesma palavra a atribui ao Altíssimo, "a decisão do Altíssimo". O texto não diz quem expulsará o rei, nem quem lhe dará a comer.
+
+[[trad-dn4-genero]]
+==== Gênero, número e pessoa
+
+* **A árvore e o homem.** אִילָן, "árvore", é masculino em aramaico. No decreto do vigia, a árvore passa a ser alguém: "seja molhado", "a sua porção", "o seu coração" (4:15–16). O português, em que "árvore" é feminino, mostra a passagem pelo masculino de "molhado"; o aramaico não a mostra, porque o gênero é o mesmo.
+* **"O homem", no singular.** אֲנָשָׁא, "o homem", é a humanidade: "no reino do homem" (4:17, 25, 32). Em 4:25, 32–33, "de entre os homens", o português precisa do plural; o aramaico tem o singular.
+* **"Espírito de deuses santos"** (4:8, 9, 18): אֱלָהִין, "deuses", no plural, com o adjetivo também no plural. Na boca de Nabucodonosor, a expressão pode querer dizer deuses, no plural, ou um deus, com o plural de majestade do hebraico אֱלֹהִים. O texto não decide.
+* **"Os céus ⸢são⸣ dominadores"** (4:26): o adjetivo no plural. É o único lugar de Daniel em que "os céus" designam quem domina.
+
+[[trad-dn4-ketiv]]
+==== O que está escrito e o que se lê
+
+Daniel 4 tem vinte e três divergências entre o que __está escrito__ (__ketiv__) e o que __se lê__ (__qere__): vv. 1, 2, 7 (duas), 12, 16, 17 (três), 18 (duas), 19 (três), 22, 24 (duas), 27 (duas), 32, 34 e 35 (duas). Quase todas são de grafia: "Altíssimo", "homem", "tu", os sufixos "teu" e "meu". Duas têm nota: v. 17, onde o que se lê é "sobre ela", o reino; e v. 19, "meu senhor". O texto das tabelas reproduz o que está escrito; a tradução segue o que se lê.
+
+[[trad-dn4-glossario]]
+=== Glossário de Daniel 4
+
+Os termos que Daniel 4 tem em comum com Daniel 2, 3 e 7 conservam a tradução fixada lá: __ḥēlem__ "sonho"; __ḥezwāʾ__ "visão"; __pᵉšar__ "interpretação"; __rāz__ "mistério"; __ḥarṭōm__ "mago"; __ʾāšap̄__ "encantador"; __gāzrîn__ "adivinhos"; __ḥakkîm__ "sábio"; __ḥăzâ__ … __hăwêt__ "eu estava vendo"; __ʿănâ__ … __wᵉʾāmar__ "pronunciou-se e disse"; __qûm__ "pôr de pé°"; __ṭᵉʿēm__ "decreto"; __pitgām__ "questão"; __ʿillāyāʾ__ "o Altíssimo"; __ḥêwâ__ "fera", __ḥêwat bārāʾ__ "as feras do campo"; __ʿiddān__ "tempo"; __šallîṭ__ "dominador"; __malkû__ "reino"; __šolṭān__ "domínio"; __ʿālam__ "eternidade"; __yᵉqār__ "honra"; __ḥisen__ "poder"; __tᵉqōp̄__ "força"; __rᵉbû__ "grandeza"; __yattîr__ "extraordinário"; __zîw__ "brilho"; __zᵉman__ "prazo"; __šāʿâ__ "hora"; __ḥayil__ "vigor" e "exército"; __haddāḇᵉrîn__ "conselheiros"; __mārēʾ__ "senhor"; __dîn__ "juízo"; __qᵉšōṭ__ "verdade"; __šᵉp̄al__ "rebaixar"; __yᵉkil__ "poder" (ser capaz).
+
+[[trad-dn4-termos]]
+==== Termos-chave
+
+[.trad-glossario,cols="2,2,3,2,4",options="header"]
+|===
+|Aramaico |Transliteração |Português |Em Dn 4 |Observação
+|אִילָן |__ʾîlān__ |**árvore** |10, 11, 14, 20, 23, 26 |Masculino em aramaico. Ver <<trad-dn4-genero,Gênero, número e pessoa>>.
+|עִיר |__ʿîr__ |**vigia** |13, 17, 23 |Da raiz de "estar acordado". "Um vigia, e santo" (vv. 13, 23); "os vigias" (v. 17).
+|קַדִּישׁ |__qaddîš__ |**santo** |8, 9, 13, 17, 18, 23 |No singular, o vigia (vv. 13, 23); no plural, "os santos" (v. 17) e "deuses santos" (vv. 8, 9, 18). É a palavra de "os santos do Altíssimo" (7:18).
+|גְּזֵרָה |__gᵉzērâ__ |**decisão** |17, 24 |"Por decisão dos vigias" (v. 17); "a decisão do Altíssimo" (v. 24). Da raiz de "cortar" (2:34, 45) e de "adivinhos" (2:27). Distinta de __ṭᵉʿēm__, "decreto" (v. 6).
+|מֵאמַר, שְׁאֵלָה |__mēʾmar__, __šᵉʾēlâ__ |**dito**, **pedido** |17 |Distintos de __millâ__, "palavra", e de __pitgām__, "questão". __šᵉʾēlâ__ é da família de __šᵉʾēl__, "pedir" (2:10, 11).
+|חֵיוַת בָּרָא |__ḥêwat bārāʾ__ |**as feras do campo** |12, 21, 23, 25, 32 |"A fera" sozinha nos vv. 14–16. Ver o Esclarecimento a <<trad-dn2-v38,2:38>>.
+|שִׁבְעָה עִדָּנִין |__šiḇʿâ ʿiddānîn__ |**sete tempos** |16, 23, 25, 32 |"Tempo", como em 7:25.
+|חֲלַף |__ḥălap̄__ |**transcorrer** |16, 23, 25, 32 |Distinto de __ʿădāʾ__, "passar" (v. 31; 7:14).
+|שַׁלִּיט |__šallîṭ__ |**dominador** |17, 25, 26, 32 |"O Altíssimo ⸢é⸣ dominador no reino do homem". Da raiz de __šolṭān__, "domínio".
+|טְרַד, מְדֹר |__ṭᵉrad__, __mᵉdōr__ |**expulsar**, **morada** |25, 32, 33; 25, 32 |__mᵉdōr__ é da família de __dûr__, "habitar" (vv. 1, 12, 21, 35).
+|רְבָה, תְּקֵף |__rᵉḇâ__, __tᵉqēp̄__ |**crescer**, **tornar-se forte** |11, 20, 22, 33; 11, 20, 22 |__tᵉqēp̄__ é da família de __tᵉqōp̄__, "força" (v. 30; 2:37), e de __taqqîp̄__, "forte" (v. 3; 2:40; 7:7).
+|עִקַּר שָׁרְשׁוֹהִי |__ʿiqqar šoršôhî__ |**o toco das suas raízes** |15, 23, 26 |__ʿiqqar__ é da família de __ʿăqar__, "desarraigar" (7:8).
+|הֲדַר |__hădar__ |**esplendor**; verbo: **glorificar** |30, 36; 34, 37 |Como o hebraico __heder__, "esplendor" (11:20).
+|צִדְקָה, חֲטָי, עֲוָיָה |__ṣidqâ__, __ḥăṭāy__, __ʿăwāyâ__ |**justiça**, **pecado**, **iniquidade** |27 |As palavras do hebraico de Dn 9 (9:5, 16, 24). Ver a nota ao v. 27.
+|אַרְכָה, שְׁלֵוָה |__ʾarkâ__, __šᵉlēwâ__ |**prolongamento**, **tranquilidade** |27 |__ʾarkâ__ como em 7:12; __šᵉlēwâ__ como o hebraico __šalwâ__ (11:21, 24).
+|חַי עָלְמָא |__ḥay ʿālᵉmāʾ__ |**o que vive pela eternidade** |34 |Como o hebraico de 12:7. Ver a nota ao v. 34.
+|===
+
+[[trad-dn4-texto]]
+=== O Texto de Daniel 4
+
+[[trad-dn4-v1]]
+[discrete]
+==== 4:1 [aram. 3:31]
+
+[.trad-voz]
+__Quem fala:__ Nabucodonosor, numa carta.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+נְבוּכַדְנֶצַּ֣ר מַלְכָּ֗א לְֽכָל־עַֽמְמַיָּ֞א אֻמַיָּ֧א וְלִשָּׁנַיָּ֛א דִּֽי־דארין בְּכָל־אַרְעָ֖א שְׁלָמְכ֥וֹן יִשְׂגֵּֽא׃
+
+|TB (1917)
+|O rei Nabucodonozor a todos os povos, nações e línguas, que habitam em toda a terra, paz vos seja multiplicada.
+
+|Tradução
+|[.trad-nossa]
+**Nabucodonosor, o rei, a todos os povos, nações e línguas que habitam em toda a terra: a vossa paz se multiplique.**
+
+|Notas
+|
+. É o cabeçalho de uma carta: quem escreve, a quem, e a saudação. Cf. 6:25 [aram. 6:26], de Dario, com as mesmas palavras.
+. "Povos, nações e línguas": como em 3:4, 7, 29 e 7:14.
+. דארין, "habitam": o que está escrito é outra grafia de __dāyrîn__, que é o que se lê. __dûr__, "habitar", volta nos vv. 12, 21 e 35.
+. שְׁלָמְכוֹן יִשְׂגֵּא, "a vossa paz se multiplique": __šᵉlām__, "paz", o bem-estar que se deseja na saudação.
+|===
+
+[[trad-dn4-v2]]
+[discrete]
+==== 4:2 [aram. 3:32]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+אָֽתַיָּא֙ וְתִמְהַיָּ֔א דִּ֚י עֲבַ֣ד עִמִּ֔י אֱלָהָ֖א עליא שְׁפַ֥ר קָֽדָמַ֖י לְהַחֲוָיָֽה׃
+
+|TB (1917)
+|Pareceu-me bem divulgar os milagres e maravilhas que o altíssimo Deus tem feito para comigo.
+
+|Tradução
+|[.trad-nossa]
+**Os sinais e os prodígios que o Deus Altíssimo fez comigo, pareceu bem diante de mim declarar.**
+
+|Notas
+|
+. אָתַיָּא וְתִמְהַיָּא, "os sinais e os prodígios": voltam no v. 3 e em 6:27 [aram. 6:28], na carta de Dario.
+. אֱלָהָא עִלָּאָה, "o Deus Altíssimo": como em 3:26, "servos do Deus Altíssimo". O que está escrito é outra grafia.
+. שְׁפַר קָדָמַי, "pareceu bem diante de mim": volta no v. 27, "o meu conselho te seja agradável", e em 6:1 [aram. 6:2]. לְהַחֲוָיָה, "declarar", o verbo de 2:4–11.
+|===
+
+[[trad-dn4-v3]]
+[discrete]
+==== 4:3 [aram. 3:33]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+אָת֨וֹהִי֙ כְּמָ֣ה רַבְרְבִ֔ין וְתִמְה֖וֹהִי כְּמָ֣ה תַקִּיפִ֑ין מַלְכוּתֵהּ֙ מַלְכ֣וּת עָלַ֔ם וְשָׁלְטָנֵ֖הּ עִם־דָּ֥ר וְדָֽר׃
+
+|TB (1917)
+|Quão grandes são os seus milagres! e quão poderosas são as suas maravilhas! e o seu reino é um reino sempiterno, e o seu domínio se estende de geração em geração.
+
+|Tradução
+|[.trad-nossa]
+**Os seus sinais, quão grandes! E os seus prodígios, quão fortes! O seu reino ⸢é⸣ reino de eternidade, e o seu [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^#, de geração em geração.**
+
+|Notas
+|
+. "Grandes… fortes": __rabrᵉbîn__, a palavra das "feras grandes" e das "coisas grandes" de 7:3, 8, e __taqqîp̄în__, "fortes", a da quarta fera (7:7) e do quarto reino (2:40).
+. "O seu reino ⸢é⸣ reino de eternidade, e o seu domínio…": volta no v. 34, e cf. 7:14, 27, "o seu domínio ⸢é⸣ domínio de eternidade", "o seu reino ⸢é⸣ reino de eternidade". Cf. 2:44, o reino que "ficará de pé° pelas eternidades".
+. עִם־דָּר וְדָר, "de geração em geração": literalmente "com geração e geração".
+|===
+
+[[trad-dn4-v4]]
+[discrete]
+==== 4:4 [aram. 4:1]
+
+[.trad-voz]
+__Quem fala:__ Nabucodonosor, em primeira pessoa.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+אֲנָ֣ה נְבוּכַדְנֶצַּ֗ר שְׁלֵ֤ה הֲוֵית֙ בְּבֵיתִ֔י וְרַעְנַ֖ן בְּהֵיכְלִֽי׃
+
+|TB (1917)
+|Eu, Nabucodonozor, estava sossegado em minha casa, e florescente no meu palácio.
+
+|Tradução
+|[.trad-nossa]
+**Eu, Nabucodonosor, estava tranquilo na minha casa e florescente no meu [.enl.enl-w-palacio.enl-sentido]#^1^palácio#.**
+
+|Notas
+|
+. Aqui começa o capítulo 4 no texto aramaico (ver <<trad-dn4-divisao,A Divisão do Texto e as Vozes>>).
+. שְׁלֵה, "tranquilo": da família de __šᵉlēwâ__, "tranquilidade" (v. 27). רַעְנַן, "florescente", palavra que o hebraico diz das árvores verdes (Sl 52:8 [hebr. 52:10]; Jr 17:8). O rei começa como a árvore que vai sonhar.
+. הֵיכַל, "palácio": a casa grande, do rei ou do deus. Volta no v. 29.
+|===
+
+[[trad-dn4-v5]]
+[discrete]
+==== 4:5 [aram. 4:2]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+חֵ֥לֶם חֲזֵ֖ית וִֽידַחֲלִנַּ֑נִי וְהַרְהֹרִין֙ עַֽל־מִשְׁכְּבִ֔י וְחֶזְוֵ֥י רֵאשִׁ֖י יְבַהֲלֻנַּֽנִי׃
+
+|TB (1917)
+|Tive um sonho que me atemorizou; e, estando eu na minha cama, os pensamentos e as visões da minha cabeça me perturbaram.
+
+|Tradução
+|[.trad-nossa]
+**Um sonho [.enl.enl-w-ver.enl-coincid]#^2^vi^1^#, e atemorizou-me; e as imaginações sobre o meu leito e as visões da minha cabeça me perturbavam.**
+
+|Notas
+|
+. "Um sonho vi": como em 7:1, "Daniel viu um sonho".
+. "Atemorizou-me": __dᵉḥal__, "temer", da família de __dᵉḥîl__, "temível" (2:31; 7:7, 19).
+. הַרְהֹרִין, "imaginações": só aqui na Bíblia. "Sobre o meu leito… as visões da minha cabeça… me perturbavam": as palavras de 2:28 e de 7:15.
+|===
+
+[[trad-dn4-v6]]
+[discrete]
+==== 4:6 [aram. 4:3]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וּמִנִּי֙ שִׂ֣ים טְעֵ֔ם לְהַנְעָלָ֣ה קָֽדָמַ֔י לְכֹ֖ל חַכִּימֵ֣י בָבֶ֑ל דִּֽי־פְשַׁ֥ר חֶלְמָ֖א יְהֽוֹדְעֻנַּֽנִי׃
+
+|TB (1917)
+|Portanto expedi um decreto, que se apresentassem perante mim todos os sábios de Babilônia, para que me fizessem saber a interpretação do sonho.
+
+|Tradução
+|[.trad-nossa]
+**E de mim foi posto decreto, para fazer entrar diante de mim todos os sábios da Babilônia, para que a interpretação do sonho me fizessem conhecer.**
+
+|Notas
+|
+. "E de mim foi posto decreto": as mesmas palavras de 3:29, "E de mim é posto decreto".
+. "Fazer entrar": o causativo de __ʿălal__, "entrar" (2:16; v. 7).
+. "Me fizessem conhecer": o causativo de __yᵉdaʿ__, "conhecer", o verbo de 2:5–9, 25–26.
+|===
+
+[[trad-dn4-v7]]
+[discrete]
+==== 4:7 [aram. 4:4]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+בֵּאדַ֣יִן עללין חַרְטֻמַיָּא֙ אָֽשְׁפַיָּ֔א כשדיא וְגָזְרַיָּ֑א וְחֶלְמָ֗א אָמַ֤ר אֲנָה֙ קֳדָ֣מֵיה֔וֹן וּפִשְׁרֵ֖הּ לָא־מְהוֹדְעִ֥ין לִֽי׃
+
+|TB (1917)
+|Então entraram os mágicos, os encantadores, os caldeus e os feiticeiros; eu contei o sonho diante deles, porém não me fizeram saber a interpretação dele.
+
+|Tradução
+|[.trad-nossa]
+**Então entravam os magos, os encantadores, os caldeus e os adivinhos; e o sonho eu dizia diante deles, e a sua interpretação não me faziam conhecer.**
+
+|Notas
+|
+. "Entravam… dizia… faziam conhecer": particípios (ver <<trad-dn4-tempos,Tempos e aspectos>>). O que está escrito tem outra grafia de "entravam" e de "os caldeus".
+. Os magos, os encantadores e os caldeus de 2:2 e os adivinhos de 2:27 (ver as notas a <<trad-dn2-v2,2:2>> e <<trad-dn2-v27,2:27>>).
+. Em Dn 2, o rei não contou o sonho; aqui conta, e ainda assim os sábios não o interpretam.
+|===
+
+[[trad-dn4-v8]]
+[discrete]
+==== 4:8 [aram. 4:5]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְעַ֣ד אָחֳרֵ֡ין עַל֩ קָֽדָמַ֨י דָּנִיֵּ֜אל דִּֽי־שְׁמֵ֤הּ בֵּלְטְשַׁאצַּר֙ כְּשֻׁ֣ם אֱלָהִ֔י וְדִ֛י רֽוּחַ־אֱלָהִ֥ין קַדִּישִׁ֖ין בֵּ֑הּ וְחֶלְמָ֖א קָֽדָמ֥וֹהִי אַמְרֵֽת׃
+
+|TB (1917)
+|Mas por fim entrou na minha presença Daniel, que tem por nome Beltessazar, segundo o nome do meu deus, e no qual há o espírito dos deuses santos; e diante dele contei o sonho, dizendo:
+
+|Tradução
+|[.trad-nossa]
+**E por último entrou diante de mim Daniel, cujo nome ⸢é⸣ Beltessazar, segundo o nome do meu deus, e em quem ⸢está⸣ o [.enl.enl-w-espirito.enl-sentido]#^2^espírito^1^# de deuses [.enl.enl-w-santo.enl-disputa]#^3^santos^2^#; e o sonho diante dele eu disse:**
+
+|Notas
+|
+. "Beltessazar, segundo o nome do meu deus": cf. 1:7, onde o chefe dos eunucos dá o nome a Daniel. O rei associa o nome a Bel, o deus da Babilônia.
+. "O espírito de deuses santos": ver <<trad-dn4-genero,Gênero, número e pessoa>>. Volta nos vv. 9 e 18, e em 5:11, 14.
+. "Eu disse": __ʾamrēt__, no perfeito, depois do particípio do v. 7.
+. וְעַד אָחֳרֵין, "e por último": __ʾoḥŏrên__, "último", da raiz de "depois". Distinto de __sôp̄__, "fim" (v. 11).
+|===
+
+[[trad-dn4-v9]]
+[discrete]
+==== 4:9 [aram. 4:6]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+בֵּלְטְשַׁאצַּר֮ רַ֣ב חַרְטֻמַיָּא֒ דִּ֣י ׀ אֲנָ֣ה יִדְעֵ֗ת דִּ֠י ר֣וּחַ אֱלָהִ֤ין קַדִּישִׁין֙ בָּ֔ךְ וְכָל־רָ֖ז לָא־אָנֵ֣ס לָ֑ךְ חֶזְוֵ֨י חֶלְמִ֧י דִֽי־חֲזֵ֛ית וּפִשְׁרֵ֖הּ אֱמַֽר׃
+
+|TB (1917)
+|Ó Beltessazar, chefe dos mágicos, porquanto eu sei que há em ti o espírito dos deuses santos, e nenhum segredo te é difícil, dize-me as visões do meu sonho que tive e a sua interpretação.
+
+|Tradução
+|[.trad-nossa]
+**Beltessazar, chefe dos magos, porque eu sei que o [.enl.enl-w-espirito.enl-sentido]#^2^espírito^1^# de deuses [.enl.enl-w-santo.enl-disputa]#^3^santos^2^# ⸢está⸣ em ti, e nenhum mistério te constrange: as visões do meu sonho que [.enl.enl-w-ver.enl-coincid]#^2^vi^1^#, e a sua interpretação, dize.**
+
+|Notas
+|
+. "Chefe dos magos": cf. 2:48, "chefe dos prefeitos sobre todos os sábios da Babilônia".
+. "Nenhum mistério te constrange": אָנֵס, "constranger, forçar", só aqui no aramaico bíblico. O mistério não força Daniel a desistir. A TB tem "nenhum segredo te é difícil".
+. "As visões do meu sonho que vi, e a sua interpretação, dize": a ordem do aramaico. O rei conta o sonho nos vv. 10–17.
+|===
+
+[[trad-dn4-v10]]
+[discrete]
+==== 4:10 [aram. 4:7]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְחֶזְוֵ֥י רֵאשִׁ֖י עַֽל־מִשְׁכְּבִ֑י חָזֵ֣ה הֲוֵ֔ית וַאֲל֥וּ אִילָ֛ן בְּג֥וֹא אַרְעָ֖א וְרוּמֵ֥הּ שַׂגִּֽיא׃
+
+|TB (1917)
+|Desta maneira eram as visões da minha cabeça, estando eu na minha cama: Eu vi, e eis uma árvore no meio da terra, e era grande a sua altura.
+
+|Tradução
+|[.trad-nossa]
+**E as visões da minha cabeça sobre o meu leito: eu estava [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^#, e eis uma árvore no meio da terra, e a sua altura ⸢era⸣ muita.**
+
+|Notas
+|
+. "Eu estava vendo, e eis": a fórmula de 2:31 e de Dn 7 (ver <<trad-dn7-tempos,Tempos e aspectos>> de Daniel 7).
+. "Uma árvore no meio da terra": __ʾîlān__, "árvore", só neste capítulo. Cf. Ez 31:3–14, o cedro do Líbano, que é a Assíria.
+. "A sua altura ⸢era⸣ muita": __rûm__, "altura", como a da imagem em 3:1, e __śaggîʾ__, "muito".
+|===
+
+[[trad-dn4-v11]]
+[discrete]
+==== 4:11 [aram. 4:8]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+רְבָ֥ה אִֽילָנָ֖א וּתְקִ֑ף וְרוּמֵהּ֙ יִמְטֵ֣א לִשְׁמַיָּ֔א וַחֲזוֹתֵ֖הּ לְס֥וֹף כָּל־אַרְעָֽא׃
+
+|TB (1917)
+|Crescia, e tornava-se forte e a sua altura chegava até o céu, e era vista até a extremidade de toda a terra.
+
+|Tradução
+|[.trad-nossa]
+**[.enl.enl-w-crescer.enl-coincid]#^2^Cresceu# a árvore e tornou-se forte, e a sua altura [.enl.enl-w-chegar.enl-coincid]#^2^chegava^1^# aos céus, e a sua vista, até o [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# de toda a terra.**
+
+|Notas
+|
+. "Cresceu… e tornou-se forte": no perfeito. "Chegava": __mᵉṭāʾ__, "chegar", no imperfeito, o verbo de 7:13, 22. Cf. Gn 11:4, a torre וְרֹאשׁוֹ בַשָּׁמַיִם, "e o seu cume nos céus".
+. "A sua vista": חֲזוֹת, da raiz de "ver"; a árvore era vista de toda a terra. "Até o fim": __sôp̄__, "fim" (7:26, 28).
+|===
+
+[[trad-dn4-v12]]
+[discrete]
+==== 4:12 [aram. 4:9]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+עָפְיֵ֤הּ שַׁפִּיר֙ וְאִנְבֵּ֣הּ שַׂגִּ֔יא וּמָז֨וֹן לְכֹ֖לָּא־בֵ֑הּ תְּחֹת֜וֹהִי תַּטְלֵ֣ל ׀ חֵיוַ֣ת בָּרָ֗א וּבְעַנְפ֨וֹהִי֙ ידרון צִפֲּרֵ֣י שְׁמַיָּ֔א וּמִנֵּ֖הּ יִתְּזִ֥ין כָּל־בִּשְׂרָֽא׃
+
+|TB (1917)
+|As suas folhas eram formosas, e o seu fruto copioso, e nela havia sustento para todos; debaixo dela os animais do campo achavam sombra, e as aves do céu pousavam nos seus ramos, e dela se sustentava toda a carne.
+
+|Tradução
+|[.trad-nossa]
+**A sua folhagem ⸢era⸣ bela, e o seu fruto, muito, e alimento para todos ⸢havia⸣ nela; debaixo dela tomavam sombra as [.enl.enl-w-fera.enl-disputa]#^2^feras^2^# do campo, e nos seus ramos habitavam as aves dos céus, e dela se alimentava toda carne.**
+
+|Notas
+|
+. "Bela": שַׁפִּיר, que volta no v. 21. "Alimento… se alimentava": __māzôn__ e __zûn__, da mesma família.
+. "As feras do campo… as aves dos céus": como em 2:38, "as feras do campo e as aves dos céus, deu na tua mão" (ver o Esclarecimento a <<trad-dn2-v38,2:38>>). "Habitavam": o que está escrito é outra forma do mesmo verbo.
+. "Toda carne": __bᵉśar__, "carne", os seres vivos; cf. 2:11, "cuja morada não é com a carne".
+|===
+
+[[trad-dn4-v13]]
+[discrete]
+==== 4:13 [aram. 4:10]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+חָזֵ֥ה הֲוֵ֛ית בְּחֶזְוֵ֥י רֵאשִׁ֖י עַֽל־מִשְׁכְּבִ֑י וַאֲלוּ֙ עִ֣יר וְקַדִּ֔ישׁ מִן־שְׁמַיָּ֖א נָחִֽת׃
+
+|TB (1917)
+|Vi nas visões da minha cabeça, estando eu na minha cama, e eis que um vigia, a saber, um santo, descia do céu.
+
+|Tradução
+|[.trad-nossa]
+**Eu estava [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^#, nas visões da minha cabeça sobre o meu leito, e eis um vigia, e [.enl.enl-w-santo.enl-disputa]#^3^santo^2^#, descendo dos céus.**
+
+|Notas
+|
+. עִיר וְקַדִּישׁ, "um vigia, e santo": __ʿîr__ é da raiz de "estar acordado". O "e" pode juntar dois seres ou dizer duas coisas do mesmo ("um vigia, isto é, um santo"). Em 4:17 há "os vigias" e "os santos", no plural. O texto não diz se o vigia é um anjo; a palavra só aparece neste capítulo.
+. "Descendo dos céus": __nᵉḥat__, "descer", no particípio. Cf. Ap 10:1; 18:1; 20:1, o anjo "descendo do céu".
+|===
+
+[[trad-dn4-v14]]
+[discrete]
+==== 4:14 [aram. 4:11]
+
+[.trad-voz]
+__Quem fala:__ o vigia, nas palavras do rei.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+קָרֵ֨א בְחַ֜יִל וְכֵ֣ן אָמַ֗ר גֹּ֤דּוּ אִֽילָנָא֙ וְקַצִּ֣צוּ עַנְפ֔וֹהִי אַתַּ֥רוּ עָפְיֵ֖הּ וּבַדַּ֣רוּ אִנְבֵּ֑הּ תְּנֻ֤ד חֵֽיוְתָא֙ מִן־תַּחְתּ֔וֹהִי וְצִפְּרַיָּ֖א מִן־עַנְפֽוֹהִי׃
+
+|TB (1917)
+|Ele clamou em alta voz e disse assim: Deitai abaixo a árvore, e cortai-lhe os ramos, fazei-lhe cair as folhas e espalhai o seu fruto; afugentem-se de debaixo dela os animais, e dos seus ramos as aves.
+
+|Tradução
+|[.trad-nossa]
+**Proclamava com vigor, e assim dizia: Cortai a árvore, e decepai os seus ramos, sacudi a sua folhagem, e espalhai o seu fruto; fuja a [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# de debaixo dela, e as aves, dos seus ramos.**
+
+|Notas
+|
+. "Proclamava com vigor": as palavras do arauto de 3:4.
+. "Cortai… decepai… sacudi… espalhai": imperativos no plural, sem dizer a quem (ver <<trad-dn4-passivos,Passivos e plurais impessoais>>).
+. "A fera": __ḥêwtāʾ__, no singular, com artigo, como coletivo.
+|===
+
+[[trad-dn4-v15]]
+[discrete]
+==== 4:15 [aram. 4:12]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+בְּרַ֨ם עִקַּ֤ר שָׁרְשׁ֨וֹהִי֙ בְּאַרְעָ֣א שְׁבֻ֔קוּ וּבֶֽאֱסוּר֙ דִּֽי־פַרְזֶ֣ל וּנְחָ֔שׁ בְּדִתְאָ֖א דִּ֣י בָרָ֑א וּבְטַ֤ל שְׁמַיָּא֙ יִצְטַבַּ֔ע וְעִם־חֵיוְתָ֥א חֲלָקֵ֖הּ בַּעֲשַׂ֥ב אַרְעָֽא׃
+
+|TB (1917)
+|Contudo deixai na terra o tronco com as suas raízes, ligado com laço de ferro e de bronze, no meio da tenra relva do campo; e seja molhado do orvalho do céu, e seja a sua porção com os animais na erva da terra;
+
+|Tradução
+|[.trad-nossa]
+**Mas o toco das suas raízes, na terra, deixai, e com atadura de ferro e de bronze, na relva do campo; e com o orvalho dos céus seja molhado, e com a [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# ⸢seja⸣ a sua porção, na erva da terra.**
+
+|Notas
+|
+. "O toco das suas raízes": __ʿiqqar__, da família de __ʿăqar__, "desarraigar" (7:8). Volta nos vv. 23 e 26.
+. "Com atadura de ferro e de bronze": אֱסוּר, "atadura", o que prende. Ferro e bronze são dois dos metais da imagem (2:32–33) e da quarta fera (7:19). O texto não diz para que serve a atadura.
+. "Seja molhado": aqui a árvore passa a ser alguém (ver <<trad-dn4-genero,Gênero, número e pessoa>>).
+. "Relva… erva": דִּתְאָא, a erva nova, e __ʿăśab__, a erva, duas palavras.
+|===
+
+[[trad-dn4-v16]]
+[discrete]
+==== 4:16 [aram. 4:13]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+לִבְבֵהּ֙ מִן־אנושא יְשַׁנּ֔וֹן וּלְבַ֥ב חֵיוָ֖ה יִתְיְהִ֣ב לֵ֑הּ וְשִׁבְעָ֥ה עִדָּנִ֖ין יַחְלְפ֥וּן עֲלֽוֹהִי׃
+
+|TB (1917)
+|mude-se-lhe o coração para que não seja mais o de homem, e seja-lhe dado o coração de animal; e passem sobre ele sete tempos.
+
+|Tradução
+|[.trad-nossa]
+**O seu coração, mudem-no do de [.enl.enl-w-homem.enl-coincid]#^3^homem^1^#, e coração de [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# lhe seja [.enl.enl-w-dado.enl-coincid]#^2^dado^1^#; e sete [.enl.enl-w-tempo.enl-coincid]#^2^tempos^1^# transcorram sobre ele.**
+
+|Notas
+|
+. "Mudem-no do de homem": __šᵉnāʾ__, "mudar", no plural, sem sujeito (ver <<trad-dn4-passivos,Passivos e plurais impessoais>>). מִן, "de", é afastamento: o coração deixa de ser de homem. O que está escrito é outra grafia de "homem".
+. "Coração de fera lhe seja dado": cf. 7:4, onde, à primeira fera, "um coração de homem lhe foi dado". Aqui o caminho é o inverso.
+. "Sete tempos": __ʿiddān__, "tempo", como em 7:25 (ver <<trad-dn7-v25,7:25>>). O texto não diz quanto dura um tempo.
+|===
+
+[[trad-dn4-v17]]
+[discrete]
+==== 4:17 [aram. 4:14]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+בִּגְזֵרַ֤ת עִירִין֙ פִּתְגָמָ֔א וּמֵאמַ֥ר קַדִּישִׁ֖ין שְׁאֵֽלְתָ֑א עַד־דִּבְרַ֡ת דִּ֣י יִנְדְּע֣וּן חַ֠יַּיָּא דִּֽי־שַׁלִּ֨יט עליא בְּמַלְכ֣וּת אנושא וּלְמַן־דִּ֤י יִצְבֵּא֙ יִתְּנִנַּ֔הּ וּשְׁפַ֥ל אֲנָשִׁ֖ים יְקִ֥ים עליה׃
+
+|TB (1917)
+|Pelo decreto dos vigias é a sentença, e pela palavra dos santos o mando: a fim de que conheçam os viventes que o Altíssimo domina no reino dos homens, e o dá a quem quiser, e constitui sobre ele o mais humilde dos homens.
+
+|Tradução
+|[.trad-nossa]
+**Por decisão dos vigias ⸢é⸣ a questão, e por dito dos [.enl.enl-w-santo.enl-disputa]#^3^santos^2^#, o pedido; para que conheçam os vivos que o Altíssimo ⸢é⸣ [.enl.enl-w-dominar.enl-coincid]#^2^dominador# no reino do [.enl.enl-w-homem.enl-coincid]#^3^homem^1^#, e a quem quiser o [.enl.enl-w-dado.enl-coincid]#^2^dá^1^#, e o mais baixo dos homens põe de pé° sobre ela.**
+
+|Notas
+|
+. "Por decisão dos vigias… por dito dos santos": גְּזֵרָה, "decisão", e מֵאמַר, "dito". A mesma "decisão" é atribuída no v. 24 ao Altíssimo. "A questão… o pedido": __pitgām__ (3:16) e __šᵉʾēlâ__, da família de "pedir".
+. "O Altíssimo ⸢é⸣ dominador no reino do homem": a frase volta nos vv. 25 e 32, e em 5:21. O que está escrito tem outra grafia de "Altíssimo" e de "homem".
+. "A quem quiser o dá": __nᵉtan__, "dar", no imperfeito, que diz aqui o que sempre acontece.
+. "E o mais baixo dos homens põe de pé° sobre ela": __šᵉp̄al__, "baixo", da família de "rebaixar" (v. 37; 7:24), e o causativo do verbo-eixo, como em 2:21, "põe de pé° reis". "Sobre ela": sobre o reino, que é feminino em aramaico, como em português. É o que se lê; o que está escrito tem outra grafia.
+|===
+
+[[trad-dn4-v18]]
+[discrete]
+==== 4:18 [aram. 4:15]
+
+[.trad-voz]
+__Quem fala:__ Nabucodonosor.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+דְּנָה֙ חֶלְמָ֣א חֲזֵ֔ית אֲנָ֖ה מַלְכָּ֣א נְבוּכַדְנֶצַּ֑ר ואנתה בֵּלְטְשַׁאצַּ֜ר פִּשְׁרֵ֣א ׀ אֱמַ֗ר כָּל־קֳבֵל֙ דִּ֣י ׀ כָּל־חַכִּימֵ֣י מַלְכוּתִ֗י לָֽא־יָכְלִ֤ין פִּשְׁרָא֙ לְהוֹדָ֣עֻתַ֔נִי ואנתה כָּהֵ֔ל דִּ֛י רֽוּחַ־אֱלָהִ֥ין קַדִּישִׁ֖ין בָּֽךְ׃
+
+|TB (1917)
+|Este sonho eu, rei Nabucodonozor, o tenho visto. Tu, pois, ó Beltessazar, dize a interpretação, porquanto todos os sábios do meu reino não me podem fazer saber a interpretação; porém tu podes, porque há em ti o espírito dos deuses santos.
+
+|Tradução
+|[.trad-nossa]
+**Este sonho [.enl.enl-w-ver.enl-coincid]#^2^vi^1^# eu, o rei Nabucodonosor; e tu, Beltessazar, dize a interpretação, visto que todos os sábios do meu reino não podem fazer-me conhecer a interpretação; mas tu és capaz, porque o [.enl.enl-w-espirito.enl-sentido]#^2^espírito^1^# de deuses [.enl.enl-w-santo.enl-disputa]#^3^santos^2^# ⸢está⸣ em ti.**
+
+|Notas
+|
+. "Não podem": __yᵉkil__, "poder", ser capaz, como em 2:10, 27. "Tu és capaz": כָּהֵל, como em 2:26, "És tu capaz". O que está escrito tem duas vezes outra grafia de "tu".
+|===
+
+[[trad-dn4-v19]]
+[discrete]
+==== 4:19 [aram. 4:16]
+
+[.trad-voz]
+__Quem fala:__ Narrador, em terceira pessoa; depois, o rei e Daniel.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+אֱדַ֨יִן דָּֽנִיֵּ֜אל דִּֽי־שְׁמֵ֣הּ בֵּלְטְשַׁאצַּ֗ר אֶשְׁתּוֹמַם֙ כְּשָׁעָ֣ה חֲדָ֔ה וְרַעְיֹנֹ֖הִי יְבַהֲלֻנֵּ֑הּ עָנֵ֨ה מַלְכָּ֜א וְאָמַ֗ר בֵּלְטְשַׁאצַּר֙ חֶלְמָ֤א וּפִשְׁרֵא֙ אַֽל־יְבַהֲלָ֔ךְ עָנֵ֤ה בֵלְטְשַׁאצַּר֙ וְאָמַ֔ר מראי חֶלְמָ֥א לשנאיך וּפִשְׁרֵ֥הּ לעריך׃
+
+|TB (1917)
+|Então Daniel, que tinha por nome Beltessazar, ficou espantado por algum tempo, e os seus pensamentos o perturbaram. Respondeu o rei, e disse: Beltessazar, não te perturbe o sonho, nem a sua interpretação. Respondeu Beltessazar e disse: Meu senhor, seja o sonho para os que te odeiam, e a sua interpretação para os teus adversários.
+
+|Tradução
+|[.trad-nossa]
+**Então Daniel, cujo nome ⸢é⸣ Beltessazar, ficou atônito como uma hora, e os seus pensamentos o perturbavam. Pronunciou-se o rei e disse: Beltessazar, o sonho e a interpretação não te perturbem. Pronunciou-se Beltessazar e disse: Meu senhor, o sonho ⸢seja⸣ para os que te odeiam, e a sua interpretação, para os teus adversários.**
+
+|Notas
+|
+. Aqui o relato passa para a terceira pessoa (ver <<trad-dn4-divisao,A Divisão do Texto e as Vozes>>).
+. "Ficou atônito": אֶשְׁתּוֹמַם, a raiz do hebraico __šmm__, "desolar", que no reflexivo é "ficar atônito" (8:27). "Como uma hora": __šāʿâ__, "hora", sem dizer quanto tempo.
+. "Os seus pensamentos o perturbavam": como em 7:28, "os meus pensamentos me perturbavam".
+. "Meu senhor": מָרִי, o que se lê; o que está escrito é outra grafia. É a palavra de 2:47, "Senhor de reis". O que está escrito tem também outra grafia de "os que te odeiam" e de "os teus adversários".
+|===
+
+[[trad-dn4-v20]]
+[discrete]
+==== 4:20 [aram. 4:17]
+
+[.trad-voz]
+__Quem fala:__ Daniel, até o v. 27.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+אִֽילָנָא֙ דִּ֣י חֲזַ֔יְתָ דִּ֥י רְבָ֖ה וּתְקִ֑ף וְרוּמֵהּ֙ יִמְטֵ֣א לִשְׁמַיָּ֔א וַחֲזוֹתֵ֖הּ לְכָל־אַרְעָֽא׃
+
+|TB (1917)
+|A árvore que viste, a qual crescia e se tornava forte, cuja altura chegava até o céu, e que era vista por toda a terra;
+
+|Tradução
+|[.trad-nossa]
+**A árvore que [.enl.enl-w-ver.enl-coincid]#^2^viste^1^#, que [.enl.enl-w-crescer.enl-coincid]#^2^cresceu# e se tornou forte, e cuja altura [.enl.enl-w-chegar.enl-coincid]#^2^chegava^1^# aos céus, e cuja vista, a toda a terra,**
+
+|Notas
+|
+. Daniel repete o sonho (vv. 20–21) com as palavras dos vv. 11–12, quase iguais: aqui "a toda a terra", lá "até o fim de toda a terra".
+|===
+
+[[trad-dn4-v21]]
+[discrete]
+==== 4:21 [aram. 4:18]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְעָפְיֵ֤הּ שַׁפִּיר֙ וְאִנְבֵּ֣הּ שַׂגִּ֔יא וּמָז֨וֹן לְכֹ֖לָּא־בֵ֑הּ תְּחֹת֗וֹהִי תְּדוּר֙ חֵיוַ֣ת בָּרָ֔א וּבְעַנְפ֕וֹהִי יִשְׁכְּנָ֖ן צִפֲּרֵ֥י שְׁמַיָּֽא׃
+
+|TB (1917)
+|cujas folhas eram formosas, cujo fruto copioso, e em que havia sustento para todos, debaixo da qual habitavam os animais do campo, e em cujos ramos pousavam as aves do céu:
+
+|Tradução
+|[.trad-nossa]
+**e cuja folhagem ⸢era⸣ bela, e o seu fruto, muito, e alimento para todos ⸢havia⸣ nela; debaixo dela habitavam as [.enl.enl-w-fera.enl-disputa]#^2^feras^2^# do campo, e nos seus ramos moravam as aves dos céus —**
+
+|Notas
+|
+. "Habitavam… moravam": os verbos mudam em relação ao v. 12, onde as feras "tomavam sombra" e as aves "habitavam". __dûr__, "habitar"; שְׁכַן, "morar", distinto de __šᵉrāʾ__, "pousar" (2:22).
+|===
+
+[[trad-dn4-v22]]
+[discrete]
+==== 4:22 [aram. 4:19]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+אנתה־ה֣וּא מַלְכָּ֔א דִּ֥י רְבַ֖ית וּתְקֵ֑פְתְּ וּרְבוּתָ֤ךְ רְבָת֙ וּמְטָ֣ת לִשְׁמַיָּ֔א וְשָׁלְטָנָ֖ךְ לְס֥וֹף אַרְעָֽא׃
+
+|TB (1917)
+|esta árvore és tu, ó rei, que tens crescido, e te hás tornado forte; pois a tua grandeza tem crescido e já chega até o céu, e o teu domínio até a extremidade da terra.
+
+|Tradução
+|[.trad-nossa]
+**és tu, ó rei, que [.enl.enl-w-crescer.enl-coincid]#^2^cresceste# e te tornaste forte; e a tua grandeza cresceu e [.enl.enl-w-chegar.enl-coincid]#^2^chegou^1^# aos céus, e o teu [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^#, ao [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# da terra.**
+
+|Notas
+|
+. "És tu, ó rei": אַנְתְּ־הוּא, "tu ⸢és⸣ ele", isto é, a árvore. Como em 2:38, "tu és a cabeça de ouro". O que está escrito tem outra grafia de "tu".
+. "A tua grandeza": __rᵉbû__, "grandeza" (v. 36; 7:27), da família de __rᵉbâ__, "crescer". "O teu domínio": __šolṭān__.
+|===
+
+[[trad-dn4-v23]]
+[discrete]
+==== 4:23 [aram. 4:20]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְדִ֣י חֲזָ֣ה מַלְכָּ֡א עִ֣יר וְקַדִּ֣ישׁ נָחִ֣ת ׀ מִן־שְׁמַיָּ֡א וְאָמַר֩ גֹּ֨דּוּ אִֽילָנָ֜א וְחַבְּל֗וּהִי בְּרַ֨ם עִקַּ֤ר שָׁרְשׁ֨וֹהִי֙ בְּאַרְעָ֣א שְׁבֻ֔קוּ וּבֶאֱסוּר֙ דִּֽי־פַרְזֶ֣ל וּנְחָ֔שׁ בְּדִתְאָ֖א דִּ֣י בָרָ֑א וּבְטַ֧ל שְׁמַיָּ֣א יִצְטַבַּ֗ע וְעִם־חֵיוַ֤ת בָּרָא֙ חֲלָקֵ֔הּ עַ֛ד דִּֽי־שִׁבְעָ֥ה עִדָּנִ֖ין יַחְלְפ֥וּן עֲלֽוֹהִי׃
+
+|TB (1917)
+|Porquanto o rei viu baixar do céu um vigia, a saber, um santo que disse: Deitai abaixo a árvore, e a destrói; contudo deixai na terra o tronco com as suas raízes, ligado com um laço de ferro e de bronze no meio da tenra relva do campo; e seja ele molhado do orvalho do céu, e seja a sua porção com os animais do campo, até que passem sobre ele sete tempos;
+
+|Tradução
+|[.trad-nossa]
+**E quanto a ter o rei [.enl.enl-w-ver.enl-coincid]#^2^visto^1^# um vigia, e [.enl.enl-w-santo.enl-disputa]#^3^santo^2^#, descendo dos céus, que dizia: Cortai a árvore e [.enl.enl-w-arruinar.enl-coincid]#^2^arruinai-a#; mas o toco das suas raízes, na terra, deixai, e com atadura de ferro e de bronze, na relva do campo; e com o orvalho dos céus seja molhado, e com as [.enl.enl-w-fera.enl-disputa]#^2^feras^2^# do campo ⸢seja⸣ a sua porção, até que sete [.enl.enl-w-tempo.enl-coincid]#^2^tempos^1^# transcorram sobre ele —**
+
+|Notas
+|
+. Daniel repete o decreto do vigia (vv. 14–16) com uma palavra nova: "arruinai-a", __ḥăbal__, "arruinar", o verbo de 2:44, o reino que "não será arruinado", e de 7:14.
+. "Com as feras do campo": no v. 15, "com a fera".
+|===
+
+[[trad-dn4-v24]]
+[discrete]
+==== 4:24 [aram. 4:21]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+דְּנָ֥ה פִשְׁרָ֖א מַלְכָּ֑א וּגְזֵרַ֤ת עליא הִ֔יא דִּ֥י מְטָ֖ת עַל־מראי מַלְכָּֽא׃
+
+|TB (1917)
+|esta é a interpretação, ó rei, e é o decreto do Altíssimo, que é vindo sobre o rei meu senhor:
+
+|Tradução
+|[.trad-nossa]
+**esta ⸢é⸣ a interpretação, ó rei; e a decisão do Altíssimo ela ⸢é⸣, que [.enl.enl-w-chegar.enl-coincid]#^2^chegou^1^# sobre o meu senhor, o rei:**
+
+|Notas
+|
+. "A decisão do Altíssimo": a "decisão dos vigias" do v. 17. O texto não explica como uma é a outra.
+. "Chegou": __mᵉṭāʾ__, como no v. 28, "Tudo ⸢isso⸣ chegou sobre Nabucodonosor". O que está escrito tem outra grafia de "Altíssimo" e de "meu senhor".
+|===
+
+[[trad-dn4-v25]]
+[discrete]
+==== 4:25 [aram. 4:22]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְלָ֣ךְ טָֽרְדִ֣ין מִן־אֲנָשָׁ֡א וְעִם־חֵיוַ֣ת בָּרָא֩ לֶהֱוֵ֨ה מְדֹרָ֜ךְ וְעִשְׂבָּ֥א כְתוֹרִ֣ין ׀ לָ֣ךְ יְטַֽעֲמ֗וּן וּמִטַּ֤ל שְׁמַיָּא֙ לָ֣ךְ מְצַבְּעִ֔ין וְשִׁבְעָ֥ה עִדָּנִ֖ין יַחְלְפ֣וּן עֲלָ֑יךְ עַ֣ד דִּֽי־תִנְדַּ֗ע דִּֽי־שַׁלִּ֤יט עִלָּיָא֙ בְּמַלְכ֣וּת אֲנָשָׁ֔א וּלְמַן־דִּ֥י יִצְבֵּ֖א יִתְּנִנַּֽהּ׃
+
+|TB (1917)
+|tu serás expulso dentre os homens, e a tua morada será com os animais do campo, e serás obrigado a comer feno como boi, e serás molhado do orvalho do céu, e sobre ti passarão sete tempos; até que conheças que o Altíssimo domina no reino dos homens, e o dá a quem quiser.
+
+|Tradução
+|[.trad-nossa]
+**e a ti expulsarão de entre os [.enl.enl-w-homem.enl-coincid]#^3^homens^1^#, e com as [.enl.enl-w-fera.enl-disputa]#^2^feras^2^# do campo será a tua morada, e erva, como aos bois, a ti darão a comer, e com o orvalho dos céus a ti molharão; e sete [.enl.enl-w-tempo.enl-coincid]#^2^tempos^1^# transcorrerão sobre ti, até que conheças que o Altíssimo ⸢é⸣ [.enl.enl-w-dominar.enl-coincid]#^2^dominador# no reino do homem, e a quem quiser o [.enl.enl-w-dado.enl-coincid]#^2^dá^1^#.**
+
+|Notas
+|
+. "A ti expulsarão… a ti darão a comer… a ti molharão": particípios no plural, sem sujeito (ver <<trad-dn4-passivos,Passivos e plurais impessoais>>). "De entre os homens": o aramaico tem o singular (ver <<trad-dn4-genero,Gênero, número e pessoa>>).
+. "Darão a comer": o causativo de __ṭᵉʿam__, "provar", da família de __ṭᵉʿēm__, "decreto" (v. 6) e "discernimento" (2:14).
+. "Até que conheças": __yᵉdaʿ__, "conhecer". É o fim do castigo: o rei saberá quem é o dominador.
+|===
+
+[[trad-dn4-v26]]
+[discrete]
+==== 4:26 [aram. 4:23]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְדִ֣י אֲמַ֗רוּ לְמִשְׁבַּ֞ק עִקַּ֤ר שָׁרְשׁ֨וֹהִי֙ דִּ֣י אִֽילָנָ֔א מַלְכוּתָ֖ךְ לָ֣ךְ קַיָּמָ֑ה מִן־דִּ֣י תִנְדַּ֔ע דִּ֥י שַׁלִּטִ֖ן שְׁמַיָּֽא׃
+
+|TB (1917)
+|Porquanto mandaram deixar o tronco com as raízes da árvore; o teu reino te ficará firme, depois que tiveres conhecido que os céus dominam.
+
+|Tradução
+|[.trad-nossa]
+**E quanto a terem dito que se deixasse o toco das raízes da árvore: o teu reino a ti ⸢será⸣ permanente, desde que conheças que os céus ⸢são⸣ [.enl.enl-w-dominar.enl-coincid]#^2^dominadores#.**
+
+|Notas
+|
+. "Terem dito": __ʾămarû__, no plural, sem sujeito. No v. 15 quem disse foi o vigia.
+. "Permanente": קַיָּמָה, da raiz do verbo-eixo __qûm__ (cf. 6:26 [aram. 6:27], o Deus "permanente").
+. "Os céus ⸢são⸣ dominadores": ver <<trad-dn4-genero,Gênero, número e pessoa>>.
+|===
+
+[[trad-dn4-v27]]
+[discrete]
+==== 4:27 [aram. 4:24]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+לָהֵ֣ן מַלְכָּ֗א מִלְכִּי֙ יִשְׁפַּ֣ר עליך וחטיך בְּצִדְקָ֣ה פְרֻ֔ק וַעֲוָיָתָ֖ךְ בְּמִחַ֣ן עֲנָ֑יִן הֵ֛ן תֶּהֱוֵ֥א אַרְכָ֖ה לִשְׁלֵוְתָֽךְ׃
+
+|TB (1917)
+|Por isso, ó rei, seja do teu agrado o meu conselho, e desfaze os teus pecados pela justiça, e as tuas iniqüidades por manifestares misericórdia para com os pobres; se, porventura, houver uma prolongação da tua tranqüilidade.
+
+|Tradução
+|[.trad-nossa]
+**Por isso, ó rei, o meu conselho te seja agradável: e os teus pecados com justiça rompe, e as tuas iniquidades com favor aos pobres; se houver prolongamento para a tua tranquilidade.**
+
+|Notas
+|
+. "Te seja agradável": __šᵉp̄ar__, como no v. 2. O que está escrito tem outra grafia de "a ti" e de "os teus pecados".
+. "Os teus pecados com justiça rompe": פְּרֻק, "romper, soltar", que também é "resgatar". צִדְקָה, "justiça", que no aramaico posterior é também a esmola. O texto deixa as duas leituras: romper com os pecados praticando a justiça, ou resgatá-los com a esmola. Cf. o hebraico de 9:16, "segundo todas as tuas justiças".
+. "Com favor aos pobres": מִחַן, de __ḥănan__, "mostrar favor".
+. "Se houver prolongamento para a tua tranquilidade": __ʾarkâ__, "prolongamento", como em 7:12, "prolongamento em vida". הֵן, "se", deixa o resultado em aberto.
+|===
+
+[[trad-dn4-v28]]
+[discrete]
+==== 4:28 [aram. 4:25]
+
+[.trad-voz]
+__Quem fala:__ Narrador, em terceira pessoa.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+כֹּ֣לָּא מְּטָ֔א עַל־נְבוּכַדְנֶצַּ֖ר מַלְכָּֽא׃
+
+|TB (1917)
+|Tudo isso veio sobre o rei Nabucodonozor.
+
+|Tradução
+|[.trad-nossa]
+**Tudo ⸢isso⸣ [.enl.enl-w-chegar.enl-coincid]#^2^chegou^1^# sobre Nabucodonosor, o rei.**
+
+|Notas
+|
+. "Chegou": __mᵉṭāʾ__, como no v. 24. O Códice de Leningrado abre parágrafo depois deste versículo.
+|===
+
+[[trad-dn4-v29]]
+[discrete]
+==== 4:29 [aram. 4:26]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+לִקְצָ֥ת יַרְחִ֖ין תְּרֵֽי־עֲשַׂ֑ר עַל־הֵיכַ֧ל מַלְכוּתָ֛א דִּ֥י בָבֶ֖ל מְהַלֵּ֥ךְ הֲוָֽה׃
+
+|TB (1917)
+|Ao cabo de doze meses estava ele passeando no palácio real de Babilônia.
+
+|Tradução
+|[.trad-nossa]
+**Ao [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# de doze meses, sobre o [.enl.enl-w-palacio.enl-sentido]#^1^palácio# do reino da Babilônia andava.**
+
+|Notas
+|
+. "Ao fim": קְצָת, da raiz do hebraico __qēṣ__, "fim" (8:17; 12:4, 13). Volta no v. 34, "ao fim dos dias".
+. "Sobre o palácio": sobre o terraço do palácio. "Andava": __hălak__, no particípio; o verbo de "os que andam em soberba" (v. 37).
+|===
+
+[[trad-dn4-v30]]
+[discrete]
+==== 4:30 [aram. 4:27]
+
+[.trad-voz]
+__Quem fala:__ o rei.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+עָנֵ֤ה מַלְכָּא֙ וְאָמַ֔ר הֲלָ֥א דָא־הִ֖יא בָּבֶ֣ל רַבְּתָ֑א דִּֽי־אֲנָ֤ה בֱנַיְתַהּ֙ לְבֵ֣ית מַלְכ֔וּ בִּתְקַ֥ף חִסְנִ֖י וְלִיקָ֥ר הַדְרִֽי׃
+
+|TB (1917)
+|Falou o rei e disse: Não é esta a grande Babilônia, que eu edifiquei para a morada real, pela força do meu poder e para a glória da minha majestade?
+
+|Tradução
+|[.trad-nossa]
+**Pronunciou-se o rei e disse: Não é esta a Babilônia, a grande, que eu edifiquei para casa de reino, pela [.enl.enl-w-forca.enl-coincid]#^3^força^1^# do meu [.enl.enl-w-poder.enl-coincid]#^3^poder^1^# e para a honra do meu esplendor?**
+
+|Notas
+|
+. "A Babilônia, a grande": בָּבֶל רַבְּתָא. Cf. Ap 14:8; 16:19; 17:5; 18:2, 10, 21.
+. "Para casa de reino, pela força do meu poder e para a honra": __malkû__, "reino", __tᵉqōp̄__, "força", __ḥisen__, "poder", e __yᵉqār__, "honra", as quatro palavras de 2:37, onde Daniel diz ao rei que "o Deus dos céus deu o reino, o poder, e a força, e a honra". Aqui o rei as diz como suas.
+. "Do meu esplendor": __hădar__, como o hebraico __heder__ (11:20, "o esplendor do reino"). Volta no v. 36.
+|===
+
+[[trad-dn4-v31]]
+[discrete]
+==== 4:31 [aram. 4:28]
+
+[.trad-voz]
+__Quem fala:__ Narrador; depois, uma voz que cai dos céus.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+ע֗וֹד מִלְּתָא֙ בְּפֻ֣ם מַלְכָּ֔א קָ֖ל מִן־שְׁמַיָּ֣א נְפַ֑ל לָ֤ךְ אָֽמְרִין֙ נְבוּכַדְנֶצַּ֣ר מַלְכָּ֔א מַלְכוּתָ֖ה עֲדָ֥ת מִנָּֽךְ׃
+
+|TB (1917)
+|Ainda estava a palavra na boca do rei, quando veio do céu uma voz, dizendo: Ó rei Nabucodonozor, a ti se diz: O reino já passou de ti.
+
+|Tradução
+|[.trad-nossa]
+**Ainda a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# ⸢estava⸣ na boca do rei, uma voz dos céus caiu: A ti dizem, ó Nabucodonosor, rei: o reino passou de ti;**
+
+|Notas
+|
+. "Uma voz dos céus caiu": __nᵉp̄al__, "cair", o verbo de 3:5–7 e de 7:20. A TB tem "veio do céu uma voz". Cf. Ap 10:4; 14:13; 18:4, "uma voz do céu".
+. "A ti dizem": plural sem sujeito, como em 3:4, "A vós dizem".
+. "O reino passou de ti": __ʿădāʾ__, "passar", o verbo de 7:14, o domínio "que não passará", e de 2:21, onde Deus "remove reis", no causativo.
+|===
+
+[[trad-dn4-v32]]
+[discrete]
+==== 4:32 [aram. 4:29]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וּמִן־אֲנָשָׁא֩ לָ֨ךְ טָֽרְדִ֜ין וְֽעִם־חֵיוַ֧ת בָּרָ֣א מְדֹרָ֗ךְ עִשְׂבָּ֤א כְתוֹרִין֙ לָ֣ךְ יְטַעֲמ֔וּן וְשִׁבְעָ֥ה עִדָּנִ֖ין יַחְלְפ֣וּן עליך עַ֣ד דִּֽי־תִנְדַּ֗ע דִּֽי־שַׁלִּ֤יט עִלָּיָא֙ בְּמַלְכ֣וּת אֲנָשָׁ֔א וּלְמַן־דִּ֥י יִצְבֵּ֖א יִתְּנִנַּֽהּ׃
+
+|TB (1917)
+|Serás expulso dentre os homens, e a tua morada será com os animais do campo; serás obrigado a comer feno como boi, e sobre ti passarão sete tempos; até que conheças que o Altíssimo domina no reino dos homens, e o dá a quem quiser.
+
+|Tradução
+|[.trad-nossa]
+**e de entre os [.enl.enl-w-homem.enl-coincid]#^3^homens^1^# a ti expulsarão, e com as [.enl.enl-w-fera.enl-disputa]#^2^feras^2^# do campo ⸢será⸣ a tua morada; erva, como aos bois, a ti darão a comer, e sete [.enl.enl-w-tempo.enl-coincid]#^2^tempos^1^# transcorrerão sobre ti, até que conheças que o Altíssimo ⸢é⸣ [.enl.enl-w-dominar.enl-coincid]#^2^dominador# no reino do homem, e a quem quiser o [.enl.enl-w-dado.enl-coincid]#^2^dá^1^#.**
+
+|Notas
+|
+. A voz repete a interpretação de Daniel (v. 25), sem o orvalho. O que está escrito tem outra grafia de "sobre ti".
+|===
+
+[[trad-dn4-v33]]
+[discrete]
+==== 4:33 [aram. 4:30]
+
+[.trad-voz]
+__Quem fala:__ Narrador.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+בַּהּ־שַׁעֲתָ֗א מִלְּתָא֮ סָ֣פַת עַל־נְבוּכַדְנֶצַּר֒ וּמִן־אֲנָשָׁ֣א טְרִ֔יד וְעִשְׂבָּ֤א כְתוֹרִין֙ יֵאכֻ֔ל וּמִטַּ֥ל שְׁמַיָּ֖א גִּשְׁמֵ֣הּ יִצְטַבַּ֑ע עַ֣ד דִּ֥י שַׂעְרֵ֛הּ כְּנִשְׁרִ֥ין רְבָ֖ה וְטִפְר֥וֹהִי כְצִפְּרִֽין׃
+
+|TB (1917)
+|Na mesma hora cumpriu-se a palavra sobre Nabucodonozor: foi ele expulso dentre os homens, e comeu feno como boi, e foi o seu corpo molhado do orvalho do céu, até que cresceu o seu pêlo como as penas das águias, e as suas unhas como as das aves.
+
+|Tradução
+|[.trad-nossa]
+**Naquela hora, a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# se cumpriu sobre Nabucodonosor: e de entre os [.enl.enl-w-homem.enl-coincid]#^3^homens^1^# foi expulso, e erva, como os bois, comia, e com o orvalho dos céus o seu corpo era molhado, até que o seu cabelo, como ⸢o das⸣ águias, [.enl.enl-w-crescer.enl-coincid]#^2^cresceu#, e as suas unhas, como ⸢as das⸣ aves.**
+
+|Notas
+|
+. "Naquela hora": como em 3:6, 15. "Se cumpriu": סָפַת, de __sûp̄__, a raiz de __sôp̄__, "fim" (v. 11), e de "porá fim" (2:44). A palavra chegou ao seu termo, isto é, cumpriu-se.
+. "Comia… era molhado": no imperfeito, o que durava.
+. "O seu cabelo, como ⸢o das⸣ águias… as suas unhas, como ⸢as das⸣ aves": __śᵉʿar__, "cabelo" (7:9), __nᵉšar__, "águia" (7:4), __ṭᵉp̄ar__, "unha" (7:19). O texto não diz em que o rei se tornou; diz a que se assemelhava.
+|===
+
+[[trad-dn4-v34]]
+[discrete]
+==== 4:34 [aram. 4:31]
+
+[.trad-voz]
+__Quem fala:__ Nabucodonosor, de novo em primeira pessoa.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְלִקְצָ֣ת יֽוֹמַיָּה֩ אֲנָ֨ה נְבוּכַדְנֶצַּ֜ר עַיְנַ֣י ׀ לִשְׁמַיָּ֣א נִטְלֵ֗ת וּמַנְדְּעִי֙ עֲלַ֣י יְת֔וּב ולעליא בָּרְכֵ֔ת וּלְחַ֥י עָלְמָ֖א שַׁבְּחֵ֣ת וְהַדְּרֵ֑ת דִּ֤י שָׁלְטָנֵהּ֙ שָׁלְטָ֣ן עָלַ֔ם וּמַלְכוּתֵ֖הּ עִם־דָּ֥ר וְדָֽר׃
+
+|TB (1917)
+|Ao cabo dos dias eu Nabucodonozor levantei ao céu os meus olhos, e tornou a mim o meu entendimento. Eu bendisse ao Altíssimo, e louvei e glorifiquei ao que vive para sempre, porque o seu domínio é um domínio sempiterno, e o seu reino se estende de geração em geração.
+
+|Tradução
+|[.trad-nossa]
+**E ao [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# dos dias, eu, Nabucodonosor, os meus olhos aos céus levantei, e o meu [.enl.enl-w-conhecimento.enl-disputa]#^3^conhecimento# sobre mim voltava; e o Altíssimo bendisse, e o que vive pela eternidade louvei e glorifiquei, cujo [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# ⸢é⸣ domínio de eternidade, e o seu reino, de geração em geração.**
+
+|Notas
+|
+. "Ao fim dos dias": como no v. 29; cf. o hebraico de 12:13, "no fim dos dias". Aqui o relato volta à primeira pessoa.
+. "O meu conhecimento sobre mim voltava": __mandaʿ__, "conhecimento" (2:21), no imperfeito.
+. "O Altíssimo bendisse… louvei e glorifiquei": __bᵉrak__, "bendizer" (2:19), __šᵉbaḥ__, "louvar" (2:23), e __hăddar__, "glorificar", da família de __hădar__, "esplendor" (v. 30). O que está escrito tem outra grafia de "Altíssimo".
+. "O que vive pela eternidade": חַי עָלְמָא, "o vivente da eternidade". __ʿālam__ é "eternidade" no livro inteiro (v. 3; 2:44; 7:14), e a fórmula é a mesma do hebraico de 12:7, "aquele que vive pela eternidade". O Apocalipse tem outra fórmula, "o que vive pelos séculos dos séculos" (Ap 4:9–10; 10:6).
+. "Cujo domínio ⸢é⸣ domínio de eternidade": como no v. 3 e em 7:14.
+|===
+
+[[trad-dn4-v35]]
+[discrete]
+==== 4:35 [aram. 4:32]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְכָל־דארי אַרְעָא֙ כְּלָ֣ה חֲשִׁיבִ֔ין וּֽכְמִצְבְּיֵ֗הּ עָבֵד֙ בְּחֵ֣יל שְׁמַיָּ֔א ודארי אַרְעָ֑א וְלָ֤א אִיתַי֙ דִּֽי־יְמַחֵ֣א בִידֵ֔הּ וְיֵ֥אמַר לֵ֖הּ מָ֥ה עֲבַֽדְתְּ׃
+
+|TB (1917)
+|Todos os habitantes da terra são tidos como nada; ele faz conforme a sua vontade no exército do céu e entre os habitantes da terra, e não há quem possa resistir a sua mão, nem lhe dizer: Que fazes?
+
+|Tradução
+|[.trad-nossa]
+**E todos os habitantes da terra como nada ⸢são⸣ considerados; e segundo a sua vontade faz no [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^# dos céus e ⸢entre⸣ os habitantes da terra; e não há quem fira a sua mão e lhe diga: Que fizeste?**
+
+|Notas
+|
+. "Os habitantes da terra": __dāyrê__, de __dûr__, "habitar" (v. 1). O que está escrito tem duas vezes outra grafia.
+. "No exército dos céus": __ḥêl šᵉmayyāʾ__. __ḥayil__ é "vigor" em 3:4, 20 e 4:14, e "exército" aqui e em 3:20. Em hebraico, "o exército dos céus" de 8:10 tem outra palavra, __ṣāḇāʾ__.
+. "Quem fira a sua mão": __mᵉḥāʾ__, "ferir", o verbo da pedra que "feriu a imagem" (2:34–35). Bater na mão de alguém é impedi-lo de agir. A TB tem "quem possa resistir à sua mão".
+|===
+
+[[trad-dn4-v36]]
+[discrete]
+==== 4:36 [aram. 4:33]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+בֵּהּ־זִמְנָ֞א מַנְדְּעִ֣י ׀ יְת֣וּב עֲלַ֗י וְלִיקַ֨ר מַלְכוּתִ֜י הַדְרִ֤י וְזִוִי֙ יְת֣וּב עֲלַ֔י וְלִ֕י הַדָּֽבְרַ֥י וְרַבְרְבָנַ֖י יְבַע֑וֹן וְעַל־מַלְכוּתִ֣י הָתְקְנַ֔ת וּרְב֥וּ יַתִּירָ֖ה ה֥וּסְפַת לִֽי׃
+
+|TB (1917)
+|Ao mesmo tempo tornou a mim o meu entendimento; e para a glória do meu reino, tornou a mim a minha majestade e resplendor; buscaram-me os meus conselheiros e os meus grandes; fui restabelecido no meu reino, e foi-me acrescentado excelente grandeza.
+
+|Tradução
+|[.trad-nossa]
+**Naquele [.enl.enl-w-prazo.enl-disputa]#^1^prazo^2^#, o meu [.enl.enl-w-conhecimento.enl-disputa]#^3^conhecimento# voltava sobre mim; e, para a honra do meu reino, o meu esplendor e o meu brilho voltavam sobre mim; e a mim os meus conselheiros e os meus grandes buscavam; e sobre o meu reino fui restabelecido, e grandeza extraordinária me foi acrescentada.**
+
+|Notas
+|
+. "Naquele prazo": __zᵉman__, "prazo", como em 3:7–8, "naquele prazo" (ver <<trad-dn7-v12,7:12>>).
+. "O meu esplendor e o meu brilho": __hădar__ (v. 30) e __zîw__, "brilho", como o brilho da imagem (2:31) e o do rosto de Daniel (7:28).
+. "Os meus conselheiros e os meus grandes": __haddāḇᵉrîn__ (3:24, 27) e __rabrᵉḇānîn__, da família de __rab__, "grande".
+. "Grandeza extraordinária": __rᵉbû__ (v. 22) e __yattîr__, "extraordinário" (2:31; 7:7, 19).
+|===
+
+[[trad-dn4-v37]]
+[discrete]
+==== 4:37 [aram. 4:34]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+כְּעַ֞ן אֲנָ֣ה נְבוּכַדְנֶצַּ֗ר מְשַׁבַּ֨ח וּמְרוֹמֵ֤ם וּמְהַדַּר֙ לְמֶ֣לֶךְ שְׁמַיָּ֔א דִּ֤י כָל־מַעֲבָד֨וֹהִי֙ קְשֹׁ֔ט וְאֹרְחָתֵ֖הּ דִּ֑ין וְדִי֙ מַהְלְכִ֣ין בְּגֵוָ֔ה יָכִ֖ל לְהַשְׁפָּלָֽה׃
+
+|TB (1917)
+|Agora eu Nabucodonozor louvo e engrandeço e glorifico ao Rei do céu, porque todas as suas obras são verdade, e os seus caminhos juízos; e ele pode humilhar os que andam na soberba.
+
+|Tradução
+|[.trad-nossa]
+**Agora, eu, Nabucodonosor, louvo, e exalto, e glorifico o Rei dos céus, cujas obras todas ⸢são⸣ verdade, e os seus caminhos, [.enl.enl-w-juizo.enl-disputa]#^2^juízo^2^#; e os que andam em soberba ele pode rebaixar.**
+
+|Notas
+|
+. "Louvo, e exalto, e glorifico": três particípios. "Exalto": o causativo de __rûm__, a raiz de "altura" (vv. 10–11, 20), que a árvore tinha.
+. "O Rei dos céus": só aqui em Daniel. Cf. 2:18–19, 37, 44, "o Deus dos céus".
+. "Verdade… juízo": __qᵉšōṭ__, "verdade" (2:47), e __dîn__, "juízo", a palavra de 7:10, 22, 26.
+. "Os que andam em soberba ele pode rebaixar": גֵּוָה, "soberba", só aqui no aramaico bíblico. __yᵉkil__, "poder", e __šᵉp̄al__, "rebaixar", como em 7:24, o chifre que "três reis rebaixará", e em 5:22. O Códice de Leningrado abre parágrafo aqui, no fim do capítulo.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Daniel 4 no Apocalipse
+****
+O Apocalipse retoma de Daniel 4 algumas expressões, que agora se podem pôr lado a lado (Apocalipse na TSA):
+
+[cols="1,1",options="header"]
+|===
+|Daniel 4 |Apocalipse
+|"Não é esta a Babilônia, a grande, que eu edifiquei…" (4:30) |"Caiu, caiu Babilônia, a grande" (Ap 18:2); "Babilônia, a grande, a mãe das prostitutas" (17:5)
+|"uma voz dos céus caiu" (4:31) |"E ouvi outra voz do céu" (Ap 18:4)
+|"eis um vigia, e santo, descendo dos céus" (4:13) |"vi outro anjo descendo do céu, tendo domínio grande" (Ap 18:1); "E vi um anjo descendo do céu" (Ap 20:1)
+|"O seu reino ⸢é⸣ reino de eternidade, e o seu domínio, de geração em geração" (4:3, 34) |"Tornou-se o reino do mundo do nosso Senhor e do seu Cristo, e reinará pelos séculos dos séculos" (Ap 11:15)
+|"o que vive pela eternidade" (4:34) |"aquele que vive pelos séculos dos séculos" (Ap 4:9–10; 10:6)
+|===
+
+Em Daniel 4, "Babilônia, a grande" é o que o rei diz da cidade que edificou, no momento em que o reino lhe é tirado; no Apocalipse, é o nome da cidade que cai. O vigia de Daniel 4 desce dos céus para decretar a queda da árvore; os anjos do Apocalipse descem do céu para anunciar a queda da cidade e para atar o dragão. O texto do Apocalipse não diz se tem Daniel 4 em vista; as palavras ficam lado a lado.
+
+O sonho da árvore também retoma o de Daniel 2. As palavras do v. 30, "reino", "força", "poder" e "honra", são as que Daniel diz em 2:37 que o Deus dos céus deu ao rei. E a frase que o capítulo repete três vezes, "o Altíssimo ⸢é⸣ dominador no reino do homem, e a quem quiser o dá" (4:17, 25, 32), volta em 5:21 e diz em outras palavras o que Daniel 7 diz do reino dado aos santos do Altíssimo (7:18, 22, 27).
+****

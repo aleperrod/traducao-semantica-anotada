@@ -1,0 +1,178 @@
+<!-- Enlaces da TSA: marcas nos versos, botão de ocultar e modal por palavra.
+     GERADO por ferramentas/enlaces.py a partir de enlaces/enlaces.json e enlaces/modal.template.html. Não editar à mão. -->
+<style>
+  .enl { --enl-c:#7d7466; white-space:nowrap; cursor:pointer; border-bottom:1px dotted var(--enl-c); }
+  .enl:hover, .enl:focus-visible { background:rgba(0,0,0,.05); outline:none; }
+  .enl:focus-visible { box-shadow:0 0 0 2px var(--enl-c); border-radius:2px; }
+  .enl sup { font-family:"Segoe UI", system-ui, sans-serif; font-size:.58em; font-weight:600; color:var(--enl-c); vertical-align:super; line-height:0; padding:0 .05em; }
+  .enl.enl-disputa { --enl-c:#b03a2e; } .enl.enl-coincid { --enl-c:#9a6f00; } .enl.enl-sentido { --enl-c:#7a4fb0; }
+  body.enl-off .enl { border:0; cursor:text; pointer-events:none; }
+  body.enl-off .enl sup { display:none; }
+  #enl-toggle { position:fixed; right:max(14px, env(safe-area-inset-right,0px)); bottom:max(14px, env(safe-area-inset-bottom,0px)); z-index:50;
+    font:500 .82rem "Segoe UI", system-ui, sans-serif; padding:.5rem .85rem; border-radius:999px; border:1px solid #cdbf9f; background:#fffdf8; color:#2b2116; cursor:pointer; box-shadow:0 1px 4px rgba(0,0,0,.12); }
+  #enl-toggle:focus-visible { outline:2px solid #2867a8; outline-offset:2px; }
+  #enl-dlg { border:1px solid #cdbf9f; border-radius:8px; padding:0; width:min(680px, calc(100vw - 24px)); max-height:calc(100vh - 32px); background:#fffdf8; color:#2b2116; }
+  #enl-dlg::backdrop { background:rgba(30,24,16,.45); }
+  #enl-dlg .enl-in { padding:18px 20px 20px; }
+  #enl-dlg .enl-eb { font:600 .7rem "Segoe UI", system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#7d7466; display:flex; align-items:center; gap:.45rem; }
+  #enl-dlg .enl-dot { width:10px; height:10px; border-radius:50%; display:inline-block; }
+  #enl-dlg h2 { font-family:"EB Garamond", Georgia, serif; font-weight:500; font-size:2rem; margin:.15rem 0 .2rem; color:#2b2116; }
+  #enl-dlg h2:focus { outline:none; }
+  #enl-dlg h2 sup { font:600 .45em "Segoe UI", system-ui, sans-serif; color:#7d7466; }
+  #enl-dlg .enl-how { font:.78rem "Segoe UI", system-ui, sans-serif; color:#7d7466; margin:0 0 .6rem; }
+  #enl-dlg .enl-svg { overflow-x:auto; border:1px solid #eee5d3; border-radius:6px; background:#fff; }
+  #enl-dlg svg { display:block; width:100%; min-width:520px; height:auto; }
+  #enl-dlg .enl-read { border-left:3px solid #cdbf9f; padding:.1rem 0 .1rem .8rem; margin:.9rem 0; }
+  #enl-dlg .enl-read p { margin:.15rem 0 .45rem; font-size:1.05rem; line-height:1.5; }
+  #enl-dlg .enl-sec { font:600 .7rem "Segoe UI", system-ui, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#7d7466; margin-top:.9rem; }
+  #enl-dlg .enl-item { border-top:1px solid #eee5d3; padding:.55rem 0; }
+  #enl-dlg .enl-item .t { display:flex; flex-wrap:wrap; gap:.5rem; align-items:baseline; }
+  #enl-dlg .he { font-family:"SBL Hebrew","Ezra SIL","Noto Serif Hebrew","Times New Roman",serif; font-size:1.25rem; direction:rtl; unicode-bidi:isolate; }
+  #enl-dlg .gr { font-family:"EB Garamond", Georgia, serif; font-size:1.2rem; }
+  #enl-dlg .tr { font-style:italic; }
+  #enl-dlg .chip { font:600 .68rem "Segoe UI", system-ui, sans-serif; padding:1px 8px; border-radius:999px; border:1.5px solid currentColor; }
+  #enl-dlg .meta { font:.74rem "Segoe UI", system-ui, sans-serif; color:#7d7466; }
+  #enl-dlg .note { font-size:1rem; line-height:1.45; margin-top:.15rem; }
+  #enl-dlg .refs { font:.76rem "Segoe UI", system-ui, sans-serif; color:#7d7466; }
+  #enl-dlg .enl-act { display:flex; gap:.6rem; justify-content:flex-end; flex-wrap:wrap; margin-top:1rem; }
+  #enl-dlg .enl-act a, #enl-dlg .enl-act button { font:500 .85rem "Segoe UI", system-ui, sans-serif; padding:.45rem .9rem; border-radius:6px; border:1px solid #cdbf9f; background:#fff; color:#2b2116; cursor:pointer; text-decoration:none; }
+  #enl-dlg .enl-act a { background:#2b2116; color:#fffdf8; border-color:#2b2116; }
+  #enl-dlg .lg { font:9.5px "Segoe UI", system-ui, sans-serif; letter-spacing:.06em; text-transform:uppercase; }
+</style>
+<script>
+(function(){
+var D=/*DATA*/null;
+var GRAFO=/*GRAFO_URL*/"enlaces.html";
+var C={disputa:"#b03a2e",coincid:"#9a6f00",sentido:"#7a4fb0",corresp:"#4f8079",heranca:"#2867a8",simples:"#7d7466",
+  fixa:"#a39a8a",propria:"#a39a8a",herda:"#2867a8",barra:"#b03a2e",cede:"#c46f0a",pend:"#a39a8a",
+  heb:"#1f5f5a",arc:"#3d8a83",grc:"#7a3426"};
+var LANG={heb:"hebraico",arc:"aramaico",grc:"grego"};
+var T=D.termos,P=D.palavras,E=D.ligacoes.map(function(l,i){return {i:i,t:l[0],p:l[1],k:l[2],r:l[3],n:l[4],from:l[5]?l[5].split(" "):[]};});
+function lang(t){return T[t][0];}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function form(t){return lang(t)==="grc"?'<span class="gr">'+T[t][1]+'</span>':'<span class="he">'+T[t][1]+'</span>';}
+function tname(t){return form(t)+' <span class="tr">'+esc(T[t][2])+'</span>';}
+var POS={fixa:1,propria:1,herda:1,sentido:1};
+function explained(a,b){
+  var ga=T[a.t][5],gb=T[b.t][5];
+  if(ga&&ga===gb) return D.grupos[ga];
+  function inh(x,y){return x.k==="herda"&&x.from.some(function(f){return f===y.t||(T[f][5]&&T[f][5]===T[y.t][5]);});}
+  if(inh(a,b)||inh(b,a)) return "herança";
+  if(a.t===b.t) return "o mesmo termo";
+  return null;
+}
+function node(p){
+  var es=E.filter(function(e){return e.p===p;});
+  var pos=es.filter(function(e){return POS[e.k];}), neg=es.filter(function(e){return e.k==="barra"||e.k==="cede";});
+  var loose=[],cross=[];for(var i=0;i<pos.length;i++)for(var j=i+1;j<pos.length;j++)if(!explained(pos[i],pos[j]))(book(pos[i].t)===book(pos[j].t)?loose:cross).push([pos[i].t,pos[j].t]);
+  var terms={};pos.forEach(function(e){terms[e.t]=1;});
+  var refuge=pos.filter(function(e){return E.some(function(x){return x.t===e.t&&(x.k==="barra"||x.k==="cede");});});
+  var cls=neg.length?"disputa":loose.length?"coincid":es.some(function(e){return e.k==="sentido";})?"sentido":cross.length?"corresp":Object.keys(terms).length>1?"heranca":"simples";
+  if((cls==="simples"||cls==="corresp"||cls==="heranca")&&refuge.length) cls="disputa";
+  return {es:es,pos:pos,neg:neg,loose:loose,cross:cross,refuge:refuge,cls:cls};
+}
+function book(t){return lang(t)==="grc"?"ap":"dn";}
+function splits(p,n){
+  var out=[];
+  n.pos.forEach(function(e){var g=T[e.t][5];if(!g)return;
+    E.forEach(function(x){if(x.p!==p&&x.t!==e.t&&POS[x.k]&&T[x.t][5]===g&&!n.pos.some(function(y){return y.t===x.t;}))
+      out.push(tname(e.t)+" é o mesmo termo que "+tname(x.t)+", que recebe “"+esc(P[x.p][0])+"”. Aqui o português separa o que o original une.");});});
+  return out;
+}
+function reading(p,n){
+  var w="“"+esc(P[p][0])+"”",out=[];
+  n.neg.forEach(function(e){out.push(e.k==="cede"
+    ? tname(e.t)+" também lembra o termo de Daniel que tem "+w+", mas fica com outra palavra: noutro lugar, o Apocalipse repete a frase de Daniel, e essa retomada prevalece."
+    : tname(e.t)+" não recebe "+w+", para que o leitor não ligue termos que o original não liga.");});
+  n.refuge.forEach(function(e){
+    var outros=E.filter(function(x){return x.t===e.t&&(x.k==="barra"||x.k==="cede");}).map(function(x){return "“"+esc(P[x.p][0])+"”";});
+    out.push(tname(e.t)+" recebe "+w+" porque foi afastado de "+outros.join(" e ")+".");});
+  if(n.loose.length) out.push("São termos diferentes no original, do mesmo livro, e recebem a mesma palavra, "+w+": "+n.loose.map(function(x){return tname(x[0])+" e "+tname(x[1]);}).join("; ")+". Quem lê só o português pode supor que o original repete o mesmo termo.");
+  if(n.cross.length) out.push("Recebem "+w+" termos de livros diferentes, cada um pelo seu sentido no próprio livro: "+n.cross.map(function(x){return tname(x[0])+" e "+tname(x[1]);}).join("; ")+". Nesta obra, esses lugares do Apocalipse não são tratados como retomada de Daniel.");
+  out=out.concat(splits(p,n));
+  n.pos.filter(function(e){return e.k==="herda";}).forEach(function(e){out.push(tname(e.t)+" herda "+w+" de "+e.from.map(tname).join(" e ")+", porque o Apocalipse retoma ali o texto de Daniel.");});
+  n.pos.filter(function(e){return e.k==="sentido";}).forEach(function(e){out.push(tname(e.t)+" recebe "+w+" só em alguns lugares, onde o sentido a pede.");});
+  if(!out.length) out.push("Um só termo recebe "+w+".");
+  return out.map(function(x){return "<p>"+x+"</p>";}).join("");
+}
+var NS="http://www.w3.org/2000/svg";
+function el(tag,a,par){var e=document.createElementNS(NS,tag);for(var k in a)e.setAttribute(k,a[k]);if(par)par.appendChild(e);return e;}
+function graph(p,n){
+  var svg=el("svg",{role:"img","aria-label":"Termos de Daniel e do Apocalipse ligados a "+P[p][0]});
+  var L=[],R=[];n.es.forEach(function(e){var a=lang(e.t)==="grc"?R:L;if(a.indexOf(e.t)<0)a.push(e.t);});
+  var W=640,XL=190,XC=320,XR=450,ROW=46,TOP=34,m=Math.max(L.length,R.length,1),H=TOP+m*ROW+12;
+  svg.setAttribute("viewBox","0 0 "+W+" "+H);
+  function hd(x,t,a){var e=el("text",{x:x,y:18,"text-anchor":a,class:"lg",fill:"#7d7466"},svg);e.textContent=t;}
+  hd(XL,"Daniel","end");hd(XC,"Português","middle");hd(XR,"Apocalipse","start");
+  var yc=TOP+m*ROW/2;
+  function yOf(i,len){return TOP+(i+.5)*(m*ROW/len);}
+  var tx=el("text",{x:XC,y:yc+6,"text-anchor":"middle","font-size":"19","font-family":"EB Garamond, Georgia, serif",fill:"#2b2116"});
+  tx.textContent=P[p][0];
+  var gE=el("g",{},svg);
+  var r=el("rect",{x:XC-50,y:yc-16,width:100,height:32,rx:16,fill:"#fffdf8",stroke:C[n.cls],"stroke-width":2.4},svg);
+  svg.appendChild(tx);
+  var hw=Math.max(80,P[p][0].length*9+28)/2;r.setAttribute("x",XC-hw);r.setAttribute("width",hw*2);
+  function term(t,i,left){
+    var len=left?L.length:R.length,y=yOf(i,len),x=left?XL-6:XR+6,a=left?"end":"start";
+    var f=el("text",{x:x,y:y+3,"text-anchor":a,"font-size":lang(t)==="grc"?"18":"20","font-family":lang(t)==="grc"?"EB Garamond, Georgia, serif":"SBL Hebrew, Ezra SIL, Noto Serif Hebrew, Times New Roman, serif",fill:"#2b2116"},svg);f.textContent=T[t][1];
+    var s=el("text",{x:x,y:y+18,"text-anchor":a,"font-size":"12","font-style":"italic",fill:"#7d7466","font-family":"EB Garamond, Georgia, serif"},svg);s.textContent=T[t][2];
+    if(left){var lb=el("text",{x:8,y:y+4,class:"lg",fill:C[lang(t)]},svg);lb.textContent=lang(t)==="heb"?"heb":"aram";}
+    n.es.filter(function(e){return e.t===t;}).forEach(function(e){
+      var x1=left?XL:XR,x2=left?XC-hw:XC+hw,mx=(x1+x2)/2,dash=e.k==="barra"||e.k==="cede"?"6 5":e.k==="pend"?"2 4":"";
+      var w=e.k==="herda"?2.6:e.k==="fixa"||e.k==="propria"?1.6:2.2;
+      el("path",{d:"M"+x1+","+y+" C"+mx+","+y+" "+mx+","+yc+" "+x2+","+yc,fill:"none",stroke:C[e.k],"stroke-width":w,"stroke-dasharray":dash},gE);
+      if(dash==="6 5"){var cx=x2+(left?-9:9),q=4.5;el("path",{d:"M"+(cx-q)+","+(yc-q)+" L"+(cx+q)+","+(yc+q)+" M"+(cx+q)+","+(yc-q)+" L"+(cx-q)+","+(yc+q),stroke:C[e.k],"stroke-width":2},gE);}
+    });
+  }
+  L.forEach(function(t,i){term(t,i,true);});R.forEach(function(t,i){term(t,i,false);});
+  return svg;
+}
+function item(e){
+  var t=T[e.t],from=e.from.length?" de "+e.from.map(tname).join(" e "):"";
+  return '<div class="enl-item"><div class="t">'+form(e.t)+' <span class="tr">'+esc(t[2])+'</span><span class="chip" style="color:'+C[e.k]+'">'+esc(D.tipos[e.k])+from+'</span></div>'+
+    '<div class="meta">'+LANG[t[0]]+' · regra: '+esc(D.regras[e.r][0])+'</div>'+
+    '<div class="note">Sentido no original: “'+esc(t[3])+'”. '+e.n+'</div><div class="refs">'+esc(t[4])+'</div></div>';
+}
+function counts(n){var l={},r={};n.es.forEach(function(e){(lang(e.t)==="grc"?r:l)[e.t]=1;});return [Object.keys(l).length,Object.keys(r).length];}
+var dlg;
+function open(p){
+  var n=node(p),c=counts(n),ord={fixa:0,sentido:1,herda:2,propria:3,cede:4,barra:5,pend:6};
+  var ds=n.es.filter(function(e){return lang(e.t)!=="grc";}).sort(function(a,b){return ord[a.k]-ord[b.k];});
+  var gs=n.es.filter(function(e){return lang(e.t)==="grc";}).sort(function(a,b){return ord[a.k]-ord[b.k];});
+  var rules={};n.es.forEach(function(e){rules[e.r]=1;});
+  dlg.innerHTML='<div class="enl-in"><div class="enl-eb"><span class="enl-dot" style="background:'+C[n.cls]+'"></span>'+esc(D.classes[n.cls][0])+' · '+esc(D.classes[n.cls][1])+'</div>'+
+    '<h2 tabindex="-1" autofocus>'+(c[0]?'<sup>'+c[0]+'</sup>':'')+esc(P[p][0])+(c[1]?'<sup>'+c[1]+'</sup>':'')+'</h2>'+
+    '<p class="enl-how">O número à esquerda conta os termos de Daniel ligados a esta palavra; o da direita, os do Apocalipse. Contam também os termos afastados dela.</p>'+
+    '<div class="enl-svg"></div><div class="enl-read">'+reading(p,n)+'</div>'+
+    (ds.length?'<div class="enl-sec">Termos de Daniel</div>'+ds.map(item).join(""):"")+
+    (gs.length?'<div class="enl-sec">Termos do Apocalipse</div>'+gs.map(item).join(""):"")+
+    '<div class="enl-sec">As regras aplicadas</div>'+Object.keys(rules).map(function(r){return '<div class="enl-item"><b>'+esc(D.regras[r][0])+'.</b> '+esc(D.regras[r][1])+'</div>';}).join("")+
+    '<div class="enl-act"><button type="button" data-x>Fechar</button><a href="'+GRAFO+'#'+p+'" target="_blank" rel="noopener">Abrir o grafo completo</a></div></div>';
+  dlg.querySelector(".enl-svg").appendChild(graph(p,n));
+  dlg.querySelector("[data-x]").onclick=function(){dlg.close();};
+  if(dlg.showModal) dlg.showModal(); else dlg.setAttribute("open","");
+  var h=dlg.querySelector("h2");if(h&&h.focus)h.focus({preventScroll:true});
+  dlg.scrollTop=0;
+}
+function setOff(off){document.body.classList.toggle("enl-off",off);btn.textContent=off?"Mostrar os enlaces":"Ocultar os enlaces";btn.setAttribute("aria-pressed",off);try{localStorage.setItem("tsa-enl-off",off?"1":"0");}catch(e){}}
+var btn;
+function init(){
+  var spans=document.querySelectorAll("span.enl");
+  if(!spans.length) return;
+  dlg=document.createElement("dialog");dlg.id="enl-dlg";dlg.setAttribute("aria-label","Enlaces da palavra");document.body.appendChild(dlg);
+  dlg.addEventListener("click",function(ev){if(ev.target===dlg)dlg.close();});
+  Array.prototype.forEach.call(spans,function(s){
+    var id=null;s.className.split(/\s+/).forEach(function(c){if(c.indexOf("enl-w-")===0)id=c.slice(6);});
+    if(!id||!P[id]) return;
+    s.setAttribute("tabindex","0");s.setAttribute("role","button");s.setAttribute("title","Enlaces de “"+P[id][0]+"”");
+    s.addEventListener("click",function(){open(id);});
+    s.addEventListener("keydown",function(ev){if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();open(id);}});
+  });
+  btn=document.createElement("button");btn.id="enl-toggle";btn.type="button";document.body.appendChild(btn);
+  btn.onclick=function(){setOff(!document.body.classList.contains("enl-off"));};
+  var off=false;try{off=localStorage.getItem("tsa-enl-off")==="1";}catch(e){}
+  setOff(off);
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
+})();
+</script>

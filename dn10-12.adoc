@@ -1,0 +1,2366 @@
+[[tsa-dn10-12]]
+== Daniel 10–12
+
+Daniel 10, 11 e 12 contêm uma só visão, a última do livro, e Daniel 11 só se entende dentro dela: o cap. 10 apresenta quem fala, e o cap. 12 conclui o que o cap. 11 começa. Antes do texto vêm a divisão do texto e as vozes que nele falam, as dificuldades que as estruturas do hebraico impõem ao português e o glossário das equivalências fixas.
+
+[[trad-divisao]]
+=== A Divisão do Texto e as Vozes
+
+Daniel 10–12 é a última visão do livro. Tem quatro partes:
+
+. **10:1**, o título, em terceira pessoa;
+. **10:2–20**, a narrativa de Daniel: o luto, a aparição e o diálogo com o ser celeste;
+. **10:20 a 12:4**, a fala do mensageiro, sem nenhuma interrupção;
+.. 11:2, "três reis se erguem°";
+.. 11:3, "se erguerá° um rei guerreiro";
+.. 11:7, "se erguerá°, de um rebento das raízes dela, ⸢um⸣ em seu posto";
+.. 11:20, "se erguerá° em seu posto um que fará passar um exator";
+.. 11:21, "se erguerá° em seu posto um desprezado";
+.. 11:40, "e no tempo do fim";
+. **12:5–13**, o epílogo: Daniel volta a narrar; o homem vestido de linhos jura e dá as últimas palavras a Daniel.
+
+Os subitens da fala não são divisão dos manuscritos, que não dividem o cap. 11 (ver abaixo). Marcam os versos em que uma nova figura entra em cena com o verbo-eixo ("se erguem°", "se erguerá°") e o começo do tempo do fim (11:40). Servem de parágrafos à leitura corrida, onde o leitor pode também ver o capítulo num só bloco, como nos manuscritos.
+
+// leitura-bloco: 11: Os manuscritos não dividem este capítulo. Os parágrafos abaixo começam nos versos em que uma nova figura entra em cena com o verbo-eixo ("se erguem°", "se erguerá°": 11:2, 3, 7, 20, 21) e no começo do tempo do fim (11:40).
+
+A divisão em capítulos não segue essas partes. Foi feita na Idade Média para a Bíblia latina e só depois passou às Bíblias hebraicas. O corte entre os caps. 10 e 11 cai no meio da fala do mensageiro. Por isso o "eu" de 11:1, que o leitor tende a atribuir a Daniel, é do mensageiro (ver o Esclarecimento a <<trad-dn10-v21,10:21>>). O corte entre os caps. 11 e 12 separa "naquele tempo" (12:1) do tempo de que fala (11:40–45).
+
+Os manuscritos massoréticos têm uma divisão mais antiga, em parágrafos. Neles se abre parágrafo depois de 10:3, de 10:21 e de 12:3, e não há divisão alguma dentro do cap. 11 nem entre 11:45 e 12:1. O Códice de Leningrado tem ainda divisões depois de 12:2 e de 12:8.footnote:[Códice de Leningrado, segundo a edição do Open Scriptures Hebrew Bible (https://github.com/openscriptures/morphhb); Códice de Alepo, segundo a edição __Miqra according to the Masorah__ (https://www.sefaria.org/Daniel.11).] Os massoretas, portanto, também começam um parágrafo em 11:1. Mas mantêm num só parágrafo tudo o que vai de 11:1 a 12:2 ou 12:3, conforme o manuscrito: do "ergui-me°" do mensageiro a "se erguerá° Miguel" e ao despertar dos que dormem no pó.
+
+O texto nunca chama "anjo" a quem fala com Daniel. Ele mesmo diz: "fui enviado a ti" (10:11). Nas rubricas o chamamos **o mensageiro**, sem decidir se é o mesmo "homem vestido de linhos" de 10:5 e 12:6–7 (ver o Esclarecimento a <<trad-dn10-v5,10:5>>).
+
+[[trad-estruturas]]
+=== Tempos, Modos e Outras Estruturas
+
+[[trad-tempos]]
+==== Tempos e aspectos
+
+O verbo hebraico bíblico não marca, como o português, sobretudo o __tempo__ (passado, presente, futuro). Marca o __aspecto__: a ação vista como completa (o __qatal__, ou "perfeito") ou como em curso, ainda por completar-se (o __yiqtol__, ou "imperfeito"). O sentido depende também da cadeia em que as formas se encadeiam. Não há, portanto, correspondência termo a termo: a mesma forma hebraica pode pedir futuro, presente ou passado em português.
+
+Daniel 11 avança, do começo ao fim, por __yiqtol__ e por __weqatal__ (o perfeito precedido de "e", que continua uma linha voltada para o futuro). Não há uma única ocorrência do __wayyiqtol__, a forma da narrativa no passado. O texto, portanto, se apresenta de ponta a ponta como __anúncio__, e o futuro português é o mapeamento correto para a linha principal.
+
+A narrativa dos caps. 10 e 12 usa o __wayyiqtol__ a cada passo: "e levantei os meus olhos e vi" (10:5), "e disse-me" (10:11). O último antes da fala do mensageiro é "e disse" (10:20); o seguinte só aparece em 12:6. A gramática marca, assim, as fronteiras da fala: de 10:21 a 12:4, tudo é anúncio.
+
+A preservação dessas estruturas encontra dificuldades, e convém dizê-las:
+
+* **Perfeitos dentro de um anúncio.** Marcam o que já estará concluído no momento previsto, e o português precisa escolher um tempo:
+** "a quem __não deram__ a majestade" (v. 21);
+** "o que __não fizeram__ seus pais" (v. 24);
+** "que seus pais __não conheceram__" (v. 38);
+** "até que __se tenha consumado__ a indignação" (v. 36);
+** "o decretado __está feito__" (v. 36), o chamado __perfeito profético__ (ver o esclarecimento ao <<trad-dn11-v36,v. 36>>).
++
+Cada uma dessas escolhas é uma interpretação mínima, e as notas a registram.
+* **Formas curtas do imperfeito.** Nos vv. 10, 16, 17, 19, 25, 28 e 30 o texto usa a forma breve do imperfeito (por exemplo, וְיָשֹׁב, __weyāšōb__, no v. 10). Na gramática clássica, essa forma exprime desejo ou ordem; no hebraico tardio, como o de Daniel, já funciona como simples futuro. Traduzimos como futuro e não a marcamos: o português não tem como fazê-lo sem sugerir um sentido que o texto não tem.
+* **Particípios.** Exprimem estado ou ação característica, sem tempo próprio:
+** "três reis __se erguem°__" (v. 2);
+** "o que __vem__" (v. 16);
+** "os que __comem__" (v. 26);
+** "os que __abandonam__" (v. 30);
+** "o povo que __conhece__" (v. 32);
+** "os __entendidos__" (vv. 33, 35).
++
+Vertemos pelo presente ou por um substantivo. A TB prefere o futuro do subjuntivo ("que conhecer"), que acrescenta uma condição inexistente no hebraico. No v. 2, o particípio tem valor de futuro iminente: os três reis estão, por assim dizer, já a caminho, e o presente português conserva esse matiz.
+* **Infinitivo absoluto.** Nos vv. 10 e 13, a construção "virá, vir" intensifica o verbo. O português não a tem, e usamos "certamente virá".
+* **Infinitivo temporal.** No v. 4, "como o seu erguer-se" quer dizer "mal se tenha erguido". No v. 34, "no seu tropeçar" quer dizer "quando tropeçarem".
+
+[[trad-graus]]
+==== Os graus do verbo
+
+O hebraico deriva de uma mesma raiz formas ativas, passivas, reflexivas e causativas:
+
+[cols="1,1,3",options="header"]
+|===
+|Raiz |Forma |Sentido
+|עָמַד |simples |"erguer-se, ficar de pé"
+|עָמַד |causativa |"pôr de pé, levantar" (vv. 11, 13, 14)
+|חָזַק |simples |"ser forte"
+|חָזַק |causativa |"sustentar, agarrar, prevalecer" (vv. 1, 6, 7, 21, 32)
+|חָזַק |intensiva |"fortalecer" (10:18, 19)
+|חָזַק |reflexiva |"fortalecer-se" (10:19, 21)
+|מָשַׁל |simples |"dominar"
+|מָשַׁל |causativa |"fazer dominar" (v. 39)
+|===
+
+A forma reflexiva ou recíproca aparece em vários verbos: "se associarão" (v. 6), "se incitarão à guerra" (vv. 10, 25), "se enfurecerá" (v. 11), "se exaltará e se engrandecerá" (v. 36), "marrará" e "investirá como tempestade" (v. 40).
+
+Procuramos deixar visível em português que se trata da mesma raiz: "erguer-se" e "pôr de pé"; "dominar" e "fazer dominar". Quando o português obriga a mudar de palavra, o glossário registra a família.
+
+[[trad-genero]]
+==== Gênero
+
+"Reino" (מַלְכוּת, __malkût__) é feminino em hebraico e masculino em português. No v. 17, o pronome feminino de "para arruiná-la" pode remeter à moça ou ao reino do Sul. Em português, "-la" só pode remeter à moça. A ambiguidade se perde na tradução, e a nota a recupera.
+
+[[trad-numero]]
+==== Número e artigo
+
+O hebraico distingue רַבִּים (__rabbîm__, "muitos") de הָרַבִּים (__hārabbîm__, "**os** muitos"). A forma com artigo (vv. 33, 39) designa um grupo determinado e tem eco em Is 53:11–12. Mantemos "os muitos" onde há artigo e "muitos" onde não há. O dual "os dois" (v. 27) também é mantido.
+
+[[trad-ordem]]
+==== Ordem das palavras
+
+A frase hebraica começa normalmente pelo verbo. Quando põe outro elemento à frente, o faz por ênfase ou contraste:
+
+* "__mas o povo__ que conhece o seu Deus…" (v. 32);
+* "__e aos elohim de seus pais__…" (v. 37);
+* "__e ao deus dos baluartes__…" (v. 38).
+
+O português aceita essa ordem, e a mantemos sempre que o contraste está no texto.
+
+[[trad-ketiv]]
+==== O que está escrito e o que se lê
+
+O texto massorético distingue o que __está escrito__ (__ketiv__, as consoantes transmitidas) do que __se lê__ (__qere__, a leitura indicada pelos massoretas na margem). Em Daniel 11 os dois divergem nos vv. 10, 12, 18 e 39. Seguimos a leitura indicada e registramos a escrita quando ela altera o sentido.
+
+[[trad-glossario]]
+=== Glossário
+
+[[trad-amad]]
+==== O verbo-eixo: עָמַד, __ʿāmad__ (marcado com °)
+
+O verbo ocorre vinte vezes em Daniel 11 (vv. 1, 2, 3, 4, 6, 7, 8, 11, 13, 14 duas vezes, 15 duas vezes, 16 duas vezes, 17, 20, 21, 25, 31), cinco em Daniel 10 (10:11 duas vezes, 13, 16, 17), além do substantivo da mesma raiz em 10:11, e quatro em Daniel 12 (12:1 duas vezes, 5, 13).
+
+O cap. 11 é uma sucessão de reis e poderes que __se erguem__ e __não ficam de pé__, e o verbo marca também os pontos altos da visão inteira. No cap. 10, o príncipe da Pérsia "esteve de pé° contra" o mensageiro (10:13), e a força "não se mantém°" em Daniel (10:17). No meio da fala, o mensageiro diz "ergui-me°" (11:1). A fala se fecha com "se erguerá° Miguel" (12:1), e o livro, com a promessa a Daniel: "te erguerás° para a tua sorte" (12:13). Por isso o verbo recebe tratamento fixo:
+
+[cols="2,3",options="header"]
+|===
+|Uso em hebraico |Português
+|aparecimento |"erguer-se°"
+|permanência, resistência |"ficar de pé°", "manter-se°"
+|forma causativa |"pôr de pé°"
+|===
+
+A TB distribui o mesmo verbo entre "levantar-se", "subsistir", "resistir", "pôr em pé" e "deixar em paz", e o fio se perde.
+
+[[trad-termos]]
+==== Termos-chave
+
+[.trad-glossario,cols="2,2,3,2,4",options="header"]
+|===
+|Hebraico |Transliteração |Português |Em Dn 11 |Observação
+|מָעוֹז |__māʿôz__ |**baluarte** |1, 7, 10, 19, 31, 38, 39 |Culmina no "deus dos baluartes" (v. 38).
+|מִבְצָר |__mibṣār__ |**fortaleza** |15, 24, 39 |Distinto de __māʿôz__; no v. 39 os dois se juntam: "fortalezas dos baluartes".
+|שָׁטַף, שֶׁטֶף |__šāṭap̄__, __šeṭep̄__ |**inundar**, **inundação** |10, 22, 26, 40 |Eco de Is 8:7–8.
+|צְבִי |__ṣᵉbî__ |**Formosura** (quase nome próprio) |16, 41, 45 |"terra da Formosura"; cf. 8:9.
+|קֵץ |__qēṣ__ |**fim** |6, 13, 27, 35, 40, 45 |Também em 8:17, 19; 9:26; 12:4, 6, 9, 13.
+|מוֹעֵד |__môʿēd__ |**prazo marcado** |27, 29, 35 |Cf. 8:19; 12:7. Distinto de __ʿēt__.
+|עֵת, עִתִּים |__ʿēt__, __ʿittîm__ |**tempo**, **tempos** |6, 13, 14, 24, 35, 40 |"tempo do fim" (vv. 35, 40; 12:4, 9).
+|בְּרִית |__bᵉrît__ |**aliança** |22, 28, 30, 32 |__bᵉrît qōdeš__ = "aliança santa"; evitamos "santa aliança", que evoca o pacto europeu de 1815.
+|אֱלֹהִים |__ʾĕlōhîm__ |**Deus** ou **deuses**, conforme o contexto; **__elohim__** onde o texto não decide |8, 32, 37 |Ver o esclarecimento ao <<trad-dn11-v37,v. 37>>.
+|מַשְׂכִּילִים |__maśkîlîm__ |**os entendidos** |33, 35 |Cf. 12:3, 10; Is 52:13.
+|בִּין |__bîn__ |**compreender**; com __ʿal__, **dar atenção** |30, 33, 37 |Liga o v. 30 ao v. 37.
+|כָּשַׁל |__kāšal__ |**tropeçar** |14, 19, 33, 34, 35, 41 |Distinto de __nāp̄al__.
+|נָפַל |__nāp̄al__ |**cair**; causativo: **fazer cair** |12, 19, 26 |
+|כֵּן |__kēn__ |**posto** ("em seu posto") |7, 20, 21, 38 |Pesa no v. 38.
+|חֲלַקְלַקּוֹת, חֲלַקּוֹת |__ḥălaqlaqqôt__, __ḥălaqqôt__ |**lisonjas** |21, 34; 32 |Raiz "liso, escorregadio"; a forma reduplicada intensifica.
+|חֶמְדָּה, חֲמֻדוֹת |__ḥemdâ__, __ḥămudôt__ |**desejável**, **desejado** |8, 37; 38, 43 |Liga os "objetos desejáveis" (v. 8) ao "desejado das mulheres" (v. 37).
+|רְכוּשׁ |__rᵉkûš__ |**bens** |13, 24, 28 |
+|זְרוֹעַ |__zᵉrôaʿ__ |**braço(s)**, isto é, forças |6, 15, 22, 31 |
+|שָׁבַר |__šāḇar__ |**quebrar** |4, 20, 22, 26 |
+|מָשַׁל |__māšal__ |**dominar** |3, 4, 5, 39, 43 |
+|עָזַר |__ʿāzar__ |**ajudar** |34, 45 |"pequena ajuda" (v. 34); "ninguém que o ajude" (v. 45).
+|עָשָׂה |__ʿāśâ__ (sem objeto) |**agir** |28, 30, 32 |O rei "agirá"; o povo fiel também "agirá" (v. 32).
+|שַׂר |__śar__ |**príncipe** |5 |Mantido por causa de Dn 10:13, 20–21 e 12:1 (Miguel). Significa "chefe, comandante", não "filho de rei". Ver o Esclarecimento a <<trad-dn10-v13,10:13>>.
+|נָגִיד |__nāgîd__ |**líder** |22 |Eco de 9:25–26.
+|קָצִין |__qāṣîn__ |**comandante** |18 |
+|שַׁלְוָה |__šalwâ__ |**tranquilidade** |21, 24 |
+|חָשַׁב, מַחֲשָׁבָה |__ḥāšab__, __maḥăšābâ__ |**maquinar maquinações** |24, 25 |
+|זַעַם |__zaʿam__ |**indignação**; verbo: **indignar-se** |30, 36 |Cf. 8:19.
+|אֲדָמָה |__ʾădāmâ__ |**solo** |9, 39 |Cf. 12:2. Distinto de __ʾereṣ__, "terra".
+|פלא |__plʾ__ |**coisas espantosas** |36 |Cf. 8:24; 12:6.
+|חָרַץ |__ḥāraṣ__ |**decretar** |36 |Cf. 9:26–27; Is 10:22–23.
+|שִׁקּוּץ מְשׁוֹמֵם |__šiqqûṣ mᵉšômēm__ |**abominação desoladora** |31 |Cf. 9:27; 12:11.
+|===
+
+[[trad-termos-10-12]]
+==== Termos-chave de Daniel 10 e 12
+
+Os termos da tabela anterior conservam a mesma tradução em Daniel 10 e 12. Estes são os termos próprios dos dois capítulos:
+
+[.trad-glossario,cols="2,2,3,2,4",options="header"]
+|===
+|Hebraico |Transliteração |Português |Ocorrências |Observação
+|מַרְאֶה, מַרְאָה |__marʾeh__, __marʾâ__ |**aparição**; **aspecto**, quando descreve a figura |10:1, 6, 7, 8, 16, 18 |Formas masculina e feminina da mesma raiz, "ver".
+|חָזוֹן |__ḥāzôn__ |**visão** |10:14 |Como em 11:14.
+|דָּבָר |__dābār__ |**palavra** |10:1, 6, 9, 11, 12, 15; 12:4, 9 |
+|אֱמֶת |__ʾĕmet__ |**verdade** |10:1, 21 |Como em 11:2.
+|בִּין, בִּינָה |__bîn__, __bînâ__ |**compreender**, **compreensão**; causativo: **fazer compreender** |10:1, 11, 12, 14; 12:8, 10 |O tema dos três capítulos.
+|חָזַק |__ḥāzaq__ |**fortalecer**, **fortalecer-se**, **ser forte** |10:18, 19, 21 |Culmina em 11:1, "sustentáculo". Ver o Esclarecimento a <<trad-dn10-v21,10:21>>.
+|חֲמֻדוֹת |__ḥămudôt__ |**desejável**; "homem muito **desejado**" |10:3, 11, 19 |Cf. 9:23; 11:38, 43.
+|אַחֲרִית |__ʾaḥărît__ |**termo** |10:14; 12:8 |Distinto de __qēṣ__, "fim". Em 11:4, "posteridade".
+|נָגַע |__nāgaʿ__ |**tocar**; causativo: **chegar** |10:10, 16, 18; 12:12 |
+|כָּלָה |__kālâ__ |**consumar(-se)** |12:7 |Como em 11:36.
+|מָלַט |__mālaṭ__ |**escapar** |12:1 |Como em 11:41.
+|===
+
+[[trad-texto]]
+=== O Texto de Daniel 10
+
+[[trad-dn10-v1]]
+[discrete]
+==== 10:1
+
+[.trad-voz]
+__Quem fala:__ Narrador, em terceira pessoa. É o único versículo de Dn 10–12 em que Daniel não fala por si.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+בִּשְׁנַ֣ת שָׁל֗וֹשׁ לְכ֨וֹרֶשׁ֙ מֶ֣לֶךְ פָּרַ֔ס דָּבָר֙ נִגְלָ֣ה לְדָֽנִיֵּ֔אל אֲשֶׁר־נִקְרָ֥א שְׁמ֖וֹ בֵּלְטְשַׁאצַּ֑ר וֶאֱמֶ֤ת הַדָּבָר֙ וְצָבָ֣א גָד֔וֹל וּבִין֙ אֶת־הַדָּבָ֔ר וּבִ֥ינָה ל֖וֹ בַּמַּרְאֶֽה׃
+
+|TB (1917)
+|No terceiro ano de Ciro, rei da Pérsia, uma coisa foi revelada a Daniel, que se chamava Beltessazar, e a coisa era verdadeira, a saber, uma grande guerra; ele entendeu a coisa, e teve entendimento da visão.
+
+|Tradução
+|[.trad-nossa]
+**No ano terceiro de Ciro, rei da Pérsia, uma [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# foi revelada a Daniel, que tinha por nome Beltessazar; e verdade ⸢é⸣ a palavra, e grande combate. E ele compreendeu a palavra, e teve compreensão na aparição.**
+
+|Notas
+|
+. בִּשְׁנַת שָׁלוֹשׁ, "no ano terceiro", tem a mesma construção de 11:1, "no ano primeiro" (בִּשְׁנַת אַחַת).
+. וְצָבָא גָדוֹל: __ṣābāʾ__ é "exército, guerra", e também "serviço penoso" (Jó 7:1; Is 40:2). Em 8:10–13 é o "exército dos céus". "Grande combate" deixa as leituras abertas. A TB tem "uma grande guerra".
+. בִּין e בִּינָה, "compreender" e "compreensão", são o tema dos três capítulos (10:11, 12, 14; 12:8, 10). Ver <<trad-termos-10-12,Termos-chave de Daniel 10 e 12>>.
+. מַרְאֶה, "aparição". Ver o mesmo glossário.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Uma só visão em três capítulos
+****
+Os caps. 10, 11 e 12 contêm uma única visão, a última do livro. O v. 1 é o seu título, e as partes estão descritas em <<trad-divisao,A divisão do texto e as vozes>>.
+
+A data cria uma pequena dificuldade: segundo 1:21, Daniel "continuou até o ano primeiro do rei Ciro". O mais simples é entender que 1:21 marca o fim do exílio, e não a morte de Daniel; o v. 1 mostra-o ainda vivo dois anos depois.
+****
+
+[[trad-dn10-v2]]
+[discrete]
+==== 10:2
+
+[.trad-voz]
+__Quem fala:__ Daniel narra, em primeira pessoa, até 10:20. Dentro da narrativa, cita as falas do ser celeste e as suas.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+בַּיָּמִ֖ים הָהֵ֑ם אֲנִ֤י דָֽנִיֵּאל֙ הָיִ֣יתִי מִתְאַבֵּ֔ל שְׁלֹשָׁ֥ה שָׁבֻעִ֖ים יָמִֽים׃
+
+|TB (1917)
+|Naqueles dias eu, Daniel, pranteava três semanas inteiras.
+
+|Tradução
+|[.trad-nossa]
+**Naqueles dias eu, Daniel, estava de luto três semanas de dias.**
+
+|Notas
+|
+. מִתְאַבֵּל, forma reflexiva de __ʾābal__, é o luto, não só o jejum. O v. 3 descreve as práticas.
+. "Três semanas de dias" (שְׁלֹשָׁה שָׁבֻעִים יָמִים): o acréscimo "de dias" distingue estas semanas das "setenta semanas" de 9:24–27. A TB tem "três semanas inteiras". Ver o Esclarecimento.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Três semanas de dias
+****
+O capítulo anterior terminou com as "setenta semanas" (9:24–27), semanas de anos. Aqui o texto especifica "semanas de dias", como para impedir que estas se leiam como aquelas.
+
+Se as três semanas terminaram na véspera da visão, que veio no dia 24 do primeiro mês (v. 4), começaram no dia 3. Abrangem, portanto, a Páscoa e os Pães Ázimos (dias 14 a 21 de nisã; Lv 23:5–8), a festa da saída do Egito. São também os "vinte e um dias" em que o príncipe da Pérsia esteve de pé° contra o mensageiro (v. 13): enquanto Daniel guardava luto na terra, o combate durava no céu.
+****
+
+[[trad-dn10-v3]]
+[discrete]
+==== 10:3
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+לֶ֣חֶם חֲמֻד֞וֹת לֹ֣א אָכַ֗לְתִּי וּבָשָׂ֥ר וָיַ֛יִן לֹא־בָ֥א אֶל־פִּ֖י וְס֣וֹךְ לֹא־סָ֑כְתִּי עַד־מְלֹ֕את שְׁלֹ֥שֶׁת שָׁבֻעִ֖ים יָמִֽים׃
+
+|TB (1917)
+|Não comi pão algum agradável, nem entrou na minha boca carne nem vinho, nem me untei de óleo algum, até que se cumpriram as três semanas inteiras.
+
+|Tradução
+|[.trad-nossa]
+**Pão desejável não comi, e carne e [.enl.enl-w-vinho.enl-coincid]#^2^vinho^1^# não entraram na minha boca, e de modo algum me ungi, até se completarem as três semanas de dias.**
+
+|Notas
+|
+. לֶחֶם חֲמֻדוֹת, "pão de coisas desejáveis": é a palavra de "homem muito desejado" (vv. 11, 19) e das "coisas desejáveis" de 11:38, 43. Ver <<trad-termos-10-12,Termos-chave de Daniel 10 e 12>>.
+. וְסוֹךְ לֹא־סָכְתִּי: infinitivo absoluto com negação, "ungir, não me ungi"; daí "de modo algum". Ungir-se com óleo era sinal de alegria, e abster-se dele, sinal de luto (2Sm 14:2).
+|===
+
+[[trad-dn10-v4]]
+[discrete]
+==== 10:4
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּבְי֛וֹם עֶשְׂרִ֥ים וְאַרְבָּעָ֖ה לַחֹ֣דֶשׁ הָרִאשׁ֑וֹן וַאֲנִ֗י הָיִ֛יתִי עַ֣ל יַ֧ד הַנָּהָ֛ר הַגָּד֖וֹל ה֥וּא חִדָּֽקֶל׃
+
+|TB (1917)
+|No dia vinte e quatro do primeiro mês, estando eu ao lado do grande rio, que é Tigre,
+
+|Tradução
+|[.trad-nossa]
+**E no dia vinte e quatro do primeiro mês, eu estava à beira do grande rio, que ⸢é⸣ o Hidequel.**
+
+|Notas
+|
+. O primeiro mês é nisã (março–abril).
+. חִדָּקֶל, __Ḥiddeqel__, é o Tigre (Gn 2:14). Mantemos o nome hebraico, como em Javã e Quitim. A TB tem "Tigre".
+. "O grande rio" é, em outros lugares, o Eufrates (Gn 15:18; Dt 1:7). Aqui o texto o identifica expressamente com o Hidequel.
+|===
+
+[[trad-dn10-v5]]
+[discrete]
+==== 10:5
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וָאֶשָּׂ֤א אֶת־עֵינַי֙ וָאֵ֔רֶא וְהִנֵּ֥ה אִישׁ־אֶחָ֖ד לָב֣וּשׁ בַּדִּ֑ים וּמָתְנָ֥יו חֲגֻרִ֖ים בְּכֶ֥תֶם אוּפָֽז׃
+
+|TB (1917)
+|levantei os meus olhos, e olhei, e eis um homem vestido de linho, e cingido pelos lombos com um cinto de ouro puro de Ufaz;
+
+|Tradução
+|[.trad-nossa]
+**E levantei os meus olhos e [.enl.enl-w-ver.enl-coincid]#^2^vi^1^#; e eis um [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# vestido de linhos, e os seus lombos cingidos de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# fino de Ufaz.**
+
+|Notas
+|
+. "E levantei", "e vi": a narrativa usa a forma do passado narrativo (__wayyiqtol__), que não aparece uma única vez na fala de 10:21 a 12:4 (ver <<trad-tempos,Tempos e aspectos>>).
+. אִישׁ־אֶחָד, "um homem". O hebraico não diz "anjo", nem aqui nem em todo o trecho. Ver o Esclarecimento.
+. בַּדִּים, "linhos", no plural: é o tecido das vestes do sumo sacerdote no Dia da Expiação (Lv 16:4) e do escriba de Ez 9:2–3, 11; 10:2.
+. כֶּתֶם אוּפָז, "ouro fino de Ufaz", lugar desconhecido (cf. Jr 10:9).
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Quem é o homem vestido de linho, e quem fala com Daniel
+****
+O texto apresenta várias figuras, e não diz quantos seres são:
+
+* o "homem vestido de linhos" (v. 5), descrito com as imagens da visão de Ezequiel (v. 6);
+* "uma mão" que toca Daniel (v. 10);
+* o que fala a Daniel e diz "fui enviado a ti" (v. 11);
+* "um com a semelhança dos filhos de homem", que lhe toca os lábios (v. 16);
+* "um com o aspecto de homem", que o toca e o fortalece (v. 18);
+* no epílogo, o "homem vestido de linhos", acima das águas do rio, e "outros dois", um em cada margem (12:5–7).
+
+Há duas leituras principais. Na primeira, um só ser aparece, toca Daniel e fala com ele do cap. 10 ao 12; muitos o identificam com Gabriel, o intérprete de 8:16 e 9:21, que também é descrito "como o aspecto de um varão" (8:15). Na segunda, o homem vestido de linho é uma figura mais alta, e outro ser, o mensageiro, é quem fala; boa parte da tradição cristã viu no homem vestido de linho o próprio Cristo, porque o Apocalipse retoma a sua descrição (Ap 1:13–15) e o seu juramento (Ap 10:5–6).
+
+Duas indicações pesam no debate. O que fala diz ter sido "enviado" (v. 11) e ter precisado da ajuda de Miguel (v. 13), o que convém mal a uma figura divina. E em 12:5 Daniel vê "outros dois", o que supõe que o homem vestido de linho não estava entre eles.
+
+O texto nunca usa a palavra "anjo". Nas rubricas de voz chamamos "o mensageiro" ao que fala, a partir de "fui enviado a ti" (v. 11), sem decidir se é o mesmo homem vestido de linho.
+****
+
+[[trad-dn10-v6]]
+[discrete]
+==== 10:6
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּגְוִיָּת֣וֹ כְתַרְשִׁ֗ישׁ וּפָנָ֞יו כְּמַרְאֵ֤ה בָרָק֙ וְעֵינָיו֙ כְּלַפִּ֣ידֵי אֵ֔שׁ וּזְרֹֽעֹתָיו֙ וּמַרְגְּלֹתָ֔יו כְּעֵ֖ין נְחֹ֣שֶׁת קָלָ֑ל וְק֥וֹל דְּבָרָ֖יו כְּק֥וֹל הָמֽוֹן׃
+
+|TB (1917)
+|também o seu corpo era como o berilo, e o seu rosto como a aparência de relâmpago, e os seus olhos como lâmpadas de fogo, e os seus braços e os seus pés de cor semelhante ao cobre polido, e o som das suas palavras como o som duma multidão.
+
+|Tradução
+|[.trad-nossa]
+**E o seu corpo ⸢era⸣ como társis, e o seu rosto como o [.enl.enl-w-aspecto.enl-coincid]#^2^aspecto^1^# do relâmpago, e os seus olhos como tochas de fogo, e os seus braços e as suas pernas como o brilho do bronze polido, e o som das suas [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^# como o som de uma multidão.**
+
+|Notas
+|
+. תַּרְשִׁישׁ é uma pedra preciosa, talvez o crisólito, chamada pelo nome da região de Társis. A TB tem "berilo". A mesma pedra aparece nas rodas da visão de Ezequiel (Ez 1:16; 10:9).
+. Quase toda a descrição retoma Ez 1: o relâmpago e as tochas (1:13), o bronze polido (1:7), o som poderoso (1:24).
+. זְרֹעֹת, "braços", é a palavra que em Dn 11 designa as forças militares (ver <<trad-termos,Termos-chave>>).
+. מַרְגְּלֹת, "o lugar dos pés", isto é, as pernas (cf. Rt 3:4).
+|===
+
+[[trad-dn10-v7]]
+[discrete]
+==== 10:7
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְרָאִיתִי֩ אֲנִ֨י דָנִיֵּ֤אל לְבַדִּי֙ אֶת־הַמַּרְאָ֔ה וְהָאֲנָשִׁים֙ אֲשֶׁ֣ר הָי֣וּ עִמִּ֔י לֹ֥א רָא֖וּ אֶת־הַמַּרְאָ֑ה אֲבָ֗ל חֲרָדָ֤ה גְדֹלָה֙ נָפְלָ֣ה עֲלֵיהֶ֔ם וַֽיִּבְרְח֖וּ בְּהֵחָבֵֽא׃
+
+|TB (1917)
+|Só eu, Daniel, vi a visão. Pois os homens que estavam comigo não a viram; mas sobre eles caiu um grande temor, e fugiram para se esconder.
+
+|Tradução
+|[.trad-nossa]
+**E [.enl.enl-w-ver.enl-coincid]#^2^vi^1^# eu, Daniel, sozinho, a aparição; e os [.enl.enl-w-homem.enl-coincid]#^3^homens^1^# que estavam comigo não viram a aparição, mas um grande tremor caiu sobre eles, e fugiram, escondendo-se.**
+
+|Notas
+|
+. מַרְאָה, "aparição", forma feminina de מַרְאֶה (v. 1). Ver <<trad-termos-10-12,Termos-chave de Daniel 10 e 12>>.
+. Os companheiros sentem a presença e não veem a aparição; cf. At 9:7.
+|===
+
+[[trad-dn10-v8]]
+[discrete]
+==== 10:8
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַאֲנִי֙ נִשְׁאַ֣רְתִּי לְבַדִּ֔י וָֽאֶרְאֶ֗ה אֶת־הַמַּרְאָ֤ה הַגְּדֹלָה֙ הַזֹּ֔את וְלֹ֥א נִשְׁאַר־בִּ֖י כֹּ֑ח וְהוֹדִ֗י נֶהְפַּ֤ךְ עָלַי֙ לְמַשְׁחִ֔ית וְלֹ֥א עָצַ֖רְתִּי כֹּֽחַ׃
+
+|TB (1917)
+|Fui, pois, deixado sozinho, e vi esta grande visão, e não ficou força em mim; porque se mudou em mim a minha formosura em corrupção, e não retive força alguma.
+
+|Tradução
+|[.trad-nossa]
+**E eu fiquei sozinho, e [.enl.enl-w-ver.enl-coincid]#^2^vi^1^# esta grande aparição; e não ficou em mim [.enl.enl-w-forca.enl-coincid]#^3^força^1^#, e o meu esplendor se transformou em mim em ruína, e não retive força.**
+
+|Notas
+|
+. הוֹד, "esplendor", é a palavra que em 11:21 traduzimos por "majestade" ("a majestade do reino"). Aqui é o vigor do rosto.
+. לְמַשְׁחִית, "em ruína", é da raiz de "arruinar" (11:17).
+. "Não retive força" (וְלֹא עָצַרְתִּי כֹּחַ) é a expressão de 11:6 ("não reterá a força do braço"). Volta no v. 16.
+|===
+
+[[trad-dn10-v9]]
+[discrete]
+==== 10:9
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וָאֶשְׁמַ֖ע אֶת־ק֣וֹל דְּבָרָ֑יו וּכְשָׁמְעִי֙ אֶת־ק֣וֹל דְּבָרָ֔יו וַאֲנִ֗י הָיִ֛יתִי נִרְדָּ֥ם עַל־פָּנַ֖י וּפָנַ֥י אָֽרְצָה׃
+
+|TB (1917)
+|Contudo ouvi o som das suas palavras; quando ouvi o som das suas palavras, já tinha caído com o rosto em terra num profundo sono.
+
+|Tradução
+|[.trad-nossa]
+**E ouvi o som das suas [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^#; e, ao ouvir o som das suas palavras, eu estava em sono profundo sobre o meu rosto, e o meu rosto em terra.**
+
+|Notas
+|
+. נִרְדָּם, "em sono profundo", como diante de Gabriel em 8:18.
+|===
+
+[[trad-dn10-v10]]
+[discrete]
+==== 10:10
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְהִנֵּה־יָ֖ד נָ֣גְעָה בִּ֑י וַתְּנִיעֵ֥נִי עַל־בִּרְכַּ֖י וְכַפּ֥וֹת יָדָֽי׃
+
+|TB (1917)
+|Eis que uma mão me tocou, e fez-me levantar até ficar sobre os meus joelhos e sobre as palmas das minhas mãos.
+
+|Tradução
+|[.trad-nossa]
+**E eis que uma mão me tocou, e me fez cambalear sobre os meus joelhos e as palmas das minhas mãos.**
+
+|Notas
+|
+. "Uma mão": de quem, o texto não diz (ver o Esclarecimento ao <<trad-dn10-v5,v. 5>>).
+. תְּנִיעֵנִי, forma causativa de __nûaʿ__, "agitar, fazer cambalear" (Sl 59:11 [hebr. 12]). A TB tem "fez-me levantar", o que adianta o v. 11.
+. נָגַע, "tocar", volta nos vv. 16 e 18 e, na forma causativa, em 12:12 ("chega").
+|===
+
+[[trad-dn10-v11]]
+[discrete]
+==== 10:11
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַיֹּ֣אמֶר אֵלַ֡י דָּנִיֵּ֣אל אִישׁ־חֲ֠מֻדוֹת הָבֵ֨ן בַּדְּבָרִ֜ים אֲשֶׁר֩ אָנֹכִ֨י דֹבֵ֤ר אֵלֶ֨יךָ֙ וַעֲמֹ֣ד עַל־עָמְדֶ֔ךָ כִּ֥י עַתָּ֖ה שֻׁלַּ֣חְתִּי אֵלֶ֑יךָ וּבְדַבְּר֥וֹ עִמִּ֛י אֶת־הַדָּבָ֥ר הַזֶּ֖ה עָמַ֥דְתִּי מַרְעִֽיד׃
+
+|TB (1917)
+|Ele me disse: Daniel, homem muito amado, entende as palavras que vou te dizer, e levanta-te em pé, pois a ti sou enviado. Tendo ele proferido esta palavra a mim, pus-me em pé tremendo.
+
+|Tradução
+|[.trad-nossa]
+**E disse-me: Daniel, [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# muito desejado, compreende as [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^# que eu te falo, e fica de pé° no teu lugar°, porque agora fui enviado a ti. E, falando ele comigo esta palavra, fiquei de pé°, tremendo.**
+
+|Notas
+|
+. אִישׁ־חֲמֻדוֹת, "homem de coisas desejáveis", isto é, muito estimado. Gabriel já dissera em 9:23: "tu és muito desejado". É a mesma palavra das "coisas desejáveis" que o rei do Norte honra e toma (11:38, 43). A TB tem "homem muito amado".
+. עֲמֹד עַל־עָמְדֶךָ: verbo e substantivo da mesma raiz, "fica de pé° no teu ficar°", isto é, no lugar em que estavas de pé. Marcamos os dois com °.
+. שֻׁלַּחְתִּי, "fui enviado", é passivo: o que fala é um enviado.
+|===
+
+[[trad-dn10-v12]]
+[discrete]
+==== 10:12
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַיֹּ֣אמֶר אֵלַי֮ אַל־תִּירָ֣א דָנִיֵּאל֒ כִּ֣י׀ מִן־הַיּ֣וֹם הָרִאשׁ֗וֹן אֲשֶׁ֨ר נָתַ֧תָּ אֶֽת־לִבְּךָ֛ לְהָבִ֧ין וּלְהִתְעַנּ֛וֹת לִפְנֵ֥י אֱלֹהֶ֖יךָ נִשְׁמְע֣וּ דְבָרֶ֑יךָ וַאֲנִי־בָ֖אתִי בִּדְבָרֶֽיךָ׃
+
+|TB (1917)
+|Então me disse: Não tenhas medo, Daniel; porque desde o primeiro dia em que aplicaste o teu coração a entender, e a humilhar-te diante de teu Deus, foram ouvidas as tuas palavras, e sou vindo por causa das tuas palavras.
+
+|Tradução
+|[.trad-nossa]
+**E disse-me: Não temas, Daniel; porque, desde o primeiro dia em que deste o teu coração a compreender e a humilhar-te diante do teu Deus, foram ouvidas as tuas [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^#, e eu vim por causa das tuas palavras.**
+
+|Notas
+|
+. לְהִתְעַנּוֹת, "humilhar-se", é o verbo do jejum do Dia da Expiação (Lv 16:29, 31: "afligireis as vossas almas").
+. "Deste o teu coração a compreender": a compreensão (בִּין) é o que Daniel buscava (9:2, 22–23).
+|===
+
+[[trad-dn10-v13]]
+[discrete]
+==== 10:13
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְשַׂ֣ר׀ מַלְכ֣וּת פָּרַ֗ס עֹמֵ֤ד לְנֶגְדִּי֙ עֶשְׂרִ֣ים וְאֶחָ֣ד י֔וֹם וְהִנֵּ֣ה מִֽיכָאֵ֗ל אַחַ֛ד הַשָּׂרִ֥ים הָרִאשֹׁנִ֖ים בָּ֣א לְעָזְרֵ֑נִי וַאֲנִי֙ נוֹתַ֣רְתִּי שָׁ֔ם אֵ֖צֶל מַלְכֵ֥י פָרָֽס׃
+
+|TB (1917)
+|Mas o príncipe do reino da Pérsia me resistiu por vinte e um dias; porém eis que Miguel, um dos primeiros príncipes, veio para me ajudar; e eu fiquei ali com os reis da Pérsia.
+
+|Tradução
+|[.trad-nossa]
+**Mas o príncipe do reino da Pérsia esteve de pé° contra mim vinte e um dias; e eis que Miguel, um dos príncipes principais, veio para me ajudar; e eu fiquei ali junto aos reis da Pérsia.**
+
+|Notas
+|
+. עֹמֵד לְנֶגְדִּי: o verbo-eixo (°) com "diante de mim, em oposição a mim". O príncipe da Pérsia "fica de pé" contra o mensageiro, como no cap. 11 os reis ficam ou não de pé uns diante dos outros (11:15, 16). A TB tem "me resistiu", e o fio se perde.
+. "Vinte e um dias" são as três semanas do v. 2.
+. שַׂר, "príncipe". Ver o Esclarecimento.
+. לְעָזְרֵנִי, "para me ajudar", é a raiz de 11:34 ("pequena ajuda") e de 11:45 ("não haverá quem o ajude").
+. וַאֲנִי נוֹתַרְתִּי שָׁם, literalmente "e eu fui deixado ali". As duas versões gregas antigas leem "e o deixei ali", isto é, deixei Miguel junto ao príncipe da Pérsia, o que supõe uma leitura um pouco diferente das consoantes. Várias traduções modernas seguem os gregos. Mantemos o hebraico.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Os príncipes
+****
+שַׂר (__śar__) é "chefe, comandante": os "príncipes" de Daniel não são filhos de rei, mas chefes. Nos caps. 10–12 a palavra designa seres que estão por trás das nações:
+
+* "o príncipe do reino da Pérsia" (10:13, 20);
+* "o príncipe de Javã" (10:20);
+* "Miguel, um dos príncipes principais" (10:13), "o vosso príncipe" (10:21), "o grande príncipe, o que está de pé° sobre os filhos do teu povo" (12:1).
+
+"Vosso" está no plural: Miguel é o príncipe de Daniel e do seu povo. A Antiga Grega chama-o "o anjo poderoso" (10:21) e "o grande anjo" (12:1).
+
+A ideia de que cada nação tem o seu chefe celeste tem raízes em Dt 32:8–9 e em Is 24:21. Em Dt 32:8, na forma conservada por um manuscrito de Qumran, o Altíssimo repartiu os povos "segundo o número dos filhos de Deus"; a Septuaginta tem "dos anjos de Deus". Em Daniel, o mesmo título já apareceu em 8:11 e 8:25 ("o príncipe do exército", "o príncipe dos príncipes").
+
+Mantemos "príncipe" em todo o texto, também em 11:5, para que o leitor reconheça a palavra.
+****
+
+[[trad-dn10-v14]]
+[discrete]
+==== 10:14
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּבָ֨אתִי֙ לַהֲבִ֣ינְךָ֔ אֵ֛ת אֲשֶׁר־יִקְרָ֥ה לְעַמְּךָ֖ בְּאַחֲרִ֣ית הַיָּמִ֑ים כִּי־ע֥וֹד חָז֖וֹן לַיָּמִֽים׃
+
+|TB (1917)
+|Agora sou vindo para te fazer entender o que há de suceder ao teu povo nos últimos dias; pois a visão ainda está para muitos dias.
+
+|Tradução
+|[.trad-nossa]
+**E vim para te fazer compreender o que sucederá ao teu povo no termo dos dias; porque ainda ⸢há⸣ visão para os dias.**
+
+|Notas
+|
+. לַהֲבִינְךָ, "para te fazer compreender", é a forma causativa de בִּין, a mesma de 11:33 ("farão os muitos compreender").
+. בְּאַחֲרִית הַיָּמִים, "no termo dos dias" (cf. Gn 49:1; Nm 24:14; Is 2:2). Reservamos "termo" para __ʾaḥărît__ (também em 12:8) e "fim" para __qēṣ__. Em 11:4 a mesma palavra __ʾaḥărît__ quer dizer "posteridade".
+. חָזוֹן, "visão", é a palavra de 11:14 ("pôr de pé° a visão"). "Ainda ⸢há⸣ visão para os dias": cf. 8:17, 26 e o "ainda" de 11:27, 35.
+|===
+
+[[trad-dn10-v15]]
+[discrete]
+==== 10:15
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּבְדַבְּר֣וֹ עִמִּ֔י כַּדְּבָרִ֖ים הָאֵ֑לֶּה נָתַ֧תִּי פָנַ֛י אַ֖רְצָה וְנֶאֱלָֽמְתִּי׃
+
+|TB (1917)
+|Tendo ele falado comigo segundo estas palavras, abaixei o meu rosto para a terra, e fiquei calado.
+
+|Tradução
+|[.trad-nossa]
+**E, falando ele comigo segundo estas [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^#, pus o meu rosto em terra e emudeci.**
+
+|Notas
+|
+. נֶאֱלָמְתִּי, "emudeci" (cf. Sl 39:2, 9 [hebr. 3, 10]). No versículo seguinte, o toque nos lábios devolve a fala (cf. Is 6:7; Jr 1:9).
+|===
+
+[[trad-dn10-v16]]
+[discrete]
+==== 10:16
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְהִנֵּ֗ה כִּדְמוּת֙ בְּנֵ֣י אָדָ֔ם נֹגֵ֖עַ עַל־שְׂפָתָ֑י וָאֶפְתַּח־פִּ֗י וָאֲדַבְּרָה֙ וָאֹֽמְרָה֙ אֶל־הָעֹמֵ֣ד לְנֶגְדִּ֔י אֲדֹנִ֗י בַּמַּרְאָה֙ נֶהֶפְכ֤וּ צִירַי֙ עָלַ֔י וְלֹ֥א עָצַ֖רְתִּי כֹּֽחַ׃
+
+|TB (1917)
+|Eis que um que tinha a semelhança dos filhos dos homens me tocou os lábios; então abri a minha boca, e falei e disse ao que estava em pé diante de mim: Meu senhor, por causa da visão apoderam-se de mim as minhas dores, e não retenho força alguma.
+
+|Tradução
+|[.trad-nossa]
+**E eis que um com a semelhança dos filhos de [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# tocava os meus lábios; e abri a minha boca, e falei, e disse àquele que estava de pé° diante de mim: Meu senhor, por causa da aparição as minhas dores se voltaram sobre mim, e não retive [.enl.enl-w-forca.enl-coincid]#^3^força^1^#.**
+
+|Notas
+|
+. כִּדְמוּת בְּנֵי אָדָם, "como a semelhança dos filhos de homem": cf. 7:13 ("como um filho de homem", em aramaico) e 8:15 ("como o aspecto de um varão"). Se é o mesmo do v. 5 ou outro, o texto não diz.
+. הָעֹמֵד לְנֶגְדִּי: a mesma expressão do v. 13. Lá o príncipe da Pérsia estava de pé° "contra mim"; aqui o ser celeste está de pé° "diante de mim".
+. צִירַי, "as minhas dores", é a palavra das dores do parto (Is 13:8; 21:3).
+|===
+
+[[trad-dn10-v17]]
+[discrete]
+==== 10:17
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְהֵ֣יךְ יוּכַ֗ל עֶ֤בֶד אֲדֹנִי֙ זֶ֔ה לְדַבֵּ֖ר עִם־אֲדֹ֣נִי זֶ֑ה וַאֲנִ֤י מֵעַ֨תָּה֙ לֹֽא־יַעֲמָד־בִּ֣י כֹ֔חַ וּנְשָׁמָ֖ה לֹ֥א נִשְׁאֲרָה־בִֽי׃
+
+|TB (1917)
+|Pois como pode o servo do meu senhor falar com o meu senhor? porque quanto a mim, logo não ficou em mim força alguma, e não me foi deixado fôlego.
+
+|Tradução
+|[.trad-nossa]
+**E como poderá o servo deste meu senhor falar com este meu senhor? E eu, desde agora, não se mantém° em mim [.enl.enl-w-forca.enl-coincid]#^3^força^1^#, e fôlego não restou em mim.**
+
+|Notas
+|
+. "O servo deste meu senhor" é a forma cortês de dizer "eu".
+. לֹא־יַעֲמָד־בִּי כֹחַ: o verbo-eixo (°). A força "não fica de pé" em Daniel, como os reis do cap. 11 "não ficam de pé".
+. נְשָׁמָה, "fôlego", o sopro de vida (Gn 2:7).
+|===
+
+[[trad-dn10-v18]]
+[discrete]
+==== 10:18
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַיֹּ֧סֶף וַיִּגַּע־בִּ֛י כְּמַרְאֵ֥ה אָדָ֖ם וַֽיְחַזְּקֵֽנִי׃
+
+|TB (1917)
+|Então tornou a me tocar um que tinha a aparência dum homem, e me confortou.
+
+|Tradução
+|[.trad-nossa]
+**E tornou a tocar-me um com o [.enl.enl-w-aspecto.enl-coincid]#^2^aspecto^1^# de [.enl.enl-w-homem.enl-coincid]#^3^homem^1^#, e me fortaleceu.**
+
+|Notas
+|
+. כְּמַרְאֵה אָדָם, "como o aspecto de homem": cf. v. 16.
+. וַיְחַזְּקֵנִי, forma intensiva de __ḥāzaq__, "fortalecer". Daqui até 11:1 a raiz aparece sete vezes. Ver o Esclarecimento ao <<trad-dn10-v21,v. 21>>.
+|===
+
+[[trad-dn10-v19]]
+[discrete]
+==== 10:19
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַיֹּ֜אמֶר אַל־תִּירָ֧א אִישׁ־חֲמֻד֛וֹת שָׁל֥וֹם לָ֖ךְ חֲזַ֣ק וַחֲזָ֑ק וּֽבְדַבְּר֤וֹ עִמִּי֙ הִתְחַזַּ֔קְתִּי וָאֹֽמְרָ֛ה יְדַבֵּ֥ר אֲדֹנִ֖י כִּ֥י חִזַּקְתָּֽנִי׃
+
+|TB (1917)
+|Disse: Não tenhas medo, homem muito amado; paz seja contigo, esforça-te, sim, esforça-te. Quando ele me falou, fiquei fortalecido, e disse: Fale meu senhor, porque me confortaste.
+
+|Tradução
+|[.trad-nossa]
+**E disse: Não temas, [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# muito desejado; paz a ti; sê forte, sim, sê forte. E, falando ele comigo, fortaleci-me e disse: Fale o meu senhor, porque me fortaleceste.**
+
+|Notas
+|
+. חֲזַק וַחֲזָק, "sê forte, sim, sê forte": o imperativo repetido (cf. Js 1:6–9).
+. הִתְחַזַּקְתִּי, "fortaleci-me" (forma reflexiva), e חִזַּקְתָּנִי, "me fortaleceste" (forma intensiva): quatro formas de __ḥāzaq__ num só versículo.
+|===
+
+[[trad-dn10-v20]]
+[discrete]
+==== 10:20
+
+[.trad-voz]
+__Quem fala:__ Daniel ainda narra ("E disse"). Daqui até 12:4 fala o mensageiro, sem nenhuma interrupção.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַיֹּ֗אמֶר הֲיָדַ֨עְתָּ֙ לָמָּה־בָּ֣אתִי אֵלֶ֔יךָ וְעַתָּ֣ה אָשׁ֔וּב לְהִלָּחֵ֖ם עִם־שַׂ֣ר פָּרָ֑ס וַאֲנִ֣י יוֹצֵ֔א וְהִנֵּ֥ה שַׂר־יָוָ֖ן בָּֽא׃
+
+|TB (1917)
+|Então ele disse: Sabes porque eu vim a ti? agora voltarei a pelejar contra o príncipe da Pérsia; e saindo eu, eis que virá o príncipe da Grécia.
+
+|Tradução
+|[.trad-nossa]
+**E disse: Sabes por que vim a ti? E agora voltarei para combater com o príncipe da Pérsia; e eu saio, e eis que o príncipe de Javã vem.**
+
+|Notas
+|
+. "E disse" é a última palavra de Daniel como narrador antes de 12:5.
+. וַאֲנִי יוֹצֵא... בָּא: dois particípios de futuro iminente, como em 11:2. "Saio" não diz de onde: da luta com a Pérsia ou da presença de Daniel.
+. Javã: ver o Esclarecimento a <<trad-dn11-v2,11:2>>.
+|===
+
+[[trad-dn10-v21]]
+[discrete]
+==== 10:21
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+אֲבָל֙ אַגִּ֣יד לְךָ֔ אֶת־הָרָשׁ֥וּם בִּכְתָ֖ב אֱמֶ֑ת וְאֵ֨ין אֶחָ֜ד מִתְחַזֵּ֤ק עִמִּי֙ עַל־אֵ֔לֶּה כִּ֥י אִם־מִיכָאֵ֖ל שַׂרְכֶֽם׃
+
+|TB (1917)
+|Mas eu te anunciarei o que está expresso na escritura da verdade, e ninguém há que esteja ao meu lado contra estes, senão Miguel, vosso príncipe.
+
+|Tradução
+|[.trad-nossa]
+**Mas declarar-te-ei o que está registrado no escrito de verdade; e não há um só que se fortaleça comigo contra estes, senão Miguel, o vosso príncipe.**
+
+|Notas
+|
+. אַגִּיד לְךָ, "declarar-te-ei", é o verbo de 11:2 ("a verdade te declararei"), e אֱמֶת, "verdade", é a mesma palavra.
+. רָשׁוּם, "registrado", e כְּתָב, "escrito": cf. 12:1 ("escrito no livro").
+. מִתְחַזֵּק עִמִּי, "que se fortaleça comigo", isto é, que fique firme ao meu lado: forma reflexiva de __ḥāzaq__. A TB ("que esteja ao meu lado") perde a raiz, que volta em 11:1 ("sustentáculo").
+. "Contra estes": os príncipes da Pérsia e de Javã.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Uma só fala, de 10:20 a 12:4
+****
+A fala do mensageiro começa em 10:20 ("E disse") e só termina em 12:4. Daniel não a interrompe. A divisão em capítulos cai no meio dela, e por isso o leitor que começa em 11:1 encontra um "eu" que parece ser de Daniel e é do mensageiro.
+
+A sequência é esta:
+
+* 10:21a: anúncio, "declarar-te-ei o que está registrado no escrito de __verdade__";
+* 10:21b–11:1: um parêntese sobre a aliança no céu. Ninguém "se fortalece" com o mensageiro senão Miguel; e o próprio mensageiro, no primeiro ano de Dario, se ergueu° como "sustentáculo" para Miguel;
+* 11:2: retomada do anúncio, "E agora a __verdade__ te __declararei__".
+
+O parêntese é simétrico. Miguel "se fortalece" (מִתְחַזֵּק) ao lado do mensageiro, e o mensageiro é "sustentáculo" (מַחֲזִיק) de Miguel. A raiz é a mesma que, nos vv. 18 e 19, o mensageiro usou ao fortalecer Daniel: quem fortalece Daniel é o mesmo que fortalece Miguel e é fortalecido por ele.
+
+Os massoretas abriram parágrafo novo em 11:1 (ver <<trad-divisao,A divisão do texto e as vozes>>). A frase, porém, não recomeça: "E eu" (וַאֲנִי) continua a primeira pessoa de 10:21, e "para ele" encontra em Miguel, o último nome citado, o seu referente mais próximo.
+****
+
+[[trad-texto-11]]
+=== O Texto de Daniel 11
+
+[[trad-dn11-v1]]
+[discrete]
+==== 11:1
+
+[.trad-voz]
+__Quem fala:__ continua a fala do mensageiro (10:20–12:4). O "eu" é dele, e não de Daniel; a divisão em capítulos o separa da frase de 10:21.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַאֲנִי֙ בִּשְׁנַ֣ת אַחַ֔ת לְדָרְיָ֖וֶשׁ הַמָּדִ֑י עָמְדִ֛י לְמַחֲזִ֥יק וּלְמָע֖וֹז לֽוֹ׃
+
+|TB (1917)
+|Quanto a mim, no primeiro ano de Dario o medo, pôs-me em pé para o confirmar e fortalecer.
+
+|Tradução
+|[.trad-nossa]
+**E eu, no ano primeiro de Dario, o medo, ergui-me° como sustentáculo e baluarte para ele.**
+
+|Notas
+|
+. עָמְדִי é infinitivo com sufixo ("o meu erguer-me"). O sujeito é o próprio mensageiro; a TB ("pôs-me em pé") cria outro sujeito.
+. מַחֲזִיק é particípio de __ḥāzaq__ ("o que sustenta"): **sustentáculo**. O v. 6 usa a mesma forma ("aquele que a sustentava"). É a sétima ocorrência da raiz desde 10:18; a anterior é Miguel, que "se fortalece" com o mensageiro (10:21).
+. מָעוֹז é substantivo, **baluarte**, e não o verbo "fortalecer". É a primeira das sete ocorrências do capítulo (ver <<trad-termos,Termos-chave>>).
+. "Para ele": provavelmente Miguel (10:21), não Dario. Ver o Esclarecimento.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Quem fala, quem é "ele", e a moldura 11:1 / 12:1
+****
+O versículo continua a frase de 10:21: "não há um só que se fortaleça comigo contra estes, senão Miguel, o vosso príncipe". Quem diz "e eu" é, portanto, o mensageiro que fala desde 10:20, e não Daniel. Os vv. 10:21b e 11:1 formam um parêntese entre o anúncio "declarar-te-ei o que está registrado no escrito de verdade" (10:21a) e a sua retomada, "E agora a verdade te declararei" (11:2). Ver o Esclarecimento a <<trad-dn10-v21,10:21>>.
+
+O pronome "para ele" retoma o último nome citado, Miguel. O parêntese fica então simétrico: Miguel se fortalece ao lado do mensageiro, e o mensageiro é sustentáculo de Miguel. A leitura alternativa, que o mensageiro tenha amparado Dario, é gramaticalmente possível, mas deixa sem função a referência a Miguel. Mantemos o pronome ambíguo, como no hebraico, e a nota registra as duas leituras.
+
+O verbo __ʿāmad__ marca a moldura da fala: o príncipe da Pérsia "esteve de pé° contra" o mensageiro (10:13); o mensageiro "se ergueu°" por Miguel (11:1); e, no fim, "se erguerá° Miguel" (12:1). Entre esses pontos, os reis da terra "se erguem" e "não ficam de pé". É a razão do sinal ° (ver <<trad-amad,O verbo-eixo>>).
+****
+
+[[trad-dn11-v2]]
+[discrete]
+==== 11:2
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְעַתָּ֕ה אֱמֶ֖ת אַגִּ֣יד לָ֑ךְ הִנֵּה־עוֹד֩ שְׁלֹשָׁ֨ה מְלָכִ֜ים עֹמְדִ֣ים לְפָרַ֗ס וְהָֽרְבִיעִי֙ יַעֲשִׁ֤יר עֹֽשֶׁר־גָּדוֹל֙ מִכֹּ֔ל וּכְחֶזְקָת֣וֹ בְעָשְׁר֔וֹ יָעִ֣יר הַכֹּ֔ל אֵ֖ת מַלְכ֥וּת יָוָֽן׃
+
+|TB (1917)
+|Agora eu te mostrarei a verdade. Eis que se levantarão três reis na Pérsia; e o quarto será muito mais rico do que todos eles. Depois que se tiver tornado forte por meio das suas riquezas, concitará a todos contra o reino da Grécia.
+
+|Tradução
+|[.trad-nossa]
+**E agora a verdade te declararei. Eis que ainda três reis se erguem° para a Pérsia; e o quarto se enriquecerá com riqueza maior que a de todos; e, quando se tiver feito forte por sua riqueza, despertará tudo — o reino de Javã.**
+
+|Notas
+|
+. עֹמְדִים é particípio: futuro iminente, "estão para se erguer" (ver <<trad-tempos,Tempos e aspectos>>).
+. יָעִיר, "despertará", é o mesmo verbo do v. 25 ("despertará a sua força").
+. O "contra" da TB não está no hebraico. אֵת só marca o objeto. "O reino de Javã" é aposto de "tudo" ou segundo objeto ("despertará tudo, ⸢até⸣ o reino de Javã").
+. **Javã** é nome próprio no original. Ver o Esclarecimento.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Javã, isto é, a Grécia
+****
+**יָוָן (__Yāwān__) é nome próprio.** Aparece primeiro na Tábua das Nações, como filho de Jafé e pai de Elisá, Társis, Quitim e Dodanim (Gn 10:2, 4). Por trás dele está o nome que os povos do Oriente davam aos gregos, a partir dos primeiros que conheceram, os **jônios** da costa da Ásia Menor:
+
+* em grego antigo, __Iāwones__ (com o __w__ do dígama, depois perdido: __Iōnes__);
+* nos textos assírios, __Iamanāya__;
+* nas inscrições persas, __Yaunā__.
+
+O nome passou da parte ao todo e designou **os gregos em geral**. Na Bíblia: Is 66:19; Ez 27:13, 19; Jl 3:6 (hebr. 4:6), "os filhos dos gregos"; Zc 9:13.
+
+Em Daniel, "Javã" é o **reino greco-macedônio de Alexandre e dos seus sucessores**: "o bode peludo é o rei de Javã" (8:21; também 10:20 e aqui). As traduções gregas antigas vertem por "dos helenos".
+
+É o mesmo nome que ainda hoje designa a Grécia em várias línguas do Oriente:
+
+* em hebraico moderno, יָוָן;
+* em árabe, __al-Yūnān__;
+* em turco e em persa, __Yunan__.
+
+"Javã" é, portanto, exatamente o que hoje chamamos **Grécia**. Ou, mais precisamente, os gregos como povo e como potência: na época, não havia um Estado chamado Grécia. Mantemos a forma hebraica para conservar o nome do original e o vínculo com Gn 10.
+****
+
+[[trad-dn11-v3]]
+[discrete]
+==== 11:3
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְעָמַ֖ד מֶ֣לֶךְ גִּבּ֑וֹר וּמָשַׁל֙ מִמְשָׁ֣ל רַ֔ב וְעָשָׂ֖ה כִּרְצוֹנֽוֹ׃
+
+|TB (1917)
+|Levantar-se-á um rei poderoso, que reinará com grande domínio e fará o que lhe aprouver.
+
+|Tradução
+|[.trad-nossa]
+**E se erguerá° um rei guerreiro, e [.enl.enl-w-dominar.enl-coincid]#^2^dominará# com grande [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^#, e fará segundo a sua vontade.**
+
+|Notas
+|
+. גִּבּוֹר é o valente de guerra, não apenas "poderoso".
+. מָשַׁל מִמְשָׁל é figura etimológica ("dominar com domínio"), retomada no v. 4 ("o domínio com que dominou") e no v. 5.
+. "Segundo a sua vontade" (כִּרְצוֹנוֹ) volta nos vv. 16 e 36: é a fórmula do poder sem freio.
+|===
+
+[[trad-dn11-v4]]
+[discrete]
+==== 11:4
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּכְעָמְדוֹ֙ תִּשָּׁבֵ֣ר מַלְכוּת֔וֹ וְתֵחָ֕ץ לְאַרְבַּ֖ע רוּח֣וֹת הַשָּׁמָ֑יִם וְלֹ֣א לְאַחֲרִית֗וֹ וְלֹ֤א כְמָשְׁלוֹ֙ אֲשֶׁ֣ר מָשָׁ֔ל כִּ֤י תִנָּתֵשׁ֙ מַלְכוּת֔וֹ וְלַאֲחֵרִ֖ים מִלְּבַד־אֵֽלֶּה׃
+
+|TB (1917)
+|Quando se levantar, o seu reino será quebrado, e se repartirá para os quatro ventos do céu, porém não para a sua posteridade, nem segundo o seu domínio com que reinou; porque o seu reino será arrancado, até para outros fora destes.
+
+|Tradução
+|[.trad-nossa]
+**E, mal se tenha erguido°, o seu reino será quebrado e repartido aos quatro [.enl.enl-w-vento.enl-sentido]#^2^ventos^1^# dos céus — e não para a sua posteridade, nem segundo o [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# com que [.enl.enl-w-dominar.enl-coincid]#^2^dominou#; porque o seu reino será desarraigado, e ⸢será⸣ para outros além destes.**
+
+|Notas
+|
+. כְעָמְדוֹ é infinitivo temporal: "assim que se erguer" ou "no seu auge". "Mal" exprime a brevidade.
+. תִּנָּתֵשׁ, "arrancar pela raiz", é imagem agrícola (Jr 1:10; 12:15–17). Daí **desarraigado**.
+. O "até" da TB não existe no hebraico.
+. "Além destes" é ambíguo: além da posteridade dele ou além dos quatro herdeiros? Fica ambíguo.
+|===
+
+[[trad-dn11-v5]]
+[discrete]
+==== 11:5
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְיֶחֱזַ֥ק מֶֽלֶךְ־הַנֶּ֖גֶב וּמִן־שָׂרָ֑יו וְיֶחֱזַ֤ק עָלָיו֙ וּמָשָׁ֔ל מִמְשָׁ֥ל רַ֖ב מֶמְשַׁלְתּֽוֹ׃
+
+|TB (1917)
+|O rei do sul será forte, como também um dos seus príncipes; este será mais forte do que ele e terá o domínio; o domínio grande será o seu domínio.
+
+|Tradução
+|[.trad-nossa]
+**E se fortalecerá o rei do Sul; e, dentre os seus príncipes, ⸢um⸣ se fortalecerá acima dele e [.enl.enl-w-dominar.enl-coincid]#^2^dominará#: grande [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# ⸢será⸣ o seu domínio.**
+
+|Notas
+|
+. וּמִן־שָׂרָיו, "e dentre os seus príncipes", é partitivo e a sintaxe é quebrada (anacoluto). Supre-se "⸢um⸣".
+. __Śar__ é "chefe, comandante", não "filho de rei". Mantemos "príncipe" pela concordância com Dn 10 e 12:1 (ver <<trad-termos,Termos-chave>>).
+. O verbo __ḥāzaq__ repete-se ("se fortalecerá… se fortalecerá acima dele"), e __māšal__ aparece três vezes (dominará / domínio / domínio). As duas repetições são conservadas.
+|===
+
+[[trad-dn11-v6]]
+[discrete]
+==== 11:6
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּלְקֵ֤ץ שָׁנִים֙ יִתְחַבָּ֔רוּ וּבַ֣ת מֶֽלֶךְ־הַנֶּ֗גֶב תָּבוֹא֙ אֶל־מֶ֣לֶךְ הַצָּפ֔וֹן לַעֲשׂ֖וֹת מֵישָׁרִ֑ים וְלֹֽא־תַעְצֹ֞ר כּ֣וֹחַ הַזְּר֗וֹעַ וְלֹ֤א יַעֲמֹד֙ וּזְרֹע֔וֹ וְתִנָּתֵ֨ן הִ֤יא וּמְבִיאֶ֨יהָ֙ וְהַיֹּ֣לְדָ֔הּ וּמַחֲזִקָ֖הּ בָּעִתִּֽים׃
+
+|TB (1917)
+|Ao cabo de anos eles se aliarão um com o outro; e a filha do rei do sul virá ao rei do norte para ajustar um acordo. Ela, porém, não reterá a força do seu braço; nem subsistirá ele, nem o seu braço. Mas será ela entregue, e bem assim os que a trouxeram, e o que a gerou, e o que a fortaleceu nesses tempos.
+
+|Tradução
+|[.trad-nossa]
+**E, ao [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# de anos, eles se associarão; e a filha do rei do Sul virá ao rei do Norte para fazer um acordo reto. Mas ela não reterá a [.enl.enl-w-forca.enl-coincid]#^3^força^1^# do braço, e ele não ficará de pé°, nem o seu braço; e ela será entregue — ela, e os que a trouxeram, e aquele que a gerou, e aquele que a sustentava — naqueles [.enl.enl-w-tempo.enl-coincid]#^2^tempos^1^#.**
+
+|Notas
+|
+. "Ao fim de" traduz קֵץ, a palavra "fim" do v. 40 e de 12:4 (ver <<trad-termos,Termos-chave>>).
+. יִתְחַבָּרוּ é hitpael recíproco, "se associarão". A mesma raiz volta no v. 23 ("associar-se a ele").
+. מֵישָׁרִים, "retidões", designa um acordo equitativo. Cf. יְשָׁרִים no v. 17.
+. "Ele… o seu braço": o referente é ambíguo (o rei do Norte? o do Sul?). Algumas versões antigas leem "a sua descendência" em vez de "o seu braço".
+. "Aquele que a gerou" (וְהַיֹּלְדָהּ) tem vocalização anômala. Ver o Esclarecimento.
+. בָּעִתִּים é literalmente "nos tempos". Há quem o ligue ao v. 7.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: "Aquele que a gerou" ou "o filho dela"?
+****
+O texto massorético vocaliza וְהַיֹּלְדָהּ como particípio: "aquele que a gerou", isto é, o pai da princesa. A mesma sequência de consoantes, com outras vogais, dá "a criança dela", e muitos comentadores preferem essa leitura. A história dá-lhe apoio: na crise de 246 a.C., o filho de Berenice foi morto com ela. Traduzimos o texto massorético e registramos a alternativa.
+****
+
+[[trad-dn11-v7]]
+[discrete]
+==== 11:7
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְעָמַ֛ד מִנֵּ֥צֶר שָׁרָשֶׁ֖יהָ כַּנּ֑וֹ וְיָבֹ֣א אֶל־הַחַ֗יִל וְיָבֹא֙ בְּמָעוֹז֙ מֶ֣לֶךְ הַצָּפ֔וֹן וְעָשָׂ֥ה בָהֶ֖ם וְהֶחֱזִֽיק׃
+
+|TB (1917)
+|Mas dum rebento das raízes dela um se levantará no seu lugar, e virá ao exército, e entrará na fortaleza do rei do norte, e procederá contra eles, e prevalecerá.
+
+|Tradução
+|[.trad-nossa]
+**E se erguerá°, de um rebento das raízes dela, ⸢um⸣ em seu posto; e virá ao [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^#, e entrará no baluarte do rei do Norte, e agirá contra eles, e [.enl.enl-w-prevalecer.enl-disputa]#^3^prevalecerá^2^#.**
+
+|Notas
+|
+. נֵצֶר, "rebento", é a mesma palavra de Is 11:1.
+. כַּנּוֹ é "o seu posto", isto é, o lugar do pai. A expressão volta nos vv. 20, 21 e 38 (ver <<trad-termos,Termos-chave>>).
+. "Virá ao exército" (אֶל־הַחַיִל) pode ser "virá contra o exército" ou "chegará com o exército". Fica ambíguo.
+. __Māʿôz__, segunda ocorrência: o baluarte do Norte é Selêucia de Piéria.
+. "Agirá contra eles" é literalmente "fará neles". "Prevalecerá" (וְהֶחֱזִיק) é hifil de __ḥāzaq__.
+|===
+
+[[trad-dn11-v8]]
+[discrete]
+==== 11:8
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְגַ֣ם אֱֽלֹהֵיהֶ֡ם עִם־נְסִֽכֵיהֶם֩ עִם־כְּלֵ֨י חֶמְדָּתָ֜ם כֶּ֧סֶף וְזָהָ֛ב בַּשְּׁבִ֖י יָבִ֣א מִצְרָ֑יִם וְהוּא֙ שָׁנִ֣ים יַעֲמֹ֔ד מִמֶּ֖לֶךְ הַצָּפֽוֹן׃
+
+|TB (1917)
+|Também os deuses deles, juntamente com as suas imagens fundidas e com os seus vasos preciosos de prata e de ouro, ele os levará cativos para o Egito; por alguns anos deixará em paz ao rei do norte.
+
+|Tradução
+|[.trad-nossa]
+**E também os seus deuses, com as suas imagens fundidas, com os seus objetos desejáveis de prata e de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#, levará em cativeiro para o Egito; e ele, por anos, se manterá° afastado do rei do Norte.**
+
+|Notas
+|
+. נְסִכֵיהֶם é normalmente "as suas imagens fundidas" (de __nesek__). Gramaticalmente, também pode ser "os seus príncipes" (cf. Sl 83:12).
+. כְּלֵי חֶמְדָּתָם, "objetos da sua cobiça", é a raiz de "o desejado das mulheres" (v. 37) e das "coisas desejáveis" (vv. 38, 43).
+. יַעֲמֹד מִן é literalmente "ficará de pé longe de": "se manterá° afastado". A TB tem "deixará em paz", o que apaga o verbo-eixo.
+|===
+
+[[trad-dn11-v9]]
+[discrete]
+==== 11:9
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּבָ֗א בְּמַלְכוּת֙ מֶ֣לֶךְ הַנֶּ֔גֶב וְשָׁ֖ב אֶל־אַדְמָתֽוֹ׃
+
+|TB (1917)
+|Este entrará no reino do rei do sul, mas voltará para a sua terra.
+
+|Tradução
+|[.trad-nossa]
+**E ⸢este⸣ entrará no reino do rei do Sul e voltará ao seu solo.**
+
+|Notas
+|
+. O sujeito é ambíguo. Pela ordem do texto, é o rei do Norte, que tenta o contra-ataque.
+. בוֹא בְּ pode ser "entrar em" ou "vir contra".
+. אַדְמָתוֹ é "o seu solo", não __ʾereṣ__. A mesma palavra volta no v. 39 ("repartirá o solo") e em 12:2.
+|===
+
+[[trad-dn11-v10]]
+[discrete]
+==== 11:10
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+ובנו יִתְגָּר֗וּ וְאָסְפוּ֙ הֲמוֹן֙ חֲיָלִ֣ים רַבִּ֔ים וּבָ֥א ב֖וֹא וְשָׁטַ֣ף וְעָבָ֑ר וְיָשֹׁ֥ב ויתגרו עַד־מעזה׃
+
+|TB (1917)
+|Seus filhos farão guerra, e congregarão uma multidão de grandes forças, que avançará, inundará e passará para adiante; eles voltarão, e farão guerra, até chegarem à fortaleza dele.
+
+|Tradução
+|[.trad-nossa]
+**E os seus filhos se incitarão à guerra e reunirão uma multidão de grandes [.enl.enl-w-forca.enl-coincid]#^3^forças^1^#; e ⸢um deles⸣ certamente virá, e inundará e passará; e voltará e se incitará à guerra até o baluarte dele.**
+
+|Notas
+|
+. Ketiv "o seu filho" (בנו); qere "os seus filhos" (בָּנָיו). Seguimos o qere. O texto passa depois ao singular: um só leva adiante a guerra.
+. יִתְגָּרוּ, hitpael de __gārâ__, é "excitar-se, lançar-se à contenda" (cf. v. 25).
+. וּבָא בוֹא é infinitivo absoluto de reforço (ver <<trad-tempos,Tempos e aspectos>>).
+. "Inundará e passará" é eco quase literal de Is 8:8 (a Assíria como rio).
+. "O baluarte dele" (qere מָעֻזּוֹ; ketiv "dela") é o do rei do Sul.
+|===
+
+[[trad-dn11-v11]]
+[discrete]
+==== 11:11
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְיִתְמַרְמַר֙ מֶ֣לֶךְ הַנֶּ֔גֶב וְיָצָ֕א וְנִלְחַ֥ם עִמּ֖וֹ עִם־מֶ֣לֶךְ הַצָּפ֑וֹן וְהֶעֱמִיד֙ הָמ֣וֹן רָ֔ב וְנִתַּ֥ן הֶהָמ֖וֹן בְּיָדֽוֹ׃
+
+|TB (1917)
+|O rei do sul será movido de cólera, sairá e pelejará contra ele, a saber, contra o rei do norte; este porá em campo uma grande multidão, e a multidão será entregue nas mãos daquele.
+
+|Tradução
+|[.trad-nossa]
+**E o rei do Sul se enfurecerá, e sairá e combaterá com ele — com o rei do Norte; e porá de pé° uma grande multidão, e a multidão será entregue na mão dele.**
+
+|Notas
+|
+. יִתְמַרְמַר é o mesmo verbo de 8:7 (o bode "enfurecido" contra o carneiro).
+. Quem "porá de pé" a multidão e na mão de quem ela será entregue? O hebraico não diz. Historicamente (Ráfia, 217 a.C.), o rei do Norte reúne a multidão, que é entregue ao do Sul. Conservamos a ambiguidade.
+. "Porá de pé" traduz __heʿĕmîd__, causativo de __ʿāmad__ (ver <<trad-amad,O verbo-eixo>>).
+|===
+
+[[trad-dn11-v12]]
+[discrete]
+==== 11:12
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְנִשָּׂ֥א הֶהָמ֖וֹן ירום לְבָב֑וֹ וְהִפִּ֛יל רִבֹּא֖וֹת וְלֹ֥א יָעֽוֹז׃
+
+|TB (1917)
+|A multidão será levada, e o coração dele será exaltado; ele derrubará miríades, porém não prevalecerá.
+
+|Tradução
+|[.trad-nossa]
+**E a multidão será levada, e o coração dele se exaltará; e fará cair miríades, mas não se fará forte.**
+
+|Notas
+|
+. נִשָּׂא, "ser levado, ser erguido", é a mesma raiz de "se levantarão" no v. 14. Pode significar que a multidão será retirada (aniquilada, capturada) ou que ela se encherá de orgulho.
+. Ketiv יָרוּם (imperfeito); qere וְרָם (perfeito consecutivo). O sentido é o mesmo.
+. יָעוֹז, "ser forte", tem a mesma consonância de __māʿôz__: um jogo sonoro que o português não reproduz.
+|===
+
+[[trad-dn11-v13]]
+[discrete]
+==== 11:13
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְשָׁב֙ מֶ֣לֶךְ הַצָּפ֔וֹן וְהֶעֱמִ֣יד הָמ֔וֹן רַ֖ב מִן־הָרִאשׁ֑וֹן וּלְקֵ֨ץ הָֽעִתִּ֤ים שָׁנִים֙ יָ֣בוֹא ב֔וֹא בְּחַ֥יִל גָּד֖וֹל וּבִרְכ֥וּשׁ רָֽב׃
+
+|TB (1917)
+|O rei do norte voltará, e porá em campo uma multidão maior do que a primeira; e marchará ao cabo dos tempos, a saber, dos anos, com um grande exército e com muito material.
+
+|Tradução
+|[.trad-nossa]
+**E o rei do Norte voltará e porá de pé° uma multidão maior que a primeira; e, ao [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# dos [.enl.enl-w-tempo.enl-coincid]#^2^tempos^1^# — de anos —, certamente virá, com grande [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^# e com muitos bens.**
+
+|Notas
+|
+. "Ao fim dos tempos, de anos" (לְקֵץ הָעִתִּים שָׁנִים): "anos" é aposto explicativo. Não se trata do "tempo do fim" dos vv. 35 e 40, embora as palavras sejam as mesmas (__qēṣ__, __ʿittîm__).
+. רְכוּשׁ, "bens", designa as posses e a bagagem do exército (ver <<trad-termos,Termos-chave>>).
+|===
+
+[[trad-dn11-v14]]
+[discrete]
+==== 11:14
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּבָעִתִּ֣ים הָהֵ֔ם רַבִּ֥ים יַֽעַמְד֖וּ עַל־מֶ֣לֶךְ הַנֶּ֑גֶב וּבְנֵ֣י ׀ פָּרִיצֵ֣י עַמְּךָ֗ יִֽנַּשְּׂא֛וּ לְהַעֲמִ֥יד חָז֖וֹן וְנִכְשָֽׁלוּ׃
+
+|TB (1917)
+|Naqueles tempos se levantarão muitos contra o rei do sul; também os violentos dentre o teu povo se levantarão para estabelecer a visão, porém eles cairão.
+
+|Tradução
+|[.trad-nossa]
+**E naqueles [.enl.enl-w-tempo.enl-coincid]#^2^tempos^1^# muitos se erguerão° contra o rei do Sul; e os filhos dos violentos do teu povo se levantarão para pôr de pé° a visão, e tropeçarão.**
+
+|Notas
+|
+. פָּרִיצִים são "os que rompem" (salteadores) e, em sentido religioso, os que rompem a Lei.
+. "Pôr de pé a visão" é "cumpri-la" ou "confirmá-la". Conservamos a imagem por causa de __ʿāmad__.
+. נִכְשָׁלוּ, "tropeçarão", não "cairão" (ver <<trad-termos,Termos-chave>>). O verbo prepara os vv. 33–35.
+|===
+
+[[trad-dn11-v15]]
+[discrete]
+==== 11:15
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְיָבֹא֙ מֶ֣לֶךְ הַצָּפ֔וֹן וְיִשְׁפֹּךְ֙ סֽוֹלֲלָ֔ה וְלָכַ֖ד עִ֣יר מִבְצָר֑וֹת וּזְרֹע֤וֹת הַנֶּ֨גֶב֙ לֹ֣א יַעֲמֹ֔דוּ וְעַם֙ מִבְחָרָ֔יו וְאֵ֥ין כֹּ֖חַ לַעֲמֹֽד׃
+
+|TB (1917)
+|Assim virá o rei do norte, levantará um terrapleno e tomará uma cidade bem fortificada; os braços do sul não resistirão, nem o seu povo escolhido, nem haverá força para resistir.
+
+|Tradução
+|[.trad-nossa]
+**E virá o rei do Norte, e despejará um aterro, e tomará uma cidade de fortalezas; e os braços do Sul não ficarão de pé°, nem o povo dos seus escolhidos; e não haverá [.enl.enl-w-forca.enl-coincid]#^3^força^1^# para ficar de pé°.**
+
+|Notas
+|
+. "Despejar um aterro" (שָׁפַךְ סֹלְלָה) é a rampa de cerco.
+. עִיר מִבְצָרוֹת, "cidade de fortalezas", é Sídon. "Fortaleza" fica reservado a __mibṣār__ (ver <<trad-termos,Termos-chave>>).
+. "O povo dos seus escolhidos" são as tropas de elite.
+. __ʿāmad__ aparece duas vezes no versículo.
+|===
+
+[[trad-dn11-v16]]
+[discrete]
+==== 11:16
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְיַ֨עַשׂ הַבָּ֤א אֵלָיו֙ כִּרְצוֹנ֔וֹ וְאֵ֥ין עוֹמֵ֖ד לְפָנָ֑יו וְיַעֲמֹ֥ד בְּאֶֽרֶץ־הַצְּבִ֖י וְכָלָ֥ה בְיָדֽוֹ׃
+
+|TB (1917)
+|O que, porém, vier contra ele, fará o que lhe aprouver, e não haverá quem lhe possa resistir; estará na terra gloriosa, e na sua mão haverá destruição.
+
+|Tradução
+|[.trad-nossa]
+**E o que vem contra ele fará segundo a sua vontade, e não haverá quem fique de pé° diante dele; e ficará de pé° na terra da Formosura, e a destruição ⸢estará⸣ em sua mão.**
+
+|Notas
+|
+. הַבָּא é particípio: "o que vem" (ver <<trad-tempos,Tempos e aspectos>>).
+. "Terra da Formosura" (אֶרֶץ הַצְּבִי): cf. 8:9 e os vv. 41 e 45 (ver <<trad-termos,Termos-chave>>). A TB tem "terra gloriosa".
+. כָלָה, "acabamento, destruição completa", é da raiz do v. 36 ("até que se tenha consumado"). Muitos repontuam כֻּלָּהּ, "e ela toda ⸢estará⸣ em sua mão".
+|===
+
+[[trad-dn11-v17]]
+[discrete]
+==== 11:17
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְיָשֵׂ֣ם ׀ פָּ֠נָיו לָב֞וֹא בְּתֹ֧קֶף כָּל־מַלְכוּת֛וֹ וִישָׁרִ֥ים עִמּ֖וֹ וְעָשָׂ֑ה וּבַ֤ת הַנָּשִׁים֙ יִתֶּן־ל֣וֹ לְהַשְׁחִיתָ֔הּ וְלֹ֥א תַעֲמֹ֖ד וְלֹא־ל֥וֹ תִהְיֶֽה׃
+
+|TB (1917)
+|Resolverá vir com a potência de todo o seu reino, e entrará num acordo com ele; dar-lhe-á a filha de mulheres para ele a corromper. Porém ela não subsistirá, nem será para ele.
+
+|Tradução
+|[.trad-nossa]
+**E porá o seu rosto em vir com o [.enl.enl-w-poder.enl-coincid]#^3^poder^1^# de todo o seu reino, e ⸢trará⸣ consigo um acordo reto, e o executará; e lhe [.enl.enl-w-dado.enl-coincid]#^2^dará^1^# a filha das mulheres, para [.enl.enl-w-arruinar.enl-coincid]#^2^arruiná-la#; mas não ficará de pé°, nem será dele.**
+
+|Notas
+|
+. וִישָׁרִים עִמּוֹ é literalmente "e retidões com ele". Muitos corrigem para מֵישָׁרִים, como no v. 6.
+. "A filha das mulheres" é idiotismo para "uma jovem", aqui Cleópatra I.
+. "Para arruiná-la" tem sufixo feminino em hebraico: a moça ou o **reino** (__malkût__, feminino). O português só permite a primeira leitura (ver <<trad-genero,Gênero>>).
+. "Não ficará de pé°": o plano, ou a moça, não se sustenta.
+|===
+
+[[trad-dn11-v18]]
+[discrete]
+==== 11:18
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וישב ׀ פָּנָ֛יו לְאִיִּ֖ים וְלָכַ֣ד רַבִּ֑ים וְהִשְׁבִּ֨ית קָצִ֤ין חֶרְפָּתוֹ֙ ל֔וֹ בִּלְתִּ֥י חֶרְפָּת֖וֹ יָשִׁ֥יב לֽוֹ׃
+
+|TB (1917)
+|Depois virará o seu rosto para as ilhas, e tomará muitas; mas um príncipe fará cessar o opróbrio que por ele é ocasionado; além disso fará tornar sobre ele o opróbrio.
+
+|Tradução
+|[.trad-nossa]
+**E porá o seu rosto para as ilhas, e tomará muitas; mas um comandante fará cessar a afronta dele — antes, a sua afronta fará recair sobre ele.**
+
+|Notas
+|
+. Ketiv וישב, "fará voltar ⸢o rosto⸣", como no v. 19; qere וְיָשֵׂם, "porá", como no v. 17. Seguimos o qere.
+. אִיִּים, "ilhas", designa as ilhas e costas do Mediterrâneo.
+. קָצִין, "comandante" (magistrado, chefe militar), é o romano L. Cornélio Cipião.
+. A segunda metade é obscura. Ver o Esclarecimento.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: A afronta devolvida
+****
+O hebraico diz, palavra por palavra: "e fará cessar um comandante a afronta dele para ele; __biltî__ a afronta dele fará voltar para ele". A partícula בִּלְתִּי normalmente significa "sem, exceto". Aqui parece reforçar a frase ("antes, pelo contrário"). O sentido geral é claro: o comandante não só faz parar a insolência do rei, mas a devolve contra ele. Os pormenores, porém, não são seguros. Traduzimos pelo sentido geral e deixamos o pronome "dele" tão ambíguo quanto o original.
+****
+
+[[trad-dn11-v19]]
+[discrete]
+==== 11:19
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְיָשֵׁ֣ב פָּנָ֔יו לְמָעוּזֵּ֖י אַרְצ֑וֹ וְנִכְשַׁ֥ל וְנָפַ֖ל וְלֹ֥א יִמָּצֵֽא׃
+
+|TB (1917)
+|Então voltará o seu rosto para as fortalezas da sua terra; mas tropeçará e cairá, e não será achado.
+
+|Tradução
+|[.trad-nossa]
+**E fará voltar o seu rosto para os baluartes da sua terra; e tropeçará, e cairá, e não será achado.**
+
+|Notas
+|
+. __Māʿôz__ no plural, quarta ocorrência.
+. "Tropeçará e cairá" (__kāšal__, __nāp̄al__): os dois verbos são distintos e ficam distintos (ver <<trad-termos,Termos-chave>>).
+. "Não será achado" é fórmula de desaparecimento (Sl 37:36; Ez 26:21).
+|===
+
+[[trad-dn11-v20]]
+[discrete]
+==== 11:20
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְעָמַ֧ד עַל־כַּנּ֛וֹ מַעֲבִ֥יר נוֹגֵ֖שׂ הֶ֣דֶר מַלְכ֑וּת וּבְיָמִ֤ים אֲחָדִים֙ יִשָּׁבֵ֔ר וְלֹ֥א בְאַפַּ֖יִם וְלֹ֥א בְמִלְחָמָֽה׃
+
+|TB (1917)
+|Depois em lugar dele se levantará um que fará a um exator passar pela glória do reino; porém dentro de poucos dias será ele destruído, não em ira nem em batalha.
+
+|Tradução
+|[.trad-nossa]
+**E se erguerá° em seu posto um que fará passar um exator pelo esplendor do reino; mas em poucos dias será quebrado, e não com ira nem com guerra.**
+
+|Notas
+|
+. נוֹגֵשׂ, "exator, capataz", é o termo de Ex 3:7 e de Zc 9:8 ("opressor"). O episódio é o de Heliodoro (2Mc 3).
+. הֶדֶר מַלְכוּת, "o esplendor do reino": provavelmente a Judeia ou o Templo.
+. __Heder__ ("esplendor") não se confunde com __hôd__ ("majestade", v. 21) nem com __ṣᵉbî__ ("Formosura").
+. בְאַפַּיִם é literalmente "com as narinas", isto é, "com ira".
+|===
+
+[[trad-dn11-v21]]
+[discrete]
+==== 11:21
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְעָמַ֤ד עַל־כַּנּוֹ֙ נִבְזֶ֔ה וְלֹא־נָתְנ֥וּ עָלָ֖יו ה֣וֹד מַלְכ֑וּת וּבָ֣א בְשַׁלְוָ֔ה וְהֶחֱזִ֥יק מַלְכ֖וּת בַּחֲלַקְלַקּֽוֹת׃
+
+|TB (1917)
+|Em seu lugar se levantará um homem desprezível, a quem eles não haviam dado a honra do reino; mas virá em tempo de segurança, e com lisonja obterá o reino.
+
+|Tradução
+|[.trad-nossa]
+**E se erguerá° em seu posto um desprezado, a quem não [.enl.enl-w-dado.enl-coincid]#^2^deram^1^# a majestade do reino; e virá em tranquilidade, e se apoderará do reino por meio de lisonjas.**
+
+|Notas
+|
+. נִבְזֶה, "desprezado", é a palavra de Is 53:3 ("desprezado e o mais rejeitado"). O eco é verbal; o sentido é oposto.
+. "Não deram" é perfeito dentro do anúncio, com o plural impessoal: "não lhe foi dada" (ver <<trad-tempos,Tempos e aspectos>>).
+. בְשַׁלְוָה, "em tranquilidade", é "sem aviso, quando todos estão despreocupados". A expressão volta no v. 24.
+. הֶחֱזִיק, "se apoderará", é hifil de __ḥāzaq__. "Lisonjas" traduz __ḥălaqlaqqôt__ (ver <<trad-termos,Termos-chave>>).
+|===
+
+[[trad-dn11-v22]]
+[discrete]
+==== 11:22
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּזְרֹע֥וֹת הַשֶּׁ֛טֶף יִשָּׁטְפ֥וּ מִלְּפָנָ֖יו וְיִשָּׁבֵ֑רוּ וְגַ֖ם נְגִ֥יד בְּרִֽית׃
+
+|TB (1917)
+|Com os braços duma inundação serão varridos de diante dele, e serão quebrantados, também o príncipe da aliança.
+
+|Tradução
+|[.trad-nossa]
+**E os braços da inundação serão inundados diante dele, e serão quebrados — e também um líder de aliança.**
+
+|Notas
+|
+. "Os braços da inundação serão inundados" é jogo de raiz (__šeṭep̄ / šāṭap̄__), conservado.
+. נְגִיד בְּרִית não tem artigo: "**um** líder de aliança". Também sem artigo em 9:25 ("um ungido, um líder") e 9:26 ("o povo de um líder, o que vem"). A identificação mais comum é o sumo sacerdote Onias III.
+|===
+
+[[trad-dn11-v23]]
+[discrete]
+==== 11:23
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּמִן־הִֽתְחַבְּר֥וּת אֵלָ֖יו יַעֲשֶׂ֣ה מִרְמָ֑ה וְעָלָ֥ה וְעָצַ֖ם בִּמְעַט־גּֽוֹי׃
+
+|TB (1917)
+|Depois de feita com ele a aliança, usará de engano; pois subirá, e se tornará forte, com pouca gente.
+
+|Tradução
+|[.trad-nossa]
+**E, desde que se associem a ele, praticará engano; e subirá e se tornará poderoso com pouca gente.**
+
+|Notas
+|
+. הִתְחַבְּרוּת, "o associar-se", é a raiz do v. 6.
+. עָצַם, "tornar-se poderoso, numeroso", é a raiz de עָצוּם no v. 25.
+. בִּמְעַט־גּוֹי é literalmente "com um pouco de nação".
+|===
+
+[[trad-dn11-v24]]
+[discrete]
+==== 11:24
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+בְּשַׁלְוָ֞ה וּבְמִשְׁמַנֵּ֣י מְדִינָה֮ יָבוֹא֒ וְעָשָׂ֗ה אֲשֶׁ֨ר לֹא־עָשׂ֤וּ אֲבֹתָיו֙ וַאֲב֣וֹת אֲבֹתָ֔יו בִּזָּ֧ה וְשָׁלָ֛ל וּרְכ֖וּשׁ לָהֶ֣ם יִבְז֑וֹר וְעַ֧ל מִבְצָרִ֛ים יְחַשֵּׁ֥ב מַחְשְׁבֹתָ֖יו וְעַד־עֵֽת׃
+
+|TB (1917)
+|Em tempo de segurança virá sobre os lugares mais férteis da província; e fará o que nunca fizeram seus pais, nem os pais de seus pais; espalhará entre eles a presa, os despojos e os bens; formará os seus desígnios contra os lugares fortes, por algum tempo.
+
+|Tradução
+|[.trad-nossa]
+**Em tranquilidade, e nos lugares mais férteis da província, entrará; e fará o que não fizeram seus pais nem os pais de seus pais: pilhagem, despojo e bens lhes espalhará; e contra fortalezas maquinará as suas maquinações — e ⸢isso⸣ até um [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^#.**
+
+|Notas
+|
+. מִשְׁמַנֵּי מְדִינָה é literalmente "as gorduras da província". __Mᵉdînâ__ é o termo administrativo.
+. "Não fizeram" é perfeito, um passado real dentro do anúncio (ver <<trad-tempos,Tempos e aspectos>>).
+. בִּזָּה, "pilhagem", é a mesma palavra do v. 33.
+. "Maquinará as suas maquinações" é figura etimológica, repetida no v. 25.
+. "Até um tempo" (__ʿēt__): por um tempo limitado.
+|===
+
+[[trad-dn11-v25]]
+[discrete]
+==== 11:25
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְיָעֵר֩ כֹּח֨וֹ וּלְבָב֜וֹ עַל־מֶ֣לֶךְ הַנֶּגֶב֮ בְּחַ֣יִל גָּדוֹל֒ וּמֶ֣לֶךְ הַנֶּ֗גֶב יִתְגָּרֶה֙ לַמִּלְחָמָ֔ה בְּחַֽיִל־גָּד֥וֹל וְעָצ֖וּם עַד־מְאֹ֑ד וְלֹ֣א יַעֲמֹ֔ד כִּֽי־יַחְשְׁב֥וּ עָלָ֖יו מַחֲשָׁבֽוֹת׃
+
+|TB (1917)
+|Despertará o seu poder e a sua coragem contra o rei do sul com um grande exército; o rei do sul sairá à batalha com um exército em extremo grande e poderoso, porém não subsistirá, porque formarão desígnios contra ele.
+
+|Tradução
+|[.trad-nossa]
+**E despertará a sua [.enl.enl-w-forca.enl-coincid]#^3^força^1^# e o seu coração contra o rei do Sul, com grande [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^#; e o rei do Sul se incitará à guerra com exército grande e poderoso em extremo; mas não ficará de pé°, porque maquinarão contra ele maquinações.**
+
+|Notas
+|
+. "Despertará" é o verbo do v. 2.
+. "Se incitará à guerra" é o hitpael do v. 10.
+. "Não ficará de pé°": a TB tem "não subsistirá".
+|===
+
+[[trad-dn11-v26]]
+[discrete]
+==== 11:26
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְאֹכְלֵ֧י פַת־בָּג֛וֹ יִשְׁבְּר֖וּהוּ וְחֵיל֣וֹ יִשְׁט֑וֹף וְנָפְל֖וּ חֲלָלִ֥ים רַבִּֽים׃
+
+|TB (1917)
+|Os que comerem o pão dele, o destruirão; o seu exército inundará, e muitos cairão mortos.
+
+|Tradução
+|[.trad-nossa]
+**E os que comem das suas iguarias o quebrarão; e o seu [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^# inundará, e cairão muitos traspassados.**
+
+|Notas
+|
+. פַּת־בָּג, "iguarias, porção da mesa real", é a palavra de Dn 1:5, 8, as iguarias que Daniel recusou. Eco intencional: os comensais do rei são os seus traidores.
+. "O seu exército inundará": de quem é o exército, e quem é inundado? Há quem repontue o verbo como passivo: "será inundado".
+. חֲלָלִים são "traspassados", isto é, mortos por arma.
+|===
+
+[[trad-dn11-v27]]
+[discrete]
+==== 11:27
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּשְׁנֵיהֶ֤ם הַמְּלָכִים֙ לְבָבָ֣ם לְמֵרָ֔ע וְעַל־שֻׁלְחָ֥ן אֶחָ֖ד כָּזָ֣ב יְדַבֵּ֑רוּ וְלֹ֣א תִצְלָ֔ח כִּי־ע֥וֹד קֵ֖ץ לַמּוֹעֵֽד׃
+
+|TB (1917)
+|Quanto a ambos estes reis, terão intenção de fazerem o mal, e sentados à mesma mesa falarão mentiras. Porém isso não prosperará, porque ainda virá o fim no tempo determinado.
+
+|Tradução
+|[.trad-nossa]
+**E os dois reis — o coração deles ⸢será⸣ para o mal; e à mesma mesa falarão mentira; mas não prosperará, porque o [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# ainda ⸢está reservado⸣ para o [.enl.enl-w-prazom.enl-disputa]#^1^prazo marcado^1^#.**
+
+|Notas
+|
+. A frase começa pelo sujeito destacado ("e os dois reis —"), uma construção de __casus pendens__.
+. כִּי־עוֹד קֵץ לַמּוֹעֵד tem duas palavras-chave: __qēṣ__ ("fim") e __môʿēd__ ("prazo marcado") (ver <<trad-termos,Termos-chave>>).
+. "Prosperar" (__ṣālaḥ__) volta no v. 36.
+|===
+
+[[trad-dn11-v28]]
+[discrete]
+==== 11:28
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְיָשֹׁ֤ב אַרְצוֹ֙ בִּרְכ֣וּשׁ גָּד֔וֹל וּלְבָב֖וֹ עַל־בְּרִ֣ית קֹ֑דֶשׁ וְעָשָׂ֖ה וְשָׁ֥ב לְאַרְצֽוֹ׃
+
+|TB (1917)
+|Então voltará para a sua terra com muitos bens; o seu coração será posto contra a santa aliança, fará o que lhe aprouver, e voltará para a sua terra.
+
+|Tradução
+|[.trad-nossa]
+**E voltará à sua terra com grandes bens, e o seu coração ⸢estará⸣ contra a aliança [.enl.enl-w-santo.enl-disputa]#^3^santa^2^#; e agirá, e voltará à sua terra.**
+
+|Notas
+|
+. בְּרִית קֹדֶשׁ é literalmente "aliança de santidade" (ver <<trad-termos,Termos-chave>>).
+. וְעָשָׂה, "e agirá", é absoluto. O "fará o que lhe aprouver" da TB é acréscimo. O mesmo verbo volta para o povo fiel no v. 32.
+|===
+
+[[trad-dn11-v29]]
+[discrete]
+==== 11:29
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+לַמּוֹעֵ֥ד יָשׁ֖וּב וּבָ֣א בַנֶּ֑גֶב וְלֹֽא־תִהְיֶ֥ה כָרִאשֹׁנָ֖ה וְכָאַחֲרֹנָֽה׃
+
+|TB (1917)
+|Ao tempo determinado voltará, e entrará no sul; porém não sucederá na última como na primeira ocasião.
+
+|Tradução
+|[.trad-nossa]
+**No [.enl.enl-w-prazom.enl-disputa]#^1^prazo marcado^1^# voltará e entrará no Sul; mas a última não será como a primeira.**
+
+|Notas
+|
+. "No prazo marcado": __môʿēd__ (ver <<trad-termos,Termos-chave>>).
+. Literalmente "e não será como a primeira, assim a última". O sujeito subentendido é a campanha.
+|===
+
+[[trad-dn11-v30]]
+[discrete]
+==== 11:30
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּבָ֨אוּ ב֜וֹ צִיִּ֤ים כִּתִּים֙ וְנִכְאָ֔ה וְשָׁ֛ב וְזָעַ֥ם עַל־בְּרִֽית־ק֖וֹדֶשׁ וְעָשָׂ֑ה וְשָׁ֣ב וְיָבֵ֔ן עַל־עֹזְבֵ֖י בְּרִ֥ית קֹֽדֶשׁ׃
+
+|TB (1917)
+|Virão contra ele naus de Quitim, portanto será contrariado, e voltará. Indignar-se-á contra a santa aliança, e fará o que lhe aprouver; até tornará a vir, e atenderá aos que abandonarem a santa aliança.
+
+|Tradução
+|[.trad-nossa]
+**E virão contra ele naus de Quitim, e ele se acovardará; e voltará, e se indignará contra a aliança [.enl.enl-w-santo.enl-disputa]#^3^santa^2^#, e agirá; e voltará, e dará atenção aos que abandonam a aliança santa.**
+
+|Notas
+|
+. צִיִּים כִּתִּים cita Nm 24:24. A Septuaginta traduz diretamente "os romanos". __Ṣiyyîm__ ("naus") é palavra rara, distinta de __ʾŏniyyôt__ ("navios", v. 40).
+. נִכְאָה, "acovardar-se, ser abatido".
+. וְזָעַם, "indignar-se", é a raiz de "a indignação" no v. 36.
+. יָבֵן עַל, "dar atenção a", é o verbo do v. 37 ("não dará atenção aos deuses").
+|===
+
+[[trad-dn11-v31]]
+[discrete]
+==== 11:31
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּזְרֹעִ֖ים מִמֶּ֣נּוּ יַעֲמֹ֑דוּ וְחִלְּל֞וּ הַמִּקְדָּ֤שׁ הַמָּעוֹז֙ וְהֵסִ֣ירוּ הַתָּמִ֔יד וְנָתְנ֖וּ הַשִּׁקּ֥וּץ מְשׁוֹמֵֽם׃
+
+|TB (1917)
+|Estarão braços do lado dele, e profanarão o santuário, a saber, a fortaleza, e tirarão o holocausto perpétuo, e estabelecerão a abominação que assola.
+
+|Tradução
+|[.trad-nossa]
+**E braços ⸢vindos⸣ dele se erguerão°, e profanarão o santuário, o baluarte, e removerão o contínuo, e porão a abominação desoladora.**
+
+|Notas
+|
+. "O santuário, o baluarte": aposto, quinta ocorrência de __māʿôz__. O santuário é o baluarte de Israel, e o v. 38 lhe contrapõe o "deus dos baluartes".
+. הַתָּמִיד, "o contínuo", é o sacrifício perpétuo (8:11–13; 12:11).
+. A abominação desoladora tem Esclarecimento próprio.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: A abominação desoladora
+****
+הַשִּׁקּוּץ מְשׁוֹמֵם: __šiqqûṣ__ é termo de desprezo para ídolos ("coisa abominável"); __mᵉšômēm__ é particípio de __šāmēm__, "desolar, assolar, horrorizar". A expressão tem três irmãs no livro:
+
+* 8:13: "a transgressão desoladora";
+* 9:27: "sobre asa de abominações, um desolador";
+* 12:11: "a abominação desoladora".
+
+Jesus a retoma em Mt 24:15 e Mc 13:14. Muitos estudiosos ouvem nela um trocadilho com __Baʿal Šāmēm__, o "Senhor dos Céus" fenício, identificado com o Zeus Olímpico a quem o Templo foi dedicado em 167 a.C. (2Mc 6:2): no lugar de __Baʿal__ ("Senhor"), __šiqqûṣ__ ("abominação"); no lugar de __Šāmēm__ ("Céus"), __šômēm__ ("desolador"). O português não reproduz o trocadilho, e a nota o explica. Mantemos "abominação desoladora" em todas as ocorrências.
+****
+
+[[trad-dn11-v32]]
+[discrete]
+==== 11:32
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּמַרְשִׁיעֵ֣י בְרִ֔ית יַחֲנִ֖יף בַּחֲלַקּ֑וֹת וְעַ֛ם יֹדְעֵ֥י אֱלֹהָ֖יו יַחֲזִ֥קוּ וְעָשֽׂוּ׃
+
+|TB (1917)
+|Com lisonjas perverterá os que procederem impiamente contra a aliança; mas o povo que conhecer ao seu Deus se tornará forte, e fará proezas.
+
+|Tradução
+|[.trad-nossa]
+**E os que agem impiamente contra a aliança, ele os corromperá com lisonjas; mas o povo que conhece o seu Deus se manterá firme e agirá.**
+
+|Notas
+|
+. מַרְשִׁיעֵי בְרִית são literalmente "os que fazem culpada a aliança".
+. יַחֲנִיף, "tornar profano, apóstata", é mais forte que "perverter".
+. "Mas o povo…": o sujeito anteposto marca contraste (ver <<trad-ordem,Ordem das palavras>>).
+. יֹדְעֵי é particípio: "que conhece", não "que conhecer" (ver <<trad-tempos,Tempos e aspectos>>).
+. יַחֲזִקוּ, "se manterá firme", é __ḥāzaq__. וְעָשׂוּ, "e agirá", é o mesmo verbo absoluto dos vv. 28 e 30. As "proezas" da TB são acréscimo.
+|===
+
+[[trad-dn11-v33]]
+[discrete]
+==== 11:33
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּמַשְׂכִּ֣ילֵי עָ֔ם יָבִ֖ינוּ לָֽרַבִּ֑ים וְנִכְשְׁל֞וּ בְּחֶ֧רֶב וּבְלֶהָבָ֛ה בִּשְׁבִ֥י וּבְבִזָּ֖ה יָמִֽים׃
+
+|TB (1917)
+|Os que forem sábios entre o povo, ensinarão a muitos; contudo por muitos dias cairão pela espada e pelo fogo, pelo cativeiro e pelo despojo.
+
+|Tradução
+|[.trad-nossa]
+**E os entendidos do povo farão os muitos compreender; mas tropeçarão pela espada e pela chama, pelo cativeiro e pela pilhagem, ⸢por⸣ dias.**
+
+|Notas
+|
+. מַשְׂכִּילֵי עָם são "os entendidos do povo", isto é, os que têm e dão entendimento (12:3, 10; cf. Is 52:13).
+. יָבִינוּ לָרַבִּים, "farão **os** muitos compreender", tem artigo (ver <<trad-numero,Número e artigo>>).
+. "Tropeçarão" (__kāšal__): a TB tem "cairão".
+. יָמִים, "dias", quer dizer "por algum tempo".
+|===
+
+[[trad-dn11-v34]]
+[discrete]
+==== 11:34
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּבְהִכָּ֣שְׁלָ֔ם יֵעָזְר֖וּ עֵ֣זֶר מְעָ֑ט וְנִלְו֧וּ עֲלֵיהֶ֛ם רַבִּ֖ים בַּחֲלַקְלַקּֽוֹת׃
+
+|TB (1917)
+|Ora quando caírem, serão ajudados com pequeno socorro; mas muitos com lisonjas se ajuntarão a eles.
+
+|Tradução
+|[.trad-nossa]
+**E, quando tropeçarem, serão ajudados com pequena ajuda; e muitos se juntarão a eles por meio de lisonjas.**
+
+|Notas
+|
+. "Ajudados… ajuda" é figura etimológica (__ʿāzar / ʿēzer__). A raiz volta no v. 45: "não haverá quem o ajude".
+. "Muitos" aqui não tem artigo (ver <<trad-numero,Número e artigo>>).
+. "Lisonjas" é a mesma palavra do v. 21.
+|===
+
+[[trad-dn11-v35]]
+[discrete]
+==== 11:35
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּמִן־הַמַּשְׂכִּילִ֣ים יִכָּֽשְׁל֗וּ לִצְר֥וֹף בָּהֶ֛ם וּלְבָרֵ֥ר וְלַלְבֵּ֖ן עַד־עֵ֣ת קֵ֑ץ כִּי־ע֖וֹד לַמּוֹעֵֽד׃
+
+|TB (1917)
+|Alguns dos que são sábios, cairão, para os acrisolar, purificar e embranquecer até o tempo do fim; pois ainda será para o tempo determinado.
+
+|Tradução
+|[.trad-nossa]
+**E dentre os entendidos tropeçarão ⸢alguns⸣, para refinar entre eles, e purificar, e branquear, até o [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# do [.enl.enl-w-fim.enl-coincid]#^4^fim^1^#; porque ainda ⸢está reservado⸣ para o [.enl.enl-w-prazom.enl-disputa]#^1^prazo marcado^1^#.**
+
+|Notas
+|
+. Três infinitivos de purificação: צָרַף ("refinar" o metal), בָּרַר ("purificar, joeirar") e לָבַן ("branquear"). Voltam em 12:10.
+. עֵת קֵץ, "tempo do fim", aparece aqui pela primeira vez no capítulo; volta no v. 40 e em 12:4, 9.
+. "Prazo marcado": cf. v. 27.
+|===
+
+[[trad-dn11-v36]]
+[discrete]
+==== 11:36
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְעָשָׂ֨ה כִרְצוֹנ֜וֹ הַמֶּ֗לֶךְ וְיִתְרוֹמֵ֤ם וְיִתְגַּדֵּל֙ עַל־כָּל־אֵ֔ל וְעַל֙ אֵ֣ל אֵלִ֔ים יְדַבֵּ֖ר נִפְלָא֑וֹת וְהִצְלִ֨יחַ֙ עַד־כָּ֣לָה זַ֔עַם כִּ֥י נֶחֱרָצָ֖ה נֶעֱשָֽׂתָה׃
+
+|TB (1917)
+|O rei fará, como lhe der na vontade; exaltar-se-á e se engrandecerá sobre todo o deus, e falará coisas maravilhosas contra o Deus dos deuses, e prosperará até que se cumpra a indignação; pois se fará o que está determinado.
+
+|Tradução
+|[.trad-nossa]
+**E o rei fará segundo a sua vontade, e se exaltará e se [.enl.enl-w-engrandecer.enl-coincid]#^2^engrandecerá# sobre todo deus; e contra o Deus dos deuses falará coisas espantosas; e prosperará até que se tenha consumado a [.enl.enl-w-indign.enl-disputa]#^1^indignação^1^#; porque o decretado está feito.**
+
+|Notas
+|
+. "Segundo a sua vontade": cf. vv. 3 e 16.
+. "Se exaltará" é da raiz de "o coração dele se exaltará" (v. 12). "Se engrandecerá" é o verbo do chifre pequeno (8:11, 25).
+. אֵל אֵלִים, "Deus dos deuses", só ocorre aqui (cf. Dt 10:17).
+. נִפְלָאוֹת, "coisas espantosas": cf. 8:24 e 12:6.
+. Os tempos verbais têm Esclarecimento próprio.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: "Até que se tenha consumado" e "o decretado está feito"
+****
+Os dois verbos do fim do versículo são perfeitos e exigem tempos portugueses diferentes:
+
+* **כָּלָה זַעַם**, depois de "até que": é o término previsto, e o português pede futuro do subjuntivo composto, "até que se tenha consumado a indignação". A "indignação" (__zaʿam__) é a de Deus contra o seu povo (8:19; Is 10:25).
+* **כִּי נֶחֱרָצָה נֶעֱשָׂתָה** é o __perfeito profético__: o que Deus decretou é dado como já feito. Por isso "o decretado **está feito**", e não "se fará", como na TB. O futuro apagaria a certeza que o perfeito exprime. "Decretado" (__neḥĕrāṣâ__) é a palavra de 9:26–27 ("o decretado: desolações", "até consumação e o decretado") e de Is 10:22–23. O versículo, portanto, liga o rei dos vv. 36ss. diretamente à profecia das setenta semanas.
+****
+
+[[trad-dn11-v37]]
+[discrete]
+==== 11:37
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְעַל־אֱלֹהֵ֤י אֲבֹתָיו֙ לֹ֣א יָבִ֔ין וְעַל־חֶמְדַּ֥ת נָשִׁ֛ים וְעַֽל־כָּל־אֱל֖וֹהַּ לֹ֣א יָבִ֑ין כִּ֥י עַל־כֹּ֖ל יִתְגַּדָּֽל׃
+
+|TB (1917)
+|Não terá respeito aos deuses de seus pais, nem ao desejo de mulheres, nem fará caso de deus algum; pois sobre tudo se engrandecerá.
+
+|Tradução
+|[.trad-nossa]
+**E aos __elohim__ de seus pais não dará atenção, nem ao desejado das mulheres; nem a deus algum dará atenção, porque sobre tudo se [.enl.enl-w-engrandecer.enl-coincid]#^2^engrandecerá#.**
+
+|Notas
+|
+. אֱלֹהֵי אֲבֹתָיו: __ʾĕlōhîm__ é plural na forma e serve tanto para "os deuses" quanto para "Deus". Conservamos a palavra hebraica para que o leitor tenha diante de si a mesma ambiguidade. Ver o Esclarecimento.
+. "Não dará atenção" (יָבִין עַל) é o verbo do v. 30.
+. "Nem a deus algum" traduz אֱלוֹהַּ, singular na forma.
+. "O desejado das mulheres" (חֶמְדַּת נָשִׁים) é da raiz de __ḥemdâ__ (ver <<trad-termos,Termos-chave>>).
+. עַל־כֹּל pode ser "sobre tudo" ou "sobre todos".
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Os __elohim__ de seus pais e "o desejado das mulheres"
+****
+**אֱלֹהֵי אֲבֹתָיו.** A palavra __ʾĕlōhîm__ tem forma plural. Quando o verbo ou o adjetivo que a acompanha está no singular, designa o Deus de Israel; quando está no plural, "os deuses". Aqui não há nada que decida: a expressão é simples objeto de "não dará atenção". As duas fórmulas existem na Bíblia: "o Deus de vossos pais" é o nome com que Deus se apresenta a Moisés (Ex 3:15); "os deuses a quem serviram vossos pais" são os ídolos que Josué manda abandonar (Js 24:14–15).
+
+O próprio contexto puxa para os dois lados:
+
+* **para "deuses"**: o mesmo versículo continua com "nem a deus algum", e o v. 38 opõe a eles "um deus que seus pais não conheceram". O rei abandonaria os deuses da sua dinastia por outro;
+* **para "Deus"**: cinco versículos antes, a mesma palavra com sufixo designa sem dúvida o Deus de Israel ("o povo que conhece o seu Deus", v. 32). O rei seria então um apóstata do Deus de Israel. Assim o leu uma antiga tradição cristã, que fazia judeu o Anticristo.
+
+O hebraico não marca a diferença, e não sabemos se o leitor antigo a resolvia ou se convivia com ela. Em português, a escolha entre "Deus" e "deuses", entre maiúscula e minúscula, decidiria pelo leitor o que o texto deixa aberto. Por isso conservamos __elohim__.
+
+**חֶמְדַּת נָשִׁים**, "o desejado das mulheres", foi lido de três maneiras:
+
+* como uma divindade cultuada sobretudo por mulheres: Tamuz/Adônis (cf. Ez 8:14);
+* como "o desejo por mulheres";
+* como título messiânico, por aproximação com Ag 2:7 (__ḥemdat kol-haggôyim__).
+
+Mantemos a fórmula literal, que preserva as três possibilidades, e a ligação com os "objetos desejáveis" do v. 8.
+****
+
+[[trad-dn11-v38]]
+[discrete]
+==== 11:38
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְלֶאֱלֹ֨הַּ֙ מָֽעֻזִּ֔ים עַל־כַּנּ֖וֹ יְכַבֵּ֑ד וְלֶאֱל֜וֹהַּ אֲשֶׁ֧ר לֹא־יְדָעֻ֣הוּ אֲבֹתָ֗יו יְכַבֵּ֛ד בְּזָהָ֥ב וּבְכֶ֛סֶף וּבְאֶ֥בֶן יְקָרָ֖ה וּבַחֲמֻדֽוֹת׃
+
+|TB (1917)
+|Mas no seu lugar honrará ao deus de fortalezas; e a um deus que seus pais não conheceram, ele o honrará com ouro, e prata, e pedras preciosas, e coisas agradáveis.
+
+|Tradução
+|[.trad-nossa]
+**E ao deus dos baluartes, em seu posto, honrará; e a um deus que seus pais não conheceram honrará com [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#, e com prata, e com pedra preciosa, e com coisas desejáveis.**
+
+|Notas
+|
+. אֱלֹהַּ מָעֻזִּים, "o deus dos baluartes", é a sexta ocorrência de __māʿôz__, que culmina aqui. A TB tem "deus de fortalezas".
+. עַל־כַּנּוֹ, "em seu posto", é a expressão dos vv. 7, 20 e 21. Pode significar "em lugar deles" (dos deuses do v. 37) ou "sobre o seu pedestal".
+. "Que seus pais não conheceram": perfeito (ver <<trad-tempos,Tempos e aspectos>>).
+. "Honrará" (__kibbēd__) é a raiz de "honra" no v. 39.
+|===
+
+[[trad-dn11-v39]]
+[discrete]
+==== 11:39
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְעָשָׂ֞ה לְמִבְצְרֵ֤י מָֽעֻזִּים֙ עִם־אֱל֣וֹהַּ נֵכָ֔ר אֲשֶׁ֥ר הכיר יַרְבֶּ֣ה כָב֑וֹד וְהִמְשִׁילָם֙ בָּֽרַבִּ֔ים וַאֲדָמָ֖ה יְחַלֵּ֥ק בִּמְחִֽיר׃
+
+|TB (1917)
+|Com o auxílio dum deus estranho tratará das mais poderosas fortalezas: e a todos os que o reconhecerem, aumentará de glória; fá-los-á reinar sobre muitos, e repartirá a terra por preço.
+
+|Tradução
+|[.trad-nossa]
+**E agirá, para as fortalezas dos baluartes, com um deus estrangeiro: a quem ⸢o⸣ reconhecer multiplicará honra, e os fará [.enl.enl-w-dominar.enl-coincid]#^2^dominar# sobre os muitos, e repartirá o solo por preço.**
+
+|Notas
+|
+. מִבְצְרֵי מָעֻזִּים, "fortalezas dos baluartes", reúne os dois termos (ver <<trad-termos,Termos-chave>>). Sétima ocorrência de __māʿôz__.
+. עִם, "com", e a leitura alternativa עַם, "povo": ver o Esclarecimento.
+. Ketiv הכיר (perfeito); qere יַכִּיר (imperfeito). "A quem reconhecer" pode ser "quem o reconhecer" ou "quem ele reconhecer".
+. וְהִמְשִׁילָם, "os fará dominar", é causativo de __māšal__. "Sobre **os** muitos" tem artigo.
+. "Solo" (__ʾădāmâ__): cf. v. 9.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: "Com um deus estrangeiro" ou "o povo de um deus estrangeiro"?
+****
+As consoantes עם podem ser lidas __ʿim__ ("com"), como no texto massorético, ou __ʿam__ ("povo"). Com __ʿim__, a frase é áspera: "agirá para as fortalezas dos baluartes com um deus estrangeiro". As versões modernas costumam entender "com o auxílio de um deus estrangeiro". Com __ʿam__: "e fará, para as fortalezas dos baluartes, ⸢guarnição com⸣ o povo de um deus estrangeiro". Isso se ajustaria à guarnição pagã instalada na cidadela (Acra) de Jerusalém em 167 a.C. (1Mc 1:33–34). Mantemos o texto massorético e registramos a alternativa, porque ela pode pesar na identificação do rei dos vv. 36–39.
+****
+
+[[trad-dn11-v40]]
+[discrete]
+==== 11:40
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּבְעֵ֣ת קֵ֗ץ יִתְנַגַּ֤ח עִמּוֹ֙ מֶ֣לֶךְ הַנֶּ֔גֶב וְיִשְׂתָּעֵ֨ר עָלָ֜יו מֶ֣לֶךְ הַצָּפ֗וֹן בְּרֶ֨כֶב֙ וּבְפָ֣רָשִׁ֔ים וּבָאֳנִיּ֖וֹת רַבּ֑וֹת וּבָ֥א בַאֲרָצ֖וֹת וְשָׁטַ֥ף וְעָבָֽר׃
+
+|TB (1917)
+|No tempo do fim contenderá com ele o rei do sul. O rei do norte virá como turbilhão contra ele, com carros, e com cavaleiros, e com muitas naus; entrará nos países, e inundará, e passará.
+
+|Tradução
+|[.trad-nossa]
+**E no [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# do [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# o rei do Sul marrará com ele; e o rei do Norte investirá como tempestade contra ele, com carros, e com cavaleiros, e com muitos navios; e entrará nas terras, e inundará, e passará.**
+
+|Notas
+|
+. יִתְנַגַּח, "marrar, dar chifradas", é o verbo do carneiro em 8:4. Mantemos a imagem animal, que liga a cena à visão do cap. 8. A TB tem "contenderá".
+. יִשְׂתָּעֵר, "investir como tempestade" (__śᵉʿārâ__).
+. וּבָאֳנִיּוֹת, "e com navios" (__ʾŏniyyôt__). Sem as vogais, as mesmas consoantes poderiam ser lidas __ʾăniyyôt__, "lamentações", plural da palavra de Is 29:2 e Lm 2:5. Em Is 43:14, algumas versões modernas leem "lamentação" onde os massoretas puseram "navios". A tradução segue os massoretas e as duas versões gregas antigas, que leem "navios".
+. "Com ele" (עִמּוֹ) e "contra ele" (עָלָיו): quem é "ele"? Ver o Esclarecimento.
+. "Inundará e passará" é a fórmula do v. 10 (Is 8:8).
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Quem é "ele" no v. 40?
+****
+O hebraico diz que o rei do Sul "marrará __com ele__" e que o rei do Norte investirá "__contra ele__". O pronome retoma, pela gramática, o último sujeito, "o rei" dos vv. 36–39. Lido assim, o rei dos vv. 36–39 é um terceiro personagem, atacado pelos dois. Lido de outro modo, "ele" é o próprio rei do Norte, e os pronomes trocam de referente dentro do versículo. O hebraico não decide, e a tradução não decide por ele.
+****
+
+[[trad-dn11-v41]]
+[discrete]
+==== 11:41
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּבָא֙ בְּאֶ֣רֶץ הַצְּבִ֔י וְרַבּ֖וֹת יִכָּשֵׁ֑לוּ וְאֵ֨לֶּה֙ יִמָּלְט֣וּ מִיָּד֔וֹ אֱד֣וֹם וּמוֹאָ֔ב וְרֵאשִׁ֖ית בְּנֵ֥י עַמּֽוֹן׃
+
+|TB (1917)
+|Também entrará na terra gloriosa, e muitos países serão subvertidos; mas da sua mão serão libertados estes, Edom, e Moabe, e as primícias dos filhos de Amom.
+
+|Tradução
+|[.trad-nossa]
+**E entrará na terra da Formosura, e muitas tropeçarão; mas estes escaparão da sua mão: Edom, e Moabe, e as primícias dos filhos de Amom.**
+
+|Notas
+|
+. וְרַבּוֹת, "muitas", é feminino plural: muitas ⸢terras⸣? Há quem leia רִבּוֹת, "miríades" (cf. v. 12). "Tropeçarão": __kāšal__.
+. יִמָּלְטוּ, "escaparão", é o verbo de 12:1 ("será salvo todo aquele que…"). Eco a não perder.
+. רֵאשִׁית, "primícias", também "a parte principal".
+|===
+
+[[trad-dn11-v42]]
+[discrete]
+==== 11:42
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְיִשְׁלַ֥ח יָד֖וֹ בַּאֲרָצ֑וֹת וְאֶ֣רֶץ מִצְרַ֔יִם לֹ֥א תִהְיֶ֖ה לִפְלֵיטָֽה׃
+
+|TB (1917)
+|Estenderá a sua mão também contra os países; e a terra do Egito não escapará.
+
+|Tradução
+|[.trad-nossa]
+**E estenderá a sua mão sobre as terras, e a terra do Egito não terá escapatória.**
+
+|Notas
+|
+. לֹא תִהְיֶה לִפְלֵיטָה é literalmente "não será para escape".
+. __Pᵉlêṭâ__, "escape, sobrevivente", é outra raiz que __mālaṭ__ (v. 41); daí "escapatória" e "escaparão".
+. "Terras" traduz אֲרָצוֹת. A TB tem "países".
+|===
+
+[[trad-dn11-v43]]
+[discrete]
+==== 11:43
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּמָשַׁ֗ל בְּמִכְמַנֵּי֙ הַזָּהָ֣ב וְהַכֶּ֔סֶף וּבְכֹ֖ל חֲמֻד֣וֹת מִצְרָ֑יִם וְלֻבִ֥ים וְכֻשִׁ֖ים בְּמִצְעָדָֽיו׃
+
+|TB (1917)
+|Apoderar-se-á dos tesouros de ouro e de prata, e de todas as coisas preciosas do Egito; os líbios e os etíopes o seguirão.
+
+|Tradução
+|[.trad-nossa]
+**E [.enl.enl-w-dominar.enl-coincid]#^2^dominará# sobre os tesouros escondidos de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# e de prata e sobre todas as coisas desejáveis do Egito; e líbios e cuxitas ⸢irão⸣ em seus passos.**
+
+|Notas
+|
+. מִכְמַנִּים, "tesouros escondidos", só aparece aqui no Antigo Testamento.
+. "Dominará" é __māšal__ (vv. 3–5, 39). "Coisas desejáveis" é __ḥămudôt__ (v. 38).
+. כֻשִׁים são os habitantes de **Cuxe**, a Núbia, ao sul do Egito. A TB tem "etíopes". O nome bíblico é próprio; mantemos "cuxitas", com explicação.
+. בְּמִצְעָדָיו, "em seus passos", quer dizer no seu séquito ou sob o seu domínio.
+|===
+
+[[trad-dn11-v44]]
+[discrete]
+==== 11:44
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּשְׁמֻע֣וֹת יְבַהֲלֻ֔הוּ מִמִּזְרָ֖ח וּמִצָּפ֑וֹן וְיָצָא֙ בְּחֵמָ֣א גְדֹלָ֔ה לְהַשְׁמִ֥יד וּֽלְהַחֲרִ֖ים רַבִּֽים׃
+
+|TB (1917)
+|Mas novas vindas do oriente e do norte o perturbarão; e sairão com grande fúria para destruir e extirpar a muitos.
+
+|Tradução
+|[.trad-nossa]
+**Mas notícias do oriente e do norte o perturbarão; e sairá com grande [.enl.enl-w-furor.enl-disputa]#^2^furor^1^# para exterminar e votar ao anátema a muitos.**
+
+|Notas
+|
+. שְׁמֻעוֹת, "notícias, rumores".
+. "Do norte" (צָפוֹן) é a mesma palavra de "rei do Norte". Ver o Esclarecimento.
+. חֵמָה, "furor", é a palavra de 8:6.
+. הַחֲרִים, "votar ao anátema", é o __ḥērem__, a consagração ao extermínio da guerra santa (Js 6:17), e não um simples "extirpar".
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Notícias "do norte" e o anátema
+****
+O rei, perturbado por notícias "do norte", é ele mesmo o rei do Norte? Se for, "do norte" designa, de dentro do seu próprio domínio, uma ameaça vinda de mais longe ou de mais acima. Se o rei em questão é outro, a direção se explica de outro modo. O hebraico usa a mesma palavra __ṣāpôn__ em ambos os casos, e mantemos "norte" para que o leitor perceba a repetição. A letra minúscula indica direção, não título.
+
+__Ḥērem__ é palavra de forte carga sagrada: nas guerras de Josué, o que era "votado ao anátema" pertencia a Deus e não podia ser tomado como despojo. Aqui o rei se apropria da linguagem da guerra santa. "Exterminar" sozinho perderia isso.
+****
+
+[[trad-dn11-v45]]
+[discrete]
+==== 11:45
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְיִטַּע֙ אָהֳלֶ֣י אַפַּדְנ֔וֹ בֵּ֥ין יַמִּ֖ים לְהַר־צְבִי־קֹ֑דֶשׁ וּבָא֙ עַד־קִצּ֔וֹ וְאֵ֥ין עוֹזֵ֖ר לֽוֹ׃
+
+|TB (1917)
+|Armará as tendas do seu palácio entre o mar e o glorioso monte santo; contudo virá ao seu fim, e ninguém lhe dará auxílio.
+
+|Tradução
+|[.trad-nossa]
+**E plantará as tendas do seu palácio entre os mares e o [.enl.enl-w-santo.enl-disputa]#^3^santo^2^# monte da Formosura; e chegará ao seu [.enl.enl-w-fim.enl-coincid]#^4^fim^1^#, e não haverá quem o ajude.**
+
+|Notas
+|
+. יִטַּע, "plantar", é o verbo das estacas da tenda. A TB tem "armará"; conservamos a imagem.
+. אַפַּדְנוֹ é palavra persa (__apadāna__, a sala de audiências real). Ver o Esclarecimento.
+. בֵּין יַמִּים לְהַר: "mares" está no plural e sem artigo. Ver o Esclarecimento.
+. "Chegará ao seu fim" (עַד־קִצּוֹ) é __qēṣ__ (ver <<trad-termos,Termos-chave>>). "Quem o ajude" (עוֹזֵר) é a raiz do v. 34.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: O palácio de tendas "entre os mares e o santo monte"
+****
+**אַפֶּדֶן** é empréstimo do persa antigo __apadāna__, a grande sala hipostila das audiências reais (a de Persépolis é a mais conhecida). Em hebraico só ocorre aqui. "Tendas do seu palácio" sugere um quartel-general de campanha com a pompa de uma corte.
+
+**בֵּין יַמִּים לְהַר־צְבִי־קֹדֶשׁ.** A construção "entre X __e__ Y" com a preposição __lᵉ__ no segundo membro é própria do hebraico tardio. "Mares" (__yammîm__) está no plural sem artigo. Pode ser plural de extensão, "o Mar" por excelência, o Mediterrâneo, ou designar mais de um mar: o Mediterrâneo e o Mar Morto, entre os quais está Jerusalém. "O santo monte da Formosura" (literalmente "monte da Formosura de santidade") é Sião, com a palavra __ṣᵉbî__ dos vv. 16 e 41. Traduzimos "entre os mares", que deixa ambas as leituras abertas.
+****
+
+[[trad-texto-12]]
+=== O Texto de Daniel 12
+
+[[trad-dn12-v1]]
+[discrete]
+==== 12:1
+
+[.trad-voz]
+__Quem fala:__ Continua a fala do mensageiro (10:20–12:4). Nos manuscritos massoréticos, não há divisão entre 11:45 e 12:1.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּבָעֵ֣ת הַהִיא֩ יַעֲמֹ֨ד מִֽיכָאֵ֜ל הַשַּׂ֣ר הַגָּד֗וֹל הָעֹמֵד֮ עַל־בְּנֵ֣י עַמֶּךָ֒ וְהָיְתָה֙ עֵ֣ת צָרָ֔ה אֲשֶׁ֤ר לֹֽא־נִהְיְתָה֙ מִֽהְי֣וֹת גּ֔וֹי עַ֖ד הָעֵ֣ת הַהִ֑יא וּבָעֵ֤ת הַהִיא֙ יִמָּלֵ֣ט עַמְּךָ֔ כָּל־הַנִּמְצָ֖א כָּת֥וּב בַּסֵּֽפֶר׃
+
+|TB (1917)
+|Nesse tempo se levantará Miguel, o grande príncipe que se levanta a favor dos filhos do teu povo; e haverá um tempo de tribulação, qual nunca houve desde que existiu nação até aquele tempo. Naquele tempo livrar-se-á o teu povo, todo aquele que for achado escrito no livro.
+
+|Tradução
+|[.trad-nossa]
+**E naquele [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# se erguerá° Miguel, o grande príncipe, o que está de pé° sobre os filhos do teu povo; e haverá um tempo de angústia qual não houve desde que houve nação até aquele tempo. E naquele tempo escapará o teu povo, todo o que for achado escrito no livro.**
+
+|Notas
+|
+. "Naquele tempo" é o tempo de 11:40–45, que começa "no tempo do fim" (11:40).
+. יַעֲמֹד... הָעֹמֵד: duas vezes o verbo-eixo (°). A TB conserva aqui a repetição ("se levantará... que se levanta"). Ver o Esclarecimento.
+. עַל־בְּנֵי עַמֶּךָ, "sobre os filhos do teu povo", isto é, como protetor. A TB tem "a favor dos".
+. עֵת צָרָה, "tempo de angústia" (cf. Jr 30:7: "tempo de angústia para Jacó").
+. יִמָּלֵט, "escapará", é o verbo de 11:41 ("estes escaparão da sua mão").
+. "Escrito no livro": cf. Êx 32:32–33; Sl 69:28 [hebr. 29]; Ml 3:16; Dn 7:10.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Miguel se ergue
+****
+O verbo-eixo marca os pontos altos da fala. No cap. 10, o príncipe da Pérsia esteve "de pé° contra" o mensageiro (10:13). Em 11:1, o mensageiro "se ergueu°" como sustentáculo de Miguel. O cap. 11 é a história de reis que se erguem° e não ficam de pé° (ver <<trad-amad,O verbo-eixo>>). E o último a erguer-se, depois do rei que "chegará ao seu fim" (11:45), é Miguel. O verbo é o mesmo; o sujeito mudou.
+
+"Naquele tempo" amarra o versículo ao fim do cap. 11, e a falta de divisão nos manuscritos confirma a ligação. Lido sem o corte do capítulo, o texto diz: o rei chega ao seu fim, sem quem o ajude; Miguel se ergue; vem a angústia; e o povo escapa.
+****
+
+[[trad-dn12-v2]]
+[discrete]
+==== 12:2
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְרַבִּ֕ים מִיְּשֵׁנֵ֥י אַדְמַת־עָפָ֖ר יָקִ֑יצוּ אֵ֚לֶּה לְחַיֵּ֣י עוֹלָ֔ם וְאֵ֥לֶּה לַחֲרָפ֖וֹת לְדִרְא֥וֹן עוֹלָֽם׃
+
+|TB (1917)
+|Muitos dos que dormem no pó da terra acordarão, uns para a vida eterna, e outros para a vergonha e confusão sempiterna.
+
+|Tradução
+|[.trad-nossa]
+**E muitos dos que dormem no solo do pó despertarão: estes para vida de eternidade, e aqueles para afrontas, para horror de eternidade.**
+
+|Notas
+|
+. רַבִּים, sem artigo: "muitos", e não "os muitos" (ver <<trad-numero,Número e artigo>>).
+. אַדְמַת־עָפָר, "solo do pó": __ʾădāmâ__ é "solo" (ver <<trad-termos,Termos-chave>>). Cf. Gn 3:19 e Is 26:19 ("despertai e exultai, vós que habitais no pó").
+. חַיֵּי עוֹלָם, "vida de eternidade", não ocorre em nenhum outro lugar do Antigo Testamento.
+. חֲרָפוֹת, "afrontas", é o plural da "afronta" de 11:18.
+. דֵּרָאוֹן, "horror", só aparece aqui e em Is 66:24, o último versículo de Isaías.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: "Estes" e "aqueles"
+****
+A frase admite duas leituras. Na mais comum, "estes" e "aqueles" são duas partes dos "muitos" que despertam: uns para a vida, outros para as afrontas. Na outra, "estes" são os que despertam, para a vida, e "aqueles" os que continuam dormindo, deixados às afrontas. O hebraico não decide, e a tradução conserva a ambiguidade.
+****
+
+[[trad-dn12-v3]]
+[discrete]
+==== 12:3
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְהַ֨מַּשְׂכִּלִ֔ים יַזְהִ֖רוּ כְּזֹ֣הַר הָרָקִ֑יעַ וּמַצְדִּיקֵי֙ הָֽרַבִּ֔ים כַּכּוֹכָבִ֖ים לְעוֹלָ֥ם וָעֶֽד׃
+
+|TB (1917)
+|Os que forem sábios, resplandecerão como o fulgor do firmamento; e os que converterem a muitos para a justiça como as estrelas para todo o sempre.
+
+|Tradução
+|[.trad-nossa]
+**E os entendidos resplandecerão como o resplendor do firmamento; e os que justificam os muitos, como as estrelas, para sempre e eternamente.**
+
+|Notas
+|
+. הַמַּשְׂכִּלִים, "os entendidos": os de 11:33, 35 (ver <<trad-termos,Termos-chave>>). O nome ecoa Is 52:13 ("eis que o meu servo agirá com entendimento", יַשְׂכִּיל).
+. מַצְדִּיקֵי הָרַבִּים, "os que justificam os muitos", com artigo (ver <<trad-numero,Número e artigo>>). Eco de Is 53:11: "o meu servo, o justo, justificará os muitos".
+. יַזְהִרוּ כְּזֹהַר: verbo e substantivo da mesma raiz, "resplandecerão como o resplendor".
+|===
+
+[[trad-dn12-v4]]
+[discrete]
+==== 12:4
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְאַתָּ֣ה דָֽנִיֵּ֗אל סְתֹ֧ם הַדְּבָרִ֛ים וַחֲתֹ֥ם הַסֵּ֖פֶר עַד־עֵ֣ת קֵ֑ץ יְשֹׁטְט֥וּ רַבִּ֖ים וְתִרְבֶּ֥ה הַדָּֽעַת׃
+
+|TB (1917)
+|Tu, porém, Daniel, encerra as palavras, e sela o livro, até o tempo do fim; muitos correrão duma para outra parte, e a ciência se multiplicará.
+
+|Tradução
+|[.trad-nossa]
+**E tu, Daniel, cerra as [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^# e sela o livro até o [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# do [.enl.enl-w-fim.enl-coincid]#^4^fim^1^#. Muitos vaguearão, e o [.enl.enl-w-conhecimento.enl-disputa]#^3^conhecimento# se multiplicará.**
+
+|Notas
+|
+. "Cerra" (סְתֹם): cf. 8:26 ("cerra a visão"). Este versículo fecha a fala que começou em 10:20.
+. עֵת קֵץ, "tempo do fim": 11:35, 40; 12:9.
+. יְשֹׁטְטוּ, "vaguearão, irão de cá para lá", é o verbo de Am 8:12. A TB tem "correrão duma para outra parte". Ver o Esclarecimento.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: "Muitos vaguearão"
+****
+O verbo __šûṭ__ descreve quem anda de um lado para outro, como os olhos do Senhor que "percorrem toda a terra" (2Cr 16:9; Zc 4:10). O paralelo mais próximo é Am 8:12: "andarão de cá para lá buscando a palavra do Senhor, e não a acharão". Lido com Amós, o versículo diz que muitos buscarão a compreensão do que agora fica selado, e que, no tempo do fim, o conhecimento crescerá. 12:10 confirma: "os entendidos compreenderão".
+
+A leitura moderna, que vê aqui o aumento das viagens e da ciência dos nossos dias, não leva em conta esse paralelo. Lido com Amós, o andar de cá para lá é o dos que vão em busca da palavra; no tempo do fim, eles a encontram e a multiplicam.
+
+As versões gregas divergem entre si. Teodocião traz "até que muitos sejam ensinados e o conhecimento se multiplique". A Antiga Grega traz "até que os muitos se enfureçam e a terra se encha de injustiça": leu outra palavra, "o mal" (הָרָעָה), onde o hebraico tem "o conhecimento" (הַדָּעַת).
+****
+
+[[trad-dn12-v5]]
+[discrete]
+==== 12:5
+
+[.trad-voz]
+__Quem fala:__ Daniel volta a narrar, em primeira pessoa (12:5–8).
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְרָאִ֨יתִי֙ אֲנִ֣י דָנִיֵּ֔אל וְהִנֵּ֛ה שְׁנַ֥יִם אֲחֵרִ֖ים עֹמְדִ֑ים אֶחָ֥ד הֵ֨נָּה֙ לִשְׂפַ֣ת הַיְאֹ֔ר וְאֶחָ֥ד הֵ֖נָּה לִשְׂפַ֥ת הַיְאֹֽר׃
+
+|TB (1917)
+|Então eu Daniel olhei, e eis que estavam em pé outros dois, um duma banda à beira do rio, e o outro da outra banda à beira do rio.
+
+|Tradução
+|[.trad-nossa]
+**E [.enl.enl-w-ver.enl-coincid]#^2^vi^1^# eu, Daniel, e eis outros dois de pé°, um aqui, à margem do rio, e um ali, à margem do rio.**
+
+|Notas
+|
+. "Outros dois", além do homem vestido de linhos (v. 6; ver o Esclarecimento a <<trad-dn10-v5,10:5>>).
+. עֹמְדִים, "de pé°": o verbo-eixo.
+. יְאֹר, "rio", é palavra de origem egípcia e, na Bíblia, quase sempre designa o Nilo (Gn 41:1; Êx 1:22). Aqui é o rio de 10:4, o Hidequel.
+|===
+
+[[trad-dn12-v6]]
+[discrete]
+==== 12:6
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַיֹּ֗אמֶר לָאִישׁ֙ לְב֣וּשׁ הַבַּדִּ֔ים אֲשֶׁ֥ר מִמַּ֖עַל לְמֵימֵ֣י הַיְאֹ֑ר עַד־מָתַ֖י קֵ֥ץ הַפְּלָאֽוֹת׃
+
+|TB (1917)
+|Perguntou-se ao homem vestido de linho, que estava por cima das águas do rio: Quanto tempo haverá até o fim destas maravilhas?
+
+|Tradução
+|[.trad-nossa]
+**E ⸢um⸣ disse ao [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# vestido de linhos, que ⸢estava⸣ acima das águas do rio: Até quando ⸢será⸣ o [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# das coisas espantosas?**
+
+|Notas
+|
+. "E disse": o sujeito não é nomeado; supõe-se um dos dois do v. 5. A Antiga Grega tem o plural, "e disseram".
+. מִמַּעַל לְמֵימֵי הַיְאֹר, "acima das águas": o homem está suspenso sobre o rio.
+. הַפְּלָאוֹת, "as coisas espantosas", é da raiz de 11:36 ("falará coisas espantosas"). A pergunta é quando acabarão os feitos do rei de 11:36–45.
+|===
+
+[[trad-dn12-v7]]
+[discrete]
+==== 12:7
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וָאֶשְׁמַ֞ע אֶת־הָאִ֣ישׁ׀ לְב֣וּשׁ הַבַּדִּ֗ים אֲשֶׁ֣ר מִמַּעַל֮ לְמֵימֵ֣י הַיְאֹר֒ וַיָּ֨רֶם יְמִינ֤וֹ וּשְׂמֹאלוֹ֙ אֶל־הַשָּׁמַ֔יִם וַיִּשָּׁבַ֖ע בְּחֵ֣י הָעוֹלָ֑ם כִּי֩ לְמוֹעֵ֨ד מֽוֹעֲדִ֜ים וָחֵ֗צִי וּכְכַלּ֛וֹת נַפֵּ֥ץ יַד־עַם־קֹ֖דֶשׁ תִּכְלֶ֥ינָה כָל־אֵֽלֶּה׃
+
+|TB (1917)
+|Eu ouvi o homem vestido de linho, que estava por cima das águas do rio, quando levantou ao céu a sua mão direita e a mão esquerda, e jurou por aquele que vive eternamente, que isso seria para um tempo, e tempos, e metade dum tempo; quando tiverem acabado de despedaçar o poder do povo santo, cumprir-se-ão todas estas coisas.
+
+|Tradução
+|[.trad-nossa]
+**E ouvi o [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# vestido de linhos, que ⸢estava⸣ acima das águas do rio; e levantou a sua direita e a sua esquerda aos céus, e jurou por aquele que vive pela eternidade: Que ⸢será⸣ para um [.enl.enl-w-prazom.enl-disputa]#^1^prazo marcado^1^#, prazos marcados e metade; e, quando se consumar o despedaçar do [.enl.enl-w-poder.enl-coincid]#^3^poder^1^# do povo [.enl.enl-w-santo.enl-disputa]#^3^santo^2^#, se consumarão todas estas ⸢coisas⸣.**
+
+|Notas
+|
+. As duas mãos erguidas fazem o juramento mais solene (cf. Gn 14:22; Dt 32:40). Ap 10:5–6 retoma a cena.
+. בְּחֵי הָעוֹלָם, "por aquele que vive pela eternidade", isto é, Deus. עוֹלָם é "eternidade", como em 12:2, "vida de eternidade". A mesma fórmula, em aramaico, em 4:34 [aram. 4:31] (ver <<trad-dn4-v34,4:34>>).
+. לְמוֹעֵד מוֹעֲדִים וָחֵצִי: __môʿēd__, "prazo marcado" (ver <<trad-termos,Termos-chave>>), no singular, no plural e "metade". Em 7:25, em aramaico: "um tempo, tempos e metade de um tempo".
+. נַפֵּץ יַד־עַם־קֹדֶשׁ, literalmente "o despedaçar da mão do povo santo"; "mão" é "poder" (cf. 11:41, 42). Há quem corrija o texto para "o poder do que despedaça o povo santo".
+. כָּלָה, "consumar-se", é o verbo de 11:36 ("até que se tenha consumado a indignação").
+|===
+
+[[trad-dn12-v8]]
+[discrete]
+==== 12:8
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַאֲנִ֥י שָׁמַ֖עְתִּי וְלֹ֣א אָבִ֑ין וָאֹ֣מְרָ֔ה אֲדֹנִ֕י מָ֥ה אַחֲרִ֖ית אֵֽלֶּה׃
+
+|TB (1917)
+|Eu ouvi, porém não entendi; então disse eu: Meu senhor, qual será o fim destas coisas?
+
+|Tradução
+|[.trad-nossa]
+**E eu ouvi, e não compreendi; e disse: Meu senhor, qual ⸢será⸣ o termo destas ⸢coisas⸣?**
+
+|Notas
+|
+. "Não compreendi" (לֹא אָבִין): cf. 8:27 ("e não havia quem compreendesse").
+. אַחֲרִית, "termo" (cf. 10:14). A pergunta do v. 6 era pelo "fim" (קֵץ); a de Daniel é pelo "termo".
+|===
+
+[[trad-dn12-v9]]
+[discrete]
+==== 12:9
+
+[.trad-voz]
+__Quem fala:__ Quem responde não é nomeado (12:9–13). Daniel o chama "meu senhor" (v. 8); pelo contexto, é o homem vestido de linhos.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַיֹּ֖אמֶר לֵ֣ךְ דָּנִיֵּ֑אל כִּֽי־סְתֻמִ֧ים וַחֲתֻמִ֛ים הַדְּבָרִ֖ים עַד־עֵ֥ת קֵֽץ׃
+
+|TB (1917)
+|Ele respondeu: Vai-te, Daniel; pois as palavras estão fechadas e seladas até o tempo do fim.
+
+|Tradução
+|[.trad-nossa]
+**E disse: Vai, Daniel, porque cerradas e seladas ⸢estão⸣ as [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^# até o [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# do [.enl.enl-w-fim.enl-coincid]#^4^fim^1^#.**
+
+|Notas
+|
+. Retoma 12:4.
+|===
+
+[[trad-dn12-v10]]
+[discrete]
+==== 12:10
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+יִ֠תְבָּֽרֲרוּ וְיִֽתְלַבְּנ֤וּ וְיִצָּֽרְפוּ֙ רַבִּ֔ים וְהִרְשִׁ֣יעוּ רְשָׁעִ֔ים וְלֹ֥א יָבִ֖ינוּ כָּל־רְשָׁעִ֑ים וְהַמַּשְׂכִּלִ֖ים יָבִֽינוּ׃
+
+|TB (1917)
+|Muitos se purificarão, e se embranquecerão, e serão acrisolados; mas os ímpios procederão impiamente. Nenhum dos ímpios entenderá; porém os que forem sábios, entenderão.
+
+|Tradução
+|[.trad-nossa]
+**Purificar-se-ão, e branquear-se-ão, e serão refinados muitos; e os ímpios agirão impiamente, e nenhum dos ímpios compreenderá; mas os entendidos compreenderão.**
+
+|Notas
+|
+. Os três verbos de 11:35 (refinar, purificar, branquear), agora com sujeito "muitos", sem artigo.
+. וְהִרְשִׁיעוּ רְשָׁעִים, "os ímpios agirão impiamente": cf. 11:32.
+. וְלֹא יָבִינוּ כָּל־רְשָׁעִים: em hebraico, a negação com "todos" quer dizer "nenhum". Em português, "não compreenderão todos" diria o contrário ("alguns compreenderão"); por isso "nenhum dos ímpios compreenderá".
+. "Compreenderão" responde ao "não compreendi" de Daniel (v. 8).
+|===
+
+[[trad-dn12-v11]]
+[discrete]
+==== 12:11
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּמֵעֵת֙ הוּסַ֣ר הַתָּמִ֔יד וְלָתֵ֖ת שִׁקּ֣וּץ שֹׁמֵ֑ם יָמִ֕ים אֶ֖לֶף מָאתַ֥יִם וְתִשְׁעִֽים׃
+
+|TB (1917)
+|Desde o tempo em que o holocausto perpétuo for tirado, e a abominação que assola for estabelecida, haverá mil e duzentos e noventa dias.
+
+|Tradução
+|[.trad-nossa]
+**E, desde o [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# em que for removido o contínuo, e para pôr a abominação desoladora, ⸢haverá⸣ mil duzentos e noventa dias.**
+
+|Notas
+|
+. מֵעֵת, "desde o tempo", marca o ponto a partir do qual se mede. O versículo não dá o outro extremo do prazo nem diz para que lado se conta; no uso comum, "desde" marca o começo.
+. הוּסַר, "for removido", é o passivo da forma causativa de 11:31 ("removerão o contínuo").
+. וְלָתֵת, "e para pôr", é infinitivo, e a sintaxe é dura. Pode querer dizer "e ⸢desde que for⸣ posta" ou "e ⸢até⸣ pôr".
+. שִׁקּוּץ שֹׁמֵם, "abominação desoladora", como em 11:31 (lá מְשׁוֹמֵם) e 9:27. "O contínuo" (הַתָּמִיד): cf. 8:11–13; 11:31.
+|===
+
+[[trad-dn12-v12]]
+[discrete]
+==== 12:12
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+אַשְׁרֵ֥י הַֽמְחַכֶּ֖ה וְיַגִּ֑יעַ לְיָמִ֕ים אֶ֕לֶף שְׁלֹ֥שׁ מֵא֖וֹת שְׁלֹשִׁ֥ים וַחֲמִשָּֽׁה׃
+
+|TB (1917)
+|Bem-aventurado é o que espera, e chega aos mil e trezentos e trinta e cinco dias.
+
+|Tradução
+|[.trad-nossa]
+**Feliz o que espera e [.enl.enl-w-chegar.enl-coincid]#^2^chega^1^# a mil trezentos e trinta e cinco dias.**
+
+|Notas
+|
+. אַשְׁרֵי, "feliz", como em Sl 1:1. A TB tem "bem-aventurado".
+. יַגִּיעַ, "chega", é a forma causativa de נָגַע, "tocar", o verbo da mão que tocou Daniel (10:10, 16, 18).
+. 1335 = 1290 + 45.
+|===
+
+[[trad-dn12-v13]]
+[discrete]
+==== 12:13
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְאַתָּ֖ה לֵ֣ךְ לַקֵּ֑ץ וְתָנ֛וּחַ וְתַעֲמֹ֥ד לְגֹרָלְךָ֖ לְקֵ֥ץ הַיָּמִֽין׃
+
+|TB (1917)
+|Tu, porém, vai-te, até que chegue o fim; pois descansarás, e estarás na tua sorte, ao fim dos dias.
+
+|Tradução
+|[.trad-nossa]
+**E tu, vai para o [.enl.enl-w-fim.enl-coincid]#^4^fim^1^#; e repousarás, e te erguerás° para a tua sorte no fim dos dias.**
+
+|Notas
+|
+. לֵךְ לַקֵּץ, "vai para o fim". A TB tem "vai-te, até que chegue o fim".
+. וְתָנוּחַ, "repousarás": o repouso da morte (cf. Is 57:2).
+. וְתַעֲמֹד, "te erguerás°": o último ° do livro, agora com Daniel por sujeito. Ver o Esclarecimento.
+. גּוֹרָל, "sorte", é o lote da partilha da terra (Js 14:2; 18:6).
+. קֵץ הַיָּמִין, "fim dos dias", com o plural na forma aramaica (-__în__).
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: O último erguer-se
+****
+O verbo que percorreu os três capítulos fecha o livro com Daniel por sujeito. Os reis se ergueram° e não ficaram de pé° (cap. 11); Miguel se erguerá° (12:1); muitos dos que dormem despertarão (12:2); e Daniel, depois de repousar, "se erguerá°" para a sua sorte.
+
+"Te erguerás°" pode também ser lido "permanecerás de pé°", isto é, terás parte firme na partilha. O paralelo com "repousarás" e com 12:2 favorece a ressurreição, e a TB ("estarás na tua sorte") prefere a outra leitura. A tradução conserva o verbo do capítulo.
+****

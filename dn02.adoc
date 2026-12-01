@@ -1,0 +1,1434 @@
+[[tsa-dn2]]
+== Daniel 2
+
+[[trad-dn2-divisao]]
+=== A Divisão do Texto e as Vozes
+
+Daniel 2 é o capítulo em que o livro muda de língua. Começa em hebraico e, no meio do v. 4, depois da palavra "em aramaico", passa ao aramaico, que segue até 7:28. O capítulo tem seis partes:
+
+. **2:1–13**, o sonho do rei, a exigência de que os sábios digam o sonho e a interpretação, e a ordem de os destruir;
+. **2:14–16**, Daniel fala com Arioque e pede ao rei um prazo;
+. **2:17–23**, os companheiros pedem compaixões ao Deus dos céus; o mistério é revelado a Daniel, e Daniel bendiz o Deus dos céus;
+. **2:24–30**, Daniel é levado ao rei e anuncia o que vai dizer;
+. **2:31–45**, o sonho (vv. 31–35) e a interpretação (vv. 36–45);
+. **2:46–49**, o efeito sobre o rei.
+
+O Códice de Leningrado abre parágrafo antes de 2:1 e depois de 2:13, 2:16, 2:24, 2:28, 2:45 e 2:49. Os cortes coincidem com as partes acima, com duas diferenças: o códice deixa o v. 24, em que Daniel vai a Arioque, junto da bênção; e corta a fala de Daniel depois do v. 28, entre o anúncio ("o teu sonho e as visões da tua cabeça… são estes") e o v. 29, que começa o sonho pelos pensamentos do rei.
+
+O narrador fala em terceira pessoa em todo o capítulo. Dentro da narrativa falam o rei, os caldeus, Arioque e Daniel, e a rubrica "Quem fala" marca as mudanças. Duas falas longas de Daniel têm forma própria: a bênção dos vv. 20–23, em versos paralelos, e a exposição do sonho e da interpretação (vv. 27–45), dirigida ao rei. Na exposição, o sonho é narrado com a fórmula das visões de Daniel 7, "estavas vendo" (vv. 31, 34), agora na segunda pessoa.
+
+[[trad-dn2-estruturas]]
+=== O Hebraico e o Aramaico de Daniel 2
+
+[[trad-dn2-lingua]]
+==== A mudança de língua
+
+O v. 4 diz: "E falaram os caldeus ao rei em aramaico" (אֲרָמִית, __ʾărāmît__). O que vem depois dessa palavra está escrito em aramaico. A palavra pode ser lida de dois modos: como parte da narrativa (os caldeus falaram em aramaico) ou como indicação de que dali em diante o texto está em aramaico. As duas coisas são verdadeiras ao mesmo tempo, e o texto não as distingue. O aramaico não acaba quando acaba a fala dos caldeus: continua na narrativa e vai até o fim do cap. 7.
+
+A tabela do v. 4 traz as duas línguas, e as notas indicam onde passa a fronteira.
+
+[[trad-dn2-tempos]]
+==== Tempos e aspectos
+
+O hebraico dos vv. 1–4a segue o sistema descrito em Daniel 10–12: a narrativa usa o __wayyiqtol__ ("e perturbou-se", "e disse", "e vieram", "e ficaram de pé°"). O aramaico segue o sistema descrito em Daniel 7, com estes usos próprios do capítulo:
+
+* **A fórmula da visão** aparece duas vezes na segunda pessoa: חָזֵה הֲוַיְתָ (__ḥāzēh hăwaytā__), "estavas vendo" (vv. 31, 34). É a fórmula de Daniel 7 (7:2 etc.), em que o particípio de "ver" com o perfeito de "ser" apresenta a visão em curso. A tradução a recebe da mesma forma.
+* **"Que viste"** (חֲזַיְתָ, perfeito, vv. 41, 43, 45; e v. 26, "que vi") retoma o sonho já narrado. Distingue-se da fórmula, que o narra.
+* **O particípio na fala** apresenta o que é verdadeiro sempre ou agora: "eu conheço" (v. 8), "o rei pede" (vv. 11, 27), Deus "muda", "remove", "põe de pé°", "dá" (v. 21), "revela", "conhece" (v. 22). A tradução usa o presente.
+* **O imperfeito** aponta para o futuro na interpretação: "se erguerá°" (v. 39), "será" (vv. 40–43), "porá de pé°", "esmigalhará", "ficará de pé°" (v. 44). Também é o modo das condições e das ordens: "se não me fizerdes conhecer… sereis feitos" (v. 5).
+* **"O que há de ser"** (מָה דִּי לֶהֱוֵא, __mâ dî lehĕwēʾ__, vv. 28, 29 duas vezes, 45): o imperfeito de "ser", sempre na mesma fórmula. A tradução lhe dá forma fixa.
+
+[[trad-dn2-passivos]]
+==== Passivos e sujeitos não expressos
+
+O texto cala muitas vezes quem age, e a tradução não supre:
+
+* **passivos:** "sereis feitos em pedaços", "serão postas" (v. 5); "estavam sendo mortos" (v. 13); "foi revelado" (vv. 19, 30); "foi cortada" (vv. 34, 45); "foram esmigalhados" (v. 35); "nenhum lugar foi achado" (v. 35); "não será arruinado", "não será deixado" (v. 44);
+* **plural sem sujeito:** "para que façam conhecer a interpretação ao rei" (v. 30); "estarão misturando-se" (v. 43);
+* **sujeito não repetido:** "e designou" (v. 49), sem nome; quem designa é o rei, a quem Daniel pediu.
+
+O v. 34 tem a pedra "cortada, não por mãos". O texto nega a mão humana, mas não diz quem cortou a pedra. O v. 45 diz que "um Deus grande fez conhecer ao rei" o que há de ser; não diz que cortou a pedra.
+
+[[trad-dn2-genero]]
+==== Gênero e número
+
+* "Reino" (מַלְכוּ, __malkû__) é feminino em aramaico e masculino em português, como em Daniel 7. Os verbos dos reinos (vv. 39–44) são femininos, e "ele ficará de pé°" (v. 44) é, em aramaico, "ela" (וְהִיא), o reino.
+* "Pedra" (אֶבֶן, __ʾeben__) é feminina nas duas línguas: "foi cortada", "feriu", "esmigalhou", "tornou-se" (vv. 34–35, 45).
+* "Imagem" (צְלֵם, __ṣᵉlēm__) é masculino em aramaico e feminino em português. Os pronomes portugueses ("a sua cabeça", "os seus pés") não mostram a diferença.
+* **Dual:** "mãos" (vv. 34, 45, יְדַיִן, __yᵉdayin__) é dual, as duas mãos; "não por mãos" diz que nenhuma mão a cortou.
+* **Plural:** "sonhos" no v. 1 (חֲלֹמוֹת), "os seus sonhos" no v. 2; depois, sempre "um sonho", "o sonho". O texto não explica a passagem do plural ao singular.
+* **"Eternidades"** (עָלְמִין, __ʿālᵉmîn__) está no plural nos vv. 4 e 44, e a tradução o conserva: "por eternidades", "pelas eternidades". No v. 20, "desde a eternidade e até a eternidade" está no singular.
+
+[[trad-dn2-ketiv]]
+==== O que está escrito e o que se lê
+
+O texto de Daniel 2 tem dezessete divergências entre o que __está escrito__ (__ketiv__) e o que __se lê__ (__qere__): vv. 4, 5, 9, 10, 22, 26, 33 (duas), 38, 39 (duas), 40, 41 (duas), 42 (duas) e 43. Quase todas são de grafia: a terminação aramaica onde a escrita tem a hebraica, ou o feminino do pronome "deles" onde a escrita tem o masculino (vv. 33, 41, 42: "parte delas de ferro e parte delas de barro", referido aos pés e aos dedos, femininos). Três tocam o sentido e têm nota: v. 9, onde a escrita tem uma forma causativa e a leitura uma reflexiva; v. 39, onde a escrita ארעא pode ser lida "a terra"; v. 43, onde a leitura acrescenta "e". O texto das tabelas reproduz o que está escrito; a tradução segue o que se lê.
+
+[[trad-dn2-glossario]]
+=== Glossário de Daniel 2
+
+Os termos que Daniel 2 tem em comum com Daniel 7 conservam a tradução fixada lá: __qûm__ "erguer-se°", "ficar de pé°", causativo "pôr de pé°"; __ʿănâ__ … __wᵉʾāmar__ "pronunciou-se e disse"; __ḥăzâ__ "ver", __ḥāzēh hăwaytā__ "estavas vendo"; __ḥēlem__ "sonho"; __ḥezwāʾ__ "visão"; __rēʾš__ "cabeça"; __millâ__ "palavra"; __pᵉšar__ "interpretação"; __rûaḥ__ "espírito", "vento"; __malkû__ "reino"; __šᵉnāʾ__ "mudar"; __ʿiddān__ "tempo"; __zᵉman__ "prazo"; __ʿădāʾ__ causativo "remover"; __yᵉhab__ "dar"; __dᵉqaq__ "esmigalhar"; __parzel__ "ferro", __nᵉḥāš__ "bronze"; __taqqîp̄__ "forte", __yattîr__ "extraordinário", __dᵉḥîl__ "temível"; __zîw__ "brilho"; __rab__ "grande"; __ʾĕnāš__ "homem", __bar__ "filho"; __ʿālam__ "eternidade"; __yᵉqār__ "honra"; __ḥăbal__ "arruinar"; __sᵉlēq__ "subir"; __yaṣṣîb__ "o certo"; __dāt__ "lei"; __ʾăbad__ "destruir"; __qᵉṭal__ "matar"; __nᵉp̄al__ "cair"; __raʿyôn__ "pensamento"; __ḥêwâ__ "fera". Com o hebraico de Daniel 8–12, conservam a tradução: __malkût__ "reino", __ʿāmad__ "ficar de pé°", __higgîd__ "declarar" (aram. __ḥăwāʾ__), __ʾaḥărît__ "termo", __bînâ__ "compreensão", __raḥămîm__ "compaixões", __minḥâ__ "oferta", __geber__ "varão" (aram. __gᵉbar__).
+
+[[trad-dn2-termos]]
+==== Termos-chave
+
+[.trad-glossario,cols="2,2,3,2,4",options="header"]
+|===
+|Original |Transliteração |Português |Em Dn 2 |Observação
+|קוּם |__qûm__ |**erguer-se°**, **ficar de pé°**; causativo: **pôr de pé°** |21, 31, 39, 44 (duas) |O verbo-eixo. Ver <<trad-dn7-qum,O verbo-eixo em aramaico>>. Em hebraico, עָמַד no v. 2.
+|חֵלֶם, חֲלוֹם; חָלַם |__ḥēlem__, __ḥălôm__; __ḥālam__ |**sonho**; **sonhar** |1–7, 9, 26, 28, 36, 45 |__ḥălôm__ e __ḥālam__ no hebraico (vv. 1–3); __ḥēlem__ no aramaico, 11 vezes.
+|פְּשַׁר |__pᵉšar__ |**interpretação** |4–7, 9, 16, 24–26, 30, 36, 45 |13 vezes.
+|רָז |__rāz__ |**mistério** |18, 19, 27–30, 47 (duas) |O que está oculto e só se conhece porque é revelado. 8 vezes.
+|גְּלָא |__gᵉlāʾ__ |**revelar**; passivo: **ser revelado** |19, 22, 28–30, 47 (duas) |"Revelador de mistérios" (vv. 28, 29, 47).
+|יְדַע; causativo |__yᵉdaʿ__ |**conhecer**; causativo: **fazer conhecer** |5, 8, 9, 15, 17, 21–23, 25, 26, 28–30, 45 |17 vezes. O causativo é a ação de quem revela: do rei exigida (vv. 5, 9, 26), de Deus (vv. 23, 28–29, 45).
+|חֲוָא |__ḥăwāʾ__ |**declarar** |4, 6, 7, 9–11, 16, 24, 27 |Como o hebraico __higgîd__ (v. 2; 10:21; 11:2). Distinto de "fazer conhecer".
+|מָה דִּי לֶהֱוֵא |__mâ dî lehĕwēʾ__ |**o que há de ser** |28, 29 (duas), 45 |"Depois disto" (vv. 29, 45); "no termo dos dias" (v. 28).
+|צְלֵם |__ṣᵉlēm__ |**imagem** |31, 32, 34, 35 |A palavra de Dn 3. Ver o Esclarecimento ao v. 31.
+|רֵו |__rēw__ |**aparência** |31 |Distinto de __ḥezwāʾ__, "visão", "aspecto" (7:20). Só aqui e em 3:25.
+|דְּהַב, כְּסַף, נְחָשׁ, פַּרְזֶל, חֲסַף |__dᵉhab__, __kᵉsap̄__, __nᵉḥāš__, __parzel__, __ḥăsap̄__ |**ouro**, **prata**, **bronze**, **ferro**, **barro** |32–35, 38–45 |__Ḥăsap̄__ é o barro cozido, a louça. Ver a nota ao v. 33.
+|טִין |__ṭîn__ |**lodo** |41, 43 |"O barro do lodo": o barro mole, por cozer.
+|דְּקַק |__dᵉqaq__ |**esmigalhar** |34, 35, 40 (duas), 44, 45 |O verbo da quarta fera (7:7, 19, 23).
+|תְּבַר; חֲשַׁל; רְעַע |__tᵉbar__; __ḥăšal__; __rᵉʿaʿ__ |**quebrar**; **triturar**; **esmagar** |42; 40; 40 (duas) |__Tᵉbar__ é o cognato do hebraico __šābar__, "quebrar" (8:7–8, 22, 25; 11:4, 20, 22, 26).
+|אֶבֶן; טוּר |__ʾeben__; __ṭûr__ |**pedra**; **monte** |34, 35, 45 |"Uma pedra… não por mãos" (vv. 34, 45); "um monte grande" (v. 35).
+|גְּזַר |__gᵉzar__ |passivo: **ser cortada**; particípio: **adivinhos** |34, 45; 27 |A mesma raiz. Ver a nota ao v. 27.
+|מְחָא |__mᵉḥāʾ__ |**ferir** |34, 35 |
+|שְׁכַח |__šᵉkaḥ__ |causativo: **achar**; passivo: **ser achado** |25; 35 |"Nenhum lugar foi achado para eles" (v. 35).
+|שְׁלֵט, שַׁלִּיט |__šᵉlēṭ__, __šallîṭ__ |**dominar**; **dominador** |38, 39, 48; 10, 15 |Da raiz de __šolṭān__, "domínio" (7:6, 14). No v. 15, "o oficial do rei" (ver a nota).
+|חִסֶן, תְּקֹף, גְּבוּרָה |__ḥisen__, __tᵉqōp̄__, __gᵉbûrâ__ |**poder**, **força**, **potência** |37; 37; 20, 23 |Três palavras, três palavras portuguesas. __Tᵉqōp̄__ é da raiz de __taqqîp̄__, "forte" (vv. 40, 42).
+|חָכְמָה, חַכִּים |__ḥokmâ__, __ḥakkîm__ |**sabedoria**, **sábio** |20, 21, 23, 30; 12–14, 18, 21, 24, 27, 48 |
+|אֱלָהּ שְׁמַיָּא |__ʾĕlāh šᵉmayyāʾ__ |**o Deus dos céus** |18, 19, 37, 44 |"Um Deus nos céus" (v. 28). "Céus" no plural, como em 7:2.
+|מֶלֶךְ מַלְכַיָּא; מָרֵא מַלְכִין |__melek malkayyāʾ__; __mārēʾ malkîn__ |**rei dos reis**; **Senhor de reis** |37; 47 |O primeiro com artigo, o segundo sem.
+|עָלַם |__ʿālam__ |**eternidade** |4, 20 (duas), 44 (duas) |Plural nos vv. 4 e 44.
+|חֵיוָה |__ḥêwâ__ |**fera** |38 |"As feras do campo". Ver o Esclarecimento ao v. 38.
+|אֱנָשׁ; גְּבַר |__ʾĕnāš__; __gᵉbar__ |**homem**; **varão** |10, 38, 43; 25 |"Os filhos do homem" (v. 38); "a semente do homem" (v. 43).
+|עֲרַב |__ʿărab__ |**misturar**; reflexivo: **misturar-se** |41, 43 (três) |
+|===
+
+[[trad-dn2-texto]]
+=== O Texto de Daniel 2
+
+[[trad-dn2-v1]]
+[discrete]
+==== 2:1
+
+[.trad-voz]
+__Quem fala:__ Narrador, em terceira pessoa.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּבִשְׁנַ֣ת שְׁתַּ֗יִם לְמַלְכוּת֙ נְבֻֽכַדְנֶצַּ֔ר חָלַ֥ם נְבֻֽכַדְנֶצַּ֖ר חֲלֹמ֑וֹת וַתִּתְפָּ֣עֶם רוּח֔וֹ וּשְׁנָת֖וֹ נִהְיְתָ֥ה עָלָֽיו׃
+
+|TB (1917)
+|No segundo ano do reinado de Nabucodonozor, teve Nabucodonozor sonhos; e o seu espírito ficou perturbado, e passou-se-lhe o sono.
+
+|Tradução
+|[.trad-nossa]
+**E no ano segundo do reino de Nabucodonosor, sonhou Nabucodonosor sonhos; e perturbou-se o seu [.enl.enl-w-espirito.enl-sentido]#^2^espírito^1^#, e o seu sono se esgotou sobre ele.**
+
+|Notas
+|
+. בִשְׁנַת שְׁתַּיִם, "no ano segundo": o hebraico usa o cardinal, "no ano dois", como em 7:1 (aramaico) e 11:1. A data é do segundo ano do reino. Em 1:5, 18, a formação de Daniel durou três anos; o texto não diz como as duas datas se conciliam.
+. לְמַלְכוּת, "do reino": __malkût__ é o reino e o tempo em que se reina, como em 8:1. A TB tem "do reinado".
+. חָלַם … חֲלֹמוֹת, "sonhou… sonhos": o verbo e o seu objeto da mesma raiz. "Sonhos" está no plural; a partir do v. 3, o rei fala de "um sonho" (ver <<trad-dn2-genero,Gênero e número>>).
+. וַתִּתְפָּעֶם רוּחוֹ, "e perturbou-se o seu espírito": é a frase de Gn 41:8, dita do faraó depois dos seus sonhos, onde também se chamam os magos (חַרְטֻמִּים) e ninguém os interpreta. O v. 3 repete o verbo em outra forma.
+. וּשְׁנָתוֹ נִהְיְתָה עָלָיו, "e o seu sono se esgotou sobre ele": __nihyᵉtâ__ é a forma passiva de "ser", "foi feito", "aconteceu", a de 8:27 ("fiquei esgotado"). O sentido mais provável é que o sono acabou, isto é, o rei perdeu o sono. A frase é obscura, e a tradução não a resolve. A TB tem "e passou-se-lhe o sono".
+|===
+
+[[trad-dn2-v2]]
+[discrete]
+==== 2:2
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַיֹּ֣אמֶר הַ֠מֶּלֶךְ לִקְרֹ֨א לַֽחַרְטֻמִּ֜ים וְלָֽאַשָּׁפִ֗ים וְלַֽמְכַשְּׁפִים֙ וְלַכַּשְׂדִּ֔ים לְהַגִּ֥יד לַמֶּ֖לֶךְ חֲלֹמֹתָ֑יו וַיָּבֹ֕אוּ וַיַּֽעַמְד֖וּ לִפְנֵ֥י הַמֶּֽלֶךְ׃
+
+|TB (1917)
+|Então o rei mandou chamar os mágicos, e os encantadores, e os feiticeiros, e os caldeus, para que declarassem ao rei os sonhos. Assim vieram e se apresentaram diante do rei.
+
+|Tradução
+|[.trad-nossa]
+**E disse o rei que chamassem os magos, e os encantadores, e os feiticeiros, e os caldeus, para declararem ao rei os seus sonhos; e vieram e ficaram de pé° diante do rei.**
+
+|Notas
+|
+. וַיֹּאמֶר הַמֶּלֶךְ לִקְרֹא, literalmente "e disse o rei para chamar": o infinitivo, sem sujeito. O texto não diz a quem o rei deu a ordem; "que chamassem" conserva a falta do sujeito.
+. Os quatro nomes: חַרְטֻמִּים, "magos", a palavra de Gn 41:8 e de Dn 1:20; אַשָּׁפִים, "encantadores", também em 1:20; מְכַשְּׁפִים, "feiticeiros", só aqui em Daniel; כַּשְׂדִּים, "caldeus", que nomeia aqui uma classe de sábios e não só o povo (cf. 1:4). A lista aramaica do v. 27 tem outros nomes.
+. לְהַגִּיד, "para declararem": o verbo de 10:21 e 11:2 ("a verdade te declararei"). Em aramaico, o mesmo conceito é __ḥăwāʾ__ (v. 4 em diante).
+. וַיַּעַמְדוּ, "e ficaram de pé°": o verbo-eixo do hebraico, __ʿāmad__, a única vez neste capítulo. "Ficar de pé diante do rei" é estar ao seu serviço (cf. 1:5, 19).
+|===
+
+[[trad-dn2-v3]]
+[discrete]
+==== 2:3
+
+[.trad-voz]
+__Quem fala:__ O rei.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַיֹּ֧אמֶר לָהֶ֛ם הַמֶּ֖לֶךְ חֲל֣וֹם חָלָ֑מְתִּי וַתִּפָּ֣עֶם רוּחִ֔י לָדַ֖עַת אֶֽת־הַחֲלֽוֹם׃
+
+|TB (1917)
+|O rei disse-lhes: Tive um sonho, e para saber o sonho está perturbado o meu espírito.
+
+|Tradução
+|[.trad-nossa]
+**E disse-lhes o rei: Um sonho sonhei, e perturbou-se o meu [.enl.enl-w-espirito.enl-sentido]#^2^espírito^1^# para conhecer o sonho.**
+
+|Notas
+|
+. חֲלוֹם חָלָמְתִּי, "um sonho sonhei": o objeto vem antes do verbo, com ênfase.
+. וַתִּפָּעֶם רוּחִי, "e perturbou-se o meu espírito": o verbo do v. 1, numa forma passiva em vez da reflexiva. O português não distingue as duas.
+. לָדַעַת אֶת־הַחֲלוֹם, "para conhecer o sonho": o rei quer conhecer o próprio sonho. O texto não diz, aqui nem adiante, se o rei o esqueceu (ver a nota ao v. 5).
+|===
+
+[[trad-dn2-v4]]
+[discrete]
+==== 2:4
+
+[.trad-voz]
+__Quem fala:__ Narrador; depois, os caldeus.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico e aramaico
+|[.heb]
+וַֽיְדַבְּר֧וּ הַכַּשְׂדִּ֛ים לַמֶּ֖לֶךְ אֲרָמִ֑ית מַלְכָּא֙ לְעָלְמִ֣ין חֱיִ֔י אֱמַ֥ר חֶלְמָ֛א לעבדיך וּפִשְׁרָ֥א נְחַוֵּֽא׃
+
+|TB (1917)
+|Os caldeus disseram ao rei em aramaico: Ó rei, vive eternamente; dize aos teus servos o sonho, e mostraremos a interpretação.
+
+|Tradução
+|[.trad-nossa]
+**E falaram os caldeus ao rei em aramaico: Ó rei, vive por eternidades! Dize o sonho aos teus servos, e a interpretação declararemos.**
+
+|Notas
+|
+. O hebraico vai até אֲרָמִית, "em aramaico"; o que vem depois está em aramaico, até 7:28 (ver <<trad-dn2-lingua,A mudança de língua>>).
+. מַלְכָּא לְעָלְמִין חֱיִי, "ó rei, vive por eternidades!": a saudação da corte, que volta em 3:9; 5:10; 6:6, 21 [aram. 6:7, 22]. __ʿĀlᵉmîn__ é o plural de __ʿālam__, "eternidade" (7:14, 18, 27). A TB tem "vive eternamente".
+. לְעַבְדָךְ, "aos teus servos": o que está escrito tem o singular de "servos" com um sufixo que a leitura corrige; o sentido é o mesmo.
+. פִשְׁרָא, "a interpretação": a palavra de 7:16. É a chave do capítulo: 13 vezes, com "sonho" (11 vezes) e "mistério" (8 vezes).
+. נְחַוֵּא, "declararemos": o conceito do hebraico __higgîd__ do v. 2.
+|===
+
+[[trad-dn2-v5]]
+[discrete]
+==== 2:5
+
+[.trad-voz]
+__Quem fala:__ O rei.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+עָנֵ֤ה מַלְכָּא֙ וְאָמַ֣ר לכשדיא מִלְּתָ֖א מִנִּ֣י אַזְדָּ֑א הֵ֣ן לָ֤א תְהֽוֹדְעוּנַּ֨נִי֙ חֶלְמָ֣א וּפִשְׁרֵ֔הּ הַדָּמִין֙ תִּתְעַבְד֔וּן וּבָתֵּיכ֖וֹן נְוָלִ֥י יִתְּשָׂמֽוּן׃
+
+|TB (1917)
+|Respondeu o rei aos caldeus: A coisa já me fugiu da memória; se não me fizerdes saber o sonho e a sua interpretação, sereis despedaçados, e as vossas casas serão feitas um monturo.
+
+|Tradução
+|[.trad-nossa]
+**O rei pronunciou-se e disse aos caldeus: A [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^#, da minha parte, ⸢está⸣ firme: se não me fizerdes conhecer o sonho e a sua interpretação, em pedaços sereis feitos, e as vossas casas serão postas ⸢em⸣ monturo.**
+
+|Notas
+|
+. עָנֵה … וְאָמַר, "pronunciou-se e disse": a fórmula com que o aramaico de Daniel abre uma fala, que a tradução verte sempre do mesmo modo (ver a nota a 7:2). Aqui não há pergunta a que o rei responda.
+. מִלְּתָא מִנִּי אַזְדָּא, "a palavra, da minha parte, ⸢está⸣ firme": __ʾazdāʾ__ é palavra persa, e só ocorre aqui e no v. 8. O mais provável é que signifique "certa, publicada, decidida": o rei já deu a sua sentença. Mas a palavra foi lida também como verbo, "foi-se de mim", isto é, "esqueci-a", e é essa a leitura da TB ("A coisa já me fugiu da memória"). As duas leituras dão sentidos diferentes ao capítulo: na primeira, o rei sabe o sonho e põe os sábios à prova (cf. v. 9); na segunda, esqueceu-o. O texto não diz, em lugar nenhum, que o rei esqueceu o sonho. Ver o Esclarecimento.
+. תְהוֹדְעוּנַּנִי, "me fizerdes conhecer": o causativo de "conhecer", o verbo do capítulo para o ato de revelar (ver <<trad-dn2-termos,Termos-chave>>).
+. הַדָּמִין תִּתְעַבְדוּן, "em pedaços sereis feitos": __haddāmîn__, outra palavra persa, é "membros", "pedaços"; o verbo é o passivo de "fazer". Volta em 3:29.
+. וּבָתֵּיכוֹן נְוָלִי יִתְּשָׂמוּן, "e as vossas casas serão postas ⸢em⸣ monturo": "monturo" (__nᵉwālî__) é palavra de sentido incerto, talvez "monte de entulho" ou "latrina". Volta em 3:29; cf. Ed 6:11.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: O rei esqueceu o sonho?
+****
+Muitas traduções, como a TB, dizem no v. 5 que o sonho "fugiu da memória" do rei. Essa leitura depende só da palavra __ʾazdāʾ__ (vv. 5, 8), que pode ser lida de dois modos:
+
+* **"está firme, decidida"**, a partir de uma palavra persa que significa "conhecido, certo". A frase anuncia a sentença que se segue: "se não me fizerdes conhecer… sereis feitos em pedaços". É a leitura da tradução.
+* **"foi-se de mim"**, a partir do verbo aramaico __ʾăzal__, "ir". O rei teria esquecido o sonho.
+
+O resto do capítulo não decide. A favor da primeira leitura: o rei diz que os sábios querem "comprar o tempo" (v. 8) e exige o sonho para "conhecer que a sua interpretação me declarareis" (v. 9), como prova de que não mentem; e Daniel diz ao rei "o que viste" (vv. 41, 43, 45), sem que o rei mostre surpresa de reconhecer o sonho. A favor da segunda: o rei disse que o espírito se perturbou "para conhecer o sonho" (v. 3). A tradução diz "firme" e deixa a outra leitura na nota.
+****
+
+[[trad-dn2-v6]]
+[discrete]
+==== 2:6
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְהֵ֨ן חֶלְמָ֤א וּפִשְׁרֵהּ֙ תְּֽהַחֲוֺ֔ן מַתְּנָ֤ן וּנְבִזְבָּה֙ וִיקָ֣ר שַׂגִּ֔יא תְּקַבְּל֖וּן מִן־קֳדָמָ֑י לָהֵ֕ן חֶלְמָ֥א וּפִשְׁרֵ֖הּ הַחֲוֺֽנִי׃
+
+|TB (1917)
+|Mas se mostrardes o sonho e a sua interpretação, recebereis de mim dádivas e prêmios e grande honra; portanto mostrai-me o sonho e a sua interpretação.
+
+|Tradução
+|[.trad-nossa]
+**E se o sonho e a sua interpretação declarardes, presentes, e recompensa, e honra muita recebereis de diante de mim. Portanto, o sonho e a sua interpretação declarai-me.**
+
+|Notas
+|
+. מַתְּנָן וּנְבִזְבָּה וִיקָר שַׂגִּיא, "presentes, e recompensa, e honra muita": __yᵉqār__, "honra", é a palavra de 7:14 e do v. 37 deste capítulo. "Recompensa" (__nᵉbizbâ__) só aparece aqui e em 5:17. Os "presentes" voltam no v. 48, dados a Daniel.
+. שַׂגִּיא, "muita": o adjetivo de quantidade, como em 7:5 ("muita carne"). É distinto de __rab__, "grande".
+. מִן־קֳדָמָי, "de diante de mim": __qŏdām__, "diante", é a preposição da corte; volta nos vv. 9–11, 24–25, 27, 36.
+. לָהֵן, "portanto": a palavra conclui a condição. A mesma palavra é "senão" nos vv. 11 e 30.
+|===
+
+[[trad-dn2-v7]]
+[discrete]
+==== 2:7
+
+[.trad-voz]
+__Quem fala:__ Os caldeus.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+עֲנ֥וֹ תִנְיָנ֖וּת וְאָמְרִ֑ין מַלְכָּ֕א חֶלְמָ֛א יֵאמַ֥ר לְעַבְד֖וֹהִי וּפִשְׁרָ֥ה נְהַחֲוֵֽה׃
+
+|TB (1917)
+|Responderam pela segunda vez: Diga o rei aos seus servos o sonho, e lhe mostraremos a interpretação.
+
+|Tradução
+|[.trad-nossa]
+**Pronunciaram-se pela segunda vez e diziam: Que o rei diga o sonho aos seus servos, e a interpretação declararemos.**
+
+|Notas
+|
+. עֲנוֹ … וְאָמְרִין, "pronunciaram-se… e diziam": a fórmula do v. 5, com o perfeito no primeiro verbo e o particípio no segundo. O particípio apresenta a fala como continuada; daí o imperfeito "diziam". Também no v. 10.
+. תִנְיָנוּת, "pela segunda vez": só aqui. É da raiz de "segunda", a fera de 7:5.
+. מַלְכָּא חֶלְמָא יֵאמַר, "que o rei diga o sonho": a terceira pessoa, por deferência. A TB tem "Diga o rei".
+|===
+
+[[trad-dn2-v8]]
+[discrete]
+==== 2:8
+
+[.trad-voz]
+__Quem fala:__ O rei.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+עָנֵ֤ה מַלְכָּא֙ וְאָמַ֔ר מִן־יַצִּיב֙ יָדַ֣ע אֲנָ֔ה דִּ֥י עִדָּנָ֖א אַנְתּ֣וּן זָבְנִ֑ין כָּל־קֳבֵל֙ דִּ֣י חֲזֵית֔וֹן דִּ֥י אַזְדָּ֖א מִנִּ֥י מִלְּתָֽא׃
+
+|TB (1917)
+|Respondeu o rei: Certamente eu sei que quereis ganhar tempo, porque vedes que a coisa já me fugiu da memória.
+
+|Tradução
+|[.trad-nossa]
+**O rei pronunciou-se e disse: Com certeza conheço eu que estais comprando o [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^#, visto que [.enl.enl-w-ver.enl-coincid]#^2^vistes^1^# que a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^#, da minha parte, ⸢está⸣ firme.**
+
+|Notas
+|
+. מִן־יַצִּיב, "com certeza": literalmente "do certo". __Yaṣṣîb__ é "o certo" de 7:16, 19, e volta no v. 45: "e certo ⸢é⸣ o sonho".
+. עִדָּנָא אַנְתּוּן זָבְנִין, "estais comprando o tempo": ganhar tempo. "O tempo" (__ʿiddānāʾ__) é a palavra de 7:12, 25 e dos vv. 9 e 21. O particípio é presente.
+. כָּל־קֳבֵל דִּי, "visto que": a locução causal do aramaico de Daniel (vv. 10, 40, 41, 45). Com "isto", כָּל־קֳבֵל דְּנָה, é "por causa disto" (vv. 12, 24).
+. "Vistes que a palavra… ⸢está⸣ firme": a frase do v. 5 (ver o Esclarecimento ao v. 5). Na leitura da TB, "vedes que a coisa me fugiu da memória".
+|===
+
+[[trad-dn2-v9]]
+[discrete]
+==== 2:9
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+דִּ֣י הֵן־חֶלְמָא֩ לָ֨א תְהֽוֹדְעֻנַּ֜נִי חֲדָה־הִ֣יא דָֽתְכ֗וֹן וּמִלָּ֨ה כִדְבָ֤ה וּשְׁחִיתָה֙ הזמנתון לְמֵאמַ֣ר קָֽדָמַ֔י עַ֛ד דִּ֥י עִדָּנָ֖א יִשְׁתַּנֵּ֑א לָהֵ֗ן חֶלְמָא֙ אֱמַ֣רוּ לִ֔י וְֽאִנְדַּ֕ע דִּ֥י פִשְׁרֵ֖הּ תְּהַחֲוֻנַּֽנִי׃
+
+|TB (1917)
+|Mas se não me fizerdes saber o sonho, não há para vós senão uma só lei; pois tendes preparado palavras mentirosas e corruptas para as proferir na minha presença, até que se mude o tempo. Portanto dize-me o sonho, e saberei se me podeis mostrar a sua interpretação.
+
+|Tradução
+|[.trad-nossa]
+**Que, se o sonho não me fizerdes conhecer, uma só é a vossa lei; e [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# mentirosa e corrupta vos aprazastes para dizer diante de mim, até que o [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# se mude. Portanto, o sonho dizei-me, e conhecerei que a sua interpretação me declarareis.**
+
+|Notas
+|
+. חֲדָה הִיא דָתְכוֹן, "uma só é a vossa lei": __dāt__ é a "lei" de 7:25 e dos vv. 13 e 15, onde é a ordem do rei. Aqui é a sentença que cabe aos sábios: uma só, a do v. 5. A TB tem "não há senão uma sentença para vós".
+. מִלָּה כִדְבָה וּשְׁחִיתָה, "palavra mentirosa e corrupta": __šᵉḥîtâ__ é particípio passivo de __šᵉḥat__, "corromper". O substantivo da mesma raiz volta em 6:4 [aram. 6:5], "nenhuma corrupção". Em hebraico, a raiz é a de "arruinar" (8:24–25; 9:26; 11:17).
+. הזמנתון, "vos aprazastes": o verbo é da raiz de __zᵉman__, "prazo" (v. 16; 7:12, 22, 25): combinar um prazo, combinar entre si. O que está escrito tem a forma causativa ("aprazastes"); o que se lê, a reflexiva ("vos aprazastes"). "Aprazar" conserva a raiz.
+. עַד דִּי עִדָּנָא יִשְׁתַּנֵּא, "até que o tempo se mude": a forma reflexiva de __šᵉnāʾ__, "mudar", a de 7:28. O tempo e a sua mudança voltam na bênção do v. 21: Deus "muda os tempos e os prazos".
+. וְאִנְדַּע דִּי פִשְׁרֵהּ תְּהַחֲוֻנַּנִי, "e conhecerei que a sua interpretação me declarareis": o sonho dito será a prova de que a interpretação é verdadeira.
+|===
+
+[[trad-dn2-v10]]
+[discrete]
+==== 2:10
+
+[.trad-voz]
+__Quem fala:__ Os caldeus.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+עֲנ֨וֹ כשדיא קֳדָם־מַלְכָּא֙ וְאָ֣מְרִ֔ין לָֽא־אִיתַ֤י אֲנָשׁ֙ עַל־יַבֶּשְׁתָּ֔א דִּ֚י מִלַּ֣ת מַלְכָּ֔א יוּכַ֖ל לְהַחֲוָיָ֑ה כָּל־קֳבֵ֗ל דִּ֚י כָּל־מֶ֨לֶךְ֙ רַ֣ב וְשַׁלִּ֔יט מִלָּ֤ה כִדְנָה֙ לָ֣א שְׁאֵ֔ל לְכָל־חַרְטֹּ֖ם וְאָשַׁ֥ף וְכַשְׂדָּֽי׃
+
+|TB (1917)
+|Responderam os caldeus na presença do rei: Não há homem sobre a terra que possa mostrar a questão do rei; porquanto nenhum rei nem senhor, nem régulo tem feito semelhante pedido a qualquer mágico, ou encantador, ou caldeu.
+
+|Tradução
+|[.trad-nossa]
+**Os caldeus pronunciaram-se diante do rei e diziam: Não há [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# sobre a terra seca que a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# do rei possa declarar; visto que nenhum rei, grande e [.enl.enl-w-dominar.enl-coincid]#^2^dominador#, palavra como esta pediu a mago algum, e encantador, e caldeu.**
+
+|Notas
+|
+. לָא־אִיתַי אֲנָשׁ, "não há homem": __ʾĕnāš__, a palavra de 7:4, 8, 13. O v. 11 dirá quem pode: "os deuses".
+. עַל־יַבֶּשְׁתָּא, "sobre a terra seca": só aqui no aramaico de Daniel. É a terra firme, em oposição ao mar (cf. o hebraico de Gn 1:9–10). Distinto de __ʾarʿāʾ__, "a terra" (vv. 35, 39).
+. מֶלֶךְ רַב וְשַׁלִּיט, "rei, grande e dominador": __šallîṭ__ é da raiz de __šolṭān__, "domínio" (7:6, 14), e de "dominar" (vv. 38, 39, 48). Volta em 4:17, 25 [aram. 4:14, 22] etc., dito do Altíssimo. A TB tem "rei, grande ou poderoso".
+. לְכָל־חַרְטֹּם וְאָשַׁף וְכַשְׂדָּי, "a mago algum, e encantador, e caldeu": o singular e o "e" de cada termo, como no original. Três dos quatro nomes do v. 2.
+|===
+
+[[trad-dn2-v11]]
+[discrete]
+==== 2:11
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וּמִלְּתָ֨א דִֽי־מַלְכָּ֤ה שָׁאֵל֙ יַקִּירָ֔ה וְאָחֳרָן֙ לָ֣א אִיתַ֔י דִּ֥י יְחַוִּנַּ֖הּ קֳדָ֣ם מַלְכָּ֑א לָהֵ֣ן אֱלָהִ֔ין דִּ֚י מְדָ֣רְה֔וֹן עִם־בִּשְׂרָ֖א לָ֥א אִיתֽוֹהִי׃
+
+|TB (1917)
+|É coisa rara a que o rei exige, e não há outro que a possa mostrar na presença do rei, senão os deuses, cuja morada não é com a carne.
+
+|Tradução
+|[.trad-nossa]
+**E a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# que o rei pede ⸢é⸣ difícil, e outro não há que a declare diante do rei, senão os deuses, cuja morada não é com a carne.**
+
+|Notas
+|
+. שָׁאֵל, "pede": o particípio, presente. O perfeito do v. 10 ("pediu") é o que nenhum rei fez; o particípio é o que este rei faz.
+. יַקִּירָה, "difícil": literalmente "pesada". É da raiz de __yᵉqār__, "honra" (v. 6), e o sentido comum é "preciosa, de peso". Aqui o peso é a dificuldade. A TB tem "difícil".
+. אֱלָהִין, "deuses": o plural de __ʾĕlāh__, "Deus" (v. 18). Os caldeus falam de deuses; Daniel falará de "um Deus nos céus" (v. 28).
+. דִּי מְדָרְהוֹן עִם־בִּשְׂרָא לָא אִיתוֹהִי, "cuja morada não é com a carne": __bᵉśar__, "carne", é a palavra de 7:5. Aqui designa o homem mortal. O v. 22 dirá do Deus de Daniel que "a luz pousa com ele".
+|===
+
+[[trad-dn2-v12]]
+[discrete]
+==== 2:12
+
+[.trad-voz]
+__Quem fala:__ Narrador.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+כָּל־קֳבֵ֣ל דְּנָ֔ה מַלְכָּ֕א בְּנַ֖ס וּקְצַ֣ף שַׂגִּ֑יא וַאֲמַר֙ לְה֣וֹבָדָ֔ה לְכֹ֖ל חַכִּימֵ֥י בָבֶֽל׃
+
+|TB (1917)
+|Por esta razão ficou o rei irado e em extremo furioso, e ordenou que perecessem todos os sábios de Babilônia.
+
+|Tradução
+|[.trad-nossa]
+**Por causa disto, o rei enraiveceu-se e irou-se muito, e disse que [.enl.enl-w-destruir.enl-disputa]#^1^destruíssem^2^# todos os sábios da Babilônia.**
+
+|Notas
+|
+. בְּנַס וּקְצַף שַׂגִּיא, "enraiveceu-se e irou-se muito": dois verbos; __bᵉnas__ só aparece aqui, e __qᵉṣap̄__ tem o substantivo em Ed 7:23 ("ira"). São distintos de __rᵉgaz__, "cólera", e de __ḥĕmāʾ__, "furor" (3:13, 19). A TB tem "irou-se e enfureceu-se muito".
+. וַאֲמַר לְהוֹבָדָה, literalmente "e disse para destruir": o infinitivo, sem sujeito, como no hebraico do v. 2. "Destruir" é o verbo de 7:11, 26 (__ʾăbad__). Volta nos vv. 18 e 24.
+. "Todos os sábios da Babilônia": __ḥakkîm__, "sábio", é o nome geral da classe. O v. 13 inclui nela Daniel e os seus companheiros.
+|===
+
+[[trad-dn2-v13]]
+[discrete]
+==== 2:13
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְדָתָ֣א נֶפְקַ֔ת וְחַכִּֽימַיָּ֖א מִֽתְקַטְּלִ֑ין וּבְע֛וֹ דָּנִיֵּ֥אל וְחַבְר֖וֹהִי לְהִתְקְטָלָֽה׃
+
+|TB (1917)
+|Assim saiu o decreto, e os sábios estavam para serem mortos; e buscaram a Daniel e seus companheiros, para que fossem mortos.
+
+|Tradução
+|[.trad-nossa]
+**E a lei saiu, e os sábios ⸢estavam⸣ sendo mortos; e buscaram Daniel e os seus companheiros para serem mortos.**
+
+|Notas
+|
+. וְדָתָא נֶפְקַת, "e a lei saiu": __dāt__, "lei" (v. 9), é aqui a ordem do rei, publicada. "Sair" é o verbo de Arioque no v. 14 ("que saíra para matar").
+. וְחַכִּימַיָּא מִתְקַטְּלִין, "e os sábios ⸢estavam⸣ sendo mortos": o particípio passivo de __qᵉṭal__, "matar" (7:11). Pode querer dizer que a execução já começara, ou que estava para começar. A tradução conserva o particípio; a TB tem "os sábios iam ser mortos".
+. וּבְעוֹ, "e buscaram": o verbo é __bᵉʿāʾ__, que no resto do capítulo é "pedir" (vv. 16, 18, 23, 49). Aqui o sentido é "procurar", e a tradução segue o sentido; a nota registra que é o mesmo verbo. O sujeito não é expresso.
+. "Daniel e os seus companheiros" aparecem aqui pela primeira vez neste capítulo, sem apresentação: o leitor os conhece do cap. 1. Os nomes vêm no v. 17.
+|===
+
+[[trad-dn2-v14]]
+[discrete]
+==== 2:14
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+בֵּאדַ֣יִן דָּנִיֵּ֗אל הֲתִיב֙ עֵטָ֣א וּטְעֵ֔ם לְאַרְי֕וֹךְ רַב־טַבָּחַיָּ֖א דִּ֣י מַלְכָּ֑א דִּ֚י נְפַ֣ק לְקַטָּלָ֔ה לְחַכִּימֵ֖י בָּבֶֽל׃
+
+|TB (1917)
+|Então Daniel respondeu avisada e prudentemente a Arioque, capitão da guarda do rei, que tinha saído para matar os sábios de Babilônia;
+
+|Tradução
+|[.trad-nossa]
+**Então Daniel respondeu com conselho e discernimento a Arioque, o chefe dos guardas do rei, que saíra para matar os sábios da Babilônia.**
+
+|Notas
+|
+. הֲתִיב עֵטָא וּטְעֵם, "respondeu com conselho e discernimento": literalmente "fez voltar conselho e discernimento", a forma causativa de __tûb__, "voltar". __Ṭᵉʿēm__ é o juízo, o bom senso, e também o decreto de um rei (3:10, 29; 4:6 [aram. 4:3]; 6:26 [aram. 6:27]). Aqui o sentido é o primeiro, e a tradução usa "discernimento" (ver <<trad-dn2-termos,Termos-chave>>). A TB tem "falou avisada e prudentemente".
+. רַב־טַבָּחַיָּא, "o chefe dos guardas": __ṭabbāḥ__ é, pela raiz, "o que abate", o carniceiro ou o cozinheiro. Como título, designa a guarda do rei: é o "capitão da guarda" de Potifar (Gn 37:36, em hebraico). __Rab__ é "grande" e, como título, "chefe" (v. 48).
+. "Que saíra para matar": __qaṭṭālâ__, o infinitivo de "matar", na forma intensiva.
+|===
+
+[[trad-dn2-v15]]
+[discrete]
+==== 2:15
+
+[.trad-voz]
+__Quem fala:__ Daniel.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+עָנֵ֣ה וְאָמַ֗ר לְאַרְיוֹךְ֙ שַׁלִּיטָ֣א דִֽי־מַלְכָּ֔א עַל־מָ֥ה דָתָ֛א מְהַחְצְפָ֖ה מִן־קֳדָ֣ם מַלְכָּ֑א אֱדַ֣יִן מִלְּתָ֔א הוֹדַ֥ע אַרְי֖וֹךְ לְדָנִיֵּֽאל׃
+
+|TB (1917)
+|sim respondeu e perguntou a Arioque, capitão do rei: Por que razão é o decreto tão urgente da parte do rei? Então Arioque fez saber a coisa a Daniel.
+
+|Tradução
+|[.trad-nossa]
+**Pronunciou-se e disse a Arioque, o oficial do rei: Por que a lei ⸢é⸣ tão severa de diante do rei? Então Arioque fez conhecer a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# a Daniel.**
+
+|Notas
+|
+. שַׁלִּיטָא דִּי־מַלְכָּא, "o oficial do rei": __šallîṭ__ é "dominador" (v. 10), o que tem domínio. Aqui é o título de quem exerce domínio em nome do rei, e "o dominador do rei" diria em português o contrário, que Arioque domina o rei. Por isso a tradução usa aqui "oficial", e a nota registra a palavra (ver <<trad-dn2-termos,Termos-chave>>).
+. מְהַחְצְפָה, "tão severa": particípio causativo de __ḥăṣap̄__, "ser duro, insolente". Volta em 3:22, onde a palavra do rei é "severa" e a fornalha, aquecida demais. A TB tem "tão urgente".
+. מִן־קֳדָם מַלְכָּא, "de diante do rei": a ordem vem da presença do rei.
+. מִלְּתָא הוֹדַע, "fez conhecer a palavra": o verbo de toda a revelação do capítulo (vv. 23, 28–30, 45) aparece aqui para uma informação comum.
+|===
+
+[[trad-dn2-v16]]
+[discrete]
+==== 2:16
+
+[.trad-voz]
+__Quem fala:__ Narrador.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְדָ֣נִיֵּ֔אל עַ֖ל וּבְעָ֣ה מִן־מַלְכָּ֑א דִּ֚י זְמָ֣ן יִנְתֵּן־לֵ֔הּ וּפִשְׁרָ֖א לְהַֽחֲוָיָ֥ה לְמַלְכָּֽא׃
+
+|TB (1917)
+|Entrando Daniel, pediu ao rei que lhe designasse o tempo, e que ele mostraria ao rei a interpretação.
+
+|Tradução
+|[.trad-nossa]
+**E Daniel entrou e pediu ao rei que lhe desse [.enl.enl-w-prazo.enl-disputa]#^1^prazo^2^#, e a interpretação declararia ao rei.**
+
+|Notas
+|
+. עַל, "entrou": __ʿălal__, "entrar", volta no v. 24, e no causativo, "fazer entrar", nos vv. 24 (Daniel a Arioque) e 25 (Arioque com Daniel).
+. דִּי זְמָן יִנְתֵּן־לֵהּ, "que lhe desse prazo": __zᵉman__, a palavra de 7:12, 22, 25 e do v. 21. É o prazo determinado. O rei acusou os caldeus de querer "comprar o tempo" (v. 8); a Daniel, segundo o texto dá a entender, concedeu um prazo. O texto não diz que o rei o concedeu.
+. וּפִשְׁרָא לְהַחֲוָיָה לְמַלְכָּא, literalmente "e a interpretação, para declarar ao rei": o infinitivo depende de "pediu". O texto não diz se Daniel prometeu declarar ou se pediu tempo para declarar.
+|===
+
+[[trad-dn2-v17]]
+[discrete]
+==== 2:17
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+אֱדַ֥יִן דָּֽנִיֵּ֖אל לְבַיְתֵ֣הּ אֲזַ֑ל וְ֠לַחֲנַנְיָה מִֽישָׁאֵ֧ל וַעֲזַרְיָ֛ה חַבְר֖וֹהִי מִלְּתָ֥א הוֹדַֽע׃
+
+|TB (1917)
+|Então Daniel foi para casa, e fez saber a coisa a Hananias, Misael e Azarias, seus companheiros,
+
+|Tradução
+|[.trad-nossa]
+**Então Daniel foi para a sua casa, e a Hananias, Misael e Azarias, os seus companheiros, fez conhecer a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^#,**
+
+|Notas
+|
+. Os três companheiros recebem aqui os nomes hebraicos (cf. 1:6–7). No v. 49 e no cap. 3 vêm os babilônicos: Sadraque, Mesaque e Abede-Nego.
+. A frase continua no v. 18 sem pausa: o que Daniel fez conhecer tinha um fim.
+|===
+
+[[trad-dn2-v18]]
+[discrete]
+==== 2:18
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְרַחֲמִ֗ין לְמִבְעֵא֙ מִן־קֳדָם֙ אֱלָ֣הּ שְׁמַיָּ֔א עַל־רָזָ֖ה דְּנָ֑ה דִּ֣י לָ֤א יְהֹֽבְדוּן֙ דָּנִיֵּ֣אל וְחַבְר֔וֹהִי עִם־שְׁאָ֖ר חַכִּימֵ֥י בָבֶֽל׃
+
+|TB (1917)
+|para que pedissem misericórdia ao Deus do céu no tocante a este segredo; a fim de que Daniel e seus companheiros não perecessem juntamente com o resto dos sábios de Babilônia.
+
+|Tradução
+|[.trad-nossa]
+**e ⸢que⸣ pedissem compaixões de diante do Deus dos céus acerca deste mistério, para que não [.enl.enl-w-destruir.enl-disputa]#^1^destruíssem^2^# Daniel e os seus companheiros com o resto dos sábios da Babilônia.**
+
+|Notas
+|
+. וְרַחֲמִין לְמִבְעֵא, literalmente "e compaixões, para pedir": o infinitivo sem sujeito. O texto não diz se pediu Daniel com eles ou se só eles pediram. "Compaixões" (__raḥămîn__) é a palavra do hebraico de 9:9, 18, no plural.
+. אֱלָהּ שְׁמַיָּא, "o Deus dos céus": o título volta nos vv. 19, 37, 44. "Céus" no plural, como em 7:2, 13.
+. רָזָה, "mistério": a primeira das oito ocorrências do capítulo. __Rāz__ é palavra persa: o segredo que não se alcança por arte humana. É distinto de "o que está escondido" (v. 22). A TB tem "segredo".
+. דִּי לָא יְהֹבְדוּן, "para que não destruíssem": plural sem sujeito. O texto não diz quem destruiria; a ordem é do rei (v. 12), e os executores, os de Arioque (v. 14).
+. שְׁאָר, "o resto": a palavra de 7:7, 12, 19.
+|===
+
+[[trad-dn2-v19]]
+[discrete]
+==== 2:19
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+אֱדַ֗יִן לְדָנִיֵּ֛אל בְּחֶזְוָ֥א דִֽי־לֵילְיָ֖א רָזָ֣ה גֲלִ֑י אֱדַ֨יִן֙ דָּֽנִיֵּ֔אל בָּרִ֖ךְ לֶאֱלָ֥הּ שְׁמַיָּֽא׃
+
+|TB (1917)
+|Então foi o segredo revelado a Daniel numa visão noturna. Depois Daniel bendisse ao Deus do céu.
+
+|Tradução
+|[.trad-nossa]
+**Então a Daniel, na visão da noite, o mistério foi revelado. Então Daniel bendisse o Deus dos céus.**
+
+|Notas
+|
+. בְּחֶזְוָא דִּי־לֵילְיָא, "na visão da noite": __ḥezwāʾ__, "visão", a palavra de 7:2, 7, 13. O texto não diz se foi sonho; diz "visão".
+. גֲלִי, "foi revelado": passivo sem agente. O revelador será nomeado no v. 28.
+. בָּרִךְ, "bendisse": a forma intensiva de __bᵉrak__. Volta no v. 20, no passivo: "seja… bendito".
+|===
+
+[[trad-dn2-v20]]
+[discrete]
+==== 2:20
+
+[.trad-voz]
+__Quem fala:__ Daniel, em versos, até o v. 23.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+עָנֵ֤ה דָֽנִיֵּאל֙ וְאָמַ֔ר לֶהֱוֵ֨א שְׁמֵ֤הּ דִּֽי־אֱלָהָא֙ מְבָרַ֔ךְ מִן־עָלְמָ֖א וְעַ֣ד־עָלְמָ֑א דִּ֧י חָכְמְתָ֛א וּגְבוּרְתָ֖א דִּ֥י לֵֽהּ־הִֽיא׃
+
+|TB (1917)
+|Disse Daniel: Bendito seja o nome de Deus para todo o sempre, pois dele são a sabedoria e a força.
+
+|Tradução
+|[.trad-nossa]
+**Daniel pronunciou-se e disse: Seja o nome de Deus bendito desde a eternidade e até a eternidade, porque a sabedoria e a potência são dele.**
+
+|Notas
+|
+. מִן־עָלְמָא וְעַד־עָלְמָא, "desde a eternidade e até a eternidade": o singular, com artigo. Cf. 7:18: "até a eternidade, e até a eternidade das eternidades".
+. חָכְמְתָא וּגְבוּרְתָא, "a sabedoria e a potência": __gᵉbûrâ__ é a força do valente (cf. o hebraico __gibbôr__, "valente", 11:3), da raiz de __gᵉbar__, "varão" (v. 25). Só aparece aqui e no v. 23. O capítulo tem três palavras para a força: __ḥisen__, "poder", e __tᵉqōp̄__, "força" (v. 37), e esta, que a tradução distingue com "potência". A TB tem "a sabedoria e a força".
+. דִּי לֵהּ־הִיא, "são dele": literalmente "que dele é", com o singular: as duas formam um só objeto. No v. 23, Deus as dá a Daniel.
+|===
+
+[[trad-dn2-v21]]
+[discrete]
+==== 2:21
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְ֠הוּא מְהַשְׁנֵ֤א עִדָּנַיָּא֙ וְזִמְנַיָּ֔א מְהַעְדֵּ֥ה מַלְכִ֖ין וּמְהָקֵ֣ים מַלְכִ֑ין יָהֵ֤ב חָכְמְתָא֙ לְחַכִּימִ֔ין וּמַנְדְּעָ֖א לְיָדְעֵ֥י בִינָֽה׃
+
+|TB (1917)
+|Ele muda os tempos e as estações; remove os reis, e estabelece os reis; dá sabedoria aos sábios, e conhecimento aos que sabem discernir;
+
+|Tradução
+|[.trad-nossa]
+**E ele muda os [.enl.enl-w-tempo.enl-coincid]#^2^tempos^1^# e os [.enl.enl-w-prazo.enl-disputa]#^1^prazos^2^#, remove reis e põe de pé° reis; [.enl.enl-w-dado.enl-coincid]#^2^dá^1^# a sabedoria aos sábios e o [.enl.enl-w-conhecimento.enl-disputa]#^3^conhecimento# aos que conhecem compreensão.**
+
+|Notas
+|
+. Todos os verbos são particípios: o que Deus faz sempre.
+. מְהַשְׁנֵא עִדָּנַיָּא וְזִמְנַיָּא, "muda os tempos e os prazos": as palavras de 7:25, onde o rei "intentará mudar os prazos e a lei". "Mudar" é o causativo de __šᵉnāʾ__; "tempos" (__ʿiddān__) e "prazos" (__zᵉman__) são as duas palavras de 7:12. Ver o Esclarecimento a 7:25.
+. מְהַעְדֵּה מַלְכִין וּמְהָקֵים מַלְכִין, "remove reis e põe de pé° reis": "remover" é o causativo de __ʿădāʾ__, "passar" (7:12, 14, 26); "pôr de pé°", o causativo do verbo-eixo, __qûm__, a primeira das cinco ocorrências do capítulo.
+. וּמַנְדְּעָא לְיָדְעֵי בִינָה, "e o conhecimento aos que conhecem compreensão": __mandaʿ__, "conhecimento", e __yādᵉʿê__, "os que conhecem", são da raiz de "conhecer" (ver <<trad-dn2-termos,Termos-chave>>). __Bînâ__, "compreensão", é palavra hebraica no aramaico, a de 8:15; 9:22; 10:1.
+|===
+
+[[trad-dn2-v22]]
+[discrete]
+==== 2:22
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+ה֛וּא גָּלֵ֥א עַמִּיקָתָ֖א וּמְסַתְּרָתָ֑א יָדַע֙ מָ֣ה בַחֲשׁוֹכָ֔א ונהירא עִמֵּ֥הּ שְׁרֵֽא׃
+
+|TB (1917)
+|revela as coisas profundas e escondidas; sabe o que está nas trevas, e com ele mora a luz.
+
+|Tradução
+|[.trad-nossa]
+**Ele revela as coisas profundas e as escondidas; conhece o que ⸢há⸣ na escuridão, e a luz com ele pousa.**
+
+|Notas
+|
+. גָּלֵא, "revela": o particípio do verbo do v. 19 ("foi revelado"). Daniel dirá ao rei que há "um Deus nos céus, revelador de mistérios" (v. 28).
+. עַמִּיקָתָא וּמְסַתְּרָתָא, "as coisas profundas e as escondidas": o feminino plural, sem substantivo.
+. ונהירא, "e a luz": o que está escrito pode ser lido __nᵉhîrāʾ__, "a luz", ou "o brilho"; o que se lê é __nᵉhôrāʾ__, "a luz". A palavra da mesma raiz volta em 5:11, 14 ("luz", dita de Daniel).
+. עִמֵּהּ שְׁרֵא, "com ele pousa": __šᵉrēʾ__ é o particípio passivo de __šᵉrāʾ__, "soltar", "desatar", que é o verbo dos "nós" desatados (5:12, 16) e dos homens "soltos" no fogo (3:25). Do viajante que solta a carga vem o sentido de "pousar", "pernoitar". A TB tem "com ele mora a luz". O v. 11 disse dos deuses que a sua morada "não é com a carne".
+|===
+
+[[trad-dn2-v23]]
+[discrete]
+==== 2:23
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+לָ֣ךְ ׀ אֱלָ֣הּ אֲבָהָתִ֗י מְהוֹדֵ֤א וּמְשַׁבַּח֙ אֲנָ֔ה דִּ֧י חָכְמְתָ֛א וּגְבוּרְתָ֖א יְהַ֣בְתְּ לִ֑י וּכְעַ֤ן הֽוֹדַעְתַּ֨נִי֙ דִּֽי־בְעֵ֣ינָא מִנָּ֔ךְ דִּֽי־מִלַּ֥ת מַלְכָּ֖א הוֹדַעְתֶּֽנָא׃
+
+|TB (1917)
+|A ti, Deus de meus pais, eu te dou graças e te louvo, que me deste sabedoria e força, e agora me fizeste saber o que te havíamos pedido; porque nos revelaste a questão do rei.
+
+|Tradução
+|[.trad-nossa]
+**A ti, Deus dos meus pais, dou graças e louvo eu, porque a sabedoria e a potência me deste; e agora me fizeste conhecer o que te pedimos, porque a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# do rei nos fizeste conhecer.**
+
+|Notas
+|
+. מְהוֹדֵא וּמְשַׁבַּח, "dou graças e louvo": dois verbos. O primeiro é o de 6:10 [aram. 6:11] ("dava graças diante do seu Deus"); o segundo, __šabbaḥ__, "louvar", é o de 4:34, 37 [aram. 4:31, 34] (o rei louva o Altíssimo) e de 5:4, 23 (os deuses de ouro e de prata louvados).
+. "A sabedoria e a potência" são as palavras do v. 20: o que é de Deus, Deus deu a Daniel.
+. "Me fizeste conhecer… nos fizeste conhecer": do singular ao plural. Daniel recebeu a revelação; os companheiros a pediram com ele (v. 18).
+. בְעֵינָא, "pedimos": o verbo do v. 18.
+|===
+
+[[trad-dn2-v24]]
+[discrete]
+==== 2:24
+
+[.trad-voz]
+__Quem fala:__ Narrador; depois, Daniel.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+כָּל־קֳבֵ֣ל דְּנָ֗ה דָּֽנִיֵּאל֙ עַ֣ל עַל־אַרְי֔וֹךְ דִּ֚י מַנִּ֣י מַלְכָּ֔א לְהוֹבָדָ֖ה לְחַכִּימֵ֣י בָבֶ֑ל אֲזַ֣ל ׀ וְכֵ֣ן אֲמַר־לֵ֗הּ לְחַכִּימֵ֤י בָבֶל֙ אַל־תְּהוֹבֵ֔ד הַעֵ֨לְנִי֙ קֳדָ֣ם מַלְכָּ֔א וּפִשְׁרָ֖א לְמַלְכָּ֥א אֲחַוֵּֽא׃
+
+|TB (1917)
+|Por isso entrou Daniel a Arioque, a quem o rei tinha constituído para perder os sábios de Babilônia; entrou e disse-lhe assim: Não percas os sábios de Babilônia; leva-me à presença do rei, mostrarei ao rei a interpretação.
+
+|Tradução
+|[.trad-nossa]
+**Por causa disto, Daniel entrou a Arioque, a quem o rei designara para [.enl.enl-w-destruir.enl-disputa]#^1^destruir^2^# os sábios da Babilônia; vai, e assim lhe diz: Os sábios da Babilônia não destruas; faze-me entrar diante do rei, e a interpretação ao rei declararei.**
+
+|Notas
+|
+. מַנִּי, "designara": a forma intensiva de __mᵉnāʾ__, "contar", da qual vem "designar": o verbo do v. 49. É a raiz de __mᵉnēʾ__, "contado", da escrita na parede (5:25–26).
+. אֲזַל וְכֵן אֲמַר־לֵהּ, "vai, e assim lhe diz": dois particípios no meio da narrativa, que apresentam a ação em curso. A tradução usa o presente; a TB tem "foi, e lhe disse assim".
+. אַל־תְּהוֹבֵד, "não destruas": o verbo dos vv. 12 e 18.
+. הַעֵלְנִי, "faze-me entrar": o causativo de "entrar" (v. 16).
+|===
+
+[[trad-dn2-v25]]
+[discrete]
+==== 2:25
+
+[.trad-voz]
+__Quem fala:__ Narrador; depois, Arioque.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+אֱדַ֤יִן אַרְיוֹךְ֙ בְּהִתְבְּהָלָ֔ה הַנְעֵ֥ל לְדָנִיֵּ֖אל קֳדָ֣ם מַלְכָּ֑א וְכֵ֣ן אֲמַר־לֵ֗הּ דִּֽי־הַשְׁכַּ֤חַת גְּבַר֙ מִן־בְּנֵ֤י גָֽלוּתָא֙ דִּ֣י יְה֔וּד דִּ֥י פִשְׁרָ֖א לְמַלְכָּ֥א יְהוֹדַֽע׃
+
+|TB (1917)
+|Então Arioque depressa levou Daniel à presença do rei, e lhe disse assim: Achei um homem dentre os filhos do cativeiro de Judá, que fará saber ao rei a interpretação.
+
+|Tradução
+|[.trad-nossa]
+**Então Arioque, com pressa, fez entrar Daniel diante do rei, e assim lhe disse: Achei um [.enl.enl-w-varao.enl-disputa]#^2^varão^1^# dentre os filhos do exílio de Judá, que a interpretação ao rei fará conhecer.**
+
+|Notas
+|
+. בְּהִתְבְּהָלָה, "com pressa": a raiz é a de "perturbar" (__bᵉhal__), o verbo das visões que perturbam (4:5, 19 [aram. 4:2, 16]; 7:15, 28) e do rosto de Belsazar (5:6, 9, 10). Aqui, na forma reflexiva, é "apressar-se". O português não tem uma palavra para os dois sentidos.
+. הַשְׁכַּחַת, "achei": o causativo de __šᵉkaḥ__, "achar", o verbo do v. 35 ("nenhum lugar foi achado"). Arioque diz que achou o que Daniel veio pedir-lhe (v. 24).
+. גְּבַר, "um varão": __gᵉbar__ é o homem na sua força, como o hebraico __geber__ (8:15). Distinto de __ʾĕnāš__, "homem" (v. 10).
+. מִן־בְּנֵי גָלוּתָא דִּי יְהוּד, "dentre os filhos do exílio de Judá": __gālû__, "exílio", é, no hebraico, da raiz de __gālâ__, "revelar" (v. 19). Em aramaico as duas palavras também se parecem. "Judá" (__Yᵉhûd__) é a forma aramaica do nome.
+. יְהוֹדַע, "fará conhecer": o causativo de "conhecer", no imperfeito.
+|===
+
+[[trad-dn2-v26]]
+[discrete]
+==== 2:26
+
+[.trad-voz]
+__Quem fala:__ O rei.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+עָנֵ֤ה מַלְכָּא֙ וְאָמַ֣ר לְדָנִיֵּ֔אל דִּ֥י שְׁמֵ֖הּ בֵּלְטְשַׁאצַּ֑ר האיתיך כָּהֵ֗ל לְהוֹדָעֻתַ֛נִי חֶלְמָ֥א דִֽי־חֲזֵ֖ית וּפִשְׁרֵֽהּ׃
+
+|TB (1917)
+|Respondeu o rei e disse a Daniel, cujo nome era Beltessazar: Podes fazer-me saber o sonho que vi e a sua interpretação?
+
+|Tradução
+|[.trad-nossa]
+**O rei pronunciou-se e disse a Daniel, cujo nome ⸢era⸣ Beltessazar: És tu capaz de me fazer conhecer o sonho que [.enl.enl-w-ver.enl-coincid]#^2^vi^1^# e a sua interpretação?**
+
+|Notas
+|
+. דִּי שְׁמֵהּ בֵּלְטְשַׁאצַּר, "cujo nome ⸢era⸣ Beltessazar": o nome babilônico de Daniel (1:7), que volta em 4:8–9, 18–19 [aram. 4:5–6, 15–16]; 5:12 e 10:1.
+. הַאִיתָךְ כָּהֵל, literalmente "existes tu, capaz": a partícula de existência com o pronome, e o particípio de __kᵉhal__, "poder", que volta em 4:18 [aram. 4:15] e 5:8, 15. O que está escrito tem uma grafia do sufixo que a leitura corrige.
+. דִּי־חֲזֵית, "que vi": o rei diz que viu. O texto não lhe põe na boca o esquecimento (ver o Esclarecimento ao v. 5).
+|===
+
+[[trad-dn2-v27]]
+[discrete]
+==== 2:27
+
+[.trad-voz]
+__Quem fala:__ Daniel, até o v. 45.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+עָנֵ֧ה דָנִיֵּ֛אל קֳדָ֥ם מַלְכָּ֖א וְאָמַ֑ר רָזָה֙ דִּֽי־מַלְכָּ֣א שָׁאֵ֔ל לָ֧א חַכִּימִ֣ין אָֽשְׁפִ֗ין חַרְטֻמִּין֙ גָּזְרִ֔ין יָכְלִ֖ין לְהַֽחֲוָיָ֥ה לְמַלְכָּֽא׃
+
+|TB (1917)
+|Respondeu Daniel perante o rei e disse: O segredo que o rei tem exigido, não o podem mostrar ao rei, nem sábios, nem encantadores, nem mágicos, nem feiticeiros;
+
+|Tradução
+|[.trad-nossa]
+**Daniel pronunciou-se diante do rei e disse: O mistério que o rei pede, não sábios, encantadores, magos, adivinhos podem declarar ao rei.**
+
+|Notas
+|
+. A resposta de Daniel começa pelo que disseram os caldeus (vv. 10–11): nenhum homem pode. Depois, no v. 28, diz quem pode.
+. חַכִּימִין אָשְׁפִין חַרְטֻמִּין גָּזְרִין, "sábios, encantadores, magos, adivinhos": sem artigo nem conjunção. Três nomes já apareceram (vv. 2, 10, 12); o quarto é novo.
+. גָּזְרִין, "adivinhos": o particípio de __gᵉzar__, "cortar", "decidir", os que determinam o destino. É o verbo da pedra "cortada" (vv. 34, 45) e do "decreto" (__gᵉzērâ__) dos vigias e do Altíssimo (4:17, 24 [aram. 4:14, 21]). Os que "cortam" não podem declarar o mistério; a pedra será "cortada, não por mãos". Volta em 4:7 [aram. 4:4] e 5:7, 11.
+|===
+
+[[trad-dn2-v28]]
+[discrete]
+==== 2:28
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+בְּרַ֡ם אִיתַ֞י אֱלָ֤הּ בִּשְׁמַיָּא֙ גָּלֵ֣א רָזִ֔ין וְהוֹדַ֗ע לְמַלְכָּא֙ נְבֽוּכַדְנֶצַּ֔ר מָ֛ה דִּ֥י לֶהֱוֵ֖א בְּאַחֲרִ֣ית יוֹמַיָּ֑א חֶלְמָ֨ךְ וְחֶזְוֵ֥י רֵאשָׁ֛ךְ עַֽל־מִשְׁכְּבָ֖ךְ דְּנָ֥ה הֽוּא׃
+
+|TB (1917)
+|mas há no céu um Deus que revela segredos, e ele tem feito saber ao rei Nabucodonozor o que há de acontecer nos últimos dias. O teu sonho, e as visões da tua cabeça na tua cama, são estes:
+
+|Tradução
+|[.trad-nossa]
+**Porém há um Deus nos céus, revelador de mistérios, e fez conhecer ao rei Nabucodonosor o que há de ser no termo dos dias. O teu sonho e as visões da tua cabeça sobre o teu leito são estes:**
+
+|Notas
+|
+. אִיתַי אֱלָהּ בִּשְׁמַיָּא, "há um Deus nos céus": a resposta aos caldeus, que falaram de "deuses, cuja morada não é com a carne" (v. 11).
+. גָּלֵא רָזִין, "revelador de mistérios": o particípio de "revelar", sem artigo. Volta no v. 29 com artigo ("o revelador dos mistérios") e no v. 47 sem ele.
+. מָה דִּי לֶהֱוֵא, "o que há de ser": o imperfeito de "ser" (ver <<trad-dn2-tempos,Tempos e aspectos>>). A fórmula volta nos vv. 29 (duas vezes) e 45.
+. בְּאַחֲרִית יוֹמַיָּא, "no termo dos dias": __ʾaḥărît__ é palavra hebraica no aramaico, a de 10:14 ("no termo dos dias") e de 8:19, 23. É distinta de __qēṣ__, "fim" (12:13, "no fim dos dias"). A TB tem "nos últimos dias".
+. "Visões da tua cabeça sobre o teu leito": a expressão de 7:1 e 4:5, 10, 13 [aram. 4:2, 7, 10].
+. דְּנָה הוּא, "são estes": literalmente "este é", o singular para os dois sujeitos. O corte de parágrafo do códice vem aqui (ver <<trad-dn2-divisao,A Divisão do Texto>>).
+|===
+
+[[trad-dn2-v29]]
+[discrete]
+==== 2:29
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+אַ֣נְתְּה מַלְכָּ֗א רַעְיוֹנָךְ֙ עַל־מִשְׁכְּבָ֣ךְ סְלִ֔קוּ מָ֛ה דִּ֥י לֶהֱוֵ֖א אַחֲרֵ֣י דְנָ֑ה וְגָלֵ֧א רָזַיָּ֛א הוֹדְעָ֖ךְ מָה־דִ֥י לֶהֱוֵֽא׃
+
+|TB (1917)
+|quanto a ti, ó rei, estando tu na cama, entraram os teus pensamentos na mente, sobre o que havia de acontecer no futuro; e aquele que revela segredos te descobriu o que há de acontecer.
+
+|Tradução
+|[.trad-nossa]
+**Tu, ó rei, os teus pensamentos, sobre o teu leito, subiram: o que há de ser depois disto; e o revelador dos mistérios te fez conhecer o que há de ser.**
+
+|Notas
+|
+. רַעְיוֹנָךְ … סְלִקוּ, "os teus pensamentos… subiram": "pensamentos" é a palavra de 7:28 e do v. 30; "subir" (__sᵉlēq__) é o verbo das feras que sobem do mar (7:3) e do chifre que sobe (7:8, 20). A TB tem "vieram-te pensamentos".
+. מָה דִּי לֶהֱוֵא אַחֲרֵי דְנָה, "o que há de ser depois disto": "depois disto" é a expressão do v. 45. O texto diz que os pensamentos do rei eram sobre o futuro, e que o sonho foi a resposta.
+. וְגָלֵא רָזַיָּא, "e o revelador dos mistérios": o título do v. 28, agora com artigo, sem o nome de Deus.
+|===
+
+[[trad-dn2-v30]]
+[discrete]
+==== 2:30
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וַאֲנָ֗ה לָ֤א בְחָכְמָה֙ דִּֽי־אִיתַ֥י בִּי֙ מִן־כָּל־חַיַּיָּ֔א רָזָ֥א דְנָ֖ה גֱּלִ֣י לִ֑י לָהֵ֗ן עַל־דִּבְרַת֙ דִּ֤י פִשְׁרָא֙ לְמַלְכָּ֣א יְהוֹדְע֔וּן וְרַעְיוֹנֵ֥י לִבְבָ֖ךְ תִּנְדַּֽע׃
+
+|TB (1917)
+|Mas quanto a mim, não me foi revelado este segredo por ter eu mais sabedoria que qualquer outro vivente, mas para que ficasse manifesta ao rei a interpretação, e para que soubesses os pensamentos do teu coração.
+
+|Tradução
+|[.trad-nossa]
+**E a mim, não por sabedoria que haja em mim mais que ⸢em⸣ todos os vivos, este mistério me foi revelado, mas para que façam conhecer a interpretação ao rei, e os pensamentos do teu coração conheças.**
+
+|Notas
+|
+. מִן־כָּל־חַיַּיָּא, "mais que ⸢em⸣ todos os vivos": __ḥayyayyāʾ__, "os vivos", é o adjetivo "vivo" no plural, como em 4:17 [aram. 4:14] ("para que os vivos conheçam"). A TB tem "mais do que todos os viventes".
+. דִּי פִשְׁרָא לְמַלְכָּא יְהוֹדְעוּן, "para que façam conhecer a interpretação ao rei": plural sem sujeito (ver <<trad-dn2-passivos,Passivos e sujeitos não expressos>>). A TB tem "para que a interpretação se fizesse saber ao rei", com o passivo.
+. רַעְיוֹנֵי לִבְבָךְ, "os pensamentos do teu coração": os do v. 29. O fim da revelação é que o rei conheça o que ele próprio pensava.
+|===
+
+[[trad-dn2-v31]]
+[discrete]
+==== 2:31
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+אַ֣נְתְּה מַלְכָּ֗א חָזֵ֤ה הֲוַ֨יְתָ֙ וַאֲל֨וּ צְלֵ֥ם חַד֙ שַׂגִּ֔יא צַלְמָ֨א דִּכֵּ֥ן רַ֛ב וְזִיוֵ֥הּ יַתִּ֖יר קָאֵ֣ם לְקָבְלָ֑ךְ וְרֵוֵ֖הּ דְּחִֽיל׃
+
+|TB (1917)
+|Tu, ó rei, estavas olhando, e eis uma grande imagem. Esta imagem, que era enorme, e cujo resplendor era excelente, tinha-se em pé diante de ti; e a sua vista era espantosa.
+
+|Tradução
+|[.trad-nossa]
+**Tu, ó rei, estavas [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^#, e eis uma imagem, enorme. Essa imagem ⸢era⸣ grande, e o seu brilho, extraordinário; ⸢estava⸣ de pé° diante de ti, e a sua aparência ⸢era⸣ temível.**
+
+|Notas
+|
+. חָזֵה הֲוַיְתָ, "estavas vendo": a fórmula das visões de Daniel 7 (7:2, 4, 6 etc.), aqui na segunda pessoa. Volta no v. 34.
+. וַאֲלוּ, "e eis": a palavra de 4:10, 13 [aram. 4:7, 10] e de 7:8. Daniel 7 usa sobretudo outra (__ʾărû__, 7:2, 5–7, 13).
+. צְלֵם חַד שַׂגִּיא, "uma imagem, enorme": __ḥad__, "um", faz as vezes do artigo indefinido. __Śaggîʾ__ é o adjetivo de quantidade, "muito" (vv. 6, 12, 48); dito de uma figura, a sua grandeza. "Uma imagem muita" não é português, e a tradução usa "enorme", distinto de "grande" (__rab__), que vem logo depois. Sobre "imagem", ver o Esclarecimento.
+. וְזִיוֵהּ יַתִּיר, "e o seu brilho, extraordinário": __zîw__, "brilho", é a palavra de 7:28 e de 5:6, 9, 10; __yattîr__, "extraordinário", a da quarta fera (7:7, 19).
+. קָאֵם לְקָבְלָךְ, "⸢estava⸣ de pé° diante de ti": o particípio do verbo-eixo, __qûm__. Em Dn 3, a imagem é a que o rei "pôs de pé°".
+. וְרֵוֵהּ דְּחִיל, "e a sua aparência ⸢era⸣ temível": __rēw__ só aparece aqui e em 3:25 (o quarto homem no fogo, "a sua aparência ⸢é⸣ semelhante a um filho de deuses"). A tradução o distingue de __ḥezwāʾ__, "aspecto" (7:20). "Temível" é a palavra da quarta fera (7:7, 19). A TB tem "o seu aspecto era terrível".
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: A imagem
+****
+צְלֵם (__ṣᵉlēm__) é "imagem": a figura que representa alguma coisa, sem dizer de que é feita. É a palavra do hebraico __ṣelem__ de Gn 1:26–27 ("à nossa imagem"). Em Daniel 2, a imagem tem cabeça, peito, braços, ventre, coxas, pernas, pés e dedos, e é feita de metais e de barro: é uma estátua. Mas o texto não usa uma palavra de escultura; usa a de figura.
+
+A tradução diz "imagem" por duas razões. A primeira é o próprio conceito. A segunda é a estrutura do livro: Daniel 3 usa a mesma palavra onze vezes para a imagem de ouro que o rei "pôs de pé°", e uma vez para o rosto do rei, "a imagem do seu rosto se mudou" (3:19), onde "estátua" não caberia. "Imagem" serve aos dois capítulos e deixa ver que a palavra é a mesma.
+****
+
+[[trad-dn2-v32]]
+[discrete]
+==== 2:32
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+ה֣וּא צַלְמָ֗א רֵאשֵׁהּ֙ דִּֽי־דְהַ֣ב טָ֔ב חֲד֥וֹהִי וּדְרָע֖וֹהִי דִּ֣י כְסַ֑ף מְע֥וֹהִי וְיַרְכָתֵ֖הּ דִּ֥י נְחָֽשׁ׃
+
+|TB (1917)
+|Quanto a esta imagem, a sua cabeça era de ouro fino, o seu peito e os seus braços de prata, o seu ventre e as suas coxas de cobre,
+
+|Tradução
+|[.trad-nossa]
+**Essa imagem: a sua cabeça, de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# bom; o seu peito e os seus braços, de prata; o seu ventre e as suas coxas, de bronze;**
+
+|Notas
+|
+. הוּא צַלְמָא, "essa imagem": o pronome no lugar do demonstrativo, como no v. 31. A frase não tem verbo: é uma enumeração.
+. דִּי דְהַב טָב, "de ouro bom": o ouro puro. A TB tem "de ouro fino".
+. מְעוֹהִי, "o seu ventre": as entranhas. A TB tem "o seu ventre".
+. נְחָשׁ, "bronze": a liga de cobre, a palavra de 7:19 ("unhas de bronze"). A TB tem "cobre".
+|===
+
+[[trad-dn2-v33]]
+[discrete]
+==== 2:33
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+שָׁק֖וֹהִי דִּ֣י פַרְזֶ֑ל רַגְל֕וֹהִי מנהון דִּ֣י פַרְזֶ֔ל ומנהון דִּ֥י חֲסַֽף׃
+
+|TB (1917)
+|as suas pernas de ferro, os seus pés em parte de ferro, em parte de barro.
+
+|Tradução
+|[.trad-nossa]
+**as suas pernas, de ferro; os seus pés, parte deles de ferro e parte deles de barro.**
+
+|Notas
+|
+. מִנְּהֵין … וּמִנְּהֵין, "parte deles… e parte deles": literalmente "deles… e deles". "Pés" é feminino em aramaico, e o que se lê é o pronome feminino; o que está escrito tem o masculino (ver <<trad-dn2-ketiv,O que está escrito>>). Em português, "pés" é masculino, e a forma é uma só.
+. חֲסַף, "barro": a argila cozida, a louça, o caco. O v. 41 precisa: "barro de oleiro". É distinto de __ṭîn__, "lodo" (vv. 41, 43), o barro mole. A TB tem "barro".
+|===
+
+[[trad-dn2-v34]]
+[discrete]
+==== 2:34
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+חָזֵ֣ה הֲוַ֗יְתָ עַ֠ד דִּ֣י הִתְגְּזֶ֤רֶת אֶ֨בֶן֙ דִּי־לָ֣א בִידַ֔יִן וּמְחָ֤ת לְצַלְמָא֙ עַל־רַגְל֔וֹהִי דִּ֥י פַרְזְלָ֖א וְחַסְפָּ֑א וְהַדֵּ֖קֶת הִמּֽוֹן׃
+
+|TB (1917)
+|Estavas vendo até que uma pedra foi cortada sem auxílio de mãos, a qual feriu a imagem nos seus pés que eram de ferro e de barro, e os fez em pedaços.
+
+|Tradução
+|[.trad-nossa]
+**Estavas [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^#, até que foi cortada uma pedra, não por mãos, e feriu a imagem sobre os seus pés de ferro e de barro, e os esmigalhou.**
+
+|Notas
+|
+. חָזֵה הֲוַיְתָ עַד דִּי, "estavas vendo, até que": a construção de 7:4, 9, 11 ("eu estava vendo, até que").
+. הִתְגְּזֶרֶת אֶבֶן, "foi cortada uma pedra": o passivo de __gᵉzar__, sem agente (ver <<trad-dn2-passivos,Passivos>>). É o verbo dos "adivinhos" do v. 27. O v. 45 diz de onde: "do monte".
+. דִּי־לָא בִידַיִן, "não por mãos": o dual, "as duas mãos". A frase nega que uma mão tenha cortado a pedra; não diz quem a cortou. Cf. 8:25, "e sem mão será quebrado".
+. וּמְחָת, "e feriu": __mᵉḥāʾ__, "golpear". Volta no v. 35 e em 4:35 [aram. 4:32] ("não há quem lhe golpeie a mão").
+. וְהַדֵּקֶת הִמּוֹן, "e os esmigalhou": o causativo de __dᵉqaq__, o verbo da quarta fera (7:7, 19, 23). "Os" (__himmôn__) é masculino: os pés.
+|===
+
+[[trad-dn2-v35]]
+[discrete]
+==== 2:35
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+בֵּאדַ֣יִן דָּ֣קוּ כַחֲדָ֡ה פַּרְזְלָא֩ חַסְפָּ֨א נְחָשָׁ֜א כַּסְפָּ֣א וְדַהֲבָ֗א וַהֲווֹ֙ כְּע֣וּר מִן־אִדְּרֵי־קַ֔יִט וּנְשָׂ֤א הִמּוֹן֙ רוּחָ֔א וְכָל־אֲתַ֖ר לָא־הִשְׁתֲּכַ֣ח לְה֑וֹן וְאַבְנָ֣א ׀ דִּֽי־מְחָ֣ת לְצַלְמָ֗א הֲוָ֛ת לְט֥וּר רַ֖ב וּמְלָ֥ת כָּל־אַרְעָֽא׃
+
+|TB (1917)
+|Então foi juntamente feito em pedaços o ferro, o barro, o cobre, a prata e o ouro, e se tornaram como a pragana das eiras de estio; e o vento levou-os, de sorte que não se achou lugar para eles. A pedra que feriu a imagem, tornou-se uma grande montanha que encheu a terra toda.
+
+|Tradução
+|[.trad-nossa]
+**Então esmigalharam-se juntos o ferro, o barro, o bronze, a prata e o [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#, e tornaram-se como palha das eiras do verão, e levou-os o [.enl.enl-w-vento.enl-sentido]#^2^vento^1^#, e nenhum lugar foi achado para eles; e a pedra que feriu a imagem tornou-se um monte grande, e encheu toda a terra.**
+
+|Notas
+|
+. דָּקוּ כַחֲדָה, "esmigalharam-se juntos": a forma simples de __dᵉqaq__, intransitiva; literalmente "como um". A ordem dos materiais sobe dos pés à cabeça; no v. 45 é outra (ver a nota ao v. 45).
+. כְּעוּר מִן־אִדְּרֵי־קַיִט, "como palha das eiras do verão": __ʿûr__ é a moinha, o que o vento leva quando se joeira o grão na eira. A imagem é a de Sl 1:4 e Os 13:3, que em hebraico usam outra palavra.
+. וּנְשָׂא הִמּוֹן רוּחָא, "e levou-os o vento": __rûḥāʾ__, "o vento", é a palavra de 7:2 ("os quatro ventos dos céus") e de "espírito" (vv. 1, 3).
+. וְכָל־אֲתַר לָא־הִשְׁתֲּכַח לְהוֹן, "e nenhum lugar foi achado para eles": literalmente "e todo lugar não foi achado", o modo aramaico de dizer "nenhum" (cf. a nota a 8:4). O passivo de "achar", o verbo do v. 25.
+. וַהֲוָת לְטוּר רַב, "tornou-se um monte grande": __ṭûr__, "monte", volta no v. 45. "Grande" é __rab__.
+. וּמְלָת כָּל־אַרְעָא, "e encheu toda a terra": __ʾarʿāʾ__, "a terra", é a de 7:4, 17, 23. O terceiro reino "dominará sobre toda a terra" (v. 39), e a quarta fera "devorará toda a terra" (7:23).
+|===
+
+[[trad-dn2-v36]]
+[discrete]
+==== 2:36
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+דְּנָ֣ה חֶלְמָ֔א וּפִשְׁרֵ֖הּ נֵאמַ֥ר קֳדָם־מַלְכָּֽא׃
+
+|TB (1917)
+|Este é o sonho; e diremos a sua interpretação na presença do rei.
+
+|Tradução
+|[.trad-nossa]
+**Este ⸢é⸣ o sonho; e a sua interpretação diremos diante do rei.**
+
+|Notas
+|
+. נֵאמַר, "diremos": o plural. O texto não diz se Daniel fala por si e pelos companheiros (cf. v. 23, "nos fizeste conhecer") ou se é o plural de quem fala com modéstia.
+. O verso fecha o sonho (vv. 31–35) e abre a interpretação (vv. 37–45).
+|===
+
+[[trad-dn2-v37]]
+[discrete]
+==== 2:37
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+אַ֣נְתְּה מַלְכָּ֔א מֶ֖לֶךְ מַלְכַיָּ֑א דִּ֚י אֱלָ֣הּ שְׁמַיָּ֔א מַלְכוּתָ֥א חִסְנָ֛א וְתָקְפָּ֥א וִֽיקָרָ֖א יְהַב־לָֽךְ׃
+
+|TB (1917)
+|Tu, ó rei, és rei de reis, ao qual o Deus do céu deu o reino, o poder, a força e a glória;
+
+|Tradução
+|[.trad-nossa]
+**Tu, ó rei, rei dos reis, a quem o Deus dos céus [.enl.enl-w-dado.enl-coincid]#^2^deu^1^# o reino, o [.enl.enl-w-poder.enl-coincid]#^3^poder^1^#, e a [.enl.enl-w-forca.enl-coincid]#^3^força^1^#, e a honra,**
+
+|Notas
+|
+. מֶלֶךְ מַלְכַיָּא, "rei dos reis": o título dos reis da Pérsia e da Babilônia (cf. Ed 7:12; Ez 26:7). "Reis" tem artigo. No v. 47, o título de Deus, "Senhor de reis", não tem.
+. דִּי, "a quem": a frase relativa se estende até o fim do v. 38. Os vv. 37–38 são uma só frase, sem verbo principal antes de "tu és a cabeça de ouro".
+. מַלְכוּתָא חִסְנָא וְתָקְפָּא וִיקָרָא, "o reino, o poder, e a força, e a honra": quatro palavras, cada uma com a sua palavra portuguesa. __Ḥisnāʾ__, "poder", é da raiz do verbo "possuir" (7:18, 22); __tᵉqōp̄__, "força", é da raiz de "forte" (__taqqîp̄__, vv. 40, 42; 7:7); __yᵉqār__, "honra", é a de 7:14. As quatro voltam, em parte, nas palavras do rei em 4:30 [aram. 4:27]: "pela força do meu poder e para a honra da minha majestade".
+. יְהַב לָךְ, "deu a ti": __yᵉhab__, "dar", o verbo do refrão de Daniel 7 ("foi dado"). Aqui o texto diz quem deu.
+|===
+
+[[trad-dn2-v38]]
+[discrete]
+==== 2:38
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וּבְכָל־דִּ֣י דארין בְּֽנֵי־אֲ֠נָשָׁא חֵיוַ֨ת בָּרָ֤א וְעוֹף־שְׁמַיָּא֙ יְהַ֣ב בִּידָ֔ךְ וְהַשְׁלְטָ֖ךְ בְּכָלְּה֑וֹן אַנְתְּה־ה֔וּא רֵאשָׁ֖ה דִּ֥י דַהֲבָֽא׃
+
+|TB (1917)
+|e onde quer que habitem os filhos dos homens, nas tuas mãos entregou os animais do campo e as aves do céu, e te fez reinar sobre todos eles: tu és a cabeça de ouro.
+
+|Tradução
+|[.trad-nossa]
+**e em tudo onde habitam os filhos do [.enl.enl-w-homem.enl-coincid]#^3^homem^1^#, as [.enl.enl-w-fera.enl-disputa]#^2^feras^2^# do campo e as aves dos céus, [.enl.enl-w-dado.enl-coincid]#^2^deu^1^# na tua mão, e te fez [.enl.enl-w-dominar.enl-coincid]#^2^dominar# sobre todos eles: tu és a cabeça de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#.**
+
+|Notas
+|
+. דארין, "habitam": o que está escrito tem uma grafia com __ʾālep̄__ que a leitura corrige (__dāyᵉrîn__). O verbo é o de 4:1, 21, 35 [aram. 3:31; 4:18, 32] e 6:25 [aram. 6:26].
+. בְּנֵי אֲנָשָׁא, "os filhos do homem": __ʾănāšāʾ__, com artigo, é o homem como espécie. As palavras são as de 7:13, "como um filho de homem", sem artigo e no singular. Aqui é o plural, com o sentido de "os homens"; a tradução conserva a forma para que o leitor veja a palavra. A TB tem "os filhos dos homens".
+. חֵיוַת בָּרָא, "as feras do campo": ver o Esclarecimento.
+. וְעוֹף שְׁמַיָּא, "e as aves dos céus": o singular coletivo, "a ave". A palavra só volta em 7:6, nas "asas de ave" da terceira fera. Daniel 4 põe as "feras do campo" junto de outras aves, com outra palavra (צִפֲּרֵי שְׁמַיָּא, 4:12, 21 [aram. 4:9, 18]).
+. וְהַשְׁלְטָךְ, "e te fez dominar": o causativo de __šᵉlēṭ__, da raiz de __šolṭān__, "domínio" (7:6, 14). Volta no v. 48, dito de Daniel. O terceiro reino "dominará" (v. 39).
+. אַנְתְּה־הוּא רֵאשָׁה דִּי דַהֲבָא, "tu és a cabeça de ouro": o pronome com a partícula de identidade. A interpretação identifica a cabeça com o rei, e não com o reino; o v. 39 fala de reinos ("e depois de ti, outro reino").
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: As feras do campo
+****
+חֵיוַת בָּרָא (__ḥêwat bārāʾ__) é, literalmente, "a fera do campo": o singular coletivo de __ḥêwâ__, a palavra das quatro feras de Daniel 7, com __bār__, "o campo aberto", fora da cidade e da lavoura. A expressão volta seis vezes em Daniel 4 (4:12, 15, 21, 23, 25, 32 [aram. 4:9, 12, 18, 20, 22, 29]); __ḥêwâ__ sozinha está em 4:14, 16 [aram. 4:11, 13] e 5:21.
+
+O conceito é o do animal que vive solto, por oposição ao gado e ao homem. Em português, "fera" é o animal selvagem, e também, em sentido mais estreito, o animal bravo, o predador. A tradução diz "feras" pela regra do glossário: a mesma palavra aramaica recebe a mesma palavra portuguesa, e é por essa palavra que o leitor reconhece os elos que o próprio texto faz. Daniel 4 diz que um "coração de fera" será dado ao rei (4:16 [aram. 4:13]), e Daniel 7 diz que um "coração de homem" foi dado à primeira fera (7:4; ver o Esclarecimento ali). Aqui, o domínio sobre "as feras do campo" é dado ao rei; em Daniel 7, as feras são reis.
+
+Onde o contexto mostra que se trata de animais que pastam, como em Daniel 4, o sentido estreito de "fera" não se aplica, e as notas o dirão.
+****
+
+[[trad-dn2-v39]]
+[discrete]
+==== 2:39
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וּבָתְרָ֗ךְ תְּק֛וּם מַלְכ֥וּ אָחֳרִ֖י ארעא מִנָּ֑ךְ וּמַלְכ֨וּ תליתיא אָחֳרִי֙ דִּ֣י נְחָשָׁ֔א דִּ֥י תִשְׁלַ֖ט בְּכָל־אַרְעָֽא׃
+
+|TB (1917)
+|Depois de ti se levantará outro reino inferior a ti; e outro terceiro de cobre, o qual dominará sobre a terra toda.
+
+|Tradução
+|[.trad-nossa]
+**E depois de ti se erguerá° outro reino, inferior a ti; e outro reino, um terceiro, de bronze, que [.enl.enl-w-dominar.enl-coincid]#^2^dominará# sobre toda a terra.**
+
+|Notas
+|
+. תְּקוּם, "se erguerá°": o verbo-eixo, no imperfeito, dito de um reino. É o verbo dos reis de 7:17, 24.
+. ארעא מִנָּךְ, "inferior a ti": o que se lê é __ʾăraʿ__, "abaixo, inferior"; o que está escrito, ארעא, é a grafia de __ʾarʿāʾ__, "a terra", a palavra do fim do versículo e do v. 35. A comparação "inferior a ti" não diz em quê: o metal, a extensão, o poder. A tradução conserva a falta. Ver <<trad-dn2-ketiv,O que está escrito>>.
+. וּמַלְכוּ תְלִיתָאָה אָחֳרִי, "e outro reino, um terceiro": a ordem do original, com o numeral entre o nome e "outro". O que está escrito tem outra grafia do numeral.
+. דִּי תִשְׁלַט בְּכָל־אַרְעָא, "que dominará sobre toda a terra": __šᵉlēṭ__, "dominar", o verbo do v. 38.
+. O texto não diz nada do segundo reino além de "inferior a ti", nem dá o metal que lhe corresponde; o metal está no sonho (v. 32, "de prata").
+|===
+
+[[trad-dn2-v40]]
+[discrete]
+==== 2:40
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וּמַלְכוּ֙ רביעיה תֶּהֱוֵ֥א תַקִּיפָ֖ה כְּפַרְזְלָ֑א כָּל־קֳבֵ֗ל דִּ֤י פַרְזְלָא֙ מְהַדֵּ֤ק וְחָשֵׁל֙ כֹּ֔לָּא וּֽכְפַרְזְלָ֛א דִּֽי־מְרָעַ֥ע כָּל־אִלֵּ֖ין תַּדִּ֥ק וְתֵרֹֽעַ׃
+
+|TB (1917)
+|O quarto reino será forte como ferro, porquanto o ferro faz em pedaços e subjuga todas as coisas; como o ferro esmiuça todas estas coisas, assim ele fará em pedaços e esmiuçará.
+
+|Tradução
+|[.trad-nossa]
+**E um quarto reino será forte como o ferro; visto que o ferro esmigalha e tritura tudo, e como o ferro que esmaga, todas estas coisas esmigalhará e esmagará.**
+
+|Notas
+|
+. וּמַלְכוּ רְבִיעָאָה תֶּהֱוֵא תַקִּיפָה, "e um quarto reino será forte": a frase de 7:23, "um quarto reino será na terra" (ver o Esclarecimento a 7:7). "Forte" (__taqqîp̄__) é a palavra da quarta fera (7:7). O que está escrito tem outra grafia do numeral.
+. מְהַדֵּק וְחָשֵׁל, "esmigalha e tritura": __ḥăšal__, "triturar", só aparece aqui. Os particípios dizem o que o ferro faz sempre.
+. מְרָעַע … וְתֵרֹעַ, "que esmaga… e esmagará": __rᵉʿaʿ__, "esmagar", só aqui no aramaico bíblico.
+. כָּל־אִלֵּין, "todas estas coisas": o texto não diz quais. Podem ser os outros reinos, ou tudo o que o ferro esmigalha. A tradução não decide.
+. תַּדִּק, "esmigalhará": o causativo de __dᵉqaq__, no feminino: o reino. É o verbo da quarta fera (7:7, 19, 23) e da pedra (vv. 34, 44, 45).
+|===
+
+[[trad-dn2-v41]]
+[discrete]
+==== 2:41
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְדִֽי־חֲזַ֜יְתָה רַגְלַיָּ֣א וְאֶצְבְּעָתָ֗א מנהון חֲסַ֤ף דִּֽי־פֶחָר֙ ומנהון פַּרְזֶ֔ל מַלְכ֤וּ פְלִיגָה֙ תֶּהֱוֵ֔ה וּמִן־נִצְבְּתָ֥א דִ֥י פַרְזְלָ֖א לֶֽהֱוֵא־בַ֑הּ כָּל־קֳבֵל֙ דִּ֣י חֲזַ֔יְתָה פַּ֨רְזְלָ֔א מְעָרַ֖ב בַּחֲסַ֥ף טִינָֽא׃
+
+|TB (1917)
+|Porque viste os pés e os dedos, em parte de barro de oleiro e em parte de ferro, será ele um reino dividido; mas nele haverá alguma coisa da firmeza do ferro, porquanto viste o ferro misturado com o barro de lodo.
+
+|Tradução
+|[.trad-nossa]
+**E o que [.enl.enl-w-ver.enl-coincid]#^2^viste^1^#, os pés e os dedos, parte deles de barro de oleiro e parte deles de ferro: um reino dividido será; e da firmeza do ferro haverá nele, visto que viste o ferro misturado com o barro do lodo.**
+
+|Notas
+|
+. וְאֶצְבְּעָתָא, "e os dedos": só aqui e no v. 42 entram os dedos; o sonho (v. 33) falou só dos pés. O texto não diz quantos são.
+. חֲסַף דִּי־פֶחָר, "barro de oleiro": o barro cozido (ver a nota ao v. 33). __Peḥār__, "oleiro", só aqui.
+. מַלְכוּ פְלִיגָה תֶּהֱוֵה, "um reino dividido será": __pᵉlîg__ é o particípio passivo de __pᵉlag__, "dividir", da raiz de __pᵉlag__, "metade", em "metade de um tempo" (7:25). A divisão pode ser em partes ou de natureza (ferro e barro); o texto não diz.
+. וּמִן־נִצְבְּתָא דִּי פַרְזְלָא לֶהֱוֵא־בַהּ, "e da firmeza do ferro haverá nele": __niṣbᵉtâ__, "firmeza", só aqui. "Nele" é, em aramaico, feminino: o reino.
+. בַּחֲסַף טִינָא, "com o barro do lodo": __ṭîn__ é o barro úmido, a lama. Junto com "barro de oleiro", o texto descreve o mesmo material como cozido e como mole. A TB tem "barro de lodo".
+. מְעָרַב, "misturado": particípio passivo de __ʿărab__. Volta três vezes no v. 43.
+|===
+
+[[trad-dn2-v42]]
+[discrete]
+==== 2:42
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְאֶצְבְּעָת֙ רַגְלַיָּ֔א מנהון פַּרְזֶ֖ל ומנהון חֲסַ֑ף מִן־קְצָ֤ת מַלְכוּתָא֙ תֶּהֱוֵ֣ה תַקִּיפָ֔ה וּמִנַּ֖הּ תֶּהֱוֵ֥ה תְבִירָֽה׃
+
+|TB (1917)
+|Como os dedos dos pés eram em parte de ferro e em parte de barro, assim o reino será em parte firme e em parte frágil.
+
+|Tradução
+|[.trad-nossa]
+**E os dedos dos pés, parte deles de ferro e parte deles de barro: em parte o reino será forte, e ⸢em parte⸣ dele será quebradiço.**
+
+|Notas
+|
+. מִן־קְצָת מַלְכוּתָא, "em parte o reino": literalmente "de uma parte do reino". __Qᵉṣāt__ é a extremidade, a parte de um todo, e também o termo de um período: "ao fim de doze meses" (4:29 [aram. 4:26]), "ao fim dos dias" (4:34 [aram. 4:31]). Aqui o sentido é "parte", e a tradução o segue.
+. וּמִנַּהּ תֶּהֱוֵה תְבִירָה, "e ⸢em parte⸣ dele será quebradiço": literalmente "e dele será quebrado". __Tᵉbîr__ é o particípio passivo de __tᵉbar__, o cognato do hebraico __šābar__, "quebrar" (8:7–8, 22, 25; 11:4, 20, 22, 26). "Quebradiço" diz a qualidade, o que se pode quebrar; o particípio aramaico pode ser também "quebrado". A TB tem "frágil".
+. "Forte" (__taqqîp̄__) é a palavra do v. 40.
+|===
+
+[[trad-dn2-v43]]
+[discrete]
+==== 2:43
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+די חֲזַ֗יְתָ פַּרְזְלָא֙ מְעָרַב֙ בַּחֲסַ֣ף טִינָ֔א מִתְעָרְבִ֤ין לֶהֱוֺן֙ בִּזְרַ֣ע אֲנָשָׁ֔א וְלָֽא־לֶהֱוֺ֥ן דָּבְקִ֖ין דְּנָ֣ה עִם־דְּנָ֑ה הֵֽא־כְדִ֣י פַרְזְלָ֔א לָ֥א מִתְעָרַ֖ב עִם־חַסְפָּֽא׃
+
+|TB (1917)
+|Porque viste o ferro misturado com o barro de lodo, misturar-se-ão com a semente de homens; porém não se apegarão um a outro, assim como o ferro não se une com o barro.
+
+|Tradução
+|[.trad-nossa]
+**E visto que [.enl.enl-w-ver.enl-coincid]#^2^viste^1^# o ferro misturado com o barro do lodo, misturando-se estarão com a semente do [.enl.enl-w-homem.enl-coincid]#^3^homem^1^#, mas não estarão aderindo este com este, assim como o ferro não se mistura com o barro.**
+
+|Notas
+|
+. וְדִי, "e visto que": o que está escrito não tem o "e"; o que se lê o acrescenta.
+. מִתְעָרְבִין לֶהֱוֺן, "misturando-se estarão": a forma reflexiva de __ʿărab__ com o imperfeito de "ser", a ação continuada no futuro. O sujeito não é expresso; o texto não diz quem se misturará (ver <<trad-dn2-passivos,Passivos e sujeitos não expressos>>). A TB tem "misturar-se-ão".
+. בִּזְרַע אֲנָשָׁא, "com a semente do homem": __zᵉraʿ__ é a semente e a descendência; __ʾănāšāʾ__, "o homem", a palavra do v. 38 ("os filhos do homem"). A frase pode dizer uma mistura por casamento, ou uma mistura de povos. O texto não diz.
+. וְלָא־לֶהֱוֺן דָּבְקִין דְּנָה עִם־דְּנָה, "mas não estarão aderindo este com este": __dᵉbaq__, "aderir", "colar", só aqui. "Este com este" é o modo aramaico de dizer "um com o outro"; os demonstrativos são masculinos, sem antecedente claro.
+. הֵא־כְדִי, "assim como": a comparação com o material do sonho.
+|===
+
+[[trad-dn2-v44]]
+[discrete]
+==== 2:44
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וּֽבְיוֹמֵיה֞וֹן דִּ֧י מַלְכַיָּ֣א אִנּ֗וּן יְקִים֩ אֱלָ֨הּ שְׁמַיָּ֤א מַלְכוּ֙ דִּ֤י לְעָלְמִין֙ לָ֣א תִתְחַבַּ֔ל וּמַ֨לְכוּתָ֔ה לְעַ֥ם אָחֳרָ֖ן לָ֣א תִשְׁתְּבִ֑ק תַּדִּ֤ק וְתָסֵיף֙ כָּל־אִלֵּ֣ין מַלְכְוָתָ֔א וְהִ֖יא תְּק֥וּם לְעָלְמַיָּֽא׃
+
+|TB (1917)
+|Nos dias desses reis suscitará o Deus do céu um reino que não será jamais destruído, nem passará a soberania deste a outro povo; mas fará em pedaços e consumirá todos estes reinos, e ele mesmo subsistirá para sempre.
+
+|Tradução
+|[.trad-nossa]
+**E nos dias deles, desses reis, o Deus dos céus porá de pé° um reino que por eternidades não será [.enl.enl-w-arruinar.enl-coincid]#^2^arruinado#, e o reino a outro povo não será deixado; esmigalhará e porá [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# a todos esses reinos, e ele ficará de pé° pelas eternidades.**
+
+|Notas
+|
+. וּבְיוֹמֵיהוֹן דִּי מַלְכַיָּא אִנּוּן, "e nos dias deles, desses reis": o pronome antecipa o nome, como em aramaico se faz. O texto não diz quem são "esses reis": o capítulo falou de reinos (vv. 39–42), e não de reis, salvo o próprio Nabucodonosor. Ver o Esclarecimento.
+. יְקִים, "porá de pé°": o causativo do verbo-eixo, o de 2:21 ("põe de pé° reis"). "Ficará de pé°", no fim do versículo, é a forma simples. São a quarta e a quinta ocorrências do capítulo.
+. דִּי לְעָלְמִין לָא תִתְחַבַּל, "que por eternidades não será arruinado": __ḥăbal__, "arruinar", a palavra de 7:14 ("o seu reino, que não será arruinado") e de 6:26 [aram. 6:27]. "Por eternidades" é o plural do v. 4.
+. וּמַלְכוּתָה לְעַם אָחֳרָן לָא תִשְׁתְּבִק, "e o reino a outro povo não será deixado": __malkûtâ__, "o reino", com artigo: pode ser o mesmo reino, ou a realeza, o reinar. "Deixar" (__šᵉbaq__) é o verbo de 4:15, 23, 26 [aram. 4:12, 20, 23] ("deixai o tronco das suas raízes").
+. תַּדִּק וְתָסֵיף, "esmigalhará e porá fim": "esmigalhar" é o verbo do ferro (v. 40) e da pedra (vv. 34, 45); "pôr fim" (__hăsêp̄__) é o causativo da raiz de __sôp̄__, "fim" (7:26, 28).
+. וְהִיא תְּקוּם לְעָלְמַיָּא, "e ele ficará de pé° pelas eternidades": "ele" é, em aramaico, feminino, o reino. "Pelas eternidades", com artigo.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: "Nos dias desses reis"
+****
+O v. 44 situa o reino que o Deus dos céus porá de pé° "nos dias deles, desses reis". Até aqui o capítulo falou de um rei, Nabucodonosor (vv. 37–38), e de quatro reinos (vv. 39–43). "Esses reis" não tem antecedente expresso. Há três leituras:
+
+* **os reis dos quatro reinos**, tomados juntos: o reino de Deus vem no tempo da sucessão inteira;
+* **os reis do quarto reino**, o último nomeado, o dos pés e dos dedos, que é "dividido" (v. 41) e "se misturará" (v. 43);
+* **os reis figurados pelos dedos**, se os dedos dos pés são reis, como os dez chifres de 7:24 são "dez reis". O texto de Daniel 2 não dá número aos dedos nem diz que sejam reis.
+
+O v. 44 diz também que o reino de Deus "esmigalhará e porá fim a todos esses reinos". "Esses reinos" pode ser os quatro, ou os do quarto reino dividido. Na imagem do v. 35, a pedra fere os pés, e todos os metais se esmigalham "juntos". A tradução conserva "esses reis" e "esses reinos" sem decidir.
+****
+
+[[trad-dn2-v45]]
+[discrete]
+==== 2:45
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+כָּל־קֳבֵ֣ל דִּֽי־חֲזַ֡יְתָ דִּ֣י מִטּוּרָא֩ אִתְגְּזֶ֨רֶת אֶ֜בֶן דִּי־לָ֣א בִידַ֗יִן וְ֠הַדֶּקֶת פַּרְזְלָ֨א נְחָשָׁ֤א חַסְפָּא֙ כַּסְפָּ֣א וְדַהֲבָ֔א אֱלָ֥הּ רַב֙ הוֹדַ֣ע לְמַלְכָּ֔א מָ֛ה דִּ֥י לֶהֱוֵ֖א אַחֲרֵ֣י דְנָ֑ה וְיַצִּ֥יב חֶלְמָ֖א וּמְהֵימַ֥ן פִּשְׁרֵֽהּ׃
+
+|TB (1917)
+|Porquanto viste que do monte foi cortada uma pedra sem auxílio de mãos, e que ela fez em pedaços o ferro, o cobre, o barro, a prata e o ouro; o grande Deus fez saber ao rei o que há de acontecer no futuro. Certo é o sonho, e fiel a sua interpretação.
+
+|Tradução
+|[.trad-nossa]
+**Visto que [.enl.enl-w-ver.enl-coincid]#^2^viste^1^# que do monte foi cortada uma pedra, não por mãos, e esmigalhou o ferro, o bronze, o barro, a prata e o [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#: um Deus grande fez conhecer ao rei o que há de ser depois disto; e certo ⸢é⸣ o sonho, e fiel a sua interpretação.**
+
+|Notas
+|
+. מִטּוּרָא, "do monte": com artigo. O monte não estava no sonho antes da pedra; no v. 35, a pedra "tornou-se um monte grande". O texto não diz se o monte de onde a pedra sai é o mesmo em que ela se torna.
+. A ordem dos materiais é outra que a do v. 35: ferro, bronze, barro, prata, ouro. O texto não explica a diferença.
+. אֱלָהּ רַב, "um Deus grande": sem artigo, como "um Deus nos céus" (v. 28). "Grande" é __rab__.
+. מָה דִּי לֶהֱוֵא אַחֲרֵי דְנָה, "o que há de ser depois disto": a fórmula do v. 29. Com ela se fecha a interpretação.
+. וְיַצִּיב חֶלְמָא וּמְהֵימַן פִּשְׁרֵהּ, "e certo ⸢é⸣ o sonho, e fiel a sua interpretação": __yaṣṣîb__, "certo", é a palavra do v. 8 e de 7:16, 19; __mᵉhêman__, "fiel", digno de fé, é a palavra dita de Daniel em 6:4 [aram. 6:5].
+|===
+
+[[trad-dn2-v46]]
+[discrete]
+==== 2:46
+
+[.trad-voz]
+__Quem fala:__ Narrador.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+בֵּ֠אדַיִן מַלְכָּ֤א נְבֽוּכַדְנֶצַּר֙ נְפַ֣ל עַל־אַנְפּ֔וֹהִי וּלְדָנִיֵּ֖אל סְגִ֑ד וּמִנְחָה֙ וְנִ֣יחֹחִ֔ין אֲמַ֖ר לְנַסָּ֥כָה לֵֽהּ׃
+
+|TB (1917)
+|Então o rei Nabucodonozor caiu sobre o rosto e adorou a Daniel, e ordenou que lhe oferecessem uma oblação e perfumes suaves.
+
+|Tradução
+|[.trad-nossa]
+**Então o rei Nabucodonosor caiu sobre o seu rosto, e diante de Daniel se prostrou; e oferta e aromas disse que lhe oferecessem.**
+
+|Notas
+|
+. נְפַל עַל־אַנְפּוֹהִי, "caiu sobre o seu rosto": __nᵉp̄al__, "cair", a palavra de 7:20. "Rosto" (__ʾanpîn__) está no plural, como o hebraico __pānîm__.
+. וּלְדָנִיֵּאל סְגִד, "e diante de Daniel se prostrou": __sᵉgid__, "prostrar-se", é o verbo de Dn 3, onze vezes no capítulo, dez delas diante da imagem de ouro, e seis junto de "cair" (3:5–7, 10–11, 15). "Cair e prostrar-se" é o gesto que Dn 3 exige diante da imagem e que os três companheiros recusam; aqui o rei o faz diante de Daniel.
+. וּמִנְחָה וְנִיחֹחִין, "e oferta e aromas": __minḥâ__, "oferta", é a palavra do hebraico de 9:21, 27. __Nîḥōḥîn__ são os "cheiros agradáveis" dos sacrifícios (cf. o hebraico de Lv 1:9). O texto não diz se Daniel os aceitou.
+. אֲמַר לְנַסָּכָה לֵהּ, literalmente "disse para lhe oferecerem": o infinitivo sem sujeito, como nos vv. 2 e 12. __Nᵉsak__ é derramar a libação, e por extensão oferecer.
+|===
+
+[[trad-dn2-v47]]
+[discrete]
+==== 2:47
+
+[.trad-voz]
+__Quem fala:__ O rei.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+עָנֵה֩ מַלְכָּ֨א לְדָנִיֵּ֜אל וְאָמַ֗ר מִן־קְשֹׁט֙ דִּ֣י אֱלָהֲכ֗וֹן ה֣וּא אֱלָ֧הּ אֱלָהִ֛ין וּמָרֵ֥א מַלְכִ֖ין וְגָלֵ֣ה רָזִ֑ין דִּ֣י יְכֵ֔לְתָּ לְמִגְלֵ֖א רָזָ֥ה דְנָֽה׃
+
+|TB (1917)
+|Disse o rei a Daniel: Na verdade o vosso Deus é o Deus dos deuses, e o Senhor dos reis, e que revela segredos, pois que pudeste revelar este segredo.
+
+|Tradução
+|[.trad-nossa]
+**O rei pronunciou-se a Daniel e disse: Em verdade, o vosso Deus é Deus de deuses, e Senhor de reis, e revelador de mistérios, visto que pudeste revelar este mistério.**
+
+|Notas
+|
+. מִן־קְשֹׁט, "em verdade": literalmente "da verdade". __Qᵉšōṭ__ volta em 4:37 [aram. 4:34] ("todas as suas obras ⸢são⸣ verdade").
+. אֱלָהֲכוֹן, "o vosso Deus": o plural, Daniel e os companheiros (v. 49).
+. אֱלָהּ אֱלָהִין וּמָרֵא מַלְכִין, "Deus de deuses, e Senhor de reis": os dois títulos sem artigo, ao contrário de "rei dos reis" (v. 37). __Mārēʾ__, "senhor", volta em 4:19, 24 [aram. 4:16, 21] ("meu senhor", dito ao rei) e em 5:23 ("o Senhor dos céus").
+. וְגָלֵה רָזִין, "e revelador de mistérios": o título que Daniel deu a Deus (v. 28), agora na boca do rei.
+. דִּי יְכֵלְתָּ לְמִגְלֵא, "visto que pudeste revelar": __yᵉkēl__, "poder", o verbo dos caldeus (v. 10: "que… possa declarar") e de Daniel (v. 27). O rei atribui a Daniel o verbo "revelar", que Daniel atribuíra a Deus.
+|===
+
+[[trad-dn2-v48]]
+[discrete]
+==== 2:48
+
+[.trad-voz]
+__Quem fala:__ Narrador.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+אֱדַ֨יִן מַלְכָּ֜א לְדָנִיֵּ֣אל רַבִּ֗י וּמַתְּנָ֨ן רַבְרְבָ֤ן שַׂגִּיאָן֙ יְהַב־לֵ֔הּ וְהַ֨שְׁלְטֵ֔הּ עַ֖ל כָּל־מְדִינַ֣ת בָּבֶ֑ל וְרַב־סִגְנִ֔ין עַ֖ל כָּל־חַכִּימֵ֥י בָבֶֽל׃
+
+|TB (1917)
+|Então o rei engrandeceu a Daniel, e lhe deu muitos grandes dons, e fê-lo reinar sobre a província toda de Babilônia, e ser o principal governador sobre todos os sábios de Babilônia.
+
+|Tradução
+|[.trad-nossa]
+**Então o rei [.enl.enl-w-engrandecer.enl-coincid]#^2^engrandeceu# Daniel, e presentes grandes, muitos, lhe [.enl.enl-w-dado.enl-coincid]#^2^deu^1^#; e o fez [.enl.enl-w-dominar.enl-coincid]#^2^dominar# sobre toda a província da Babilônia, e ⸢o fez⸣ chefe dos prefeitos sobre todos os sábios da Babilônia.**
+
+|Notas
+|
+. רַבִּי, "engrandeceu": a forma intensiva de __rᵉbâ__, "crescer", da raiz de __rab__, "grande", e de __rᵉbû__, "grandeza" (7:27). A TB tem "engrandeceu".
+. וּמַתְּנָן רַבְרְבָן שַׂגִּיאָן, "e presentes grandes, muitos": "presentes" é a palavra do v. 6, a promessa cumprida. Os dois adjetivos são os dois do v. 31, __rab__ e __śaggîʾ__.
+. וְהַשְׁלְטֵהּ, "e o fez dominar": o causativo do v. 38. O que Deus deu a Nabucodonosor, Nabucodonosor dá a Daniel.
+. רַב־סִגְנִין, "chefe dos prefeitos": __rab__ como título (cf. v. 14, "o chefe dos guardas"); __signîn__, "prefeitos", os governadores, palavra que volta em 3:2–3, 27; 6:7 [aram. 6:8].
+|===
+
+[[trad-dn2-v49]]
+[discrete]
+==== 2:49
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְדָנִיֵּאל֙ בְּעָ֣א מִן־מַלְכָּ֔א וּמַנִּ֗י עַ֤ל עֲבִֽידְתָּא֙ דִּ֚י מְדִינַ֣ת בָּבֶ֔ל לְשַׁדְרַ֥ךְ מֵישַׁ֖ךְ וַעֲבֵ֣ד נְג֑וֹ וְדָנִיֵּ֖אל בִּתְרַ֥ע מַלְכָּֽא׃
+
+|TB (1917)
+|Fez Daniel uma petição ao rei, e este constituiu superintendentes dos negócios da província de Babilônia a Sadraque, Mesaque e Abede-Nego; Daniel, porém, estava na porta do rei.
+
+|Tradução
+|[.trad-nossa]
+**E Daniel pediu ao rei, e designou sobre a administração da província da Babilônia Sadraque, Mesaque e Abede-Nego; e Daniel ⸢estava⸣ na porta do rei.**
+
+|Notas
+|
+. וּמַנִּי, "e designou": o verbo do v. 24, sem sujeito expresso; é o rei, a quem Daniel pediu.
+. עַל עֲבִידְתָּא, "sobre a administração": __ʿăbîdâ__ é da raiz de __ʿăbad__, "fazer", "trabalhar": a obra, o serviço público. A tradução usa "administração" para não confundir com __pᵉlaḥ__, "servir" (7:14, 27). Volta em 3:12.
+. Sadraque, Mesaque e Abede-Nego são os nomes babilônicos de Hananias, Misael e Azarias (v. 17; 1:7).
+. בִּתְרַע מַלְכָּא, "na porta do rei": a corte, onde se exercia o governo (cf. Et 2:19, 21, em hebraico).
+|===

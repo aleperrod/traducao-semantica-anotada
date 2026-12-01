@@ -1,0 +1,697 @@
+[[tsa-ap13]]
+== Apocalipse 13
+
+[[trad-ap13-divisao]]
+=== A Divisão do Texto e as Vozes
+
+O capítulo 12 termina com o dragão irado contra a mulher, indo "fazer guerra com os restantes da sua semente" (12:17). Em 12:18 ele fica de pé° sobre a areia do mar, e o capítulo 13 mostra o que sobe do mar e da terra. Tem duas partes, de construção paralela:
+
+. **13:1–10**, a fera que sobe do mar:
+.. 13:1–4, o aparecimento, a chaga curada e a prostração diante do dragão e da fera;
+.. 13:5–8, o que "foi dado" à fera: a boca, o domínio, a guerra com os santos;
+.. 13:9–10, um apelo a quem ouve;
+. **13:11–18**, a fera que sobe da terra:
+.. 13:11–12, o aparecimento e o domínio exercido em nome da primeira;
+.. 13:13–15, os sinais e a imagem;
+.. 13:16–17, a marca;
+.. 13:18, um apelo a quem tem inteligência.
+
+As duas partes terminam do mesmo modo: "Aqui está a perseverança e a fé dos santos" (v. 10); "Aqui está a sabedoria" (v. 18).
+
+Quem narra é João, em primeira pessoa: "vi" (vv. 1, 2, 11). Dentro da narrativa há uma só fala em discurso direto, a dos que se prostram diante da fera (v. 4). Os vv. 9–10 e 18 não pertencem à visão: falam a quem lê ou ouve, e o texto não diz de quem é a voz.
+
+[[trad-ap13-estruturas]]
+=== O Grego de Apocalipse 13
+
+[[trad-ap13-tempos]]
+==== Tempos e aspectos
+
+O verbo grego marca sobretudo o __aspecto__, a maneira de ver a ação. O __aoristo__ a apresenta como um todo, sem olhar a duração; o __presente__ e o __imperfeito__, em curso; o __perfeito__, como um estado que resulta de uma ação acabada. O capítulo usa os quatro, e a alternância é parte do texto:
+
+* **A primeira fera é narrada no aoristo:** "vi" (v. 1), "deu" (vv. 2, 4), "foi curada" (v. 3), "prostraram-se" (v. 4), "foi dado" (vv. 5, 7), "abriu" (v. 6).
+* **No meio da narrativa, um futuro:** "prostrar-se-ão diante dele todos os que habitam sobre a terra" (v. 8). A visão passa do que João viu ao que acontecerá.
+* **A segunda fera é narrada no presente:** "faz" (vv. 12 duas vezes, 13, 16), "extravia" (v. 14). Antes, o imperfeito: "tinha", "falava" (v. 11). A TB passa tudo para o passado ("exercitava", "obrou", "enganava"). A tradução conserva o presente.
+* **O perfeito** marca estados: o nome que "não está escrito" (v. 8); a cabeça "degolada" e o cordeiro "degolado" (vv. 3, 8), particípios perfeitos: o que foi degolado permanece degolado.
+
+[[trad-ap13-passivos]]
+==== Passivos e sujeitos não expressos
+
+O capítulo distingue com cuidado quem age às claras e quem age sem nome:
+
+* **o dragão dá**, na voz ativa e com sujeito expresso: "o dragão deu-lhe o seu poder, e o seu trono, e domínio grande" (v. 2); "porque deu o domínio à fera" (v. 4);
+* **"foi dado"** (ἐδόθη), sem agente, seis vezes: a boca e o domínio (v. 5), a guerra e o domínio sobre as nações (v. 7), os sinais (v. 14), o espírito à imagem (v. 15). A forma aparece 21 vezes no livro. É o refrão de Daniel 7 ("domínio lhe foi dado", Dn 7:6; ver <<trad-dn7-passivos,Passivos sem agente>> de Daniel 7);
+* **outros passivos:** a chaga "foi curada" (vv. 3, 12); o nome "não está escrito" (v. 8); "ser morto" (vv. 10, 15);
+* **plurais sem sujeito:** "prostraram-se" (v. 4), depois de "toda a terra"; "para que lhes deem marca" (v. 16): o texto não diz quem dá;
+* **sujeito não expresso:** "e ficou de pé° sobre a areia do mar" (12:18). O último sujeito nomeado é o dragão (12:17).
+
+A tradução conserva essas formas e não supre o agente.
+
+[[trad-ap13-genero]]
+==== Gênero e número
+
+* **"Fera"** (θηρίον) é __neutro__ em grego e feminino em português. O neutro não marca a pessoa; o texto, porém, passa em três lugares ao masculino, como se a fera fosse alguém: "prostrar-se-ão diante **dele**" (αὐτόν, v. 8); "a fera, **que** tem a chaga" (ὅς, v. 14); a segunda fera "**dizendo**" (λέγων, v. 14). Em 13:8 o masculino tem consequência: no texto, o único antecedente masculino é o dragão (ὁ δράκων). A tradução conserva ali o masculino ("diante dele") e a nota mostra as duas referências. Nos outros dois lugares, o português não tem como mostrar a mudança, e a nota a registra.
+* **"Toda a terra"**, singular, é seguida de "prostraram-se", plural (vv. 3–4): a terra são os seus habitantes.
+* **"Todos os que habitam sobre a terra"**, plural, é retomado por um relativo e um pronome no singular: "de quem não está escrito o __seu__ nome" (v. 8). Cada um é considerado à parte.
+* **"Cordeiro"** (ἀρνίον) tem forma de diminutivo, mas na língua do tempo a forma já não indicava, por si, tamanho ou afeto. O Apocalipse a usa sempre (29 vezes) e não usa outra palavra para "cordeiro". A tradução diz "cordeiro".
+
+[[trad-ap13-gramatica]]
+==== Construções que infringem a gramática
+
+Segundo a regra exposta em <<tsa-ap-lingua,O grego do Apocalipse>>:
+
+* **v. 10**, "se alguém com espada ⸢há de⸣ ser morto, ele com espada ⸢há de⸣ ser morto": o grego tem dois infinitivos sem verbo que os reja. A construção produz sentido, o de uma sentença sem apelação, e a tradução a conserva com o mínimo que o português exige, entre ⸢ ⸣.
+* **vv. 8 e 12**, o pronome que retoma o relativo ("de quem não está escrito o seu nome"; "da qual foi curada a chaga da sua morte"): é construção hebraica. A tradução a conserva, porque o português a admite.
+* **v. 12**, "para que se prostrem": depois de ἵνα, "para que", o grego tem o futuro, onde a gramática pede o subjuntivo. É uso da __koiné__, sem função no texto. A tradução usa o subjuntivo, e a nota registra o futuro.
+* **vv. 8 e 14**, o masculino referido à fera: ver <<trad-ap13-genero,Gênero e número>>.
+
+[[trad-ap13-pontuacao]]
+==== A pontuação
+
+A pontuação é dos editores (ver <<tsa-ap-texto,O texto grego e as suas fontes>>). Em Apocalipse 13 ela pesa em três lugares, e a tradução procura deixá-los abertos:
+
+* **v. 6**, "a sua tenda, os que armam tenda no céu": sem "e" entre as duas expressões, a segunda pode explicar a primeira ou acrescentar-lhe outro objeto;
+* **v. 8**, "desde a fundação do mundo" pode ligar-se a "escrito" ou a "degolado" (ver o Esclarecimento ao v. 8);
+* **v. 17**, "a marca, o nome da fera ou o número do seu nome": o nome e o número podem ser a própria marca ou acrescentar-se a ela.
+
+[[trad-ap13-glossario]]
+=== Glossário de Apocalipse 13
+
+As palavras são as do vocabulário fixo do livro (ver <<tsa-ap-vocabulario,O vocabulário fixo>>). Onde o capítulo retoma Daniel, a palavra portuguesa é a da tradução de Daniel nesta obra (ver <<tsa-ap-alusoes,As alusões a Daniel e o vocabulário>>). Aqui ficam as que pesam no capítulo, com os lugares em que aparecem. As contagens são do texto do SBLGNT.
+
+[[trad-ap13-termos]]
+==== Termos-chave
+
+[.trad-glossario,cols="2,2,2,5",options="header"]
+|===
+|Grego |Português |Em Ap 13 |Observação
+|θηρίον |**fera** |1–4, 11, 12, 14, 15, 17, 18 |Como o aramaico חֵיוָה (Dn 7). Neutro em grego (ver <<trad-ap13-genero,Gênero e número>>).
+|δράκων |**dragão** |2, 4, 11 |O dragão de 12:3–17. No v. 11, sem artigo: "como dragão".
+|θάλασσα, γῆ |**mar**, **terra** |12:18; 1; 3, 8, 11–14 |A fera sobe do mar, como as de Dn 7:3; a outra, da terra. Cf. Dn 7:17.
+|ἀναβαίνω |**subir** |1, 11 |Como o aramaico סְלֵק (Dn 7:3).
+|ἵστημι |**ficar de pé°**, **estar de pé°**; causativo: **pôr de pé°** |12:18 |O verbo-eixo, como עָמַד e קוּם em Daniel. Cf. 5:6; 10:5, 8.
+|κέρας, κεφαλή |**chifre**, **cabeça** |1, 11; 1, 3 |
+|διάδημα |**diadema** |1 |Distinto de στέφανος, "coroa" (12:1).
+|ἐξουσία |**domínio** |2, 4, 5, 7, 12 |Como o aramaico שָׁלְטָן (Dn 7:6, 14). Ver a nota ao v. 2.
+|δύναμις |**poder** |2 |
+|θρόνος |**trono** |2 |
+|δίδωμι |**dar**; passivo: **ser dado** |2, 4, 5, 7, 14–16 |O refrão "foi dado", como em Dn 7. Ver <<trad-ap13-passivos,Passivos>>.
+|σφάζω |**degolar** |3, 8 |A mesma palavra para a cabeça da fera (v. 3) e para o cordeiro (v. 8; 5:6).
+|πληγή |**chaga** |3, 12, 14 |O golpe e a ferida que ele deixa; no resto do livro, as "chagas" enviadas sobre a terra (9:18; 15:1 etc.). Ver a nota ao v. 3.
+|θεραπεύω |**curar** |3, 12 |
+|θαυμάζω |**maravilhar-se** |3 |Cf. 17:6–8.
+|προσκυνέω |**prostrar-se** diante de |4, 8, 12, 15 |O gesto de quem se inclina até o chão em homenagem. Ver a nota ao v. 4.
+|ὅμοιος |**semelhante** |2, 4, 11 |Distinto de ὡς, "como".
+|πόλεμος, πολεμέω |**guerra**, **guerrear** |7; 4 |"Fazer guerra com", como em Dn 7:21.
+|νικάω |**vencer** |7 |Palavra-chave do livro: "ao que vencer" (2:7 etc.). Cf. Dn 7:21, "prevalecer", que traduz outro verbo.
+|ἅγιοι |**santos** |7, 10 |Como o aramaico קַדִּישִׁין (Dn 7:18–27).
+|φυλή, λαός, γλῶσσα, ἔθνος |**tribo**, **povo**, **língua**, **nação** |7 |"Povos, nações e línguas", como em Dn 3:7 e 7:14, mais "tribo".
+|λαλέω |**falar** |5, 11, 15 |"Boca falando coisas grandes", como em Dn 7:8. Distinto de λέγω, "dizer".
+|βλασφημία, βλασφημέω |**blasfêmia**, **blasfemar** |1, 5, 6 |
+|σκηνή, σκηνόω |**tenda**, **armar tenda** |6 |Cf. 7:15; 12:12; 21:3. Ver a nota ao v. 6.
+|κατοικέω |**habitar** |8, 12, 14 |"Os que habitam sobre a terra", fórmula do livro.
+|βιβλίον τῆς ζωῆς |**livro da vida** |8 |Cf. Dn 7:10 ("livros foram abertos"); 12:1 ("escrito no livro").
+|ἀρνίον |**cordeiro** |8, 11 |O mesmo nome no v. 8 e no v. 11.
+|ποιέω |**fazer** |5, 7, 12–16 |O verbo da segunda fera. Ver a nota ao v. 12.
+|σημεῖον |**sinal** |13, 14 |Como o "sinal grande" de 12:1, 3. A TB tem "milagres".
+|πλανάω |**extraviar** |14 |Fazer andar sem rumo. Cf. 12:9, o dragão "que extravia o mundo habitado inteiro".
+|εἰκών |**imagem** |14, 15 |Ver o Esclarecimento ao v. 15.
+|πνεῦμα |**espírito** |15 |Como o aramaico רוּחַ (Dn 7:15). Ver a nota ao v. 15.
+|χάραγμα |**marca** |16, 17 |
+|μέτωπον |**fronte** |16 |Cf. 7:3; 14:1; 22:4.
+|δοῦλος |**servo** |16 |Como o hebraico עֶבֶד. Ver a nota ao v. 16.
+|μάχαιρα |**espada** |10, 14 |Distinta de ῥομφαία, "gládio", o que sai da boca (1:16 etc.).
+|ὑπομονή |**perseverança** |10 |Cf. 1:9; 14:12.
+|πίστις |**fé** |10 |Ver a nota ao v. 10.
+|σοφία, νοῦς |**sabedoria**, **inteligência** |18 |Os dois juntos em 17:9.
+|ἀριθμός, ψηφίζω |**número**, **calcular** |17, 18 |Ver o Esclarecimento ao v. 18.
+|===
+
+[[trad-ap13-texto]]
+=== O Texto de Apocalipse 13
+
+[[trad-ap12-v18]]
+[discrete]
+==== 12:18
+
+[.trad-voz]
+__Quem fala:__ João, que narra a visão.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἐστάθη ἐπὶ τὴν ἄμμον τῆς θαλάσσης.
+
+|TB (1917)
+|e ficou em pé sobre a areia do mar.
+
+|Tradução
+|[.trad-nossa]
+**E ficou de pé° sobre a areia do mar.**
+
+|Notas
+|
+. O sujeito não é expresso. O último nomeado é o dragão (12:17).
+. ἐστάθη, "ficou de pé°", é o verbo ἵστημι, "pôr-se de pé, estar de pé", que corresponde ao verbo-eixo de Daniel, עָמַד (__ʿāmad__) no hebraico e קוּם (__qûm__) no aramaico, e por isso recebe ° (ver <<tsa-ap-convencoes,Convenções>> e <<trad-amad,O verbo-eixo>> de Daniel 10–12). A forma é passiva, mas o sentido é o de "pôr-se de pé", sem agente.
+. Em parte dos manuscritos, a forma é de primeira pessoa, ἐστάθην, "e fiquei de pé°" (RP). Então é João quem fica de pé° sobre a areia, e a oração passa a abrir a visão seguinte. Por isso, em parte das edições e das traduções, a oração está no começo de 13:1. O SBLGNT, com WH, Treg e NA28, lê a terceira pessoa.
+. A TB lê a terceira pessoa, como o SBLGNT, e põe a oração no fim do capítulo 12.
+|===
+
+[[trad-ap13-v1]]
+[discrete]
+==== 13:1
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ εἶδον ἐκ τῆς θαλάσσης θηρίον ἀναβαῖνον, ἔχον κέρατα δέκα καὶ κεφαλὰς ἑπτά, καὶ ἐπὶ τῶν κεράτων αὐτοῦ δέκα διαδήματα, καὶ ἐπὶ τὰς κεφαλὰς αὐτοῦ ὀνόματα βλασφημίας.
+
+|TB (1917)
+|Vi sair do mar uma besta que tinha dez chifres e sete cabeças, e sobre os seus chifres dez diademas, e sobre as suas cabeças nomes de blasfêmia.
+
+|Tradução
+|[.trad-nossa]
+**E vi, do mar, uma [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# subindo, tendo dez chifres e sete cabeças, e sobre os seus chifres dez diademas, e sobre as suas cabeças nomes de blasfêmia.**
+
+|Notas
+|
+. θηρίον, "fera", é a palavra que corresponde ao aramaico חֵיוָה de Dn 7 ("quatro feras grandes subindo do mar", Dn 7:3). Ver o Esclarecimento.
+. ἀναβαῖνον, "subindo", é particípio presente: João vê a fera no ato de subir, como Daniel viu as feras "subindo" (Dn 7:3).
+. O dragão de 12:3 tem "sete cabeças e dez chifres, e sobre as suas cabeças sete diademas". A fera tem as mesmas cabeças e os mesmos chifres, nomeados na ordem inversa, e os diademas estão sobre os chifres.
+. ὀνόματα βλασφημίας, "nomes de blasfêmia": nomes que blasfemam. O genitivo faz as vezes de adjetivo, à maneira hebraica. O texto grego da NIV lê o singular, "nome de blasfêmia".
+|===
+
+[[trad-ap13-v2]]
+[discrete]
+==== 13:2
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ τὸ θηρίον ὃ εἶδον ἦν ὅμοιον παρδάλει, καὶ οἱ πόδες αὐτοῦ ὡς ἄρκου, καὶ τὸ στόμα αὐτοῦ ὡς στόμα λέοντος. καὶ ἔδωκεν αὐτῷ ὁ δράκων τὴν δύναμιν αὐτοῦ καὶ τὸν θρόνον αὐτοῦ καὶ ἐξουσίαν μεγάλην.
+
+|TB (1917)
+|A besta que vi, era semelhante a um leopardo, os seus pés eram como os de urso e a sua boca como a boca de leão. O dragão deu-lhe o seu poder, e o seu trono, e grande autoridade.
+
+|Tradução
+|[.trad-nossa]
+**E a [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# que vi era semelhante a um leopardo, e os seus pés, como de urso, e a sua boca, como boca de leão. E o dragão deu-lhe o seu poder, e o seu trono, e [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# grande.**
+
+|Notas
+|
+. Leopardo, urso, leão: as feras de Dn 7:4–6, em ordem inversa (ver o Esclarecimento).
+. ὅμοιον, "semelhante", e ὡς, "como", são palavras distintas, e a tradução as distingue em todo o livro.
+. "Deu-lhe o seu poder, e o seu trono": o possessivo pode ser do dragão ou da fera. O mais natural é que seja do dragão, que dá o que é seu.
+. ἐξουσία, "domínio", é a palavra do domínio que "foi dado" à terceira fera e ao filho de homem em Dn 7:6, 14 (aramaico שָׁלְטָן). Designa o poder de agir sobre algo ou alguém, recebido ou exercido. A TB tem "autoridade".
+. δύναμις, "poder", é a força de quem pode; distinta de ἐξουσία.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: As feras de Daniel 7 e a fera do mar
+****
+Daniel 7 e Apocalipse 13 descrevem o que sobe do mar com palavras em comum:
+
+[cols="1,1",options="header"]
+|===
+|Daniel 7 |Apocalipse 13
+|"quatro feras grandes subindo do mar" (v. 3) |"do mar, uma fera subindo" (v. 1)
+|a primeira, "como um leão" (v. 4) |"a sua boca, como boca de leão" (v. 2)
+|a segunda, "semelhante a um urso" (v. 5) |"os seus pés, como de urso" (v. 2)
+|a terceira, "como um leopardo", com quatro cabeças, "e domínio lhe foi dado" (v. 6) |"semelhante a um leopardo" (v. 2); "foi-lhe dado domínio" (vv. 5, 7)
+|a quarta, com dez chifres (v. 7) |dez chifres (v. 1)
+|o chifre com "boca falando coisas grandes" (v. 8) |"boca falando coisas grandes e blasfêmias" (v. 5)
+|o chifre "fazendo guerra com os santos e prevalecendo sobre eles" (v. 21) |"fazer guerra com os santos e vencê-los" (v. 7)
+|"um tempo, e tempos, e metade de um tempo" (v. 25) |"quarenta e dois meses" (v. 5)
+|===
+
+Já se observou que a ordem leão, urso, leopardo está invertida, e que as cabeças das quatro feras de Daniel, somadas, são sete: uma, uma, quatro e uma. Em Daniel, as feras são quatro e sucessivas; no Apocalipse, há uma só fera, com traços das quatro. O texto não diz como as duas visões se relacionam.
+
+A equivalência entre "quarenta e dois meses" e "um tempo, e tempos, e metade de um tempo" é do próprio Apocalipse: a mulher é sustentada no deserto "mil duzentos e sessenta dias" (12:6) e, poucos versículos depois, "um tempo, e tempos, e metade de um tempo" (12:14). Os "quarenta e dois meses" voltam em 11:2, e os "mil duzentos e sessenta dias", em 11:3.
+****
+
+[[trad-ap13-v3]]
+[discrete]
+==== 13:3
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ μίαν ἐκ τῶν κεφαλῶν αὐτοῦ ὡς ἐσφαγμένην εἰς θάνατον, καὶ ἡ πληγὴ τοῦ θανάτου αὐτοῦ ἐθεραπεύθη. καὶ ἐθαυμάσθη ὅλη ἡ γῆ ὀπίσω τοῦ θηρίου,
+
+|TB (1917)
+|Vi uma das suas cabeças como ferida de morte; mas foi curada a ferida mortal. Toda a terra se maravilhou após a besta,
+
+|Tradução
+|[.trad-nossa]
+**e uma das suas cabeças, como degolada para a morte; e a chaga da sua morte foi curada. E maravilhou-se toda a terra atrás da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#,**
+
+|Notas
+|
+. "E uma das suas cabeças" não tem verbo. Em grego está no acusativo, o caso do objeto: depende ainda de "vi" (vv. 1–2). A TB acrescenta "vi".
+. ὡς ἐσφαγμένην, "como degolada": a mesma expressão descreve o cordeiro em 5:6, "de pé°, como degolado" (ὡς ἐσφαγμένον). σφάζω é "degolar", matar cortando a garganta, como se faz com a vítima do sacrifício. Ver o Esclarecimento.
+. ἡ πληγὴ τοῦ θανάτου αὐτοῦ, "a chaga da sua morte": πληγή é o golpe e a ferida que ele deixa. Nos outros lugares do livro, a palavra designa os flagelos que caem sobre a terra (9:18, 20; 15:1 etc.). "Chaga" tem os dois sentidos em português ("as chagas do Egito") e serve ao livro inteiro. "Chaga da morte" pode ser a chaga mortal ou a chaga que lhe deu a morte.
+. O pronome de "a sua morte" (αὐτοῦ) é masculino ou neutro; não pode referir-se à cabeça, que é feminina em grego. A chaga é da fera. O português "sua" não distingue.
+. ἐθαυμάσθη, "maravilhou-se", tem forma passiva, mas não é passivo: é a forma com que o verbo se usa. "Atrás da fera": a terra se maravilha e vai atrás dela. A TB tem "após a besta".
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: A fera e o cordeiro
+****
+O texto descreve a fera com palavras que usa para o cordeiro:
+
+* a cabeça da fera, "como degolada" (13:3); o cordeiro, "de pé°, como degolado" (5:6), "o cordeiro degolado" (13:8);
+* a fera "tem a chaga da espada e viveu" (13:14); aquele que fala à assembleia de Esmirna "esteve morto e viveu" (2:8, ἐγένετο νεκρὸς καὶ ἔζησεν);
+* a segunda fera tem "dois chifres semelhantes a cordeiro" (13:11); o cordeiro de 5:6 tem sete chifres.
+
+A tradução usa as mesmas palavras portuguesas nos dois casos ("degolado", "viveu", "cordeiro"), para que a correspondência seja visível.
+****
+
+[[trad-ap13-v4]]
+[discrete]
+==== 13:4
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ προσεκύνησαν τῷ δράκοντι ὅτι ἔδωκεν τὴν ἐξουσίαν τῷ θηρίῳ, καὶ προσεκύνησαν τῷ θηρίῳ λέγοντες· Τίς ὅμοιος τῷ θηρίῳ, καὶ τίς δύναται πολεμῆσαι μετ’ αὐτοῦ;
+
+|TB (1917)
+|e adoraram o dragão, porque deu a sua autoridade à besta. Adoraram a besta, dizendo: Quem há semelhante à besta, e quem pode pelejar contra ela?
+
+|Tradução
+|[.trad-nossa]
+**e prostraram-se diante do dragão, porque deu o [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# à [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#; e prostraram-se diante da fera, dizendo: Quem ⸢é⸣ semelhante à fera? E quem pode guerrear com ela?**
+
+|Notas
+|
+. προσκυνέω, "prostrar-se diante de", é o gesto de quem se inclina até o chão diante de alguém. Diante de Deus, é adoração; diante de um homem, homenagem (3:9). O Apocalipse discute justamente diante de quem se deve fazer o gesto (19:10; 22:8–9). "Prostrar-se" diz o gesto e deixa ao contexto o seu valor. A TB tem "adoraram".
+. O verbo está no plural, depois de "toda a terra" (v. 3), e não tem sujeito expresso.
+. "Quem ⸢é⸣ semelhante à fera?" tem a forma do cântico de Êx 15:11: "Quem como tu entre os deuses, {yhwh}?". Em 12:7, Miguel, cujo nome em hebraico quer dizer "quem como Deus?", foi "guerrear com o dragão". Aqui: "quem pode guerrear com ela?".
+. "Guerrear com" (μετά): "com" no sentido de "contra", como em Dn 7:21 ("fazendo guerra com os santos").
+. Em RP, "prostraram-se diante do dragão que deu o domínio à fera".
+|===
+
+[[trad-ap13-v5]]
+[discrete]
+==== 13:5
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ ἐδόθη αὐτῷ στόμα λαλοῦν μεγάλα καὶ βλασφημίας, καὶ ἐδόθη αὐτῷ ἐξουσία ποιῆσαι μῆνας τεσσεράκοντα δύο.
+
+|TB (1917)
+|Foi-lhe dada uma boca que falava grandes coisas e blasfêmias, e deu-se-lhe autoridade para assim fazer durante quarenta e dois meses.
+
+|Tradução
+|[.trad-nossa]
+**E foi-lhe dada boca falando coisas grandes e blasfêmias; e foi-lhe dado [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# para fazer quarenta e dois meses.**
+
+|Notas
+|
+. "Boca falando coisas grandes" é a expressão de Dn 7:8, 20, do chifre pequeno. O particípio λαλοῦν, "falando", concorda com "boca".
+. ἐδόθη, "foi dado", duas vezes, sem agente (ver <<trad-ap13-passivos,Passivos>>).
+. ποιῆσαι, "fazer", não tem objeto. Pode ser "agir" durante quarenta e dois meses, ou "passar", "cumprir" esse tempo, como em outros textos gregos. O português "fazer quarenta e dois meses" admite as duas leituras. RP acrescenta "guerra": "domínio para fazer guerra quarenta e dois meses".
+. "Quarenta e dois meses": ver o Esclarecimento ao v. 2.
+|===
+
+[[trad-ap13-v6]]
+[discrete]
+==== 13:6
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἤνοιξε τὸ στόμα αὐτοῦ εἰς βλασφημίας πρὸς τὸν θεόν, βλασφημῆσαι τὸ ὄνομα αὐτοῦ καὶ τὴν σκηνὴν αὐτοῦ, τοὺς ἐν τῷ οὐρανῷ σκηνοῦντας.
+
+|TB (1917)
+|Abriu a sua boca em blasfêmias contra Deus, para blasfemar o seu nome, e o seu tabernáculo e os que habitam no céu.
+
+|Tradução
+|[.trad-nossa]
+**E abriu a sua boca para blasfêmias contra Deus, para blasfemar o seu nome e a sua tenda, os que armam tenda no céu.**
+
+|Notas
+|
+. πρὸς τὸν θεόν, "contra Deus", literalmente "em direção a Deus". Cf. Dn 7:25, "palavras contra o Altíssimo".
+. σκηνή, "tenda", e σκηνόω, "armar tenda", são da mesma raiz, e a tradução conserva o eco. É a tenda do encontro do deserto, de onde vêm "a tenda do testemunho" (15:5) e "a tenda de Deus com os homens" (21:3). A TB tem "tabernáculo" e "habitam".
+. Entre "a sua tenda" e "os que armam tenda no céu" não há "e" (ver <<trad-ap13-pontuacao,A pontuação>>). A segunda expressão pode dizer quem é a tenda, ou acrescentar outro objeto da blasfêmia. RP tem "e os que armam tenda", e a TB o segue.
+. "Os que armam tenda no céu" (cf. 12:12) se opõem a "os que habitam sobre a terra" (vv. 8, 12, 14). Os dois verbos são diferentes em grego.
+|===
+
+[[trad-ap13-v7]]
+[discrete]
+==== 13:7
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἐδόθη αὐτῷ ποιῆσαι πόλεμον μετὰ τῶν ἁγίων καὶ νικῆσαι αὐτούς, καὶ ἐδόθη αὐτῷ ἐξουσία ἐπὶ πᾶσαν φυλὴν καὶ λαὸν καὶ γλῶσσαν καὶ ἔθνος.
+
+|TB (1917)
+|Foi-lhe dado que fizesse guerra aos santos, e que os vencesse; e foi-lhe concedida autoridade sobre toda a tribo, povo, língua e nação.
+
+|Tradução
+|[.trad-nossa]
+**E foi-lhe dado fazer guerra com os [.enl.enl-w-santo.enl-disputa]#^3^santos^2^# e [.enl.enl-w-vencer.enl-disputa]#vencê-los^1^#; e foi-lhe dado [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# sobre toda tribo, e povo, e língua, e nação.**
+
+|Notas
+|
+. "Fazer guerra com os santos" é a expressão de Dn 7:21. Lá, o chifre "prevalece" sobre eles; aqui, a fera os "vence". O verbo νικάω, "vencer", é o do vencedor a quem se fazem as promessas das cartas (2:7, 11, 17, 26; 3:5, 12, 21) e o dos que "venceram" o dragão (12:11). Em 11:7, a fera que sobe do abismo "fará guerra com eles, e os vencerá".
+. "Tribo, povo, língua, nação": a enumeração de Dn 3:7 e 7:14 ("todos os povos, nações e línguas"), acrescida de "tribo". O livro a repete com ordem e número variáveis (5:9; 7:9; 10:11; 11:9; 14:6; 17:15).
+|===
+
+[[trad-ap13-v8]]
+[discrete]
+==== 13:8
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ προσκυνήσουσιν αὐτὸν πάντες οἱ κατοικοῦντες ἐπὶ τῆς γῆς, οὗ οὐ γέγραπται τὸ ὄνομα αὐτοῦ ἐν τῷ βιβλίῳ τῆς ζωῆς τοῦ ἀρνίου τοῦ ἐσφαγμένου ἀπὸ καταβολῆς κόσμου.
+
+|TB (1917)
+|Todos os habitantes da terra a adorarão, aqueles cujos nomes desde o princípio do mundo não estão escritos no livro da vida do Cordeiro que foi morto.
+
+|Tradução
+|[.trad-nossa]
+**E prostrar-se-ão diante dele todos os que habitam sobre a terra, de quem não está escrito o seu nome no livro da vida do cordeiro degolado desde a fundação do mundo.**
+
+|Notas
+|
+. "Prostrar-se-ão" é futuro, no meio de uma narrativa no passado (ver <<trad-ap13-tempos,Tempos e aspectos>>).
+. αὐτόν, "dele", é masculino. O antecedente pelo sentido é a fera, que em grego é neutra; o único antecedente masculino é o dragão. A tradução conserva o masculino, e com ele as duas referências possíveis. RP tem αὐτῷ, que pode ser masculino ou neutro.
+. Aqui o verbo rege o acusativo; no v. 4, o dativo. O português não distingue.
+. "De quem não está escrito o seu nome": o relativo e o pronome estão no singular, depois de "todos", e o pronome retoma o relativo, à maneira hebraica (ver <<trad-ap13-gramatica,Construções que infringem a gramática>>). RP tem o plural e não repete o pronome: "cujos nomes não estão escritos".
+. γέγραπται, "está escrito", é perfeito: um estado. Cf. Dn 12:1, "todo o que for achado escrito no livro".
+. "Desde a fundação do mundo": ver o Esclarecimento.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: "Desde a fundação do mundo"
+****
+O grego põe a expressão no fim da frase, depois de "o cordeiro degolado". Ela pode ligar-se:
+
+* a "degolado": o cordeiro foi degolado desde a fundação do mundo;
+* a "não está escrito": os nomes não estão escritos, desde a fundação do mundo, no livro da vida.
+
+A ordem das palavras favorece a primeira leitura, porque a expressão vem logo depois de "degolado". A segunda tem a seu favor 17:8, que diz quase o mesmo sem o cordeiro: "os que habitam sobre a terra, cujo nome não está escrito sobre o livro da vida desde a fundação do mundo". Lá, a expressão só pode ligar-se a "escrito". A TB segue a segunda leitura e muda a ordem: "aqueles cujos nomes desde o princípio do mundo não estão escritos". A tradução conserva a ordem grega e, com ela, as duas leituras.
+****
+
+[[trad-ap13-v9]]
+[discrete]
+==== 13:9
+
+[.trad-voz]
+__Quem fala:__ uma voz que não se identifica, dirigida a quem lê ou ouve, até o v. 10.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Εἴ τις ἔχει οὖς ἀκουσάτω.
+
+|TB (1917)
+|Se alguém tem ouvidos, ouça.
+
+|Tradução
+|[.trad-nossa]
+**Se alguém tem ouvido, ouça.**
+
+|Notas
+|
+. As sete cartas têm fórmula parecida: "O que tem ouvido ouça o que o espírito diz às igrejas" (<<trad-ap2-v7,2:7>> etc.). Aqui a fórmula é condicional e não diz quem fala.
+. οὖς, "ouvido", está no singular, como nas cartas.
+|===
+
+[[trad-ap13-v10]]
+[discrete]
+==== 13:10
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+εἴ τις εἰς αἰχμαλωσίαν, εἰς αἰχμαλωσίαν ὑπάγει· εἴ τις ἐν μαχαίρῃ ἀποκτανθῆναι αὐτὸν ἐν μαχαίρῃ ἀποκτανθῆναι. ὧδέ ἐστιν ἡ ὑπομονὴ καὶ ἡ πίστις τῶν ἁγίων.
+
+|TB (1917)
+|Se alguém é para o cativeiro, para o cativeiro vai: se alguém matar à espada, é necessário que seja morto à espada. Aqui está a perseverança e a fé dos santos.
+
+|Tradução
+|[.trad-nossa]
+**Se alguém ⸢é⸣ para cativeiro, para cativeiro vai; se alguém com espada ⸢há de⸣ ser morto, ele com espada ⸢há de⸣ ser morto. Aqui está a perseverança e a fé dos [.enl.enl-w-santo.enl-disputa]#^3^santos^2^#.**
+
+|Notas
+|
+. As duas frases retomam Jr 15:2 (cf. 43:11): "Os que ⸢são⸣ para a morte, para a morte; e os que ⸢são⸣ para a espada, para a espada; […] e os que ⸢são⸣ para o cativeiro, para o cativeiro". Ver o Esclarecimento.
+. A segunda frase tem dois infinitivos passivos sem verbo que os reja (ver <<trad-ap13-gramatica,Construções que infringem a gramática>>). A tradução supre o mínimo, entre ⸢ ⸣.
+. ὑπομονή, "perseverança": o permanecer firme debaixo de um peso. É a palavra de 1:9 e 14:12.
+. πίστις, "fé", é também "fidelidade". O português "fé" tem os dois sentidos ("manter a fé"), e o texto não escolhe.
+. "Aqui está", ὧδε: a mesma fórmula fecha a segunda parte do capítulo ("Aqui está a sabedoria", v. 18) e volta em 14:12 e 17:9.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: As leituras de 13:10
+****
+O versículo chegou de três maneiras:
+
+* **SBLGNT e NA28:** "Se alguém ⸢é⸣ para cativeiro, para cativeiro vai; se alguém com espada ⸢há de⸣ ser morto, ele com espada ⸢há de⸣ ser morto." As duas frases dizem um destino, como Jr 15:2: quem está destinado ao cativeiro ou à espada não lhe escapa. A perseverança dos santos está em suportá-lo.
+* **WH, Treg e RP:** "se alguém matar com espada, é necessário que ele seja morto com espada" (ἀποκτενεῖ, δεῖ). A segunda frase passa a dizer uma retribuição: quem mata será morto. A perseverança dos santos está em não usar a espada, ou em esperar que outro julgue. A TB segue esta leitura.
+* **A primeira frase** também varia. Treg tem uma só vez "para cativeiro"; RP tem "se alguém tem cativeiro, vai".
+
+O texto de base desta obra é o do SBLGNT. As outras leituras ficam aqui, porque mudam o sentido.
+****
+
+[[trad-ap13-v11]]
+[discrete]
+==== 13:11
+
+[.trad-voz]
+__Quem fala:__ João, que narra a visão.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ εἶδον ἄλλο θηρίον ἀναβαῖνον ἐκ τῆς γῆς, καὶ εἶχεν κέρατα δύο ὅμοια ἀρνίῳ, καὶ ἐλάλει ὡς δράκων.
+
+|TB (1917)
+|Vi sair da terra outra besta que tinha dois chifres semelhantes aos de um cordeiro, e que falava como dragão.
+
+|Tradução
+|[.trad-nossa]
+**E vi outra [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# subindo da terra; e tinha dois chifres semelhantes a cordeiro, e falava como dragão.**
+
+|Notas
+|
+. "Subindo da terra": a primeira fera sobe do mar (v. 1). Em Dn 7, as feras sobem do mar (v. 3), e a interpretação diz que "quatro reis se erguerão° da terra" (v. 17).
+. "Semelhantes a cordeiro": ἀρνίον é a palavra do cordeiro do v. 8 e de todo o livro. A tradução não põe maiúscula em nenhum dos dois lugares, para que a palavra seja visivelmente a mesma. A TB escreve "Cordeiro" no v. 8 e "cordeiro" aqui.
+. "Como dragão": sem artigo em grego. Pode ser "como um dragão" ou "como o dragão" do cap. 12. A tradução não põe artigo, e as duas leituras ficam abertas.
+. "Tinha" e "falava" são imperfeitos: o que a fera era e fazia, continuamente.
+|===
+
+[[trad-ap13-v12]]
+[discrete]
+==== 13:12
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ τὴν ἐξουσίαν τοῦ πρώτου θηρίου πᾶσαν ποιεῖ ἐνώπιον αὐτοῦ. καὶ ποιεῖ τὴν γῆν καὶ τοὺς ἐν αὐτῇ κατοικοῦντας ἵνα προσκυνήσουσιν τὸ θηρίον τὸ πρῶτον, οὗ ἐθεραπεύθη ἡ πληγὴ τοῦ θανάτου αὐτοῦ.
+
+|TB (1917)
+|Ela exercitava toda a autoridade da primeira besta na sua presença. Fez que a terra e seus habitantes adorassem a primeira besta, cuja ferida mortal tinha sido curada.
+
+|Tradução
+|[.trad-nossa]
+**E todo o [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# da primeira [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# faz diante dela. E faz a terra e os que nela habitam para que se prostrem diante da fera, a primeira, da qual foi curada a chaga da sua morte.**
+
+|Notas
+|
+. ποιεῖ, "faz", é o verbo da segunda fera: "faz" o domínio, "faz" a terra prostrar-se, "faz" sinais (v. 13), "faz" que todos recebam a marca (v. 16); manda "fazer" uma imagem (v. 14). A tradução mantém "fazer" em todos esses lugares, também onde o português diria "exercer" ("faz o domínio"). A TB tem "exercitava", "fez que", "obrou".
+. Os verbos estão no presente (ver <<trad-ap13-tempos,Tempos e aspectos>>). RP tem o imperfeito no segundo "faz".
+. ἐνώπιον αὐτοῦ, "diante dela": na presença da primeira fera.
+. "Para que se prostrem": depois de ἵνα, o grego tem o futuro, "se prostrarão" (ver <<trad-ap13-gramatica,Construções que infringem a gramática>>), como em 3:9. RP tem o subjuntivo.
+. "A fera, a primeira": o grego repete o artigo.
+. "Da qual foi curada a chaga da sua morte": o pronome retoma o relativo, como no v. 8. Mas no v. 3 era uma das cabeças que estava como degolada.
+|===
+
+[[trad-ap13-v13]]
+[discrete]
+==== 13:13
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ποιεῖ σημεῖα μεγάλα, ἵνα καὶ πῦρ ποιῇ ἐκ τοῦ οὐρανοῦ καταβαίνειν εἰς τὴν γῆν ἐνώπιον τῶν ἀνθρώπων.
+
+|TB (1917)
+|Obrou grandes milagres, de sorte que fazia até descer fogo do céu sobre a terra, à vista dos homens.
+
+|Tradução
+|[.trad-nossa]
+**E faz sinais grandes, para que até fogo faça descer do céu para a terra, diante dos homens.**
+
+|Notas
+|
+. σημεῖα, "sinais": a palavra do "sinal grande" da mulher e do dragão (12:1, 3). A TB tem "milagres", e o vínculo se perde.
+. ἵνα, "para que", indica aqui o resultado: a tal ponto que faz descer fogo.
+. O fogo que desce do céu lembra Elias: "e desceu fogo do céu" (2Rs 1:10, 12; cf. 1Rs 18:38). No Apocalipse, sai fogo da boca das duas testemunhas (11:5), e desce fogo do céu em 20:9.
+|===
+
+[[trad-ap13-v14]]
+[discrete]
+==== 13:14
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ πλανᾷ τοὺς κατοικοῦντας ἐπὶ τῆς γῆς διὰ τὰ σημεῖα ἃ ἐδόθη αὐτῷ ποιῆσαι ἐνώπιον τοῦ θηρίου, λέγων τοῖς κατοικοῦσιν ἐπὶ τῆς γῆς ποιῆσαι εἰκόνα τῷ θηρίῳ, ὃς ἔχει τὴν πληγὴν τῆς μαχαίρης καὶ ἔζησεν.
+
+|TB (1917)
+|Enganava os habitantes da terra com os milagres que lhe foi dado fazer diante da besta, mandando aos habitantes da terra que fizessem uma imagem para a besta que fora ferida pela espada, e que ainda vivia.
+
+|Tradução
+|[.trad-nossa]
+**E extravia os que habitam sobre a terra por causa dos sinais que lhe foi dado fazer diante da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, dizendo aos que habitam sobre a terra que façam uma imagem à fera que tem a chaga da espada e viveu.**
+
+|Notas
+|
+. πλανάω, "extraviar", é fazer andar sem rumo, desviar do caminho. É o que faz o dragão, "que extravia o mundo habitado inteiro" (12:9). A TB tem "enganava", que diz o meio e não o efeito.
+. λέγων, "dizendo", é masculino, e ὅς, "que", também, ambos referidos a uma fera (ver <<trad-ap13-genero,Gênero e número>>).
+. "A chaga da espada": no v. 3, a cabeça estava "como degolada"; aqui a chaga é de espada (μάχαιρα, a palavra do v. 10).
+. ἔζησεν, "viveu", é aoristo. Pode ser "viveu", isto é, continuou vivo, ou "tornou a viver". A mesma forma está em 2:8, "esteve morto e viveu", e em 20:4–5. RP lê "que tinha a chaga e viveu da espada", com o relativo neutro (ὅ).
+|===
+
+[[trad-ap13-v15]]
+[discrete]
+==== 13:15
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἐδόθη αὐτῷ δοῦναι πνεῦμα τῇ εἰκόνι τοῦ θηρίου, ἵνα καὶ λαλήσῃ ἡ εἰκὼν τοῦ θηρίου καὶ ποιήσῃ ἵνα ὅσοι ἐὰν μὴ προσκυνήσωσιν τῇ εἰκόνι τοῦ θηρίου ἀποκτανθῶσιν.
+
+|TB (1917)
+|Foi-lhe dado que comunicasse fôlego à imagem da besta, a fim de que a imagem da besta falasse e fizesse com que todos os que não adorassem a imagem da besta, fossem mortos.
+
+|Tradução
+|[.trad-nossa]
+**E foi-lhe dado dar espírito à imagem da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, para que também falasse a imagem da fera, e fizesse que quantos não se prostrassem diante da imagem da fera fossem mortos.**
+
+|Notas
+|
+. "Foi-lhe dado dar": o grego repete o verbo, e a tradução conserva a repetição.
+. πνεῦμα, "espírito", é também sopro e vento, como o hebraico e o aramaico רוּחַ. Dar espírito à imagem é dar-lhe vida. Em 11:11, "espírito de vida" entra nas duas testemunhas. A TB tem "fôlego".
+. "E fizesse": o sujeito pode ser a imagem, o último sujeito expresso, ou a segunda fera, de quem fala todo o trecho. O português mantém a ambiguidade.
+. "Fossem mortos": passivo, sem agente.
+. "A imagem da fera" aparece três vezes no versículo. A morte dos que não se prostram diante da imagem é a ameaça de Dn 3:6, 11, 15 ("e quem não cair e não se prostrar… será lançado dentro da fornalha de fogo ardente"); "imagem" e "prostrar-se" são as palavras de Daniel 3.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: A imagem e Daniel 3
+****
+Daniel 3 conta outra imagem e outra prostração. Nabucodonosor faz uma imagem de ouro (aramaico צְלֵם, "imagem") e a põe de pé° na planície de Dura (3:1). Ao som dos instrumentos, "todos os povos, nações e línguas" caem e se prostram diante da imagem (3:7). Quem não cai e não se prostra é lançado na fornalha (3:6).
+
+Os pontos de contato com 13:14–15 são a imagem, a prostração diante dela e a morte de quem não se prostra. As diferenças também são do texto: em Daniel, a imagem é feita pelo rei e não fala; aqui, os que habitam sobre a terra a fazem por ordem da segunda fera, e a imagem recebe espírito e fala. Em Daniel, a pena é a fornalha; aqui, a morte, sem dizer como.
+
+A imagem de Dn 3:1 tem sessenta côvados de altura e seis de largura. Já se aproximaram essas medidas do número de 13:18. O texto de Daniel não faz conta alguma com elas.
+****
+
+[[trad-ap13-v16]]
+[discrete]
+==== 13:16
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ποιεῖ πάντας, τοὺς μικροὺς καὶ τοὺς μεγάλους, καὶ τοὺς πλουσίους καὶ τοὺς πτωχούς, καὶ τοὺς ἐλευθέρους καὶ τοὺς δούλους, ἵνα δῶσιν αὐτοῖς χάραγμα ἐπὶ τῆς χειρὸς αὐτῶν τῆς δεξιᾶς ἢ ἐπὶ τὸ μέτωπον αὐτῶν,
+
+|TB (1917)
+|A todos, pequenos e grandes, ricos e pobres, livres e escravos, fez que lhes fosse dada uma marca na mão direita ou na testa,
+
+|Tradução
+|[.trad-nossa]
+**E faz todos, os pequenos e os grandes, e os ricos e os pobres, e os livres e os servos, para que lhes deem marca sobre a mão deles, a direita, ou sobre a fronte deles,**
+
+|Notas
+|
+. "Para que lhes deem": plural sem sujeito. O texto não diz quem dá a marca. A TB tem "que lhes fosse dada", que também cala o agente, mas troca a forma.
+. χάραγμα, "marca": o sinal gravado ou impresso. RP tem o plural, "marcas".
+. δοῦλος, "servo", é quem pertence a outro. Aqui, ao lado de "livres", designa a condição social do escravo. A tradução mantém "servo" por ser a mesma palavra dos "servos" de Deus (1:1; 7:3; 22:3, 6), que levam na fronte o selo (7:3) e o nome (22:4).
+. Os três pares abrangem a sociedade inteira.
+|===
+
+[[trad-ap13-v17]]
+[discrete]
+==== 13:17
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα, τὸ ὄνομα τοῦ θηρίου ἢ τὸν ἀριθμὸν τοῦ ὀνόματος αὐτοῦ.
+
+|TB (1917)
+|a fim de que ninguém pudesse comprar ou vender senão o que tivesse a marca, o nome da besta ou o número do seu nome.
+
+|Tradução
+|[.trad-nossa]
+**e para que ninguém possa comprar ou vender, senão o que tem a marca, o nome da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# ou o número do seu nome.**
+
+|Notas
+|
+. "A marca, o nome da fera ou o número do seu nome": o nome e o número podem ser a própria marca ou acrescentar-se a ela (ver <<trad-ap13-pontuacao,A pontuação>>).
+. "O número do seu nome": o número que se obtém do nome. Ver o Esclarecimento ao v. 18.
+|===
+
+[[trad-ap13-v18]]
+[discrete]
+==== 13:18
+
+[.trad-voz]
+__Quem fala:__ uma voz que não se identifica, dirigida a quem lê ou ouve.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+ὧδε ἡ σοφία ἐστίν· ὁ ἔχων νοῦν ψηφισάτω τὸν ἀριθμὸν τοῦ θηρίου, ἀριθμὸς γὰρ ἀνθρώπου ἐστίν· καὶ ὁ ἀριθμὸς αὐτοῦ ἑξακόσιοι ἑξήκοντα ἕξ.
+
+|TB (1917)
+|Aqui está a sabedoria. Aquele que tem inteligência, calcule o número da besta; porque é o número de homem. O seu número é seiscentos e sessenta e seis.
+
+|Tradução
+|[.trad-nossa]
+**Aqui está a sabedoria: quem tem inteligência calcule o número da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, porque é número de homem; e o seu número ⸢é⸣ seiscentos e sessenta e seis.**
+
+|Notas
+|
+. νοῦς, "inteligência": a capacidade de compreender. Em 17:9 os dois termos se juntam: "Aqui ⸢está⸣ a inteligência que tem sabedoria".
+. ψηφίζω, "calcular", vem de ψῆφος, a pedrinha com que se contava. "Calcular" vem do latim __calculus__, também "pedrinha".
+. ἀριθμὸς ἀνθρώπου, "número de homem", sem artigo. Pode ser o número de um homem determinado, ou um número de medida humana, como em 21:17, "medida de homem, que é de anjo". O português "de homem" conserva as duas leituras.
+. O número está escrito por extenso e no masculino, concordando com "número". RP o tem no neutro; Treg o imprime com as letras que valiam como algarismos, χξϛ. Ver o Esclarecimento.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: O número
+****
+Em grego, como em hebraico, as letras do alfabeto serviam também de algarismos. Cada nome tinha, assim, um valor: a soma das suas letras. É o que o texto chama "o número do seu nome" (v. 17).
+
+O número chegou em duas formas. A maioria dos manuscritos tem seiscentos e sessenta e seis. Dois manuscritos antigos têm seiscentos e dezesseis: um papiro do século III (P115, Oxirrinco 4499), danificado nesse ponto, e o Códice de Efrém, do século V (C). No fim do século II, Ireneu de Lião (__Contra as Heresias__ 5.30.1) já conhecia cópias que diminuíam em cinquenta o número do meio, e preferiu seiscentos e sessenta e seis, que achava "em todas as cópias mais aprovadas e antigas".
+
+O mesmo Ireneu propôs nomes cujo valor somaria seiscentos e sessenta e seis, sem afirmar nenhum deles (5.30.3). Desde então se propuseram muitas outras soluções. O texto pede o cálculo e não o faz.
+****

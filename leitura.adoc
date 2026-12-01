@@ -1,0 +1,1667 @@
+= Tradução Semântica Anotada: Leitura Corrida
+:doctype: article
+:lang: pt-BR
+:docinfo: shared
+:toc: left
+:toc-title: Livros e capítulos
+:toclevels: 2
+:sectanchors:
+:tsa-ref: tsa.html#
+:url-grafo: enlaces.html
+
+// GERADO por ferramentas/leitura.py a partir das linhas da tradução dos capítulos. Não editar à mão.
+
+[[ler-abertura]]
+[.ler-intro]
+--
+Este é o texto da Tradução Semântica Anotada para ler de seguida, como num livro. O número de cada versículo leva à sua análise: o texto original, a Tradução Brasileira de 1917, a tradução com as notas e os esclarecimentos. No começo de cada capítulo há links para a introdução e o glossário dele.
+
+Os sinais da tradução continuam aqui. ⸢ ⸣ marcam palavras que o português exige e o original não tem. ° marca o verbo "erguer-se, ficar de pé". Os números pequenos em volta de algumas palavras, como em ^1^prazo^2^, indicam enlaces com mais de um termo do original; clique na palavra para vê-los, ou leia link:{tsa-ref}tsa-enlaces[como funcionam os enlaces]. O botão no canto da página oculta essas marcas.
+
+link:tsa.html[Abrir a tradução anotada completa] · link:{url-grafo}[Abrir o grafo dos enlaces]
+--
+
+[[ler-dn]]
+== Daniel
+
+[[ler-dn1]]
+=== Daniel 1
+
+[.ler-links]
+link:{tsa-ref}tsa-dn1[Introdução e notas] · link:{tsa-ref}trad-dn1-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+Narrador, em terceira pessoa.
+
+[.ler-p]
+[[ler-dn1-v1]]link:{tsa-ref}trad-dn1-v1[1,role=vn] No ano terceiro do reino de Jeoaquim, rei de Judá, veio Nabucodonosor, rei da Babilônia, a Jerusalém e a sitiou. [[ler-dn1-v2]]link:{tsa-ref}trad-dn1-v2[2,role=vn] E o Senhor [.enl.enl-w-dado.enl-coincid]#^2^deu^1^# na sua mão Jeoaquim, rei de Judá, e parte dos objetos da casa de Deus; e os levou à terra de Sinear, à casa do seu deus; e os objetos trouxe à casa do tesouro do seu deus.
+
+[.ler-p]
+[[ler-dn1-v3]]link:{tsa-ref}trad-dn1-v3[3,role=vn] E disse o rei a Aspenaz, o chefe dos seus eunucos, que trouxesse dos filhos de Israel, e da semente da realeza, e dos nobres, [[ler-dn1-v4]]link:{tsa-ref}trad-dn1-v4[4,role=vn] jovens em quem não ⸢houvesse⸣ defeito algum, e bons de [.enl.enl-w-aspecto.enl-coincid]#^2^aspecto^1^#, e entendidos em toda sabedoria, e conhecedores de [.enl.enl-w-conhecimento.enl-disputa]#^3^conhecimento#, e compreendedores de [.enl.enl-w-saber.enl-sentido]#^1^saber#, e em quem ⸢houvesse⸣ [.enl.enl-w-forca.enl-coincid]#^3^força^1^# para estar de pé° no palácio do rei; e para lhes ensinar o livro e a língua dos caldeus. [[ler-dn1-v5]]link:{tsa-ref}trad-dn1-v5[5,role=vn] E designou-lhes o rei a porção de cada dia no seu dia, das iguarias do rei e do [.enl.enl-w-vinho.enl-coincid]#^2^vinho^1^# da sua bebida, e que fossem [.enl.enl-w-criar.enl-sentido]#^1^criados# três anos, e ao [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# deles estivessem de pé° diante do rei. [[ler-dn1-v6]]link:{tsa-ref}trad-dn1-v6[6,role=vn] E houve entre eles, dos filhos de Judá, Daniel, Hananias, Misael e Azarias. [[ler-dn1-v7]]link:{tsa-ref}trad-dn1-v7[7,role=vn] E pôs-lhes o príncipe dos eunucos nomes: e pôs a Daniel, Beltessazar; e a Hananias, Sadraque; e a Misael, Mesaque; e a Azarias, Abede-Nego.
+
+[.ler-p]
+[[ler-dn1-v8]]link:{tsa-ref}trad-dn1-v8[8,role=vn] E pôs Daniel sobre o seu coração que não se contaminaria com as iguarias do rei e com o [.enl.enl-w-vinho.enl-coincid]#^2^vinho^1^# da sua bebida; e buscou do príncipe dos eunucos que não se contaminasse. [[ler-dn1-v9]]link:{tsa-ref}trad-dn1-v9[9,role=vn] E Deus [.enl.enl-w-dado.enl-coincid]#^2^deu^1^# Daniel para benignidade e para compaixões diante do príncipe dos eunucos.
+
+[.ler-voz]
+Narrador; depois, o príncipe dos eunucos.
+
+[.ler-p]
+[[ler-dn1-v10]]link:{tsa-ref}trad-dn1-v10[10,role=vn] E disse o príncipe dos eunucos a Daniel: Eu temo o meu senhor, o rei, que designou a vossa comida e a vossa bebida; pois por que veria ele os vossos rostos abatidos, mais que os dos jovens que ⸢são⸣ da vossa idade? E faríeis culpada a minha cabeça diante do rei.
+
+[.ler-voz]
+Narrador; depois, Daniel, até o v. 13.
+
+[.ler-p]
+[[ler-dn1-v11]]link:{tsa-ref}trad-dn1-v11[11,role=vn] E disse Daniel ao guarda que o príncipe dos eunucos designara sobre Daniel, Hananias, Misael e Azarias: [[ler-dn1-v12]]link:{tsa-ref}trad-dn1-v12[12,role=vn] Põe à prova, por favor, os teus servos dez dias; e que nos deem dos vegetais, e comamos, e água, e bebamos. [[ler-dn1-v13]]link:{tsa-ref}trad-dn1-v13[13,role=vn] E apareçam diante de ti o nosso [.enl.enl-w-aspecto.enl-coincid]#^2^aspecto^1^# e o aspecto dos jovens que comem as iguarias do rei; e, conforme vires, faze com os teus servos.
+
+[.ler-voz]
+Narrador.
+
+[.ler-p]
+[[ler-dn1-v14]]link:{tsa-ref}trad-dn1-v14[14,role=vn] E ouviu-os nesta [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^#, e pô-los à prova dez dias. [[ler-dn1-v15]]link:{tsa-ref}trad-dn1-v15[15,role=vn] E ao [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# de dez dias apareceu o [.enl.enl-w-aspecto.enl-coincid]#^2^aspecto^1^# deles bom, e gordos de carne, mais que todos os jovens que comiam as iguarias do rei. [[ler-dn1-v16]]link:{tsa-ref}trad-dn1-v16[16,role=vn] E o guarda estava tirando as suas iguarias e o [.enl.enl-w-vinho.enl-coincid]#^2^vinho^1^# da sua bebida, e dando-lhes vegetais.
+
+[.ler-p]
+[[ler-dn1-v17]]link:{tsa-ref}trad-dn1-v17[17,role=vn] E a estes jovens, os quatro, [.enl.enl-w-dado.enl-coincid]#^2^deu-lhes^1^# Deus [.enl.enl-w-saber.enl-sentido]#^1^saber# e entender em todo livro e sabedoria; e Daniel compreendia em toda visão e sonhos. [[ler-dn1-v18]]link:{tsa-ref}trad-dn1-v18[18,role=vn] E ao [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# dos dias que o rei dissera para os trazer, trouxe-os o príncipe dos eunucos diante de Nabucodonosor. [[ler-dn1-v19]]link:{tsa-ref}trad-dn1-v19[19,role=vn] E falou com eles o rei, e não foi achado entre todos eles ⸢ninguém⸣ como Daniel, Hananias, Misael e Azarias; e estiveram de pé° diante do rei. [[ler-dn1-v20]]link:{tsa-ref}trad-dn1-v20[20,role=vn] E ⸢em⸣ toda [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# de sabedoria ⸢e⸣ compreensão que o rei buscou deles, achou-os dez mãos acima de todos os magos ⸢e⸣ encantadores que ⸢havia⸣ em todo o seu reino. [[ler-dn1-v21]]link:{tsa-ref}trad-dn1-v21[21,role=vn] E esteve Daniel até o ano primeiro de Ciro, o rei.
+
+[[ler-dn2]]
+=== Daniel 2
+
+[.ler-links]
+link:{tsa-ref}tsa-dn2[Introdução e notas] · link:{tsa-ref}trad-dn2-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+Narrador, em terceira pessoa.
+
+[.ler-p]
+[[ler-dn2-v1]]link:{tsa-ref}trad-dn2-v1[1,role=vn] E no ano segundo do reino de Nabucodonosor, sonhou Nabucodonosor sonhos; e perturbou-se o seu [.enl.enl-w-espirito.enl-sentido]#^2^espírito^1^#, e o seu sono se esgotou sobre ele. [[ler-dn2-v2]]link:{tsa-ref}trad-dn2-v2[2,role=vn] E disse o rei que chamassem os magos, e os encantadores, e os feiticeiros, e os caldeus, para declararem ao rei os seus sonhos; e vieram e ficaram de pé° diante do rei.
+
+[.ler-voz]
+O rei.
+
+[.ler-p]
+[[ler-dn2-v3]]link:{tsa-ref}trad-dn2-v3[3,role=vn] E disse-lhes o rei: Um sonho sonhei, e perturbou-se o meu [.enl.enl-w-espirito.enl-sentido]#^2^espírito^1^# para conhecer o sonho.
+
+[.ler-voz]
+Narrador; depois, os caldeus.
+
+[.ler-p]
+[[ler-dn2-v4]]link:{tsa-ref}trad-dn2-v4[4,role=vn] E falaram os caldeus ao rei em aramaico: Ó rei, vive por eternidades! Dize o sonho aos teus servos, e a interpretação declararemos.
+
+[.ler-voz]
+O rei.
+
+[.ler-p]
+[[ler-dn2-v5]]link:{tsa-ref}trad-dn2-v5[5,role=vn] O rei pronunciou-se e disse aos caldeus: A [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^#, da minha parte, ⸢está⸣ firme: se não me fizerdes conhecer o sonho e a sua interpretação, em pedaços sereis feitos, e as vossas casas serão postas ⸢em⸣ monturo. [[ler-dn2-v6]]link:{tsa-ref}trad-dn2-v6[6,role=vn] E se o sonho e a sua interpretação declarardes, presentes, e recompensa, e honra muita recebereis de diante de mim. Portanto, o sonho e a sua interpretação declarai-me.
+
+[.ler-voz]
+Os caldeus.
+
+[.ler-p]
+[[ler-dn2-v7]]link:{tsa-ref}trad-dn2-v7[7,role=vn] Pronunciaram-se pela segunda vez e diziam: Que o rei diga o sonho aos seus servos, e a interpretação declararemos.
+
+[.ler-voz]
+O rei.
+
+[.ler-p]
+[[ler-dn2-v8]]link:{tsa-ref}trad-dn2-v8[8,role=vn] O rei pronunciou-se e disse: Com certeza conheço eu que estais comprando o [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^#, visto que [.enl.enl-w-ver.enl-coincid]#^2^vistes^1^# que a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^#, da minha parte, ⸢está⸣ firme. [[ler-dn2-v9]]link:{tsa-ref}trad-dn2-v9[9,role=vn] Que, se o sonho não me fizerdes conhecer, uma só é a vossa lei; e [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# mentirosa e corrupta vos aprazastes para dizer diante de mim, até que o [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# se mude. Portanto, o sonho dizei-me, e conhecerei que a sua interpretação me declarareis.
+
+[.ler-voz]
+Os caldeus.
+
+[.ler-p]
+[[ler-dn2-v10]]link:{tsa-ref}trad-dn2-v10[10,role=vn] Os caldeus pronunciaram-se diante do rei e diziam: Não há [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# sobre a terra seca que a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# do rei possa declarar; visto que nenhum rei, grande e [.enl.enl-w-dominar.enl-coincid]#^2^dominador#, palavra como esta pediu a mago algum, e encantador, e caldeu. [[ler-dn2-v11]]link:{tsa-ref}trad-dn2-v11[11,role=vn] E a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# que o rei pede ⸢é⸣ difícil, e outro não há que a declare diante do rei, senão os deuses, cuja morada não é com a carne.
+
+[.ler-voz]
+Narrador.
+
+[.ler-p]
+[[ler-dn2-v12]]link:{tsa-ref}trad-dn2-v12[12,role=vn] Por causa disto, o rei enraiveceu-se e irou-se muito, e disse que [.enl.enl-w-destruir.enl-disputa]#^1^destruíssem^2^# todos os sábios da Babilônia. [[ler-dn2-v13]]link:{tsa-ref}trad-dn2-v13[13,role=vn] E a lei saiu, e os sábios ⸢estavam⸣ sendo mortos; e buscaram Daniel e os seus companheiros para serem mortos.
+
+[.ler-p]
+[[ler-dn2-v14]]link:{tsa-ref}trad-dn2-v14[14,role=vn] Então Daniel respondeu com conselho e discernimento a Arioque, o chefe dos guardas do rei, que saíra para matar os sábios da Babilônia.
+
+[.ler-voz]
+Daniel.
+
+[.ler-p]
+[[ler-dn2-v15]]link:{tsa-ref}trad-dn2-v15[15,role=vn] Pronunciou-se e disse a Arioque, o oficial do rei: Por que a lei ⸢é⸣ tão severa de diante do rei? Então Arioque fez conhecer a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# a Daniel.
+
+[.ler-voz]
+Narrador.
+
+[.ler-p]
+[[ler-dn2-v16]]link:{tsa-ref}trad-dn2-v16[16,role=vn] E Daniel entrou e pediu ao rei que lhe desse [.enl.enl-w-prazo.enl-disputa]#^1^prazo^2^#, e a interpretação declararia ao rei.
+
+[.ler-p]
+[[ler-dn2-v17]]link:{tsa-ref}trad-dn2-v17[17,role=vn] Então Daniel foi para a sua casa, e a Hananias, Misael e Azarias, os seus companheiros, fez conhecer a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^#, [[ler-dn2-v18]]link:{tsa-ref}trad-dn2-v18[18,role=vn] e ⸢que⸣ pedissem compaixões de diante do Deus dos céus acerca deste mistério, para que não [.enl.enl-w-destruir.enl-disputa]#^1^destruíssem^2^# Daniel e os seus companheiros com o resto dos sábios da Babilônia. [[ler-dn2-v19]]link:{tsa-ref}trad-dn2-v19[19,role=vn] Então a Daniel, na visão da noite, o mistério foi revelado. Então Daniel bendisse o Deus dos céus.
+
+[.ler-voz]
+Daniel, em versos, até o v. 23.
+
+[.ler-p]
+[[ler-dn2-v20]]link:{tsa-ref}trad-dn2-v20[20,role=vn] Daniel pronunciou-se e disse: Seja o nome de Deus bendito desde a eternidade e até a eternidade, porque a sabedoria e a potência são dele. [[ler-dn2-v21]]link:{tsa-ref}trad-dn2-v21[21,role=vn] E ele muda os [.enl.enl-w-tempo.enl-coincid]#^2^tempos^1^# e os [.enl.enl-w-prazo.enl-disputa]#^1^prazos^2^#, remove reis e põe de pé° reis; [.enl.enl-w-dado.enl-coincid]#^2^dá^1^# a sabedoria aos sábios e o [.enl.enl-w-conhecimento.enl-disputa]#^3^conhecimento# aos que conhecem compreensão. [[ler-dn2-v22]]link:{tsa-ref}trad-dn2-v22[22,role=vn] Ele revela as coisas profundas e as escondidas; conhece o que ⸢há⸣ na escuridão, e a luz com ele pousa. [[ler-dn2-v23]]link:{tsa-ref}trad-dn2-v23[23,role=vn] A ti, Deus dos meus pais, dou graças e louvo eu, porque a sabedoria e a potência me deste; e agora me fizeste conhecer o que te pedimos, porque a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# do rei nos fizeste conhecer.
+
+[.ler-voz]
+Narrador; depois, Daniel.
+
+[.ler-p]
+[[ler-dn2-v24]]link:{tsa-ref}trad-dn2-v24[24,role=vn] Por causa disto, Daniel entrou a Arioque, a quem o rei designara para [.enl.enl-w-destruir.enl-disputa]#^1^destruir^2^# os sábios da Babilônia; vai, e assim lhe diz: Os sábios da Babilônia não destruas; faze-me entrar diante do rei, e a interpretação ao rei declararei.
+
+[.ler-voz]
+Narrador; depois, Arioque.
+
+[.ler-p]
+[[ler-dn2-v25]]link:{tsa-ref}trad-dn2-v25[25,role=vn] Então Arioque, com pressa, fez entrar Daniel diante do rei, e assim lhe disse: Achei um [.enl.enl-w-varao.enl-disputa]#^2^varão^1^# dentre os filhos do exílio de Judá, que a interpretação ao rei fará conhecer.
+
+[.ler-voz]
+O rei.
+
+[.ler-p]
+[[ler-dn2-v26]]link:{tsa-ref}trad-dn2-v26[26,role=vn] O rei pronunciou-se e disse a Daniel, cujo nome ⸢era⸣ Beltessazar: És tu capaz de me fazer conhecer o sonho que [.enl.enl-w-ver.enl-coincid]#^2^vi^1^# e a sua interpretação?
+
+[.ler-voz]
+Daniel, até o v. 45.
+
+[.ler-p]
+[[ler-dn2-v27]]link:{tsa-ref}trad-dn2-v27[27,role=vn] Daniel pronunciou-se diante do rei e disse: O mistério que o rei pede, não sábios, encantadores, magos, adivinhos podem declarar ao rei. [[ler-dn2-v28]]link:{tsa-ref}trad-dn2-v28[28,role=vn] Porém há um Deus nos céus, revelador de mistérios, e fez conhecer ao rei Nabucodonosor o que há de ser no termo dos dias. O teu sonho e as visões da tua cabeça sobre o teu leito são estes: [[ler-dn2-v29]]link:{tsa-ref}trad-dn2-v29[29,role=vn] Tu, ó rei, os teus pensamentos, sobre o teu leito, subiram: o que há de ser depois disto; e o revelador dos mistérios te fez conhecer o que há de ser. [[ler-dn2-v30]]link:{tsa-ref}trad-dn2-v30[30,role=vn] E a mim, não por sabedoria que haja em mim mais que ⸢em⸣ todos os vivos, este mistério me foi revelado, mas para que façam conhecer a interpretação ao rei, e os pensamentos do teu coração conheças.
+
+[.ler-p]
+[[ler-dn2-v31]]link:{tsa-ref}trad-dn2-v31[31,role=vn] Tu, ó rei, estavas [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^#, e eis uma imagem, enorme. Essa imagem ⸢era⸣ grande, e o seu brilho, extraordinário; ⸢estava⸣ de pé° diante de ti, e a sua aparência ⸢era⸣ temível. [[ler-dn2-v32]]link:{tsa-ref}trad-dn2-v32[32,role=vn] Essa imagem: a sua cabeça, de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# bom; o seu peito e os seus braços, de prata; o seu ventre e as suas coxas, de bronze; [[ler-dn2-v33]]link:{tsa-ref}trad-dn2-v33[33,role=vn] as suas pernas, de ferro; os seus pés, parte deles de ferro e parte deles de barro. [[ler-dn2-v34]]link:{tsa-ref}trad-dn2-v34[34,role=vn] Estavas [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^#, até que foi cortada uma pedra, não por mãos, e feriu a imagem sobre os seus pés de ferro e de barro, e os esmigalhou. [[ler-dn2-v35]]link:{tsa-ref}trad-dn2-v35[35,role=vn] Então esmigalharam-se juntos o ferro, o barro, o bronze, a prata e o [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#, e tornaram-se como palha das eiras do verão, e levou-os o [.enl.enl-w-vento.enl-sentido]#^2^vento^1^#, e nenhum lugar foi achado para eles; e a pedra que feriu a imagem tornou-se um monte grande, e encheu toda a terra. [[ler-dn2-v36]]link:{tsa-ref}trad-dn2-v36[36,role=vn] Este ⸢é⸣ o sonho; e a sua interpretação diremos diante do rei. [[ler-dn2-v37]]link:{tsa-ref}trad-dn2-v37[37,role=vn] Tu, ó rei, rei dos reis, a quem o Deus dos céus [.enl.enl-w-dado.enl-coincid]#^2^deu^1^# o reino, o [.enl.enl-w-poder.enl-coincid]#^3^poder^1^#, e a [.enl.enl-w-forca.enl-coincid]#^3^força^1^#, e a honra, [[ler-dn2-v38]]link:{tsa-ref}trad-dn2-v38[38,role=vn] e em tudo onde habitam os filhos do [.enl.enl-w-homem.enl-coincid]#^3^homem^1^#, as [.enl.enl-w-fera.enl-disputa]#^2^feras^2^# do campo e as aves dos céus, [.enl.enl-w-dado.enl-coincid]#^2^deu^1^# na tua mão, e te fez [.enl.enl-w-dominar.enl-coincid]#^2^dominar# sobre todos eles: tu és a cabeça de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#. [[ler-dn2-v39]]link:{tsa-ref}trad-dn2-v39[39,role=vn] E depois de ti se erguerá° outro reino, inferior a ti; e outro reino, um terceiro, de bronze, que [.enl.enl-w-dominar.enl-coincid]#^2^dominará# sobre toda a terra. [[ler-dn2-v40]]link:{tsa-ref}trad-dn2-v40[40,role=vn] E um quarto reino será forte como o ferro; visto que o ferro esmigalha e tritura tudo, e como o ferro que esmaga, todas estas coisas esmigalhará e esmagará. [[ler-dn2-v41]]link:{tsa-ref}trad-dn2-v41[41,role=vn] E o que [.enl.enl-w-ver.enl-coincid]#^2^viste^1^#, os pés e os dedos, parte deles de barro de oleiro e parte deles de ferro: um reino dividido será; e da firmeza do ferro haverá nele, visto que viste o ferro misturado com o barro do lodo. [[ler-dn2-v42]]link:{tsa-ref}trad-dn2-v42[42,role=vn] E os dedos dos pés, parte deles de ferro e parte deles de barro: em parte o reino será forte, e ⸢em parte⸣ dele será quebradiço. [[ler-dn2-v43]]link:{tsa-ref}trad-dn2-v43[43,role=vn] E visto que [.enl.enl-w-ver.enl-coincid]#^2^viste^1^# o ferro misturado com o barro do lodo, misturando-se estarão com a semente do [.enl.enl-w-homem.enl-coincid]#^3^homem^1^#, mas não estarão aderindo este com este, assim como o ferro não se mistura com o barro. [[ler-dn2-v44]]link:{tsa-ref}trad-dn2-v44[44,role=vn] E nos dias deles, desses reis, o Deus dos céus porá de pé° um reino que por eternidades não será [.enl.enl-w-arruinar.enl-coincid]#^2^arruinado#, e o reino a outro povo não será deixado; esmigalhará e porá [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# a todos esses reinos, e ele ficará de pé° pelas eternidades. [[ler-dn2-v45]]link:{tsa-ref}trad-dn2-v45[45,role=vn] Visto que [.enl.enl-w-ver.enl-coincid]#^2^viste^1^# que do monte foi cortada uma pedra, não por mãos, e esmigalhou o ferro, o bronze, o barro, a prata e o [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#: um Deus grande fez conhecer ao rei o que há de ser depois disto; e certo ⸢é⸣ o sonho, e fiel a sua interpretação.
+
+[.ler-voz]
+Narrador.
+
+[.ler-p]
+[[ler-dn2-v46]]link:{tsa-ref}trad-dn2-v46[46,role=vn] Então o rei Nabucodonosor caiu sobre o seu rosto, e diante de Daniel se prostrou; e oferta e aromas disse que lhe oferecessem.
+
+[.ler-voz]
+O rei.
+
+[.ler-p]
+[[ler-dn2-v47]]link:{tsa-ref}trad-dn2-v47[47,role=vn] O rei pronunciou-se a Daniel e disse: Em verdade, o vosso Deus é Deus de deuses, e Senhor de reis, e revelador de mistérios, visto que pudeste revelar este mistério.
+
+[.ler-voz]
+Narrador.
+
+[.ler-p]
+[[ler-dn2-v48]]link:{tsa-ref}trad-dn2-v48[48,role=vn] Então o rei [.enl.enl-w-engrandecer.enl-coincid]#^2^engrandeceu# Daniel, e presentes grandes, muitos, lhe [.enl.enl-w-dado.enl-coincid]#^2^deu^1^#; e o fez [.enl.enl-w-dominar.enl-coincid]#^2^dominar# sobre toda a província da Babilônia, e ⸢o fez⸣ chefe dos prefeitos sobre todos os sábios da Babilônia. [[ler-dn2-v49]]link:{tsa-ref}trad-dn2-v49[49,role=vn] E Daniel pediu ao rei, e designou sobre a administração da província da Babilônia Sadraque, Mesaque e Abede-Nego; e Daniel ⸢estava⸣ na porta do rei.
+
+[[ler-dn3]]
+=== Daniel 3
+
+[.ler-links]
+link:{tsa-ref}tsa-dn3[Introdução e notas] · link:{tsa-ref}trad-dn3-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+Narrador, em terceira pessoa.
+
+[.ler-p]
+[[ler-dn3-v1]]link:{tsa-ref}trad-dn3-v1[1,role=vn] Nabucodonosor, o rei, fez uma imagem de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#: a sua altura, sessenta côvados; a sua largura, seis côvados. Pô-la de pé° na planície de Dura, na província da Babilônia. [[ler-dn3-v2]]link:{tsa-ref}trad-dn3-v2[2,role=vn] E Nabucodonosor, o rei, enviou ⸢mensageiros⸣ a reunir os sátrapas, os prefeitos e os governadores, os conselheiros, os tesoureiros, os juízes, os magistrados e todas as autoridades das províncias, para virem à dedicação da imagem que Nabucodonosor, o rei, pôs de pé°. [[ler-dn3-v3]]link:{tsa-ref}trad-dn3-v3[3,role=vn] Então ⸢estavam⸣ reunindo-se os sátrapas, os prefeitos e os governadores, os conselheiros, os tesoureiros, os juízes, os magistrados e todas as autoridades das províncias para a dedicação da imagem que Nabucodonosor, o rei, pôs de pé°; e ⸢estavam⸣ de pé° diante da imagem que Nabucodonosor pôs de pé°.
+
+[.ler-voz]
+Narrador; depois, o arauto, até o v. 6.
+
+[.ler-p]
+[[ler-dn3-v4]]link:{tsa-ref}trad-dn3-v4[4,role=vn] E o arauto proclamava com vigor: A vós dizem, ó povos, nações e línguas: [[ler-dn3-v5]]link:{tsa-ref}trad-dn3-v5[5,role=vn] No [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# em que ouvirdes o som do chifre, da flauta, da cítara, da sambuca, do saltério, da sinfonia e de toda espécie de música, caireis e vos prostrareis diante da imagem de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# que Nabucodonosor, o rei, pôs de pé°; [[ler-dn3-v6]]link:{tsa-ref}trad-dn3-v6[6,role=vn] e quem não cair e não se prostrar, naquela hora será [.enl.enl-w-lancar.enl-coincid]#^2^lançado^1^# dentro da fornalha de fogo ardente.
+
+[.ler-voz]
+Narrador.
+
+[.ler-p]
+[[ler-dn3-v7]]link:{tsa-ref}trad-dn3-v7[7,role=vn] Por causa disto, naquele [.enl.enl-w-prazo.enl-disputa]#^1^prazo^2^#, assim que todos os povos ouviam o som do chifre, da flauta, da cítara, da sambuca, do saltério e de toda espécie de música, ⸢estavam⸣ caindo todos os povos, nações e línguas, prostrando-se diante da imagem de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# que Nabucodonosor, o rei, pôs de pé°.
+
+[.ler-p]
+[[ler-dn3-v8]]link:{tsa-ref}trad-dn3-v8[8,role=vn] Por causa disto, naquele [.enl.enl-w-prazo.enl-disputa]#^1^prazo^2^#, aproximaram-se [.enl.enl-w-varao.enl-disputa]#^2^varões^1^# caldeus e denunciaram os judeus.
+
+[.ler-voz]
+Os caldeus, até o v. 12.
+
+[.ler-p]
+[[ler-dn3-v9]]link:{tsa-ref}trad-dn3-v9[9,role=vn] Pronunciaram-se e diziam a Nabucodonosor, o rei: Ó rei, vive por eternidades! [[ler-dn3-v10]]link:{tsa-ref}trad-dn3-v10[10,role=vn] Tu, ó rei, puseste um decreto: que todo [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# que ouvir o som do chifre, da flauta, da cítara, da sambuca, do saltério e da sinfonia, e de toda espécie de música, caia e se prostre diante da imagem de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#; [[ler-dn3-v11]]link:{tsa-ref}trad-dn3-v11[11,role=vn] e quem não cair e não se prostrar será [.enl.enl-w-lancar.enl-coincid]#^2^lançado^1^# dentro da fornalha de fogo ardente. [[ler-dn3-v12]]link:{tsa-ref}trad-dn3-v12[12,role=vn] Há [.enl.enl-w-varao.enl-disputa]#^2^varões^1^# judeus que designaste sobre a administração da província da Babilônia: Sadraque, Mesaque e Abede-Nego. Esses varões não puseram sobre ti, ó rei, [.enl.enl-w-juizo.enl-disputa]#^2^juízo^2^#: aos teus deuses não servem, e diante da imagem de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# que puseste de pé° não se prostram.
+
+[.ler-voz]
+Narrador.
+
+[.ler-p]
+[[ler-dn3-v13]]link:{tsa-ref}trad-dn3-v13[13,role=vn] Então Nabucodonosor, com [.enl.enl-w-colera.enl-disputa]#^1^cólera^1^# e [.enl.enl-w-furor.enl-disputa]#^2^furor^1^#, disse que trouxessem Sadraque, Mesaque e Abede-Nego. Então esses [.enl.enl-w-varao.enl-disputa]#^2^varões^1^# foram trazidos diante do rei.
+
+[.ler-voz]
+O rei, até o v. 15.
+
+[.ler-p]
+[[ler-dn3-v14]]link:{tsa-ref}trad-dn3-v14[14,role=vn] Nabucodonosor pronunciou-se e disse-lhes: É de propósito, Sadraque, Mesaque e Abede-Nego, que aos meus deuses não servis e diante da imagem de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# que pus de pé° não vos prostrais? [[ler-dn3-v15]]link:{tsa-ref}trad-dn3-v15[15,role=vn] Agora, se estais prontos para que, no [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# em que ouvirdes o som do chifre, da flauta, da cítara, da sambuca e do saltério, e da sinfonia, e de toda espécie de música, caiais e vos prostreis diante da imagem que fiz…; e se não vos prostrardes, naquela hora sereis [.enl.enl-w-lancar.enl-coincid]#^2^lançados^1^# dentro da fornalha de fogo ardente. E quem é o deus que vos salvará das minhas mãos?
+
+[.ler-voz]
+Narrador; depois, os três, até o v. 18.
+
+[.ler-p]
+[[ler-dn3-v16]]link:{tsa-ref}trad-dn3-v16[16,role=vn] Sadraque, Mesaque e Abede-Nego pronunciaram-se e diziam ao rei: Nabucodonosor, não temos necessidade nós, acerca desta questão, de te responder. [[ler-dn3-v17]]link:{tsa-ref}trad-dn3-v17[17,role=vn] Se há o nosso Deus, a quem nós servimos, ⸢que⸣ pode salvar-nos da fornalha de fogo ardente, também da tua mão, ó rei, salvará. [[ler-dn3-v18]]link:{tsa-ref}trad-dn3-v18[18,role=vn] E se não, seja conhecido de ti, ó rei, que aos teus deuses não servimos, e diante da imagem de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# que puseste de pé° não nos prostraremos.
+
+[.ler-voz]
+Narrador.
+
+[.ler-p]
+[[ler-dn3-v19]]link:{tsa-ref}trad-dn3-v19[19,role=vn] Então Nabucodonosor encheu-se de [.enl.enl-w-furor.enl-disputa]#^2^furor^1^#, e a imagem do seu rosto mudou-se contra Sadraque, Mesaque e Abede-Nego; pronunciou-se e disse que aquecessem a fornalha uma ⸢vez⸣ sete ⸢vezes⸣ mais do que se [.enl.enl-w-ver.enl-coincid]#^2^via^1^# aquecê-la. [[ler-dn3-v20]]link:{tsa-ref}trad-dn3-v20[20,role=vn] E a [.enl.enl-w-varao.enl-disputa]#^2^varões^1^#, valentes de vigor, que ⸢havia⸣ no seu [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^#, disse que amarrassem Sadraque, Mesaque e Abede-Nego, para os [.enl.enl-w-lancar.enl-coincid]#^2^lançar^1^# na fornalha de fogo ardente. [[ler-dn3-v21]]link:{tsa-ref}trad-dn3-v21[21,role=vn] Então esses [.enl.enl-w-varao.enl-disputa]#^2^varões^1^# foram amarrados nos seus calções, nas suas túnicas, e nos seus gorros, e nas suas vestes, e foram [.enl.enl-w-lancar.enl-coincid]#^2^lançados^1^# dentro da fornalha de fogo ardente. [[ler-dn3-v22]]link:{tsa-ref}trad-dn3-v22[22,role=vn] Por causa disto, visto que a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# do rei ⸢era⸣ severa e a fornalha ⸢estava⸣ aquecida extraordinariamente, aqueles [.enl.enl-w-varao.enl-disputa]#^2^varões^1^# que fizeram subir Sadraque, Mesaque e Abede-Nego, matou-os a chama do fogo. [[ler-dn3-v23]]link:{tsa-ref}trad-dn3-v23[23,role=vn] E esses [.enl.enl-w-varao.enl-disputa]#^2^varões^1^#, os três deles, Sadraque, Mesaque e Abede-Nego, caíram dentro da fornalha de fogo ardente, amarrados.
+
+[.ler-voz]
+Narrador; depois, o rei e os conselheiros.
+
+[.ler-p]
+[[ler-dn3-v24]]link:{tsa-ref}trad-dn3-v24[24,role=vn] Então Nabucodonosor, o rei, espantou-se e ergueu-se° com pressa; pronunciou-se e disse aos seus conselheiros: Não ⸢foram⸣ três [.enl.enl-w-varao.enl-disputa]#^2^varões^1^# ⸢que⸣ [.enl.enl-w-lancar.enl-coincid]#^2^lançamos^1^# dentro do fogo, amarrados? Pronunciaram-se e diziam ao rei: Certo, ó rei.
+
+[.ler-voz]
+O rei.
+
+[.ler-p]
+[[ler-dn3-v25]]link:{tsa-ref}trad-dn3-v25[25,role=vn] Pronunciou-se e disse: Eis, eu estou [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^# quatro [.enl.enl-w-varao.enl-disputa]#^2^varões^1^# soltos, andando no meio do fogo, e ruína não há neles; e a aparência do quarto é semelhante a um filho de deuses. [[ler-dn3-v26]]link:{tsa-ref}trad-dn3-v26[26,role=vn] Então Nabucodonosor aproximou-se da porta da fornalha de fogo ardente; pronunciou-se e disse: Sadraque, Mesaque e Abede-Nego, servos do Deus Altíssimo, saí e vinde! Então saem Sadraque, Mesaque e Abede-Nego do meio do fogo. [[ler-dn3-v27]]link:{tsa-ref}trad-dn3-v27[27,role=vn] E, reunindo-se, os sátrapas, os prefeitos e os governadores, e os conselheiros do rei estavam [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^# esses [.enl.enl-w-varao.enl-disputa]#^2^varões^1^#, que o fogo não [.enl.enl-w-dominar.enl-coincid]#^2^dominou# sobre os seus corpos, e o cabelo da sua cabeça não se chamuscou, e os seus calções não se mudaram, e cheiro de fogo não passou neles.
+
+[.ler-voz]
+O rei, até o v. 29.
+
+[.ler-p]
+[[ler-dn3-v28]]link:{tsa-ref}trad-dn3-v28[28,role=vn] Nabucodonosor pronunciou-se e disse: Bendito ⸢seja⸣ o Deus deles, de Sadraque, Mesaque e Abede-Nego, que enviou o seu anjo e salvou os seus servos, que confiaram nele e a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# do rei mudaram, e [.enl.enl-w-dado.enl-coincid]#^2^deram^1^# os seus corpos para não servirem e não se prostrarem diante de deus algum, senão do seu Deus. [[ler-dn3-v29]]link:{tsa-ref}trad-dn3-v29[29,role=vn] E de mim é posto decreto, que todo povo, nação e língua que disser erro contra o Deus deles, de Sadraque, Mesaque e Abede-Nego, em pedaços será feito, e a sua casa a monturo será igualada; visto que não há outro deus que possa livrar assim.
+
+[.ler-voz]
+Narrador.
+
+[.ler-p]
+[[ler-dn3-v30]]link:{tsa-ref}trad-dn3-v30[30,role=vn] Então o rei fez prosperar Sadraque, Mesaque e Abede-Nego na província da Babilônia.
+
+[[ler-dn4]]
+=== Daniel 4
+
+[.ler-links]
+link:{tsa-ref}tsa-dn4[Introdução e notas] · link:{tsa-ref}trad-dn4-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+Nabucodonosor, numa carta.
+
+[.ler-p]
+[[ler-dn4-v1]]link:{tsa-ref}trad-dn4-v1[1,role=vn] Nabucodonosor, o rei, a todos os povos, nações e línguas que habitam em toda a terra: a vossa paz se multiplique. [[ler-dn4-v2]]link:{tsa-ref}trad-dn4-v2[2,role=vn] Os sinais e os prodígios que o Deus Altíssimo fez comigo, pareceu bem diante de mim declarar. [[ler-dn4-v3]]link:{tsa-ref}trad-dn4-v3[3,role=vn] Os seus sinais, quão grandes! E os seus prodígios, quão fortes! O seu reino ⸢é⸣ reino de eternidade, e o seu [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^#, de geração em geração.
+
+[.ler-voz]
+Nabucodonosor, em primeira pessoa.
+
+[.ler-p]
+[[ler-dn4-v4]]link:{tsa-ref}trad-dn4-v4[4,role=vn] Eu, Nabucodonosor, estava tranquilo na minha casa e florescente no meu [.enl.enl-w-palacio.enl-sentido]#^1^palácio#. [[ler-dn4-v5]]link:{tsa-ref}trad-dn4-v5[5,role=vn] Um sonho [.enl.enl-w-ver.enl-coincid]#^2^vi^1^#, e atemorizou-me; e as imaginações sobre o meu leito e as visões da minha cabeça me perturbavam. [[ler-dn4-v6]]link:{tsa-ref}trad-dn4-v6[6,role=vn] E de mim foi posto decreto, para fazer entrar diante de mim todos os sábios da Babilônia, para que a interpretação do sonho me fizessem conhecer. [[ler-dn4-v7]]link:{tsa-ref}trad-dn4-v7[7,role=vn] Então entravam os magos, os encantadores, os caldeus e os adivinhos; e o sonho eu dizia diante deles, e a sua interpretação não me faziam conhecer. [[ler-dn4-v8]]link:{tsa-ref}trad-dn4-v8[8,role=vn] E por último entrou diante de mim Daniel, cujo nome ⸢é⸣ Beltessazar, segundo o nome do meu deus, e em quem ⸢está⸣ o [.enl.enl-w-espirito.enl-sentido]#^2^espírito^1^# de deuses [.enl.enl-w-santo.enl-disputa]#^3^santos^2^#; e o sonho diante dele eu disse: [[ler-dn4-v9]]link:{tsa-ref}trad-dn4-v9[9,role=vn] Beltessazar, chefe dos magos, porque eu sei que o [.enl.enl-w-espirito.enl-sentido]#^2^espírito^1^# de deuses [.enl.enl-w-santo.enl-disputa]#^3^santos^2^# ⸢está⸣ em ti, e nenhum mistério te constrange: as visões do meu sonho que [.enl.enl-w-ver.enl-coincid]#^2^vi^1^#, e a sua interpretação, dize.
+
+[.ler-p]
+[[ler-dn4-v10]]link:{tsa-ref}trad-dn4-v10[10,role=vn] E as visões da minha cabeça sobre o meu leito: eu estava [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^#, e eis uma árvore no meio da terra, e a sua altura ⸢era⸣ muita. [[ler-dn4-v11]]link:{tsa-ref}trad-dn4-v11[11,role=vn] [.enl.enl-w-crescer.enl-coincid]#^2^Cresceu# a árvore e tornou-se forte, e a sua altura [.enl.enl-w-chegar.enl-coincid]#^2^chegava^1^# aos céus, e a sua vista, até o [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# de toda a terra. [[ler-dn4-v12]]link:{tsa-ref}trad-dn4-v12[12,role=vn] A sua folhagem ⸢era⸣ bela, e o seu fruto, muito, e alimento para todos ⸢havia⸣ nela; debaixo dela tomavam sombra as [.enl.enl-w-fera.enl-disputa]#^2^feras^2^# do campo, e nos seus ramos habitavam as aves dos céus, e dela se alimentava toda carne. [[ler-dn4-v13]]link:{tsa-ref}trad-dn4-v13[13,role=vn] Eu estava [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^#, nas visões da minha cabeça sobre o meu leito, e eis um vigia, e [.enl.enl-w-santo.enl-disputa]#^3^santo^2^#, descendo dos céus.
+
+[.ler-voz]
+o vigia, nas palavras do rei.
+
+[.ler-p]
+[[ler-dn4-v14]]link:{tsa-ref}trad-dn4-v14[14,role=vn] Proclamava com vigor, e assim dizia: Cortai a árvore, e decepai os seus ramos, sacudi a sua folhagem, e espalhai o seu fruto; fuja a [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# de debaixo dela, e as aves, dos seus ramos. [[ler-dn4-v15]]link:{tsa-ref}trad-dn4-v15[15,role=vn] Mas o toco das suas raízes, na terra, deixai, e com atadura de ferro e de bronze, na relva do campo; e com o orvalho dos céus seja molhado, e com a [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# ⸢seja⸣ a sua porção, na erva da terra. [[ler-dn4-v16]]link:{tsa-ref}trad-dn4-v16[16,role=vn] O seu coração, mudem-no do de [.enl.enl-w-homem.enl-coincid]#^3^homem^1^#, e coração de [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# lhe seja [.enl.enl-w-dado.enl-coincid]#^2^dado^1^#; e sete [.enl.enl-w-tempo.enl-coincid]#^2^tempos^1^# transcorram sobre ele. [[ler-dn4-v17]]link:{tsa-ref}trad-dn4-v17[17,role=vn] Por decisão dos vigias ⸢é⸣ a questão, e por dito dos [.enl.enl-w-santo.enl-disputa]#^3^santos^2^#, o pedido; para que conheçam os vivos que o Altíssimo ⸢é⸣ [.enl.enl-w-dominar.enl-coincid]#^2^dominador# no reino do [.enl.enl-w-homem.enl-coincid]#^3^homem^1^#, e a quem quiser o [.enl.enl-w-dado.enl-coincid]#^2^dá^1^#, e o mais baixo dos homens põe de pé° sobre ela.
+
+[.ler-voz]
+Nabucodonosor.
+
+[.ler-p]
+[[ler-dn4-v18]]link:{tsa-ref}trad-dn4-v18[18,role=vn] Este sonho [.enl.enl-w-ver.enl-coincid]#^2^vi^1^# eu, o rei Nabucodonosor; e tu, Beltessazar, dize a interpretação, visto que todos os sábios do meu reino não podem fazer-me conhecer a interpretação; mas tu és capaz, porque o [.enl.enl-w-espirito.enl-sentido]#^2^espírito^1^# de deuses [.enl.enl-w-santo.enl-disputa]#^3^santos^2^# ⸢está⸣ em ti.
+
+[.ler-voz]
+Narrador, em terceira pessoa; depois, o rei e Daniel.
+
+[.ler-p]
+[[ler-dn4-v19]]link:{tsa-ref}trad-dn4-v19[19,role=vn] Então Daniel, cujo nome ⸢é⸣ Beltessazar, ficou atônito como uma hora, e os seus pensamentos o perturbavam. Pronunciou-se o rei e disse: Beltessazar, o sonho e a interpretação não te perturbem. Pronunciou-se Beltessazar e disse: Meu senhor, o sonho ⸢seja⸣ para os que te odeiam, e a sua interpretação, para os teus adversários.
+
+[.ler-voz]
+Daniel, até o v. 27.
+
+[.ler-p]
+[[ler-dn4-v20]]link:{tsa-ref}trad-dn4-v20[20,role=vn] A árvore que [.enl.enl-w-ver.enl-coincid]#^2^viste^1^#, que [.enl.enl-w-crescer.enl-coincid]#^2^cresceu# e se tornou forte, e cuja altura [.enl.enl-w-chegar.enl-coincid]#^2^chegava^1^# aos céus, e cuja vista, a toda a terra, [[ler-dn4-v21]]link:{tsa-ref}trad-dn4-v21[21,role=vn] e cuja folhagem ⸢era⸣ bela, e o seu fruto, muito, e alimento para todos ⸢havia⸣ nela; debaixo dela habitavam as [.enl.enl-w-fera.enl-disputa]#^2^feras^2^# do campo, e nos seus ramos moravam as aves dos céus — [[ler-dn4-v22]]link:{tsa-ref}trad-dn4-v22[22,role=vn] és tu, ó rei, que [.enl.enl-w-crescer.enl-coincid]#^2^cresceste# e te tornaste forte; e a tua grandeza cresceu e [.enl.enl-w-chegar.enl-coincid]#^2^chegou^1^# aos céus, e o teu [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^#, ao [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# da terra. [[ler-dn4-v23]]link:{tsa-ref}trad-dn4-v23[23,role=vn] E quanto a ter o rei [.enl.enl-w-ver.enl-coincid]#^2^visto^1^# um vigia, e [.enl.enl-w-santo.enl-disputa]#^3^santo^2^#, descendo dos céus, que dizia: Cortai a árvore e [.enl.enl-w-arruinar.enl-coincid]#^2^arruinai-a#; mas o toco das suas raízes, na terra, deixai, e com atadura de ferro e de bronze, na relva do campo; e com o orvalho dos céus seja molhado, e com as [.enl.enl-w-fera.enl-disputa]#^2^feras^2^# do campo ⸢seja⸣ a sua porção, até que sete [.enl.enl-w-tempo.enl-coincid]#^2^tempos^1^# transcorram sobre ele — [[ler-dn4-v24]]link:{tsa-ref}trad-dn4-v24[24,role=vn] esta ⸢é⸣ a interpretação, ó rei; e a decisão do Altíssimo ela ⸢é⸣, que [.enl.enl-w-chegar.enl-coincid]#^2^chegou^1^# sobre o meu senhor, o rei: [[ler-dn4-v25]]link:{tsa-ref}trad-dn4-v25[25,role=vn] e a ti expulsarão de entre os [.enl.enl-w-homem.enl-coincid]#^3^homens^1^#, e com as [.enl.enl-w-fera.enl-disputa]#^2^feras^2^# do campo será a tua morada, e erva, como aos bois, a ti darão a comer, e com o orvalho dos céus a ti molharão; e sete [.enl.enl-w-tempo.enl-coincid]#^2^tempos^1^# transcorrerão sobre ti, até que conheças que o Altíssimo ⸢é⸣ [.enl.enl-w-dominar.enl-coincid]#^2^dominador# no reino do homem, e a quem quiser o [.enl.enl-w-dado.enl-coincid]#^2^dá^1^#. [[ler-dn4-v26]]link:{tsa-ref}trad-dn4-v26[26,role=vn] E quanto a terem dito que se deixasse o toco das raízes da árvore: o teu reino a ti ⸢será⸣ permanente, desde que conheças que os céus ⸢são⸣ [.enl.enl-w-dominar.enl-coincid]#^2^dominadores#. [[ler-dn4-v27]]link:{tsa-ref}trad-dn4-v27[27,role=vn] Por isso, ó rei, o meu conselho te seja agradável: e os teus pecados com justiça rompe, e as tuas iniquidades com favor aos pobres; se houver prolongamento para a tua tranquilidade.
+
+[.ler-voz]
+Narrador, em terceira pessoa.
+
+[.ler-p]
+[[ler-dn4-v28]]link:{tsa-ref}trad-dn4-v28[28,role=vn] Tudo ⸢isso⸣ [.enl.enl-w-chegar.enl-coincid]#^2^chegou^1^# sobre Nabucodonosor, o rei. [[ler-dn4-v29]]link:{tsa-ref}trad-dn4-v29[29,role=vn] Ao [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# de doze meses, sobre o [.enl.enl-w-palacio.enl-sentido]#^1^palácio# do reino da Babilônia andava.
+
+[.ler-voz]
+o rei.
+
+[.ler-p]
+[[ler-dn4-v30]]link:{tsa-ref}trad-dn4-v30[30,role=vn] Pronunciou-se o rei e disse: Não é esta a Babilônia, a grande, que eu edifiquei para casa de reino, pela [.enl.enl-w-forca.enl-coincid]#^3^força^1^# do meu [.enl.enl-w-poder.enl-coincid]#^3^poder^1^# e para a honra do meu esplendor?
+
+[.ler-voz]
+Narrador; depois, uma voz que cai dos céus.
+
+[.ler-p]
+[[ler-dn4-v31]]link:{tsa-ref}trad-dn4-v31[31,role=vn] Ainda a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# ⸢estava⸣ na boca do rei, uma voz dos céus caiu: A ti dizem, ó Nabucodonosor, rei: o reino passou de ti; [[ler-dn4-v32]]link:{tsa-ref}trad-dn4-v32[32,role=vn] e de entre os [.enl.enl-w-homem.enl-coincid]#^3^homens^1^# a ti expulsarão, e com as [.enl.enl-w-fera.enl-disputa]#^2^feras^2^# do campo ⸢será⸣ a tua morada; erva, como aos bois, a ti darão a comer, e sete [.enl.enl-w-tempo.enl-coincid]#^2^tempos^1^# transcorrerão sobre ti, até que conheças que o Altíssimo ⸢é⸣ [.enl.enl-w-dominar.enl-coincid]#^2^dominador# no reino do homem, e a quem quiser o [.enl.enl-w-dado.enl-coincid]#^2^dá^1^#.
+
+[.ler-voz]
+Narrador.
+
+[.ler-p]
+[[ler-dn4-v33]]link:{tsa-ref}trad-dn4-v33[33,role=vn] Naquela hora, a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# se cumpriu sobre Nabucodonosor: e de entre os [.enl.enl-w-homem.enl-coincid]#^3^homens^1^# foi expulso, e erva, como os bois, comia, e com o orvalho dos céus o seu corpo era molhado, até que o seu cabelo, como ⸢o das⸣ águias, [.enl.enl-w-crescer.enl-coincid]#^2^cresceu#, e as suas unhas, como ⸢as das⸣ aves.
+
+[.ler-voz]
+Nabucodonosor, de novo em primeira pessoa.
+
+[.ler-p]
+[[ler-dn4-v34]]link:{tsa-ref}trad-dn4-v34[34,role=vn] E ao [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# dos dias, eu, Nabucodonosor, os meus olhos aos céus levantei, e o meu [.enl.enl-w-conhecimento.enl-disputa]#^3^conhecimento# sobre mim voltava; e o Altíssimo bendisse, e o que vive pela eternidade louvei e glorifiquei, cujo [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# ⸢é⸣ domínio de eternidade, e o seu reino, de geração em geração. [[ler-dn4-v35]]link:{tsa-ref}trad-dn4-v35[35,role=vn] E todos os habitantes da terra como nada ⸢são⸣ considerados; e segundo a sua vontade faz no [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^# dos céus e ⸢entre⸣ os habitantes da terra; e não há quem fira a sua mão e lhe diga: Que fizeste? [[ler-dn4-v36]]link:{tsa-ref}trad-dn4-v36[36,role=vn] Naquele [.enl.enl-w-prazo.enl-disputa]#^1^prazo^2^#, o meu [.enl.enl-w-conhecimento.enl-disputa]#^3^conhecimento# voltava sobre mim; e, para a honra do meu reino, o meu esplendor e o meu brilho voltavam sobre mim; e a mim os meus conselheiros e os meus grandes buscavam; e sobre o meu reino fui restabelecido, e grandeza extraordinária me foi acrescentada. [[ler-dn4-v37]]link:{tsa-ref}trad-dn4-v37[37,role=vn] Agora, eu, Nabucodonosor, louvo, e exalto, e glorifico o Rei dos céus, cujas obras todas ⸢são⸣ verdade, e os seus caminhos, [.enl.enl-w-juizo.enl-disputa]#^2^juízo^2^#; e os que andam em soberba ele pode rebaixar.
+
+[[ler-dn5]]
+=== Daniel 5
+
+[.ler-links]
+link:{tsa-ref}tsa-dn5[Introdução e notas] · link:{tsa-ref}trad-dn5-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+Narrador, em terceira pessoa.
+
+[.ler-p]
+[[ler-dn5-v1]]link:{tsa-ref}trad-dn5-v1[1,role=vn] Belsazar, o rei, fez um grande banquete aos seus grandes, mil, e diante dos mil bebia [.enl.enl-w-vinho.enl-coincid]#^2^vinho^1^#. [[ler-dn5-v2]]link:{tsa-ref}trad-dn5-v2[2,role=vn] Belsazar disse, ao gosto do [.enl.enl-w-vinho.enl-coincid]#^2^vinho^1^#, que trouxessem os vasos de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# e de prata que Nabucodonosor, seu pai, tirara do [.enl.enl-w-templo.enl-sentido]#^1^templo# que ⸢estava⸣ em Jerusalém, para que bebessem neles o rei e os seus grandes, as suas mulheres e as suas concubinas. [[ler-dn5-v3]]link:{tsa-ref}trad-dn5-v3[3,role=vn] Então trouxeram os vasos de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# que tinham sido tirados do [.enl.enl-w-templo.enl-sentido]#^1^templo# da casa de Deus que ⸢estava⸣ em Jerusalém, e beberam neles o rei e os seus grandes, as suas mulheres e as suas concubinas. [[ler-dn5-v4]]link:{tsa-ref}trad-dn5-v4[4,role=vn] Beberam [.enl.enl-w-vinho.enl-coincid]#^2^vinho^1^#, e louvaram os deuses de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# e de prata, de bronze, de ferro, de lenho e de pedra.
+
+[.ler-p]
+[[ler-dn5-v5]]link:{tsa-ref}trad-dn5-v5[5,role=vn] Naquela hora saíram dedos de mão de [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# e estavam escrevendo diante do candelabro, sobre a cal da parede do [.enl.enl-w-palacio.enl-sentido]#^1^palácio# do rei; e o rei estava [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^# a palma da mão que escrevia. [[ler-dn5-v6]]link:{tsa-ref}trad-dn5-v6[6,role=vn] Então o rei, o seu brilho mudou-se nele, e os seus pensamentos o perturbavam; e os nós dos seus lombos se [.enl.enl-w-desatar.enl-sentido]#^1^desatavam^1^#, e os seus joelhos batiam um no outro.
+
+[.ler-voz]
+Narrador; depois, o rei.
+
+[.ler-p]
+[[ler-dn5-v7]]link:{tsa-ref}trad-dn5-v7[7,role=vn] O rei proclamou com vigor que fizessem entrar os encantadores, os caldeus e os adivinhos. Pronunciou-se o rei e disse aos sábios da Babilônia: Todo [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# que ler este escrito e a sua interpretação me declarar, de púrpura se vestirá, e o colar de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# ⸢estará⸣ sobre o seu pescoço, e como terceiro no reino [.enl.enl-w-dominar.enl-coincid]#^2^dominará#.
+
+[.ler-voz]
+Narrador.
+
+[.ler-p]
+[[ler-dn5-v8]]link:{tsa-ref}trad-dn5-v8[8,role=vn] Então entravam todos os sábios do rei, e não eram capazes de ler o escrito, e a sua interpretação fazer conhecer ao rei. [[ler-dn5-v9]]link:{tsa-ref}trad-dn5-v9[9,role=vn] Então o rei Belsazar ficou muito perturbado, e o seu brilho se mudava nele, e os seus grandes ficavam perplexos.
+
+[.ler-voz]
+Narrador; depois, a rainha.
+
+[.ler-p]
+[[ler-dn5-v10]]link:{tsa-ref}trad-dn5-v10[10,role=vn] A rainha, por causa das [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^# do rei e dos seus grandes, entrou na casa da bebida. Pronunciou-se a rainha e disse: Ó rei, vive por eternidades! Não te perturbem os teus pensamentos, e o teu brilho não se mude. [[ler-dn5-v11]]link:{tsa-ref}trad-dn5-v11[11,role=vn] Há um [.enl.enl-w-varao.enl-disputa]#^2^varão^1^# no teu reino em quem ⸢está⸣ o [.enl.enl-w-espirito.enl-sentido]#^2^espírito^1^# de deuses [.enl.enl-w-santo.enl-disputa]#^3^santos^2^#; e nos dias do teu pai, luz, e entendimento, e sabedoria como a sabedoria de deuses foi achada nele; e o rei Nabucodonosor, teu pai, chefe dos magos, dos encantadores, dos caldeus e dos adivinhos o pôs de pé° — teu pai, o rei. [[ler-dn5-v12]]link:{tsa-ref}trad-dn5-v12[12,role=vn] visto que [.enl.enl-w-espirito.enl-sentido]#^2^espírito^1^# extraordinário, e [.enl.enl-w-conhecimento.enl-disputa]#^3^conhecimento#, e entendimento — interpretar sonhos, e declarar enigmas, e [.enl.enl-w-desatar.enl-sentido]#^1^desatar^1^# nós — foi achado nele, em Daniel, a quem o rei pôs o nome de Beltessazar. Agora, seja chamado Daniel, e a interpretação declarará.
+
+[.ler-voz]
+Narrador; depois, o rei.
+
+[.ler-p]
+[[ler-dn5-v13]]link:{tsa-ref}trad-dn5-v13[13,role=vn] Então Daniel foi feito entrar diante do rei. Pronunciou-se o rei e disse a Daniel: Tu és aquele Daniel, que ⸢é⸣ dos filhos do exílio de Judá, que o rei, meu pai, trouxe de Judá? [[ler-dn5-v14]]link:{tsa-ref}trad-dn5-v14[14,role=vn] E ouvi a teu respeito que o [.enl.enl-w-espirito.enl-sentido]#^2^espírito^1^# de deuses ⸢está⸣ em ti, e luz, e entendimento, e sabedoria extraordinária foi achada em ti. [[ler-dn5-v15]]link:{tsa-ref}trad-dn5-v15[15,role=vn] E agora foram feitos entrar diante de mim os sábios, os encantadores, para que este escrito lessem e a sua interpretação me fizessem conhecer; e não são capazes de declarar a interpretação da [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^#. [[ler-dn5-v16]]link:{tsa-ref}trad-dn5-v16[16,role=vn] E eu ouvi a teu respeito que podes interpretações interpretar e nós [.enl.enl-w-desatar.enl-sentido]#^1^desatar^1^#. Agora, se podes ler o escrito e a sua interpretação me fazer conhecer, de púrpura te vestirás, e o colar de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# ⸢estará⸣ sobre o teu pescoço, e como terceiro no reino dominarás.
+
+[.ler-voz]
+Daniel, até o v. 28.
+
+[.ler-p]
+[[ler-dn5-v17]]link:{tsa-ref}trad-dn5-v17[17,role=vn] Então Daniel pronunciou-se e disse diante do rei: Os teus presentes fiquem contigo, e as tuas recompensas [.enl.enl-w-dado.enl-coincid]#^2^dá-as^1^# a outro; mas o escrito lerei ao rei, e a interpretação far-lhe-ei conhecer. [[ler-dn5-v18]]link:{tsa-ref}trad-dn5-v18[18,role=vn] Tu, ó rei: o Deus Altíssimo, o reino, e a grandeza, e a honra, e o esplendor [.enl.enl-w-dado.enl-coincid]#^2^deu^1^# a Nabucodonosor, teu pai. [[ler-dn5-v19]]link:{tsa-ref}trad-dn5-v19[19,role=vn] E por causa da grandeza que lhe [.enl.enl-w-dado.enl-coincid]#^2^deu^1^#, todos os povos, nações e línguas estavam tremendo e temendo diante dele: a quem queria, matava; e a quem queria, deixava viver; e a quem queria, exaltava; e a quem queria, rebaixava. [[ler-dn5-v20]]link:{tsa-ref}trad-dn5-v20[20,role=vn] Mas, quando o seu coração se exaltou e o seu [.enl.enl-w-espirito.enl-sentido]#^2^espírito^1^# se tornou forte para agir com presunção, foi feito descer do trono do seu reino, e a honra lhe removeram. [[ler-dn5-v21]]link:{tsa-ref}trad-dn5-v21[21,role=vn] E de entre os filhos do [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# foi expulso, e o seu coração com a [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# igualaram, e com os asnos selvagens ⸢era⸣ a sua morada; erva, como aos bois, lhe davam a comer, e com o orvalho dos céus o seu corpo era molhado, até que conheceu que o Deus Altíssimo ⸢é⸣ [.enl.enl-w-dominar.enl-coincid]#^2^dominador# no reino do homem, e a quem quer põe de pé° sobre ela. [[ler-dn5-v22]]link:{tsa-ref}trad-dn5-v22[22,role=vn] E tu, seu filho, Belsazar, não rebaixaste o teu coração, visto que tudo isto conheceste; [[ler-dn5-v23]]link:{tsa-ref}trad-dn5-v23[23,role=vn] e contra o Senhor dos céus te exaltaste; e os vasos da sua casa trouxeram diante de ti, e tu e os teus grandes, as tuas mulheres e as tuas concubinas, estais bebendo [.enl.enl-w-vinho.enl-coincid]#^2^vinho^1^# neles; e os deuses de prata e de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#, de bronze, de ferro, de lenho e de pedra, que não [.enl.enl-w-ver.enl-coincid]#^2^veem^1^#, e não ouvem, e não conhecem, louvaste; e o Deus em cuja mão ⸢está⸣ o teu fôlego, e de quem ⸢são⸣ todos os teus caminhos, não glorificaste. [[ler-dn5-v24]]link:{tsa-ref}trad-dn5-v24[24,role=vn] Então, de diante dele foi enviada a palma da mão, e este escrito foi registrado.
+
+[.ler-p]
+[[ler-dn5-v25]]link:{tsa-ref}trad-dn5-v25[25,role=vn] E este ⸢é⸣ o escrito que foi registrado: Mene, Mene, Teqel e Parsin. [[ler-dn5-v26]]link:{tsa-ref}trad-dn5-v26[26,role=vn] Esta ⸢é⸣ a interpretação da [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^#: Mene: Deus contou o teu reino e o concluiu. [[ler-dn5-v27]]link:{tsa-ref}trad-dn5-v27[27,role=vn] Teqel: foste pesado na balança e foste achado falto. [[ler-dn5-v28]]link:{tsa-ref}trad-dn5-v28[28,role=vn] Peres: foi partido o teu reino, e foi [.enl.enl-w-dado.enl-coincid]#^2^dado^1^# à Média e à Pérsia.
+
+[.ler-voz]
+Narrador.
+
+[.ler-p]
+[[ler-dn5-v29]]link:{tsa-ref}trad-dn5-v29[29,role=vn] Então Belsazar disse, e vestiram Daniel de púrpura, e o colar de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# sobre o seu pescoço, e apregoaram acerca dele que ele seria [.enl.enl-w-dominar.enl-coincid]#^2^dominador#, terceiro no reino. [[ler-dn5-v30]]link:{tsa-ref}trad-dn5-v30[30,role=vn] Naquela mesma noite foi morto Belsazar, o rei caldeu. [[ler-dn5-v31]]link:{tsa-ref}trad-dn5-v31[31,role=vn] E Dario, o medo, recebeu o reino, sendo de cerca de sessenta e dois anos.
+
+[[ler-dn6]]
+=== Daniel 6
+
+[.ler-links]
+link:{tsa-ref}tsa-dn6[Introdução e notas] · link:{tsa-ref}trad-dn6-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+Narrador, em terceira pessoa.
+
+[.ler-p]
+[[ler-dn6-v1]]link:{tsa-ref}trad-dn6-v1[1,role=vn] Pareceu bem diante de Dario, e pôs de pé° sobre o reino cento e vinte sátrapas, que estivessem em todo o reino; [[ler-dn6-v2]]link:{tsa-ref}trad-dn6-v2[2,role=vn] e acima deles, três supervisores, dos quais Daniel ⸢era⸣ um, para que esses sátrapas lhes dessem conta, e o rei não sofresse dano. [[ler-dn6-v3]]link:{tsa-ref}trad-dn6-v3[3,role=vn] Então esse Daniel se distinguia sobre os supervisores e os sátrapas, visto que [.enl.enl-w-espirito.enl-sentido]#^2^espírito^1^# extraordinário ⸢havia⸣ nele; e o rei pensava em pô-lo de pé° sobre todo o reino.
+
+[.ler-p]
+[[ler-dn6-v4]]link:{tsa-ref}trad-dn6-v4[4,role=vn] Então os supervisores e os sátrapas estavam buscando achar pretexto contra Daniel do lado do reino; e nenhum pretexto ou corrupção eram capazes de achar, visto que ele ⸢era⸣ fiel, e nenhum erro ou corrupção foi achado nele.
+
+[.ler-voz]
+Narrador; depois, os varões.
+
+[.ler-p]
+[[ler-dn6-v5]]link:{tsa-ref}trad-dn6-v5[5,role=vn] Então esses [.enl.enl-w-varao.enl-disputa]#^2^varões^1^# diziam: Não acharemos contra esse Daniel pretexto algum, a não ser que ⸢o⸣ achemos contra ele na lei do seu Deus.
+
+[.ler-voz]
+Narrador; depois, os supervisores e os sátrapas.
+
+[.ler-p]
+[[ler-dn6-v6]]link:{tsa-ref}trad-dn6-v6[6,role=vn] Então esses supervisores e sátrapas vieram em tumulto ao rei, e assim lhe diziam: Dario, o rei, vive por eternidades! [[ler-dn6-v7]]link:{tsa-ref}trad-dn6-v7[7,role=vn] Deliberaram todos os supervisores do reino, os prefeitos e os sátrapas, os conselheiros e os governadores, que o rei ponha de pé° um estatuto e torne forte um interdito: que todo aquele que pedir um pedido de qualquer deus ou [.enl.enl-w-homem.enl-coincid]#^3^homem^1^#, até trinta dias, a não ser de ti, ó rei, seja [.enl.enl-w-lancar.enl-coincid]#^2^lançado^1^# na cova dos leões. [[ler-dn6-v8]]link:{tsa-ref}trad-dn6-v8[8,role=vn] Agora, ó rei, põe de pé° o interdito e registra o escrito, para que não seja mudado, segundo a lei da Média e da Pérsia, que não passa.
+
+[.ler-voz]
+Narrador.
+
+[.ler-p]
+[[ler-dn6-v9]]link:{tsa-ref}trad-dn6-v9[9,role=vn] Por causa disto, o rei Dario registrou o escrito e o interdito.
+
+[.ler-p]
+[[ler-dn6-v10]]link:{tsa-ref}trad-dn6-v10[10,role=vn] E Daniel, quando conheceu que o escrito estava registrado, entrou na sua casa — e janelas abertas ⸢havia⸣ para ele na sua câmara alta, defronte de Jerusalém — e três [.enl.enl-w-prazo.enl-disputa]#^1^prazos^2^# ao dia ele estava ajoelhando-se sobre os seus joelhos, e [.enl.enl-w-orar.enl-coincid]#^2^orando#, e dando graças diante do seu Deus, visto que estava fazendo ⸢assim⸣ desde antes disto. [[ler-dn6-v11]]link:{tsa-ref}trad-dn6-v11[11,role=vn] Então esses [.enl.enl-w-varao.enl-disputa]#^2^varões^1^# vieram em tumulto e acharam Daniel pedindo e suplicando diante do seu Deus.
+
+[.ler-voz]
+Narrador; os varões; depois, o rei.
+
+[.ler-p]
+[[ler-dn6-v12]]link:{tsa-ref}trad-dn6-v12[12,role=vn] Então aproximaram-se e diziam diante do rei, acerca do interdito do rei: Não registraste um interdito, que todo [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# que pedir de qualquer deus ou homem, até trinta dias, a não ser de ti, ó rei, seja [.enl.enl-w-lancar.enl-coincid]#^2^lançado^1^# na cova dos leões? Pronunciou-se o rei e disse: Certa ⸢é⸣ a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^#, segundo a lei da Média e da Pérsia, que não passa.
+
+[.ler-voz]
+Os varões.
+
+[.ler-p]
+[[ler-dn6-v13]]link:{tsa-ref}trad-dn6-v13[13,role=vn] Então pronunciaram-se e diziam diante do rei: Daniel, que ⸢é⸣ dos filhos do exílio de Judá, não pôs sobre ti, ó rei, [.enl.enl-w-juizo.enl-disputa]#^2^juízo^2^#, nem sobre o interdito que registraste; mas três [.enl.enl-w-prazo.enl-disputa]#^1^prazos^2^# ao dia pede o seu pedido.
+
+[.ler-voz]
+Narrador.
+
+[.ler-p]
+[[ler-dn6-v14]]link:{tsa-ref}trad-dn6-v14[14,role=vn] Então o rei, quando ouviu a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^#, foi-lhe muito mau, e sobre Daniel pôs a mente para o salvar; e até o pôr do sol esteve se esforçando para o livrar.
+
+[.ler-voz]
+Narrador; depois, os varões.
+
+[.ler-p]
+[[ler-dn6-v15]]link:{tsa-ref}trad-dn6-v15[15,role=vn] Então esses [.enl.enl-w-varao.enl-disputa]#^2^varões^1^# vieram em tumulto ao rei e diziam ao rei: Conhece, ó rei, que ⸢é⸣ lei da Média e da Pérsia que nenhum interdito ou estatuto que o rei puser de pé° ⸢pode⸣ ser mudado.
+
+[.ler-voz]
+Narrador; depois, o rei.
+
+[.ler-p]
+[[ler-dn6-v16]]link:{tsa-ref}trad-dn6-v16[16,role=vn] Então o rei disse, e trouxeram Daniel e o [.enl.enl-w-lancar.enl-coincid]#^2^lançaram^1^# na cova dos leões. Pronunciou-se o rei e disse a Daniel: O teu Deus, a quem tu serves continuamente, ele te salvará.
+
+[.ler-voz]
+Narrador.
+
+[.ler-p]
+[[ler-dn6-v17]]link:{tsa-ref}trad-dn6-v17[17,role=vn] E foi trazida uma pedra e posta sobre a boca da cova; e o rei a selou com o seu anel e com o anel dos seus grandes, para que não fosse mudada a coisa acerca de Daniel. [[ler-dn6-v18]]link:{tsa-ref}trad-dn6-v18[18,role=vn] Então o rei foi para o seu [.enl.enl-w-palacio.enl-sentido]#^1^palácio#, e passou a noite em jejum, e diversões não fez entrar diante dele; e o seu sono fugiu de sobre ele.
+
+[.ler-p]
+[[ler-dn6-v19]]link:{tsa-ref}trad-dn6-v19[19,role=vn] Então o rei, na alvorada, ergueu-se° com a claridade, e com pressa foi à cova dos leões.
+
+[.ler-voz]
+Narrador; depois, o rei.
+
+[.ler-p]
+[[ler-dn6-v20]]link:{tsa-ref}trad-dn6-v20[20,role=vn] E, ao aproximar-se da cova, a Daniel com voz aflita clamou. Pronunciou-se o rei e disse a Daniel: Daniel, servo do Deus vivo, o teu Deus, a quem tu serves continuamente, pôde salvar-te dos leões?
+
+[.ler-voz]
+Narrador; depois, Daniel.
+
+[.ler-p]
+[[ler-dn6-v21]]link:{tsa-ref}trad-dn6-v21[21,role=vn] Então Daniel com o rei falou: Ó rei, vive por eternidades! [[ler-dn6-v22]]link:{tsa-ref}trad-dn6-v22[22,role=vn] O meu Deus enviou o seu anjo e fechou a boca dos leões, e não me [.enl.enl-w-arruinar.enl-coincid]#^2^arruinaram#, visto que diante dele inocência foi achada em mim; e também diante de ti, ó rei, ruína não fiz.
+
+[.ler-voz]
+Narrador.
+
+[.ler-p]
+[[ler-dn6-v23]]link:{tsa-ref}trad-dn6-v23[23,role=vn] Então o rei, foi-lhe muito bom, e disse que fizessem Daniel subir da cova; e Daniel foi feito subir da cova, e nenhuma ruína foi achada nele, visto que creu no seu Deus. [[ler-dn6-v24]]link:{tsa-ref}trad-dn6-v24[24,role=vn] E disse o rei, e trouxeram aqueles [.enl.enl-w-varao.enl-disputa]#^2^varões^1^# que tinham denunciado Daniel, e na cova dos leões os [.enl.enl-w-lancar.enl-coincid]#^2^lançaram^1^#, eles, os seus filhos e as suas mulheres; e não [.enl.enl-w-chegar.enl-coincid]#^2^chegaram^1^# ao fundo da cova, até que os leões [.enl.enl-w-dominar.enl-coincid]#^2^dominaram# sobre eles, e todos os seus ossos esmigalharam.
+
+[.ler-voz]
+Narrador; depois, o rei, por escrito, até o v. 27.
+
+[.ler-p]
+[[ler-dn6-v25]]link:{tsa-ref}trad-dn6-v25[25,role=vn] Então Dario, o rei, escreveu a todos os povos, nações e línguas que habitam em toda a terra: A vossa paz se multiplique. [[ler-dn6-v26]]link:{tsa-ref}trad-dn6-v26[26,role=vn] De diante de mim é posto decreto, que em todo o [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# do meu reino estejam tremendo e temendo diante do Deus de Daniel; porque ele ⸢é⸣ o Deus vivo e permanente pelas eternidades, e o seu reino, que não será [.enl.enl-w-arruinar.enl-coincid]#^2^arruinado#, e o seu domínio, até o [.enl.enl-w-fim.enl-coincid]#^4^fim^1^#. [[ler-dn6-v27]]link:{tsa-ref}trad-dn6-v27[27,role=vn] ⸢Ele⸣ salva e livra, e faz sinais e prodígios nos céus e na terra; ⸢ele⸣ que salvou Daniel da mão dos leões.
+
+[.ler-voz]
+Narrador.
+
+[.ler-p]
+[[ler-dn6-v28]]link:{tsa-ref}trad-dn6-v28[28,role=vn] E esse Daniel prosperou no reino de Dario e no reino de Ciro, o persa.
+
+[[ler-dn7]]
+=== Daniel 7
+
+[.ler-links]
+link:{tsa-ref}tsa-dn7[Introdução e notas] · link:{tsa-ref}trad-dn7-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+Narrador, em terceira pessoa.
+
+[.ler-p]
+[[ler-dn7-v1]]link:{tsa-ref}trad-dn7-v1[1,role=vn] No ano primeiro de Belsazar, rei da Babilônia, Daniel [.enl.enl-w-ver.enl-coincid]#^2^viu^1^# um sonho e visões da sua cabeça sobre o seu leito. Então escreveu o sonho ⸢e⸣ disse a cabeça das [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^#.
+
+[.ler-voz]
+Daniel, em primeira pessoa.
+
+[.ler-p]
+[[ler-dn7-v2]]link:{tsa-ref}trad-dn7-v2[2,role=vn] Daniel pronunciou-se e disse: Eu estava [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^#, na minha visão, durante a noite; e eis os quatro [.enl.enl-w-vento.enl-sentido]#^2^ventos^1^# dos céus agitando o grande mar. [[ler-dn7-v3]]link:{tsa-ref}trad-dn7-v3[3,role=vn] E quatro [.enl.enl-w-fera.enl-disputa]#^2^feras^2^# grandes subindo do mar, diferentes uma da outra. [[ler-dn7-v4]]link:{tsa-ref}trad-dn7-v4[4,role=vn] A primeira, como um leão, e asas de águia ⸢eram⸣ dela. Eu estava [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^#, até que lhe foram arrancadas as asas, e foi levantada da terra, e sobre dois pés, como um [.enl.enl-w-homem.enl-coincid]#^3^homem^1^#, foi posta de pé°, e um coração de homem lhe foi [.enl.enl-w-dado.enl-coincid]#^2^dado^1^#. [[ler-dn7-v5]]link:{tsa-ref}trad-dn7-v5[5,role=vn] E eis outra [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, uma segunda, semelhante a um urso; e para um lado foi posta de pé°; e três costelas ⸢havia⸣ na sua boca, entre os seus dentes; e assim lhe diziam: Ergue-te°, devora muita carne. [[ler-dn7-v6]]link:{tsa-ref}trad-dn7-v6[6,role=vn] Depois disto eu estava [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^#, e eis outra, como um leopardo, e dela ⸢eram⸣ quatro asas de ave sobre o seu dorso; e quatro cabeças ⸢eram⸣ da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, e [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# lhe foi [.enl.enl-w-dado.enl-coincid]#^2^dado^1^#. [[ler-dn7-v7]]link:{tsa-ref}trad-dn7-v7[7,role=vn] Depois disto eu estava [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^#, nas visões da noite, e eis uma quarta [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, temível, e aterradora, e forte extraordinariamente; e dentes de ferro ⸢eram⸣ dela, grandes; devorando e esmigalhando, e o resto [.enl.enl-w-pisotear.enl-coincid]#^2^pisoteando^1^# com os seus pés; e ela ⸢era⸣ diferente de todas as feras que ⸢foram⸣ diante dela; e dez chifres ⸢eram⸣ dela. [[ler-dn7-v8]]link:{tsa-ref}trad-dn7-v8[8,role=vn] Eu estava considerando os chifres, e eis outro chifre, pequeno, subiu entre eles, e três dos chifres primeiros foram desarraigados de diante dele; e eis olhos como olhos de [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# neste chifre, e boca falando coisas grandes. [[ler-dn7-v9]]link:{tsa-ref}trad-dn7-v9[9,role=vn] Eu estava [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^#, até que tronos foram colocados, e um [.enl.enl-w-antigo.enl-disputa]#^1^antigo^1^# de dias se assentou; a sua veste ⸢era⸣ branca como a neve, e o cabelo da sua cabeça, como lã pura; o seu trono, chamas de fogo; as suas rodas, fogo flamejante. [[ler-dn7-v10]]link:{tsa-ref}trad-dn7-v10[10,role=vn] Um rio de fogo corria e saía de diante dele; mil milhares o ministravam, e miríade de miríades diante dele estavam de pé°; o [.enl.enl-w-juizo.enl-disputa]#^2^juízo^2^# se assentou, e livros foram abertos. [[ler-dn7-v11]]link:{tsa-ref}trad-dn7-v11[11,role=vn] Eu estava [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^# então, por causa da voz das [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^# grandes que o chifre falava; eu estava vendo até que a [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# foi morta, e o seu corpo foi [.enl.enl-w-destruir.enl-disputa]#^1^destruído^2^#, e ela foi [.enl.enl-w-dado.enl-coincid]#^2^dada^1^# à queima do fogo. [[ler-dn7-v12]]link:{tsa-ref}trad-dn7-v12[12,role=vn] E o resto das [.enl.enl-w-fera.enl-disputa]#^2^feras^2^#: removeram o seu [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^#, e prolongamento em vida lhes foi [.enl.enl-w-dado.enl-coincid]#^2^dado^1^# até um [.enl.enl-w-prazo.enl-disputa]#^1^prazo^2^# e um [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^#. [[ler-dn7-v13]]link:{tsa-ref}trad-dn7-v13[13,role=vn] Eu estava [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^# nas visões da noite, e eis, com as nuvens dos céus, um como filho de [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# estava vindo; e até o [.enl.enl-w-antigo.enl-disputa]#^1^antigo^1^# dos dias [.enl.enl-w-chegar.enl-coincid]#^2^chegou^1^#, e diante dele o fizeram aproximar-se. [[ler-dn7-v14]]link:{tsa-ref}trad-dn7-v14[14,role=vn] E a ele foi [.enl.enl-w-dado.enl-coincid]#^2^dado^1^# [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^#, e honra, e reino; e todos os povos, nações e línguas a ele servirão; o seu domínio ⸢é⸣ domínio de eternidade, que não passará, e o seu reino, que não será [.enl.enl-w-arruinar.enl-coincid]#^2^arruinado#.
+
+[.ler-voz]
+Daniel.
+
+[.ler-p]
+[[ler-dn7-v15]]link:{tsa-ref}trad-dn7-v15[15,role=vn] Angustiou-se o meu [.enl.enl-w-espirito.enl-sentido]#^2^espírito^1^# — eu, Daniel — dentro da bainha, e as visões da minha cabeça me perturbavam. [[ler-dn7-v16]]link:{tsa-ref}trad-dn7-v16[16,role=vn] Aproximei-me de um dos que estavam de pé°, e o certo pedi-lhe sobre tudo isto; e ele me disse, e a interpretação das [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^# me fazia conhecer:
+
+[.ler-voz]
+O intérprete, "um dos que estavam de pé°" (v. 16), até 7:18.
+
+[.ler-p]
+[[ler-dn7-v17]]link:{tsa-ref}trad-dn7-v17[17,role=vn] Estas [.enl.enl-w-fera.enl-disputa]#^2^feras^2^# grandes, que ⸢são⸣ quatro: quatro reis se erguerão° da terra. [[ler-dn7-v18]]link:{tsa-ref}trad-dn7-v18[18,role=vn] E receberão o reino os [.enl.enl-w-santo.enl-disputa]#^3^santos^2^# do Altíssimo, e possuirão o reino até a eternidade, e até a eternidade das eternidades.
+
+[.ler-voz]
+Daniel.
+
+[.ler-p]
+[[ler-dn7-v19]]link:{tsa-ref}trad-dn7-v19[19,role=vn] Então quis certificar-me acerca da quarta [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, que era diferente de todas elas, temível extraordinariamente: os seus dentes, de ferro, e as suas unhas, de bronze; devorando, esmigalhando, e o resto [.enl.enl-w-pisotear.enl-coincid]#^2^pisoteando^1^# com os seus pés; [[ler-dn7-v20]]link:{tsa-ref}trad-dn7-v20[20,role=vn] e acerca dos dez chifres que ⸢estavam⸣ na sua cabeça, e do outro que subiu, e diante do qual caíram três — e aquele chifre, olhos ⸢eram⸣ dele, e boca falando coisas grandes, e o seu [.enl.enl-w-aspecto.enl-coincid]#^2^aspecto^1^# ⸢era⸣ maior que o das suas companheiras. [[ler-dn7-v21]]link:{tsa-ref}trad-dn7-v21[21,role=vn] Eu estava [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^#, e aquele chifre fazendo guerra com os [.enl.enl-w-santo.enl-disputa]#^3^santos^2^#, e [.enl.enl-w-prevalecer.enl-disputa]#^3^prevalecendo^2^# sobre eles, [[ler-dn7-v22]]link:{tsa-ref}trad-dn7-v22[22,role=vn] até que veio o [.enl.enl-w-antigo.enl-disputa]#^1^antigo^1^# dos dias, e o [.enl.enl-w-juizo.enl-disputa]#^2^juízo^2^# foi [.enl.enl-w-dado.enl-coincid]#^2^dado^1^# aos [.enl.enl-w-santo.enl-disputa]#^3^santos^2^# do Altíssimo, e o [.enl.enl-w-prazo.enl-disputa]#^1^prazo^2^# [.enl.enl-w-chegar.enl-coincid]#^2^chegou^1^#, e os santos possuíram o reino.
+
+[.ler-voz]
+Daniel, e, depois de "Assim disse", o intérprete, até 7:27.
+
+[.ler-p]
+[[ler-dn7-v23]]link:{tsa-ref}trad-dn7-v23[23,role=vn] Assim disse: A quarta [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# — um quarto reino será na terra, que será diferente de todos os reinos; e devorará toda a terra, e a trilhará, e a esmigalhará. [[ler-dn7-v24]]link:{tsa-ref}trad-dn7-v24[24,role=vn] E os dez chifres: dele, do reino, dez reis se erguerão°; e outro se erguerá° depois deles, e ele será diferente dos primeiros, e três reis rebaixará. [[ler-dn7-v25]]link:{tsa-ref}trad-dn7-v25[25,role=vn] E [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^# contra o Altíssimo falará, e os [.enl.enl-w-santo.enl-disputa]#^3^santos^2^# do Altíssimo desgastará; e intentará mudar os [.enl.enl-w-prazo.enl-disputa]#^1^prazos^2^# e a lei; e serão [.enl.enl-w-dado.enl-coincid]#^2^dados^1^# na sua mão até um [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^#, e tempos, e metade de um tempo. [[ler-dn7-v26]]link:{tsa-ref}trad-dn7-v26[26,role=vn] E o [.enl.enl-w-juizo.enl-disputa]#^2^juízo^2^# se assentará, e o seu [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# removerão, para exterminar e para [.enl.enl-w-destruir.enl-disputa]#^1^destruir^2^# até o [.enl.enl-w-fim.enl-coincid]#^4^fim^1^#. [[ler-dn7-v27]]link:{tsa-ref}trad-dn7-v27[27,role=vn] E o reino, e o [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^#, e a grandeza dos reinos debaixo de todos os céus foi [.enl.enl-w-dado.enl-coincid]#^2^dado^1^# ao povo dos [.enl.enl-w-santo.enl-disputa]#^3^santos^2^# do Altíssimo; o seu reino ⸢é⸣ reino de eternidade, e todos os domínios a ele servirão e obedecerão.
+
+[.ler-voz]
+Daniel. A primeira frase, "Até aqui o fim da palavra", pode ser também a do narrador de 7:1.
+
+[.ler-p]
+[[ler-dn7-v28]]link:{tsa-ref}trad-dn7-v28[28,role=vn] Até aqui, o [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# da [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^#. Eu, Daniel — muito os meus pensamentos me perturbavam, e o meu brilho se mudou em mim; e a palavra no meu coração guardei.
+
+[[ler-dn8]]
+=== Daniel 8
+
+[.ler-links]
+link:{tsa-ref}tsa-dn8[Introdução e notas] · link:{tsa-ref}trad-dn8-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+Daniel, em primeira pessoa, até o fim do capítulo.
+
+[.ler-p]
+[[ler-dn8-v1]]link:{tsa-ref}trad-dn8-v1[1,role=vn] No ano terceiro do reino de Belsazar, o rei, uma visão apareceu a mim, eu, Daniel, depois da que me apareceu no princípio. [[ler-dn8-v2]]link:{tsa-ref}trad-dn8-v2[2,role=vn] E [.enl.enl-w-ver.enl-coincid]#^2^vi^1^# na visão; e sucedeu, ao ver eu, que eu ⸢estava⸣ em Susã, a fortaleza, que ⸢está⸣ em Elão, a província; e vi na visão, e eu estava junto ao canal Ulai.
+
+[.ler-p]
+[[ler-dn8-v3]]link:{tsa-ref}trad-dn8-v3[3,role=vn] E levantei os meus olhos e [.enl.enl-w-ver.enl-coincid]#^2^vi^1^#; e eis um carneiro de pé° diante do canal, e dele ⸢eram⸣ dois chifres; e os dois chifres ⸢eram⸣ altos, e um ⸢era⸣ mais alto que o segundo, e o mais alto, subindo por último. [[ler-dn8-v4]]link:{tsa-ref}trad-dn8-v4[4,role=vn] [.enl.enl-w-ver.enl-coincid]#^2^Vi^1^# o carneiro marrando para o mar, e para o norte, e para o sul; e nenhuma [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# ficava de pé° diante dele, e não havia quem livrasse da mão dele; e fazia segundo a sua vontade, e se [.enl.enl-w-engrandecer.enl-coincid]#^2^engrandecia#. [[ler-dn8-v5]]link:{tsa-ref}trad-dn8-v5[5,role=vn] E eu estava compreendendo; e eis um bode das cabras vindo do ocidente sobre a face de toda a terra, e não tocando na terra; e o bode — um chifre vistoso entre os seus olhos. [[ler-dn8-v6]]link:{tsa-ref}trad-dn8-v6[6,role=vn] E veio até o carneiro, o dono dos dois chifres, que eu tinha [.enl.enl-w-ver.enl-coincid]#^2^visto^1^# de pé° diante do canal; e correu contra ele no [.enl.enl-w-furor.enl-disputa]#^2^furor^1^# da sua [.enl.enl-w-forca.enl-coincid]#^3^força^1^#. [[ler-dn8-v7]]link:{tsa-ref}trad-dn8-v7[7,role=vn] E [.enl.enl-w-ver.enl-coincid]#^2^vi-o^1^# [.enl.enl-w-chegar.enl-coincid]#^2^chegando^1^# junto ao carneiro; e enfureceu-se contra ele, e feriu o carneiro, e quebrou os seus dois chifres; e não havia [.enl.enl-w-forca.enl-coincid]#^3^força^1^# no carneiro para ficar de pé° diante dele; e [.enl.enl-w-lancar.enl-coincid]#^2^lançou-o^1^# por terra, e [.enl.enl-w-pisotear.enl-coincid]#^2^pisoteou-o^1^#; e não havia quem livrasse o carneiro da mão dele. [[ler-dn8-v8]]link:{tsa-ref}trad-dn8-v8[8,role=vn] E o bode das cabras se [.enl.enl-w-engrandecer.enl-coincid]#^2^engrandeceu# em extremo; e, ao tornar-se poderoso, foi quebrado o chifre grande; e subiram, vistosos, quatro no lugar dele, para os quatro [.enl.enl-w-vento.enl-sentido]#^2^ventos^1^# dos céus. [[ler-dn8-v9]]link:{tsa-ref}trad-dn8-v9[9,role=vn] E de um deles saiu um chifre, desde pequeno; e [.enl.enl-w-crescer.enl-coincid]#^2^cresceu# em excesso para o sul, e para o oriente, e para a Formosura. [[ler-dn8-v10]]link:{tsa-ref}trad-dn8-v10[10,role=vn] E [.enl.enl-w-crescer.enl-coincid]#^2^cresceu# até o [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^# dos céus; e fez cair por terra ⸢alguns⸣ do exército e das estrelas, e [.enl.enl-w-pisotear.enl-coincid]#^2^pisoteou-os^1^#. [[ler-dn8-v11]]link:{tsa-ref}trad-dn8-v11[11,role=vn] E até o príncipe do [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^# se [.enl.enl-w-engrandecer.enl-coincid]#^2^engrandeceu#; e dele foi levantado o contínuo, e foi [.enl.enl-w-lancar.enl-coincid]#^2^lançado^1^# o lugar firme do seu santuário. [[ler-dn8-v12]]link:{tsa-ref}trad-dn8-v12[12,role=vn] E um [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^# era [.enl.enl-w-dado.enl-coincid]#^2^dado^1^# sobre o contínuo, por transgressão; e [.enl.enl-w-lancar.enl-coincid]#^2^lançava^1^# por terra ⸢a⸣ verdade, e agia, e prosperava.
+
+[.ler-voz]
+Daniel narra; dentro da narrativa, um santo pergunta.
+
+[.ler-p]
+[[ler-dn8-v13]]link:{tsa-ref}trad-dn8-v13[13,role=vn] E ouvi um [.enl.enl-w-santo.enl-disputa]#^3^santo^2^# falando; e disse um santo ao fulano que falava: Até quando ⸢é⸣ a visão — o contínuo, e a transgressão desoladora — [.enl.enl-w-dado.enl-coincid]#^2^dar^1^# sagrado e [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^# ⸢a⸣ [.enl.enl-w-pisotear.enl-coincid]#^2^pisoteio^1^#?
+
+[.ler-voz]
+o santo que foi interrogado, a Daniel.
+
+[.ler-p]
+[[ler-dn8-v14]]link:{tsa-ref}trad-dn8-v14[14,role=vn] E disse-me: Até tarde-manhã, duas mil e trezentas; e ⸢o⸣ sagrado será justificado.
+
+[.ler-voz]
+Daniel, em primeira pessoa.
+
+[.ler-p]
+[[ler-dn8-v15]]link:{tsa-ref}trad-dn8-v15[15,role=vn] E sucedeu, ao [.enl.enl-w-ver.enl-coincid]#^2^ver^1^# eu, Daniel, a visão, que busquei compreensão; e eis, de pé° diante de mim, como o [.enl.enl-w-aspecto.enl-coincid]#^2^aspecto^1^# de um [.enl.enl-w-varao.enl-disputa]#^2^varão^1^#.
+
+[.ler-voz]
+Daniel narra; dentro da narrativa, uma voz chama Gabriel.
+
+[.ler-p]
+[[ler-dn8-v16]]link:{tsa-ref}trad-dn8-v16[16,role=vn] E ouvi voz de [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# entre o Ulai; e chamou e disse: Gabriel, faze compreender a este a aparição.
+
+[.ler-voz]
+Daniel narra; o que veio junto dele fala-lhe do v. 17 ao v. 26.
+
+[.ler-p]
+[[ler-dn8-v17]]link:{tsa-ref}trad-dn8-v17[17,role=vn] E veio junto ao meu lugar°; e, ao vir ele, fiquei aterrado e caí sobre o meu rosto. E disse-me: Compreende, filho de [.enl.enl-w-homem.enl-coincid]#^3^homem^1^#, porque a visão ⸢é⸣ para [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# do [.enl.enl-w-fim.enl-coincid]#^4^fim^1^#. [[ler-dn8-v18]]link:{tsa-ref}trad-dn8-v18[18,role=vn] E, falando ele comigo, fiquei em sono profundo sobre o meu rosto, em terra; e tocou em mim, e pôs-me de pé° sobre o meu lugar°. [[ler-dn8-v19]]link:{tsa-ref}trad-dn8-v19[19,role=vn] E disse: Eis-me fazendo-te saber o que será no termo da [.enl.enl-w-indign.enl-disputa]#^1^indignação^1^#; porque ⸢é⸣ para [.enl.enl-w-prazom.enl-disputa]#^1^prazo marcado^1^# do [.enl.enl-w-fim.enl-coincid]#^4^fim^1^#.
+
+[.ler-p]
+[[ler-dn8-v20]]link:{tsa-ref}trad-dn8-v20[20,role=vn] O carneiro que [.enl.enl-w-ver.enl-coincid]#^2^viste^1^#, o dono dos dois chifres: os reis da Média e da Pérsia. [[ler-dn8-v21]]link:{tsa-ref}trad-dn8-v21[21,role=vn] E o bode peludo ⸢é⸣ o rei de Javã; e o chifre grande que ⸢está⸣ entre os seus olhos, ele ⸢é⸣ o rei, o primeiro. [[ler-dn8-v22]]link:{tsa-ref}trad-dn8-v22[22,role=vn] E o que foi quebrado, e se ergueram° quatro no lugar dele: quatro reinos de uma nação se erguerão°, e não com a [.enl.enl-w-forca.enl-coincid]#^3^força^1^# dele. [[ler-dn8-v23]]link:{tsa-ref}trad-dn8-v23[23,role=vn] E no termo do reino deles, quando se completarem os transgressores, se erguerá° um rei duro de rosto e que compreende enigmas. [[ler-dn8-v24]]link:{tsa-ref}trad-dn8-v24[24,role=vn] E será poderosa a [.enl.enl-w-forca.enl-coincid]#^3^força^1^# dele, e não com a força dele; e coisas espantosas [.enl.enl-w-arruinar.enl-coincid]#^2^arruinará#, e prosperará, e agirá; e arruinará poderosos e povo de [.enl.enl-w-santo.enl-disputa]#^3^santos^2^#. [[ler-dn8-v25]]link:{tsa-ref}trad-dn8-v25[25,role=vn] E, pelo seu entendimento, fará prosperar engano na sua mão; e no seu coração se [.enl.enl-w-engrandecer.enl-coincid]#^2^engrandecerá#, e em tranquilidade [.enl.enl-w-arruinar.enl-coincid]#^2^arruinará# muitos; e contra o príncipe dos príncipes ficará de pé°; e sem mão será quebrado. [[ler-dn8-v26]]link:{tsa-ref}trad-dn8-v26[26,role=vn] E a aparição da tarde e da manhã, que foi dita, verdade ela ⸢é⸣. E tu, cerra a visão, porque ⸢é⸣ para muitos dias.
+
+[.ler-voz]
+Daniel, em primeira pessoa.
+
+[.ler-p]
+[[ler-dn8-v27]]link:{tsa-ref}trad-dn8-v27[27,role=vn] E eu, Daniel, fiquei esgotado e doente ⸢por⸣ dias; e levantei-me, e fiz o serviço do rei; e fiquei atônito por causa da aparição, e não havia quem compreendesse.
+
+[[ler-dn9]]
+=== Daniel 9
+
+[.ler-links]
+link:{tsa-ref}tsa-dn9[Introdução e notas] · link:{tsa-ref}trad-dn9-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+Daniel, em primeira pessoa. O v. 1 é a data que abre a frase do v. 2.
+
+[.ler-p]
+[[ler-dn9-v1]]link:{tsa-ref}trad-dn9-v1[1,role=vn] No ano primeiro de Dario, filho de Assuero, da semente da Média, que foi feito rei sobre o reino dos caldeus, [[ler-dn9-v2]]link:{tsa-ref}trad-dn9-v2[2,role=vn] no ano primeiro do seu reinar, eu, Daniel, compreendi nos livros o número dos anos ⸢de⸣ que veio a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# de {yhwh} a Jeremias, o profeta, para completar, para as ruínas de Jerusalém, setenta anos.
+
+[.ler-p]
+[[ler-dn9-v3]]link:{tsa-ref}trad-dn9-v3[3,role=vn] E dei o meu rosto ao Senhor, o Deus, para buscar oração e súplicas, em jejum, e saco, e cinza.
+
+[.ler-voz]
+Daniel, orando, até o v. 19. Fala a Deus em segunda pessoa e, às vezes, de Deus em terceira (ver link:{tsa-ref}trad-dn9-pessoas[As pessoas da oração]).
+
+[.ler-p]
+[[ler-dn9-v4]]link:{tsa-ref}trad-dn9-v4[4,role=vn] E [.enl.enl-w-orar.enl-coincid]#^2^orei# a {yhwh}, meu Deus, e confessei, e disse: Ah, Senhor, o Deus grande e temível, que guarda a aliança e a benignidade para os que o amam e para os que guardam os seus mandamentos; [[ler-dn9-v5]]link:{tsa-ref}trad-dn9-v5[5,role=vn] pecamos, e cometemos iniquidade, agimos impiamente, e nos rebelamos, e nos desviamos dos teus mandamentos e dos teus juízos; [[ler-dn9-v6]]link:{tsa-ref}trad-dn9-v6[6,role=vn] e não ouvimos os teus servos, os profetas, que falaram em teu nome aos nossos reis, nossos príncipes e nossos pais, e a todo o povo da terra. [[ler-dn9-v7]]link:{tsa-ref}trad-dn9-v7[7,role=vn] A ti, Senhor, a justiça; e a nós a vergonha do rosto, como neste dia: ao [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# de Judá, e aos habitantes de Jerusalém, e a todo Israel, os próximos e os distantes, em todas as terras para onde os baniste, pela sua infidelidade com que foram infiéis contra ti. [[ler-dn9-v8]]link:{tsa-ref}trad-dn9-v8[8,role=vn] {yhwh}, a nós a vergonha do rosto, aos nossos reis, aos nossos príncipes e aos nossos pais, que pecamos contra ti. [[ler-dn9-v9]]link:{tsa-ref}trad-dn9-v9[9,role=vn] Ao Senhor, nosso Deus, as compaixões e os perdões, porque nos rebelamos contra ele; [[ler-dn9-v10]]link:{tsa-ref}trad-dn9-v10[10,role=vn] e não ouvimos a voz de {yhwh}, nosso Deus, para andar nas suas leis, que pôs diante de nós pela mão dos seus servos, os profetas. [[ler-dn9-v11]]link:{tsa-ref}trad-dn9-v11[11,role=vn] E todo Israel passou por cima da tua lei, e se desviou para não ouvir a tua voz; e derramou-se sobre nós a maldição e o juramento que está escrito na lei de Moisés, servo de Deus, porque pecamos contra ele. [[ler-dn9-v12]]link:{tsa-ref}trad-dn9-v12[12,role=vn] E pôs de pé a sua [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^#, que falou sobre nós e sobre os nossos juízes que nos julgaram, para trazer sobre nós um grande mal, que não foi feito debaixo de todos os céus como foi feito em Jerusalém. [[ler-dn9-v13]]link:{tsa-ref}trad-dn9-v13[13,role=vn] Como está escrito na lei de Moisés, todo este mal veio sobre nós; e não abrandamos o rosto de {yhwh}, nosso Deus, para voltar da nossa iniquidade e para entender na tua verdade. [[ler-dn9-v14]]link:{tsa-ref}trad-dn9-v14[14,role=vn] E {yhwh} vigiou sobre o mal e o trouxe sobre nós; porque justo ⸢é⸣ {yhwh}, nosso Deus, em todas as suas obras que fez; e não ouvimos a sua voz. [[ler-dn9-v15]]link:{tsa-ref}trad-dn9-v15[15,role=vn] E agora, Senhor, nosso Deus, que fizeste sair o teu povo da terra do Egito com mão forte, e fizeste para ti um nome, como neste dia: pecamos, fomos ímpios. [[ler-dn9-v16]]link:{tsa-ref}trad-dn9-v16[16,role=vn] Senhor, segundo todas as tuas justiças, volte, rogo, a tua ira e o teu [.enl.enl-w-furor.enl-disputa]#^2^furor^1^# da tua cidade, Jerusalém, o teu monte [.enl.enl-w-santo.enl-disputa]#^3^santo^2^#; porque, pelos nossos pecados e pelas iniquidades dos nossos pais, Jerusalém e o teu povo ⸢são⸣ por afronta a todos os que nos rodeiam. [[ler-dn9-v17]]link:{tsa-ref}trad-dn9-v17[17,role=vn] E agora ouve, nosso Deus, a oração do teu servo e as suas súplicas, e faze brilhar o teu rosto sobre o teu santuário, o desolado, por amor do Senhor. [[ler-dn9-v18]]link:{tsa-ref}trad-dn9-v18[18,role=vn] Inclina, meu Deus, o teu ouvido e ouve; abre os teus olhos e [.enl.enl-w-ver.enl-coincid]#^2^vê^1^# as nossas desolações e a cidade sobre a qual foi chamado o teu nome; porque não pelas nossas justiças nós fazemos cair as nossas súplicas diante de ti, mas pelas tuas muitas compaixões. [[ler-dn9-v19]]link:{tsa-ref}trad-dn9-v19[19,role=vn] Senhor, ouve! Senhor, perdoa! Senhor, atende e age, não tardes! Por amor de ti, meu Deus, porque o teu nome foi chamado sobre a tua cidade e sobre o teu povo.
+
+[.ler-voz]
+Daniel narra.
+
+[.ler-p]
+[[ler-dn9-v20]]link:{tsa-ref}trad-dn9-v20[20,role=vn] E ainda eu falando, e [.enl.enl-w-orar.enl-coincid]#^2^orando#, e confessando o meu pecado e o pecado do meu povo Israel, e fazendo cair a minha súplica diante de {yhwh}, meu Deus, pelo monte [.enl.enl-w-santo.enl-disputa]#^3^santo^2^# do meu Deus; [[ler-dn9-v21]]link:{tsa-ref}trad-dn9-v21[21,role=vn] e ainda eu falando na oração, e o [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# Gabriel, que eu tinha [.enl.enl-w-ver.enl-coincid]#^2^visto^1^# na visão no princípio, fatigado de fadiga, tocando-me, por volta do [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# da oferta da tarde.
+
+[.ler-voz]
+Daniel narra; a partir de "Daniel, agora saí", fala Gabriel, até o fim do capítulo.
+
+[.ler-p]
+[[ler-dn9-v22]]link:{tsa-ref}trad-dn9-v22[22,role=vn] E fez compreender, e falou comigo, e disse: Daniel, agora saí para te fazer entender compreensão. [[ler-dn9-v23]]link:{tsa-ref}trad-dn9-v23[23,role=vn] No princípio das tuas súplicas saiu uma [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^#, e eu vim para declarar, porque muito desejado ⸢és⸣ tu. E compreende na palavra, e compreende na aparição.
+
+[.ler-p]
+[[ler-dn9-v24]]link:{tsa-ref}trad-dn9-v24[24,role=vn] Setenta semanas foram talhadas sobre o teu povo e sobre a tua cidade [.enl.enl-w-santo.enl-disputa]#^3^santa^2^#, para encerrar a transgressão, e para completar pecado, e para expiar iniquidade, e para trazer justiça de eternidades, e para selar visão e profeta, e para ungir sagrado de sagrados. [[ler-dn9-v25]]link:{tsa-ref}trad-dn9-v25[25,role=vn] E saberás e entenderás: desde a saída de [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# para fazer voltar e para edificar Jerusalém até um ungido, um líder: sete semanas. E sessenta e duas semanas: voltará e será edificada praça e fosso, e no aperto dos [.enl.enl-w-tempo.enl-coincid]#^2^tempos^1^#. [[ler-dn9-v26]]link:{tsa-ref}trad-dn9-v26[26,role=vn] E depois das semanas, sessenta e duas, será cortado um ungido, e não há para ele. E a cidade e o sagrado, ⸢os⸣ [.enl.enl-w-arruinar.enl-coincid]#^2^arruinará# o povo de um líder, o que vem; e o seu [.enl.enl-w-fim.enl-coincid]#^4^fim^1^#, na inundação; e até ⸢o⸣ fim, guerra; o decretado: desolações. [[ler-dn9-v27]]link:{tsa-ref}trad-dn9-v27[27,role=vn] E fará [.enl.enl-w-prevalecer.enl-disputa]#^3^prevalecer^2^# aliança para os muitos, uma semana; e ⸢na⸣ metade da semana fará cessar sacrifício e oferta; e sobre asa de abominações, um desolador; e até consumação e o decretado se derramará sobre o desolador.
+
+[[ler-dn10]]
+=== Daniel 10
+
+[.ler-links]
+link:{tsa-ref}tsa-dn10-12[Introdução e notas] · link:{tsa-ref}trad-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+Narrador, em terceira pessoa. É o único versículo de Dn 10–12 em que Daniel não fala por si.
+
+[.ler-p]
+[[ler-dn10-v1]]link:{tsa-ref}trad-dn10-v1[1,role=vn] No ano terceiro de Ciro, rei da Pérsia, uma [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# foi revelada a Daniel, que tinha por nome Beltessazar; e verdade ⸢é⸣ a palavra, e grande combate. E ele compreendeu a palavra, e teve compreensão na aparição.
+
+[.ler-voz]
+Daniel narra, em primeira pessoa, até 10:20. Dentro da narrativa, cita as falas do ser celeste e as suas.
+
+[.ler-p]
+[[ler-dn10-v2]]link:{tsa-ref}trad-dn10-v2[2,role=vn] Naqueles dias eu, Daniel, estava de luto três semanas de dias. [[ler-dn10-v3]]link:{tsa-ref}trad-dn10-v3[3,role=vn] Pão desejável não comi, e carne e [.enl.enl-w-vinho.enl-coincid]#^2^vinho^1^# não entraram na minha boca, e de modo algum me ungi, até se completarem as três semanas de dias. [[ler-dn10-v4]]link:{tsa-ref}trad-dn10-v4[4,role=vn] E no dia vinte e quatro do primeiro mês, eu estava à beira do grande rio, que ⸢é⸣ o Hidequel. [[ler-dn10-v5]]link:{tsa-ref}trad-dn10-v5[5,role=vn] E levantei os meus olhos e [.enl.enl-w-ver.enl-coincid]#^2^vi^1^#; e eis um [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# vestido de linhos, e os seus lombos cingidos de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# fino de Ufaz. [[ler-dn10-v6]]link:{tsa-ref}trad-dn10-v6[6,role=vn] E o seu corpo ⸢era⸣ como társis, e o seu rosto como o [.enl.enl-w-aspecto.enl-coincid]#^2^aspecto^1^# do relâmpago, e os seus olhos como tochas de fogo, e os seus braços e as suas pernas como o brilho do bronze polido, e o som das suas [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^# como o som de uma multidão. [[ler-dn10-v7]]link:{tsa-ref}trad-dn10-v7[7,role=vn] E [.enl.enl-w-ver.enl-coincid]#^2^vi^1^# eu, Daniel, sozinho, a aparição; e os [.enl.enl-w-homem.enl-coincid]#^3^homens^1^# que estavam comigo não viram a aparição, mas um grande tremor caiu sobre eles, e fugiram, escondendo-se. [[ler-dn10-v8]]link:{tsa-ref}trad-dn10-v8[8,role=vn] E eu fiquei sozinho, e [.enl.enl-w-ver.enl-coincid]#^2^vi^1^# esta grande aparição; e não ficou em mim [.enl.enl-w-forca.enl-coincid]#^3^força^1^#, e o meu esplendor se transformou em mim em ruína, e não retive força. [[ler-dn10-v9]]link:{tsa-ref}trad-dn10-v9[9,role=vn] E ouvi o som das suas [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^#; e, ao ouvir o som das suas palavras, eu estava em sono profundo sobre o meu rosto, e o meu rosto em terra. [[ler-dn10-v10]]link:{tsa-ref}trad-dn10-v10[10,role=vn] E eis que uma mão me tocou, e me fez cambalear sobre os meus joelhos e as palmas das minhas mãos. [[ler-dn10-v11]]link:{tsa-ref}trad-dn10-v11[11,role=vn] E disse-me: Daniel, [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# muito desejado, compreende as [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^# que eu te falo, e fica de pé° no teu lugar°, porque agora fui enviado a ti. E, falando ele comigo esta palavra, fiquei de pé°, tremendo. [[ler-dn10-v12]]link:{tsa-ref}trad-dn10-v12[12,role=vn] E disse-me: Não temas, Daniel; porque, desde o primeiro dia em que deste o teu coração a compreender e a humilhar-te diante do teu Deus, foram ouvidas as tuas [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^#, e eu vim por causa das tuas palavras. [[ler-dn10-v13]]link:{tsa-ref}trad-dn10-v13[13,role=vn] Mas o príncipe do reino da Pérsia esteve de pé° contra mim vinte e um dias; e eis que Miguel, um dos príncipes principais, veio para me ajudar; e eu fiquei ali junto aos reis da Pérsia. [[ler-dn10-v14]]link:{tsa-ref}trad-dn10-v14[14,role=vn] E vim para te fazer compreender o que sucederá ao teu povo no termo dos dias; porque ainda ⸢há⸣ visão para os dias. [[ler-dn10-v15]]link:{tsa-ref}trad-dn10-v15[15,role=vn] E, falando ele comigo segundo estas [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^#, pus o meu rosto em terra e emudeci. [[ler-dn10-v16]]link:{tsa-ref}trad-dn10-v16[16,role=vn] E eis que um com a semelhança dos filhos de [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# tocava os meus lábios; e abri a minha boca, e falei, e disse àquele que estava de pé° diante de mim: Meu senhor, por causa da aparição as minhas dores se voltaram sobre mim, e não retive [.enl.enl-w-forca.enl-coincid]#^3^força^1^#. [[ler-dn10-v17]]link:{tsa-ref}trad-dn10-v17[17,role=vn] E como poderá o servo deste meu senhor falar com este meu senhor? E eu, desde agora, não se mantém° em mim [.enl.enl-w-forca.enl-coincid]#^3^força^1^#, e fôlego não restou em mim. [[ler-dn10-v18]]link:{tsa-ref}trad-dn10-v18[18,role=vn] E tornou a tocar-me um com o [.enl.enl-w-aspecto.enl-coincid]#^2^aspecto^1^# de [.enl.enl-w-homem.enl-coincid]#^3^homem^1^#, e me fortaleceu. [[ler-dn10-v19]]link:{tsa-ref}trad-dn10-v19[19,role=vn] E disse: Não temas, [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# muito desejado; paz a ti; sê forte, sim, sê forte. E, falando ele comigo, fortaleci-me e disse: Fale o meu senhor, porque me fortaleceste.
+
+[.ler-voz]
+Daniel ainda narra ("E disse"). Daqui até 12:4 fala o mensageiro, sem nenhuma interrupção.
+
+[.ler-p]
+[[ler-dn10-v20]]link:{tsa-ref}trad-dn10-v20[20,role=vn] E disse: Sabes por que vim a ti? E agora voltarei para combater com o príncipe da Pérsia; e eu saio, e eis que o príncipe de Javã vem. [[ler-dn10-v21]]link:{tsa-ref}trad-dn10-v21[21,role=vn] Mas declarar-te-ei o que está registrado no escrito de verdade; e não há um só que se fortaleça comigo contra estes, senão Miguel, o vosso príncipe.
+
+[[ler-dn11]]
+=== Daniel 11
+
+[.ler-links]
+link:{tsa-ref}tsa-dn10-12[Introdução e notas] · link:{tsa-ref}trad-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-nota]
+Os manuscritos não dividem este capítulo. Os parágrafos abaixo começam nos versos em que uma nova figura entra em cena com o verbo-eixo ("se erguem°", "se erguerá°": 11:2, 3, 7, 20, 21) e no começo do tempo do fim (11:40).
+
+[.ler-run]
+--
+[.ler-voz]
+continua a fala do mensageiro (10:20–12:4). O "eu" é dele, e não de Daniel; a divisão em capítulos o separa da frase de 10:21.
+
+[.ler-p]
+[[ler-dn11-v1]]link:{tsa-ref}trad-dn11-v1[1,role=vn] E eu, no ano primeiro de Dario, o medo, ergui-me° como sustentáculo e baluarte para ele.
+
+[.ler-p]
+[[ler-dn11-v2]]link:{tsa-ref}trad-dn11-v2[2,role=vn] E agora a verdade te declararei. Eis que ainda três reis se erguem° para a Pérsia; e o quarto se enriquecerá com riqueza maior que a de todos; e, quando se tiver feito forte por sua riqueza, despertará tudo — o reino de Javã.
+
+[.ler-p]
+[[ler-dn11-v3]]link:{tsa-ref}trad-dn11-v3[3,role=vn] E se erguerá° um rei guerreiro, e [.enl.enl-w-dominar.enl-coincid]#^2^dominará# com grande [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^#, e fará segundo a sua vontade. [[ler-dn11-v4]]link:{tsa-ref}trad-dn11-v4[4,role=vn] E, mal se tenha erguido°, o seu reino será quebrado e repartido aos quatro [.enl.enl-w-vento.enl-sentido]#^2^ventos^1^# dos céus — e não para a sua posteridade, nem segundo o [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# com que [.enl.enl-w-dominar.enl-coincid]#^2^dominou#; porque o seu reino será desarraigado, e ⸢será⸣ para outros além destes. [[ler-dn11-v5]]link:{tsa-ref}trad-dn11-v5[5,role=vn] E se fortalecerá o rei do Sul; e, dentre os seus príncipes, ⸢um⸣ se fortalecerá acima dele e [.enl.enl-w-dominar.enl-coincid]#^2^dominará#: grande [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# ⸢será⸣ o seu domínio. [[ler-dn11-v6]]link:{tsa-ref}trad-dn11-v6[6,role=vn] E, ao [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# de anos, eles se associarão; e a filha do rei do Sul virá ao rei do Norte para fazer um acordo reto. Mas ela não reterá a [.enl.enl-w-forca.enl-coincid]#^3^força^1^# do braço, e ele não ficará de pé°, nem o seu braço; e ela será entregue — ela, e os que a trouxeram, e aquele que a gerou, e aquele que a sustentava — naqueles [.enl.enl-w-tempo.enl-coincid]#^2^tempos^1^#.
+
+[.ler-p]
+[[ler-dn11-v7]]link:{tsa-ref}trad-dn11-v7[7,role=vn] E se erguerá°, de um rebento das raízes dela, ⸢um⸣ em seu posto; e virá ao [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^#, e entrará no baluarte do rei do Norte, e agirá contra eles, e [.enl.enl-w-prevalecer.enl-disputa]#^3^prevalecerá^2^#. [[ler-dn11-v8]]link:{tsa-ref}trad-dn11-v8[8,role=vn] E também os seus deuses, com as suas imagens fundidas, com os seus objetos desejáveis de prata e de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#, levará em cativeiro para o Egito; e ele, por anos, se manterá° afastado do rei do Norte. [[ler-dn11-v9]]link:{tsa-ref}trad-dn11-v9[9,role=vn] E ⸢este⸣ entrará no reino do rei do Sul e voltará ao seu solo. [[ler-dn11-v10]]link:{tsa-ref}trad-dn11-v10[10,role=vn] E os seus filhos se incitarão à guerra e reunirão uma multidão de grandes [.enl.enl-w-forca.enl-coincid]#^3^forças^1^#; e ⸢um deles⸣ certamente virá, e inundará e passará; e voltará e se incitará à guerra até o baluarte dele. [[ler-dn11-v11]]link:{tsa-ref}trad-dn11-v11[11,role=vn] E o rei do Sul se enfurecerá, e sairá e combaterá com ele — com o rei do Norte; e porá de pé° uma grande multidão, e a multidão será entregue na mão dele. [[ler-dn11-v12]]link:{tsa-ref}trad-dn11-v12[12,role=vn] E a multidão será levada, e o coração dele se exaltará; e fará cair miríades, mas não se fará forte. [[ler-dn11-v13]]link:{tsa-ref}trad-dn11-v13[13,role=vn] E o rei do Norte voltará e porá de pé° uma multidão maior que a primeira; e, ao [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# dos [.enl.enl-w-tempo.enl-coincid]#^2^tempos^1^# — de anos —, certamente virá, com grande [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^# e com muitos bens. [[ler-dn11-v14]]link:{tsa-ref}trad-dn11-v14[14,role=vn] E naqueles [.enl.enl-w-tempo.enl-coincid]#^2^tempos^1^# muitos se erguerão° contra o rei do Sul; e os filhos dos violentos do teu povo se levantarão para pôr de pé° a visão, e tropeçarão. [[ler-dn11-v15]]link:{tsa-ref}trad-dn11-v15[15,role=vn] E virá o rei do Norte, e despejará um aterro, e tomará uma cidade de fortalezas; e os braços do Sul não ficarão de pé°, nem o povo dos seus escolhidos; e não haverá [.enl.enl-w-forca.enl-coincid]#^3^força^1^# para ficar de pé°. [[ler-dn11-v16]]link:{tsa-ref}trad-dn11-v16[16,role=vn] E o que vem contra ele fará segundo a sua vontade, e não haverá quem fique de pé° diante dele; e ficará de pé° na terra da Formosura, e a destruição ⸢estará⸣ em sua mão. [[ler-dn11-v17]]link:{tsa-ref}trad-dn11-v17[17,role=vn] E porá o seu rosto em vir com o [.enl.enl-w-poder.enl-coincid]#^3^poder^1^# de todo o seu reino, e ⸢trará⸣ consigo um acordo reto, e o executará; e lhe [.enl.enl-w-dado.enl-coincid]#^2^dará^1^# a filha das mulheres, para [.enl.enl-w-arruinar.enl-coincid]#^2^arruiná-la#; mas não ficará de pé°, nem será dele. [[ler-dn11-v18]]link:{tsa-ref}trad-dn11-v18[18,role=vn] E porá o seu rosto para as ilhas, e tomará muitas; mas um comandante fará cessar a afronta dele — antes, a sua afronta fará recair sobre ele. [[ler-dn11-v19]]link:{tsa-ref}trad-dn11-v19[19,role=vn] E fará voltar o seu rosto para os baluartes da sua terra; e tropeçará, e cairá, e não será achado.
+
+[.ler-p]
+[[ler-dn11-v20]]link:{tsa-ref}trad-dn11-v20[20,role=vn] E se erguerá° em seu posto um que fará passar um exator pelo esplendor do reino; mas em poucos dias será quebrado, e não com ira nem com guerra.
+
+[.ler-p]
+[[ler-dn11-v21]]link:{tsa-ref}trad-dn11-v21[21,role=vn] E se erguerá° em seu posto um desprezado, a quem não [.enl.enl-w-dado.enl-coincid]#^2^deram^1^# a majestade do reino; e virá em tranquilidade, e se apoderará do reino por meio de lisonjas. [[ler-dn11-v22]]link:{tsa-ref}trad-dn11-v22[22,role=vn] E os braços da inundação serão inundados diante dele, e serão quebrados — e também um líder de aliança. [[ler-dn11-v23]]link:{tsa-ref}trad-dn11-v23[23,role=vn] E, desde que se associem a ele, praticará engano; e subirá e se tornará poderoso com pouca gente. [[ler-dn11-v24]]link:{tsa-ref}trad-dn11-v24[24,role=vn] Em tranquilidade, e nos lugares mais férteis da província, entrará; e fará o que não fizeram seus pais nem os pais de seus pais: pilhagem, despojo e bens lhes espalhará; e contra fortalezas maquinará as suas maquinações — e ⸢isso⸣ até um [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^#. [[ler-dn11-v25]]link:{tsa-ref}trad-dn11-v25[25,role=vn] E despertará a sua [.enl.enl-w-forca.enl-coincid]#^3^força^1^# e o seu coração contra o rei do Sul, com grande [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^#; e o rei do Sul se incitará à guerra com exército grande e poderoso em extremo; mas não ficará de pé°, porque maquinarão contra ele maquinações. [[ler-dn11-v26]]link:{tsa-ref}trad-dn11-v26[26,role=vn] E os que comem das suas iguarias o quebrarão; e o seu [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^# inundará, e cairão muitos traspassados. [[ler-dn11-v27]]link:{tsa-ref}trad-dn11-v27[27,role=vn] E os dois reis — o coração deles ⸢será⸣ para o mal; e à mesma mesa falarão mentira; mas não prosperará, porque o [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# ainda ⸢está reservado⸣ para o [.enl.enl-w-prazom.enl-disputa]#^1^prazo marcado^1^#. [[ler-dn11-v28]]link:{tsa-ref}trad-dn11-v28[28,role=vn] E voltará à sua terra com grandes bens, e o seu coração ⸢estará⸣ contra a aliança [.enl.enl-w-santo.enl-disputa]#^3^santa^2^#; e agirá, e voltará à sua terra. [[ler-dn11-v29]]link:{tsa-ref}trad-dn11-v29[29,role=vn] No [.enl.enl-w-prazom.enl-disputa]#^1^prazo marcado^1^# voltará e entrará no Sul; mas a última não será como a primeira. [[ler-dn11-v30]]link:{tsa-ref}trad-dn11-v30[30,role=vn] E virão contra ele naus de Quitim, e ele se acovardará; e voltará, e se indignará contra a aliança [.enl.enl-w-santo.enl-disputa]#^3^santa^2^#, e agirá; e voltará, e dará atenção aos que abandonam a aliança santa. [[ler-dn11-v31]]link:{tsa-ref}trad-dn11-v31[31,role=vn] E braços ⸢vindos⸣ dele se erguerão°, e profanarão o santuário, o baluarte, e removerão o contínuo, e porão a abominação desoladora. [[ler-dn11-v32]]link:{tsa-ref}trad-dn11-v32[32,role=vn] E os que agem impiamente contra a aliança, ele os corromperá com lisonjas; mas o povo que conhece o seu Deus se manterá firme e agirá. [[ler-dn11-v33]]link:{tsa-ref}trad-dn11-v33[33,role=vn] E os entendidos do povo farão os muitos compreender; mas tropeçarão pela espada e pela chama, pelo cativeiro e pela pilhagem, ⸢por⸣ dias. [[ler-dn11-v34]]link:{tsa-ref}trad-dn11-v34[34,role=vn] E, quando tropeçarem, serão ajudados com pequena ajuda; e muitos se juntarão a eles por meio de lisonjas. [[ler-dn11-v35]]link:{tsa-ref}trad-dn11-v35[35,role=vn] E dentre os entendidos tropeçarão ⸢alguns⸣, para refinar entre eles, e purificar, e branquear, até o [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# do [.enl.enl-w-fim.enl-coincid]#^4^fim^1^#; porque ainda ⸢está reservado⸣ para o [.enl.enl-w-prazom.enl-disputa]#^1^prazo marcado^1^#. [[ler-dn11-v36]]link:{tsa-ref}trad-dn11-v36[36,role=vn] E o rei fará segundo a sua vontade, e se exaltará e se [.enl.enl-w-engrandecer.enl-coincid]#^2^engrandecerá# sobre todo deus; e contra o Deus dos deuses falará coisas espantosas; e prosperará até que se tenha consumado a [.enl.enl-w-indign.enl-disputa]#^1^indignação^1^#; porque o decretado está feito. [[ler-dn11-v37]]link:{tsa-ref}trad-dn11-v37[37,role=vn] E aos __elohim__ de seus pais não dará atenção, nem ao desejado das mulheres; nem a deus algum dará atenção, porque sobre tudo se [.enl.enl-w-engrandecer.enl-coincid]#^2^engrandecerá#. [[ler-dn11-v38]]link:{tsa-ref}trad-dn11-v38[38,role=vn] E ao deus dos baluartes, em seu posto, honrará; e a um deus que seus pais não conheceram honrará com [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#, e com prata, e com pedra preciosa, e com coisas desejáveis. [[ler-dn11-v39]]link:{tsa-ref}trad-dn11-v39[39,role=vn] E agirá, para as fortalezas dos baluartes, com um deus estrangeiro: a quem ⸢o⸣ reconhecer multiplicará honra, e os fará [.enl.enl-w-dominar.enl-coincid]#^2^dominar# sobre os muitos, e repartirá o solo por preço.
+
+[.ler-p]
+[[ler-dn11-v40]]link:{tsa-ref}trad-dn11-v40[40,role=vn] E no [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# do [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# o rei do Sul marrará com ele; e o rei do Norte investirá como tempestade contra ele, com carros, e com cavaleiros, e com muitos navios; e entrará nas terras, e inundará, e passará. [[ler-dn11-v41]]link:{tsa-ref}trad-dn11-v41[41,role=vn] E entrará na terra da Formosura, e muitas tropeçarão; mas estes escaparão da sua mão: Edom, e Moabe, e as primícias dos filhos de Amom. [[ler-dn11-v42]]link:{tsa-ref}trad-dn11-v42[42,role=vn] E estenderá a sua mão sobre as terras, e a terra do Egito não terá escapatória. [[ler-dn11-v43]]link:{tsa-ref}trad-dn11-v43[43,role=vn] E [.enl.enl-w-dominar.enl-coincid]#^2^dominará# sobre os tesouros escondidos de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# e de prata e sobre todas as coisas desejáveis do Egito; e líbios e cuxitas ⸢irão⸣ em seus passos. [[ler-dn11-v44]]link:{tsa-ref}trad-dn11-v44[44,role=vn] Mas notícias do oriente e do norte o perturbarão; e sairá com grande [.enl.enl-w-furor.enl-disputa]#^2^furor^1^# para exterminar e votar ao anátema a muitos. [[ler-dn11-v45]]link:{tsa-ref}trad-dn11-v45[45,role=vn] E plantará as tendas do seu palácio entre os mares e o [.enl.enl-w-santo.enl-disputa]#^3^santo^2^# monte da Formosura; e chegará ao seu [.enl.enl-w-fim.enl-coincid]#^4^fim^1^#, e não haverá quem o ajude.
+
+--
+
+[[ler-dn12]]
+=== Daniel 12
+
+[.ler-links]
+link:{tsa-ref}tsa-dn10-12[Introdução e notas] · link:{tsa-ref}trad-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+Continua a fala do mensageiro (10:20–12:4). Nos manuscritos massoréticos, não há divisão entre 11:45 e 12:1.
+
+[.ler-p]
+[[ler-dn12-v1]]link:{tsa-ref}trad-dn12-v1[1,role=vn] E naquele [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# se erguerá° Miguel, o grande príncipe, o que está de pé° sobre os filhos do teu povo; e haverá um tempo de angústia qual não houve desde que houve nação até aquele tempo. E naquele tempo escapará o teu povo, todo o que for achado escrito no livro. [[ler-dn12-v2]]link:{tsa-ref}trad-dn12-v2[2,role=vn] E muitos dos que dormem no solo do pó despertarão: estes para vida de eternidade, e aqueles para afrontas, para horror de eternidade. [[ler-dn12-v3]]link:{tsa-ref}trad-dn12-v3[3,role=vn] E os entendidos resplandecerão como o resplendor do firmamento; e os que justificam os muitos, como as estrelas, para sempre e eternamente. [[ler-dn12-v4]]link:{tsa-ref}trad-dn12-v4[4,role=vn] E tu, Daniel, cerra as [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^# e sela o livro até o [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# do [.enl.enl-w-fim.enl-coincid]#^4^fim^1^#. Muitos vaguearão, e o [.enl.enl-w-conhecimento.enl-disputa]#^3^conhecimento# se multiplicará.
+
+[.ler-voz]
+Daniel volta a narrar, em primeira pessoa (12:5–8).
+
+[.ler-p]
+[[ler-dn12-v5]]link:{tsa-ref}trad-dn12-v5[5,role=vn] E [.enl.enl-w-ver.enl-coincid]#^2^vi^1^# eu, Daniel, e eis outros dois de pé°, um aqui, à margem do rio, e um ali, à margem do rio. [[ler-dn12-v6]]link:{tsa-ref}trad-dn12-v6[6,role=vn] E ⸢um⸣ disse ao [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# vestido de linhos, que ⸢estava⸣ acima das águas do rio: Até quando ⸢será⸣ o [.enl.enl-w-fim.enl-coincid]#^4^fim^1^# das coisas espantosas? [[ler-dn12-v7]]link:{tsa-ref}trad-dn12-v7[7,role=vn] E ouvi o [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# vestido de linhos, que ⸢estava⸣ acima das águas do rio; e levantou a sua direita e a sua esquerda aos céus, e jurou por aquele que vive pela eternidade: Que ⸢será⸣ para um [.enl.enl-w-prazom.enl-disputa]#^1^prazo marcado^1^#, prazos marcados e metade; e, quando se consumar o despedaçar do [.enl.enl-w-poder.enl-coincid]#^3^poder^1^# do povo [.enl.enl-w-santo.enl-disputa]#^3^santo^2^#, se consumarão todas estas ⸢coisas⸣. [[ler-dn12-v8]]link:{tsa-ref}trad-dn12-v8[8,role=vn] E eu ouvi, e não compreendi; e disse: Meu senhor, qual ⸢será⸣ o termo destas ⸢coisas⸣?
+
+[.ler-voz]
+Quem responde não é nomeado (12:9–13). Daniel o chama "meu senhor" (v. 8); pelo contexto, é o homem vestido de linhos.
+
+[.ler-p]
+[[ler-dn12-v9]]link:{tsa-ref}trad-dn12-v9[9,role=vn] E disse: Vai, Daniel, porque cerradas e seladas ⸢estão⸣ as [.enl.enl-w-palavra.enl-coincid]#^2^palavras^1^# até o [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# do [.enl.enl-w-fim.enl-coincid]#^4^fim^1^#. [[ler-dn12-v10]]link:{tsa-ref}trad-dn12-v10[10,role=vn] Purificar-se-ão, e branquear-se-ão, e serão refinados muitos; e os ímpios agirão impiamente, e nenhum dos ímpios compreenderá; mas os entendidos compreenderão. [[ler-dn12-v11]]link:{tsa-ref}trad-dn12-v11[11,role=vn] E, desde o [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# em que for removido o contínuo, e para pôr a abominação desoladora, ⸢haverá⸣ mil duzentos e noventa dias. [[ler-dn12-v12]]link:{tsa-ref}trad-dn12-v12[12,role=vn] Feliz o que espera e [.enl.enl-w-chegar.enl-coincid]#^2^chega^1^# a mil trezentos e trinta e cinco dias. [[ler-dn12-v13]]link:{tsa-ref}trad-dn12-v13[13,role=vn] E tu, vai para o [.enl.enl-w-fim.enl-coincid]#^4^fim^1^#; e repousarás, e te erguerás° para a tua sorte no fim dos dias.
+
+[[ler-ap]]
+== Apocalipse
+
+[[ler-ap1]]
+=== Apocalipse 1
+
+[.ler-links]
+link:{tsa-ref}tsa-ap1[Introdução e notas] · link:{tsa-ref}trad-ap1-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+o prólogo, que fala de João em terceira pessoa. O texto não diz de quem é a voz.
+
+[.ler-p]
+[[ler-ap1-v1]]link:{tsa-ref}trad-ap1-v1[1,role=vn] Revelação de Jesus Cristo, que Deus lhe deu para mostrar aos seus servos as coisas que é preciso que aconteçam em breve; e significou, enviando por meio do seu anjo, ao seu servo João, [[ler-ap1-v2]]link:{tsa-ref}trad-ap1-v2[2,role=vn] o qual testemunhou a palavra de Deus e o testemunho de Jesus Cristo, quanto viu. [[ler-ap1-v3]]link:{tsa-ref}trad-ap1-v3[3,role=vn] Bem-aventurado o que lê, e os que ouvem as palavras da profecia e guardam as coisas nela escritas; porque o [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# ⸢está⸣ próximo.
+
+[.ler-voz]
+João, que escreve às sete igrejas.
+
+[.ler-p]
+[[ler-ap1-v4]]link:{tsa-ref}trad-ap1-v4[4,role=vn] João, às sete igrejas que ⸢estão⸣ na Ásia: graça a vós e paz da parte de o que é, e o que era, e o que [.enl.enl-w-vem.enl-disputa]#vem^2^#, e da parte dos sete espíritos que ⸢estão⸣ diante do seu trono,
+
+[.ler-p]
+[[ler-ap1-v5]]link:{tsa-ref}trad-ap1-v5[5,role=vn] e da parte de Jesus Cristo, a testemunha fiel, o primogênito dos mortos e o governante dos reis da terra. Ao que nos ama e nos desatou dos nossos pecados pelo seu sangue — [[ler-ap1-v6]]link:{tsa-ref}trad-ap1-v6[6,role=vn] e fez-nos reino, sacerdotes para o Deus e Pai dele —, a ele a glória e a [.enl.enl-w-soberania.enl-disputa]#soberania^1^# pelos séculos dos séculos. Amém.
+
+[.ler-voz]
+uma voz que não se identifica.
+
+[.ler-p]
+[[ler-ap1-v7]]link:{tsa-ref}trad-ap1-v7[7,role=vn] Eis que [.enl.enl-w-vem.enl-disputa]#vem^2^# com as nuvens, e vê-lo-á todo olho, e os que o traspassaram; e [.enl.enl-w-lamentar.enl-disputa]#lamentar-se^2^#-ão sobre ele todas as tribos da terra. Sim, amém.
+
+[.ler-voz]
+Deus, em primeira pessoa: "diz o Senhor Deus".
+
+[.ler-p]
+[[ler-ap1-v8]]link:{tsa-ref}trad-ap1-v8[8,role=vn] Eu sou o Alfa e o Ômega, diz o Senhor Deus, o que é, e o que era, e o que [.enl.enl-w-vem.enl-disputa]#vem^2^#, o Soberano de tudo.
+
+[.ler-voz]
+João, que narra a visão.
+
+[.ler-p]
+[[ler-ap1-v9]]link:{tsa-ref}trad-ap1-v9[9,role=vn] Eu, João, o vosso irmão e coparticipante na tribulação, e reino, e perseverança em Jesus, estive na ilha chamada Patmos, por causa da palavra de Deus e do testemunho de Jesus. [[ler-ap1-v10]]link:{tsa-ref}trad-ap1-v10[10,role=vn] Estive em espírito no dia do Senhor, e ouvi atrás de mim uma voz grande, como de trombeta,
+
+[.ler-voz]
+a voz que João ouve atrás de si. O texto não diz de quem é.
+
+[.ler-p]
+[[ler-ap1-v11]]link:{tsa-ref}trad-ap1-v11[11,role=vn] dizendo: O que vês, escreve em livro e manda às sete igrejas: a Éfeso, e a Esmirna, e a Pérgamo, e a Tiatira, e a Sardes, e a Filadélfia, e a Laodiceia.
+
+[.ler-voz]
+João, que narra.
+
+[.ler-p]
+[[ler-ap1-v12]]link:{tsa-ref}trad-ap1-v12[12,role=vn] E voltei-me para ver a voz que falava comigo; e, voltando-me, vi sete candelabros de ouro, [[ler-ap1-v13]]link:{tsa-ref}trad-ap1-v13[13,role=vn] e, no meio dos candelabros, ⸢um⸣ semelhante a [.enl.enl-w-filho.enl-coincid]#^2^filho^2^# de homem, vestido de ⸢veste⸣ talar e cingido junto aos seios com cinto de ouro. [[ler-ap1-v14]]link:{tsa-ref}trad-ap1-v14[14,role=vn] e a sua cabeça e os cabelos ⸢eram⸣ brancos como lã branca, como neve; e os seus olhos, como chama de fogo; [[ler-ap1-v15]]link:{tsa-ref}trad-ap1-v15[15,role=vn] e os seus pés, semelhantes a calcolíbano, como em fornalha afogueada; e a sua voz, como voz de muitas águas; [[ler-ap1-v16]]link:{tsa-ref}trad-ap1-v16[16,role=vn] e tendo na sua mão direita sete estrelas, e da sua boca saindo um gládio de dois gumes, afiado; e o seu aspecto, como o sol brilha no seu poder.
+
+[.ler-voz]
+João; de "Não temas" ao fim do capítulo, aquele que é semelhante a filho de homem.
+
+[.ler-p]
+[[ler-ap1-v17]]link:{tsa-ref}trad-ap1-v17[17,role=vn] E, quando o vi, caí aos seus pés como morto; e pôs a sua direita sobre mim, dizendo: Não temas; eu sou o primeiro e o último, [[ler-ap1-v18]]link:{tsa-ref}trad-ap1-v18[18,role=vn] e o que vive — e estive morto, e eis que estou vivendo pelos séculos dos séculos —, e tenho as chaves da morte e do Hades. [[ler-ap1-v19]]link:{tsa-ref}trad-ap1-v19[19,role=vn] Escreve, pois, as coisas que viste, e as que são, e as que estão para acontecer depois destas coisas. [[ler-ap1-v20]]link:{tsa-ref}trad-ap1-v20[20,role=vn] O mistério das sete estrelas que viste sobre a minha direita, e os sete candelabros de ouro: as sete estrelas são anjos das sete igrejas, e os sete candelabros são sete igrejas.
+
+[[ler-ap2]]
+=== Apocalipse 2
+
+[.ler-links]
+link:{tsa-ref}tsa-ap2-3[Introdução e notas] · link:{tsa-ref}trad-ap2-3-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+aquele semelhante a filho de homem, que fala desde 1:17 e dita a João a carta. Em "Estas coisas diz", fala de si em terceira pessoa.
+
+[.ler-p]
+[[ler-ap2-v1]]link:{tsa-ref}trad-ap2-v1[1,role=vn] Ao anjo da igreja em Éfeso escreve: Estas coisas diz o que retém as sete estrelas na sua direita, o que anda no meio dos sete candelabros de ouro: [[ler-ap2-v2]]link:{tsa-ref}trad-ap2-v2[2,role=vn] Sei as tuas obras, e a fadiga, e a tua perseverança, e que não podes suportar maus; e puseste à prova os que se dizem apóstolos, e não são, e achaste-os mentirosos; [[ler-ap2-v3]]link:{tsa-ref}trad-ap2-v3[3,role=vn] e tens perseverança, e suportaste por causa do meu nome, e não te fatigaste. [[ler-ap2-v4]]link:{tsa-ref}trad-ap2-v4[4,role=vn] Mas tenho contra ti que deixaste o teu primeiro amor. [[ler-ap2-v5]]link:{tsa-ref}trad-ap2-v5[5,role=vn] Lembra-te, pois, de onde caíste, e arrepende-te, e faze as primeiras obras; e, se não, venho a ti e moverei o teu candelabro do seu lugar, se não te arrependeres. [[ler-ap2-v6]]link:{tsa-ref}trad-ap2-v6[6,role=vn] Mas isto tens: que odeias as obras dos nicolaítas, as quais também eu odeio. [[ler-ap2-v7]]link:{tsa-ref}trad-ap2-v7[7,role=vn] O que tem ouvido ouça o que o espírito diz às igrejas. Ao que [.enl.enl-w-vencer.enl-disputa]#vence^1^#, dar-lhe-ei comer do lenho da vida, que está no paraíso de Deus.
+
+[.ler-voz]
+o mesmo, que se apresenta como "o primeiro e o último".
+
+[.ler-p]
+[[ler-ap2-v8]]link:{tsa-ref}trad-ap2-v8[8,role=vn] E ao anjo da igreja em Esmirna escreve: Estas coisas diz o primeiro e o último, que esteve morto e viveu: [[ler-ap2-v9]]link:{tsa-ref}trad-ap2-v9[9,role=vn] Sei a tua tribulação e a pobreza, mas és rico, e a blasfêmia dos que dizem de si mesmos ser judeus, e não são, mas ⸢são⸣ sinagoga de Satanás. [[ler-ap2-v10]]link:{tsa-ref}trad-ap2-v10[10,role=vn] Nada temas das coisas que estás para sofrer. Eis que o diabo está para lançar ⸢alguns⸣ de vós na prisão, para que sejais postos à prova, e tereis tribulação de dez dias. Sê fiel até a morte, e dar-te-ei a coroa da vida. [[ler-ap2-v11]]link:{tsa-ref}trad-ap2-v11[11,role=vn] O que tem ouvido ouça o que o espírito diz às igrejas. O que [.enl.enl-w-vencer.enl-disputa]#vence^1^# de modo nenhum sofrerá dano da segunda morte.
+
+[.ler-voz]
+o mesmo, que se apresenta como "o que tem o gládio".
+
+[.ler-p]
+[[ler-ap2-v12]]link:{tsa-ref}trad-ap2-v12[12,role=vn] E ao anjo da igreja em Pérgamo escreve: Estas coisas diz o que tem o gládio de dois gumes, afiado: [[ler-ap2-v13]]link:{tsa-ref}trad-ap2-v13[13,role=vn] Sei onde habitas: onde ⸢está⸣ o trono de Satanás; e reténs o meu nome, e não negaste a minha fé, também nos dias de Antipas, a minha testemunha, o meu fiel, que foi morto entre vós, onde Satanás habita. [[ler-ap2-v14]]link:{tsa-ref}trad-ap2-v14[14,role=vn] Mas tenho contra ti poucas coisas: que tens ali ⸢alguns⸣ que retêm o ensino de Balaão, que ensinava a Balaque a lançar tropeço diante dos [.enl.enl-w-filho.enl-coincid]#^2^filhos^2^# de Israel: comer ⸢coisas⸣ sacrificadas a ídolos e prostituir-se. [[ler-ap2-v15]]link:{tsa-ref}trad-ap2-v15[15,role=vn] Assim tens também tu ⸢alguns⸣ que retêm o ensino dos nicolaítas, do mesmo modo. [[ler-ap2-v16]]link:{tsa-ref}trad-ap2-v16[16,role=vn] Arrepende-te, pois; e, se não, venho a ti depressa, e guerrearei com eles pelo gládio da minha boca. [[ler-ap2-v17]]link:{tsa-ref}trad-ap2-v17[17,role=vn] O que tem ouvido ouça o que o espírito diz às igrejas. Ao que [.enl.enl-w-vencer.enl-disputa]#vence^1^#, dar-lhe-ei do maná escondido, e dar-lhe-ei um seixo branco, e sobre o seixo, escrito, um nome novo, que ninguém sabe senão o que recebe.
+
+[.ler-voz]
+o mesmo, que se apresenta como "o filho de Deus".
+
+[.ler-p]
+[[ler-ap2-v18]]link:{tsa-ref}trad-ap2-v18[18,role=vn] E ao anjo da igreja em Tiatira escreve: Estas coisas diz o [.enl.enl-w-filho.enl-coincid]#^2^filho^2^# de Deus, o que tem os seus olhos como chama de fogo, e os seus pés ⸢são⸣ semelhantes a calcolíbano: [[ler-ap2-v19]]link:{tsa-ref}trad-ap2-v19[19,role=vn] Sei as tuas obras, e o amor, e a fé, e o serviço, e a tua perseverança, e as tuas últimas obras, mais que as primeiras. [[ler-ap2-v20]]link:{tsa-ref}trad-ap2-v20[20,role=vn] Mas tenho contra ti que deixas ⸢estar⸣ a mulher Jezabel, a que se diz profetisa, e ensina e extravia os meus servos a prostituir-se e comer ⸢coisas⸣ sacrificadas a ídolos. [[ler-ap2-v21]]link:{tsa-ref}trad-ap2-v21[21,role=vn] E dei-lhe [.enl.enl-w-espaco.enl-disputa]#espaço^1^# para que se arrependesse, e não quer arrepender-se da sua prostituição. [[ler-ap2-v22]]link:{tsa-ref}trad-ap2-v22[22,role=vn] Eis que a lanço num leito, e os que adulteram com ela, em tribulação grande, se não se arrependerem das obras dela; [[ler-ap2-v23]]link:{tsa-ref}trad-ap2-v23[23,role=vn] e os seus [.enl.enl-w-filho.enl-coincid]#^2^filhos^2^# matarei com morte; e conhecerão todas as igrejas que eu sou o que sonda rins e corações; e dar-vos-ei a cada um segundo as vossas obras. [[ler-ap2-v24]]link:{tsa-ref}trad-ap2-v24[24,role=vn] Mas a vós digo, aos demais que ⸢estão⸣ em Tiatira, quantos não têm este ensino, os quais não conheceram as profundezas de Satanás, como dizem: não lanço sobre vós outra carga; [[ler-ap2-v25]]link:{tsa-ref}trad-ap2-v25[25,role=vn] contudo, o que tendes, retende, até que eu chegue. [[ler-ap2-v26]]link:{tsa-ref}trad-ap2-v26[26,role=vn] E ao que [.enl.enl-w-vencer.enl-disputa]#vence^1^# e ao que guarda até o fim as minhas obras, dar-lhe-ei [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# sobre as nações, [[ler-ap2-v27]]link:{tsa-ref}trad-ap2-v27[27,role=vn] e apascentá-los-á com vara de ferro, como os vasos de barro são despedaçados, [[ler-ap2-v28]]link:{tsa-ref}trad-ap2-v28[28,role=vn] como também eu recebi do meu Pai; e dar-lhe-ei a estrela matutina. [[ler-ap2-v29]]link:{tsa-ref}trad-ap2-v29[29,role=vn] O que tem ouvido ouça o que o espírito diz às igrejas.
+
+[[ler-ap3]]
+=== Apocalipse 3
+
+[.ler-links]
+link:{tsa-ref}tsa-ap2-3[Introdução e notas] · link:{tsa-ref}trad-ap2-3-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+o mesmo, que se apresenta como "o que tem os sete espíritos de Deus e as sete estrelas".
+
+[.ler-p]
+[[ler-ap3-v1]]link:{tsa-ref}trad-ap3-v1[1,role=vn] E ao anjo da igreja em Sardes escreve: Estas coisas diz o que tem os sete espíritos de Deus e as sete estrelas: Sei as tuas obras: que tens nome de que vives, e estás morto. [[ler-ap3-v2]]link:{tsa-ref}trad-ap3-v2[2,role=vn] Sê vigilante, e firma as demais ⸢coisas⸣, que estavam para morrer; porque não achei as tuas obras completas diante do meu Deus. [[ler-ap3-v3]]link:{tsa-ref}trad-ap3-v3[3,role=vn] Lembra-te, pois, de como recebeste e ouviste, e guarda, e arrepende-te. Se, pois, não vigiares, chegarei como ladrão, e de modo nenhum conhecerás em que hora chegarei sobre ti. [[ler-ap3-v4]]link:{tsa-ref}trad-ap3-v4[4,role=vn] Mas tens poucos nomes em Sardes que não mancharam as suas vestes; e andarão comigo de branco, porque são dignos. [[ler-ap3-v5]]link:{tsa-ref}trad-ap3-v5[5,role=vn] O que [.enl.enl-w-vencer.enl-disputa]#vence^1^# se envolverá assim em vestes brancas; e de modo nenhum apagarei o seu nome do livro da vida, e confessarei o seu nome diante do meu Pai e diante dos seus anjos. [[ler-ap3-v6]]link:{tsa-ref}trad-ap3-v6[6,role=vn] O que tem ouvido ouça o que o espírito diz às igrejas.
+
+[.ler-voz]
+o mesmo, que se apresenta como "o santo, o verdadeiro".
+
+[.ler-p]
+[[ler-ap3-v7]]link:{tsa-ref}trad-ap3-v7[7,role=vn] E ao anjo da igreja em Filadélfia escreve: Estas coisas diz o [.enl.enl-w-santo.enl-disputa]#^3^santo^2^#, o verdadeiro, o que tem a chave de Davi, o que abre, e ninguém fechará, e fecha, e ninguém abre: [[ler-ap3-v8]]link:{tsa-ref}trad-ap3-v8[8,role=vn] Sei as tuas obras — eis que dei diante de ti uma porta aberta, que ninguém pode fechar — que tens pouco poder, e guardaste a minha palavra, e não negaste o meu nome. [[ler-ap3-v9]]link:{tsa-ref}trad-ap3-v9[9,role=vn] Eis que dou ⸢alguns⸣ da sinagoga de Satanás, dos que dizem de si mesmos ser judeus, e não são, mas mentem — eis que os farei chegar e prostrar-se diante dos teus pés, e conhecer que eu te amei. [[ler-ap3-v10]]link:{tsa-ref}trad-ap3-v10[10,role=vn] Porque guardaste a palavra da minha perseverança, também eu te guardarei da hora da prova que está para vir sobre o mundo habitado inteiro, para pôr à prova os que habitam sobre a terra. [[ler-ap3-v11]]link:{tsa-ref}trad-ap3-v11[11,role=vn] Venho depressa; retém o que tens, para que ninguém tome a tua coroa. [[ler-ap3-v12]]link:{tsa-ref}trad-ap3-v12[12,role=vn] Ao que [.enl.enl-w-vencer.enl-disputa]#vence^1^#, fá-lo-ei coluna no santuário do meu Deus, e de modo nenhum sairá mais para fora; e escreverei sobre ele o nome do meu Deus, e o nome da cidade do meu Deus, a nova Jerusalém, a que desce do céu da parte do meu Deus, e o meu nome novo. [[ler-ap3-v13]]link:{tsa-ref}trad-ap3-v13[13,role=vn] O que tem ouvido ouça o que o espírito diz às igrejas.
+
+[.ler-voz]
+o mesmo, que se apresenta como "o Amém".
+
+[.ler-p]
+[[ler-ap3-v14]]link:{tsa-ref}trad-ap3-v14[14,role=vn] E ao anjo da igreja em Laodiceia escreve: Estas coisas diz o Amém, a testemunha fiel e verdadeira, o princípio da criação de Deus: [[ler-ap3-v15]]link:{tsa-ref}trad-ap3-v15[15,role=vn] Sei as tuas obras: que nem és frio nem fervente. Oxalá fosses frio ou fervente! [[ler-ap3-v16]]link:{tsa-ref}trad-ap3-v16[16,role=vn] Assim, porque és morno, e nem fervente nem frio, estou para te vomitar da minha boca. [[ler-ap3-v17]]link:{tsa-ref}trad-ap3-v17[17,role=vn] Porque dizes: Rico sou, e enriqueci, e de nada tenho necessidade; e não sabes que tu és o desgraçado, e miserável, e pobre, e cego, e nu, [[ler-ap3-v18]]link:{tsa-ref}trad-ap3-v18[18,role=vn] aconselho-te que compres de mim [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# afogueado pelo fogo, para que enriqueças, e vestes brancas, para que te envolvas e não se manifeste a vergonha da tua nudez, e colírio para untar os teus olhos, para que vejas. [[ler-ap3-v19]]link:{tsa-ref}trad-ap3-v19[19,role=vn] Eu, a quantos quero bem, repreendo e corrijo; sê zeloso, pois, e arrepende-te. [[ler-ap3-v20]]link:{tsa-ref}trad-ap3-v20[20,role=vn] Eis que estou de pé° à porta e bato; se alguém ouvir a minha voz e abrir a porta, entrarei até ele, e cearei com ele, e ele comigo. [[ler-ap3-v21]]link:{tsa-ref}trad-ap3-v21[21,role=vn] Ao que [.enl.enl-w-vencer.enl-disputa]#vence^1^#, dar-lhe-ei assentar-se comigo no meu trono, como também eu venci e me assentei com o meu Pai no seu trono. [[ler-ap3-v22]]link:{tsa-ref}trad-ap3-v22[22,role=vn] O que tem ouvido ouça o que o espírito diz às igrejas.
+
+[[ler-ap4]]
+=== Apocalipse 4
+
+[.ler-links]
+link:{tsa-ref}tsa-ap4-5[Introdução e notas] · link:{tsa-ref}trad-ap4-5-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+João, que narra; depois, "a primeira voz", que se dirige a ele.
+
+[.ler-p]
+[[ler-ap4-v1]]link:{tsa-ref}trad-ap4-v1[1,role=vn] Depois destas coisas vi, e eis uma porta aberta no céu, e a primeira voz que ouvi, como de trombeta falando comigo, dizendo: Sobe aqui, e mostrar-te-ei as coisas que é preciso que aconteçam. Depois destas coisas,
+
+[.ler-voz]
+João, que narra.
+
+[.ler-p]
+[[ler-ap4-v2]]link:{tsa-ref}trad-ap4-v2[2,role=vn] imediatamente estive em espírito; e eis que um trono estava posto no céu, e sobre o trono ⸢um⸣ sentado, [[ler-ap4-v3]]link:{tsa-ref}trad-ap4-v3[3,role=vn] e o que está sentado, semelhante, à vista, a pedra de jaspe e a sárdio; e um arco-íris ao redor do trono, semelhante, à vista, a esmeralda. [[ler-ap4-v4]]link:{tsa-ref}trad-ap4-v4[4,role=vn] E ao redor do trono, vinte e quatro tronos; e sobre os tronos, vinte e quatro anciãos sentados, envoltos em vestes brancas, e sobre as suas cabeças coroas de ouro. [[ler-ap4-v5]]link:{tsa-ref}trad-ap4-v5[5,role=vn] E do trono saem relâmpagos, e vozes, e trovões; e sete tochas de fogo ardendo diante do trono, que são os sete espíritos de Deus; [[ler-ap4-v6]]link:{tsa-ref}trad-ap4-v6[6,role=vn] e diante do trono, como mar de vidro, semelhante a cristal. E no meio do trono e em roda do trono, quatro [.enl.enl-w-vivente.enl-disputa]#viventes^1^# cheios de olhos por diante e por detrás. [[ler-ap4-v7]]link:{tsa-ref}trad-ap4-v7[7,role=vn] E o primeiro [.enl.enl-w-vivente.enl-disputa]#vivente^1^#, semelhante a leão; e o segundo vivente, semelhante a novilho; e o terceiro vivente, tendo o rosto como de homem; e o quarto vivente, semelhante a águia voando.
+
+[.ler-voz]
+os quatro viventes.
+
+[.ler-p]
+[[ler-ap4-v8]]link:{tsa-ref}trad-ap4-v8[8,role=vn] E os quatro [.enl.enl-w-vivente.enl-disputa]#viventes^1^#, cada um deles tendo seis asas, ao redor e por dentro estão cheios de olhos; e não têm descanso de dia e de noite, dizendo: [.enl.enl-w-santo.enl-disputa]#^3^Santo^2^#, santo, santo, Senhor, o Deus, o Soberano de tudo, o que era, e o que é, e o que [.enl.enl-w-vem.enl-disputa]#vem^2^#. [[ler-ap4-v9]]link:{tsa-ref}trad-ap4-v9[9,role=vn] E, quando os [.enl.enl-w-vivente.enl-disputa]#viventes^1^# derem glória, e honra, e ação de graças ao que está sentado sobre o trono, ao que vive pelos séculos dos séculos,
+
+[.ler-voz]
+os vinte e quatro anciãos (até o v. 11).
+
+[.ler-p]
+[[ler-ap4-v10]]link:{tsa-ref}trad-ap4-v10[10,role=vn] cairão os vinte e quatro anciãos diante do que está sentado sobre o trono, e prostrar-se-ão diante do que vive pelos séculos dos séculos, e lançarão as suas coroas diante do trono, dizendo: [[ler-ap4-v11]]link:{tsa-ref}trad-ap4-v11[11,role=vn] Digno és, Senhor e Deus nosso, de receber a glória, e a honra, e o poder, porque tu criaste todas as coisas, e por causa da tua vontade eram e foram criadas.
+
+[[ler-ap5]]
+=== Apocalipse 5
+
+[.ler-links]
+link:{tsa-ref}tsa-ap4-5[Introdução e notas] · link:{tsa-ref}trad-ap4-5-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+João, que narra.
+
+[.ler-p]
+[[ler-ap5-v1]]link:{tsa-ref}trad-ap5-v1[1,role=vn] E vi sobre a direita do que está sentado sobre o trono um livro escrito por dentro e por detrás, selado com sete selos.
+
+[.ler-voz]
+um anjo forte.
+
+[.ler-p]
+[[ler-ap5-v2]]link:{tsa-ref}trad-ap5-v2[2,role=vn] E vi um anjo forte proclamando em voz grande: Quem ⸢é⸣ digno de abrir o livro e desatar os seus selos? [[ler-ap5-v3]]link:{tsa-ref}trad-ap5-v3[3,role=vn] E ninguém podia, no céu, nem sobre a terra, nem debaixo da terra, abrir o livro, nem vê-lo. [[ler-ap5-v4]]link:{tsa-ref}trad-ap5-v4[4,role=vn] E eu chorava muito, porque ninguém foi achado digno de abrir o livro, nem de vê-lo.
+
+[.ler-voz]
+um dos anciãos, a João.
+
+[.ler-p]
+[[ler-ap5-v5]]link:{tsa-ref}trad-ap5-v5[5,role=vn] E um dos anciãos diz-me: Não chores; eis que [.enl.enl-w-vencer.enl-disputa]#venceu^1^# o leão da tribo de Judá, a raiz de Davi, para abrir o livro e os seus sete selos.
+
+[.ler-voz]
+João, que narra.
+
+[.ler-p]
+[[ler-ap5-v6]]link:{tsa-ref}trad-ap5-v6[6,role=vn] E vi, no meio do trono e dos quatro [.enl.enl-w-vivente.enl-disputa]#viventes^1^#, e no meio dos anciãos, um cordeiro de pé° como degolado, tendo sete chifres e sete olhos, que são os sete espíritos de Deus, enviados a toda a terra. [[ler-ap5-v7]]link:{tsa-ref}trad-ap5-v7[7,role=vn] E veio, e tomou da direita do que está sentado sobre o trono.
+
+[.ler-p]
+[[ler-ap5-v8]]link:{tsa-ref}trad-ap5-v8[8,role=vn] E, quando tomou o livro, os quatro [.enl.enl-w-vivente.enl-disputa]#viventes^1^# e os vinte e quatro anciãos caíram diante do cordeiro, tendo cada um cítara e taças de ouro cheias de incensos, que são as orações dos [.enl.enl-w-santo.enl-disputa]#^3^santos^2^#;
+
+[.ler-voz]
+os que têm as cítaras (v. 8), ao cordeiro.
+
+[.ler-p]
+[[ler-ap5-v9]]link:{tsa-ref}trad-ap5-v9[9,role=vn] E cantam um cântico novo, dizendo: Digno és de tomar o livro e de abrir os seus selos, porque foste degolado e compraste para Deus, pelo teu sangue, de toda tribo, e língua, e povo, e nação, [[ler-ap5-v10]]link:{tsa-ref}trad-ap5-v10[10,role=vn] e os fizeste para o nosso Deus reino e sacerdotes, e reinam sobre a terra.
+
+[.ler-voz]
+João, que narra; no v. 12, muitos anjos.
+
+[.ler-p]
+[[ler-ap5-v11]]link:{tsa-ref}trad-ap5-v11[11,role=vn] E vi, e ouvi voz de muitos anjos em roda do trono, e dos [.enl.enl-w-vivente.enl-disputa]#viventes^1^#, e dos anciãos, e era o número deles miríades de miríades e milhares de milhares, [[ler-ap5-v12]]link:{tsa-ref}trad-ap5-v12[12,role=vn] dizendo em voz grande: Digno é o cordeiro degolado de receber o poder, e riqueza, e sabedoria, e força, e honra, e glória, e bênção.
+
+[.ler-voz]
+João, que narra; depois, toda criatura.
+
+[.ler-p]
+[[ler-ap5-v13]]link:{tsa-ref}trad-ap5-v13[13,role=vn] E toda criatura que ⸢está⸣ no céu, e sobre a terra, e debaixo da terra, e sobre o mar, e todas as coisas que ⸢estão⸣ neles, ouvi dizendo: Ao que está sentado sobre o trono e ao cordeiro, a bênção, e a honra, e a glória, e a [.enl.enl-w-soberania.enl-disputa]#soberania^1^# pelos séculos dos séculos.
+
+[.ler-voz]
+os quatro viventes; depois, João, que narra.
+
+[.ler-p]
+[[ler-ap5-v14]]link:{tsa-ref}trad-ap5-v14[14,role=vn] E os quatro [.enl.enl-w-vivente.enl-disputa]#viventes^1^# diziam: Amém. E os anciãos caíram e prostraram-se.
+
+[[ler-ap6]]
+=== Apocalipse 6
+
+[.ler-links]
+link:{tsa-ref}tsa-ap6-7[Introdução e notas] · link:{tsa-ref}trad-ap6-7-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+João, que narra; depois, um dos quatro viventes.
+
+[.ler-p]
+[[ler-ap6-v1]]link:{tsa-ref}trad-ap6-v1[1,role=vn] E vi quando o cordeiro abriu um dos sete selos, e ouvi um dos quatro [.enl.enl-w-vivente.enl-disputa]#viventes^1^# dizendo, como em voz de trovão: [.enl.enl-w-vem.enl-disputa]#Vem^2^#.
+
+[.ler-voz]
+João, que narra.
+
+[.ler-p]
+[[ler-ap6-v2]]link:{tsa-ref}trad-ap6-v2[2,role=vn] E vi, e eis um cavalo branco, e o que está sentado sobre ele, tendo arco; e foi-lhe dada coroa, e saiu [.enl.enl-w-vencer.enl-disputa]#vencendo^1^# e para que vencesse.
+
+[.ler-voz]
+João, que narra; depois, o segundo vivente.
+
+[.ler-p]
+[[ler-ap6-v3]]link:{tsa-ref}trad-ap6-v3[3,role=vn] E, quando abriu o segundo selo, ouvi o segundo [.enl.enl-w-vivente.enl-disputa]#vivente^1^# dizendo: [.enl.enl-w-vem.enl-disputa]#Vem^2^#.
+
+[.ler-voz]
+João, que narra.
+
+[.ler-p]
+[[ler-ap6-v4]]link:{tsa-ref}trad-ap6-v4[4,role=vn] E saiu outro cavalo, cor de fogo; e ao que está sentado sobre ele foi dado tomar a paz da terra, e que se degolem uns aos outros; e foi-lhe dada espada grande.
+
+[.ler-voz]
+João, que narra; o terceiro vivente; de novo João.
+
+[.ler-p]
+[[ler-ap6-v5]]link:{tsa-ref}trad-ap6-v5[5,role=vn] E, quando abriu o terceiro selo, ouvi o terceiro [.enl.enl-w-vivente.enl-disputa]#vivente^1^# dizendo: [.enl.enl-w-vem.enl-disputa]#Vem^2^#. E vi, e eis um cavalo negro, e o que está sentado sobre ele, tendo balança na sua mão.
+
+[.ler-voz]
+uma voz no meio dos quatro viventes.
+
+[.ler-p]
+[[ler-ap6-v6]]link:{tsa-ref}trad-ap6-v6[6,role=vn] E ouvi como voz no meio dos quatro [.enl.enl-w-vivente.enl-disputa]#viventes^1^#, dizendo: Quênice de trigo por denário, e três quênices de cevada por denário; e o azeite e o vinho não danifiques.
+
+[.ler-voz]
+João, que narra; depois, o quarto vivente.
+
+[.ler-p]
+[[ler-ap6-v7]]link:{tsa-ref}trad-ap6-v7[7,role=vn] E, quando abriu o quarto selo, ouvi voz do quarto [.enl.enl-w-vivente.enl-disputa]#vivente^1^# dizendo: [.enl.enl-w-vem.enl-disputa]#Vem^2^#.
+
+[.ler-voz]
+João, que narra.
+
+[.ler-p]
+[[ler-ap6-v8]]link:{tsa-ref}trad-ap6-v8[8,role=vn] E vi, e eis um cavalo verde, e o que está sentado acima dele, o nome dele, a Morte, e o Hades seguia com ele; e foi-lhes dado [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# sobre a quarta ⸢parte⸣ da terra, para matar com gládio, e com fome, e com morte, e pelas [.enl.enl-w-fera.enl-disputa]#^2^feras^2^# da terra.
+
+[.ler-p]
+[[ler-ap6-v9]]link:{tsa-ref}trad-ap6-v9[9,role=vn] E, quando abriu o quinto selo, vi debaixo do altar as almas dos degolados por causa da palavra de Deus e por causa do testemunho que tinham.
+
+[.ler-voz]
+as almas dos degolados.
+
+[.ler-p]
+[[ler-ap6-v10]]link:{tsa-ref}trad-ap6-v10[10,role=vn] E clamaram com voz grande, dizendo: Até quando, ó Amo, o [.enl.enl-w-santo.enl-disputa]#^3^santo^2^# e verdadeiro, não julgas e não vingas o nosso sangue dos que habitam sobre a terra? [[ler-ap6-v11]]link:{tsa-ref}trad-ap6-v11[11,role=vn] E foi dada a eles, a cada um, túnica branca; e foi-lhes dito que descansassem ainda por pequeno [.enl.enl-w-espaco.enl-disputa]#espaço^1^#, até que se completassem também os seus conservos e os seus irmãos, os que estão para ser mortos como também eles.
+
+[.ler-p]
+[[ler-ap6-v12]]link:{tsa-ref}trad-ap6-v12[12,role=vn] E vi, quando abriu o sexto selo, e aconteceu grande abalo, e o sol tornou-se negro como saco de pelos, e a lua inteira tornou-se como sangue, [[ler-ap6-v13]]link:{tsa-ref}trad-ap6-v13[13,role=vn] e as estrelas do céu caíram para a terra, como figueira lança os seus figos verdes, abalada por vento grande; [[ler-ap6-v14]]link:{tsa-ref}trad-ap6-v14[14,role=vn] e o céu apartou-se como livro que se enrola, e todo monte e ilha foram movidos dos seus lugares. [[ler-ap6-v15]]link:{tsa-ref}trad-ap6-v15[15,role=vn] E os reis da terra, e os magnatas, e os chefes de milhar, e os ricos, e os fortes, e todo servo e livre esconderam-se nas cavernas e nas rochas dos montes;
+
+[.ler-voz]
+os reis da terra e todos os do v. 15.
+
+[.ler-p]
+[[ler-ap6-v16]]link:{tsa-ref}trad-ap6-v16[16,role=vn] e dizem aos montes e às rochas: Caí sobre nós, e escondei-nos do rosto do que está sentado sobre o trono e da ira do cordeiro,
+
+[.ler-voz]
+os mesmos, ou João (ver link:{tsa-ref}trad-ap6-7-divisao[A Divisão do Texto e as Vozes]).
+
+[.ler-p]
+[[ler-ap6-v17]]link:{tsa-ref}trad-ap6-v17[17,role=vn] porque veio o dia, o grande, da ira deles, e quem pode ficar de pé°?
+
+[[ler-ap7]]
+=== Apocalipse 7
+
+[.ler-links]
+link:{tsa-ref}tsa-ap6-7[Introdução e notas] · link:{tsa-ref}trad-ap6-7-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+João, que narra.
+
+[.ler-p]
+[[ler-ap7-v1]]link:{tsa-ref}trad-ap7-v1[1,role=vn] Depois disto vi quatro anjos de pé° sobre os quatro cantos da terra, retendo os quatro ventos da terra, para que não soprasse vento sobre a terra, nem sobre o mar, nem sobre árvore nenhuma. [[ler-ap7-v2]]link:{tsa-ref}trad-ap7-v2[2,role=vn] E vi outro anjo subindo do nascente do sol, tendo selo de Deus vivo; e clamou com voz grande aos quatro anjos a quem foi dado causar dano à terra e ao mar,
+
+[.ler-voz]
+o anjo que sobe do nascente do sol.
+
+[.ler-p]
+[[ler-ap7-v3]]link:{tsa-ref}trad-ap7-v3[3,role=vn] dizendo: Não causeis dano à terra, nem ao mar, nem às árvores, até que selemos os servos do nosso Deus sobre as suas frontes.
+
+[.ler-voz]
+João, que narra.
+
+[.ler-p]
+[[ler-ap7-v4]]link:{tsa-ref}trad-ap7-v4[4,role=vn] E ouvi o número dos selados: cento e quarenta e quatro milhares, selados de toda tribo dos [.enl.enl-w-filho.enl-coincid]#^2^filhos^2^# de Israel: [[ler-ap7-v5]]link:{tsa-ref}trad-ap7-v5[5,role=vn] da tribo de Judá, doze milhares selados; da tribo de Rúben, doze milhares; da tribo de Gade, doze milhares; [[ler-ap7-v6]]link:{tsa-ref}trad-ap7-v6[6,role=vn] da tribo de Aser, doze milhares; da tribo de Naftali, doze milhares; da tribo de Manassés, doze milhares; [[ler-ap7-v7]]link:{tsa-ref}trad-ap7-v7[7,role=vn] da tribo de Simeão, doze milhares; da tribo de Levi, doze milhares; da tribo de Issacar, doze milhares; [[ler-ap7-v8]]link:{tsa-ref}trad-ap7-v8[8,role=vn] da tribo de Zebulom, doze milhares; da tribo de José, doze milhares; da tribo de Benjamim, doze milhares selados.
+
+[.ler-p]
+[[ler-ap7-v9]]link:{tsa-ref}trad-ap7-v9[9,role=vn] Depois destas coisas vi, e eis uma multidão numerosa, que ninguém podia numerar, de toda nação, e tribos, e povos, e línguas, de pé° diante do trono e diante do cordeiro, envoltos em túnicas brancas, e palmas nas suas mãos;
+
+[.ler-voz]
+a multidão.
+
+[.ler-p]
+[[ler-ap7-v10]]link:{tsa-ref}trad-ap7-v10[10,role=vn] E clamam com voz grande, dizendo: A salvação ao nosso Deus, ao que está sentado sobre o trono, e ao cordeiro.
+
+[.ler-voz]
+João, que narra.
+
+[.ler-p]
+[[ler-ap7-v11]]link:{tsa-ref}trad-ap7-v11[11,role=vn] E todos os anjos estavam de pé° em roda do trono, e dos anciãos, e dos quatro [.enl.enl-w-vivente.enl-disputa]#viventes^1^#; e caíram diante do trono sobre os seus rostos, e prostraram-se diante de Deus,
+
+[.ler-voz]
+todos os anjos.
+
+[.ler-p]
+[[ler-ap7-v12]]link:{tsa-ref}trad-ap7-v12[12,role=vn] dizendo: Amém; a bênção, e a glória, e a sabedoria, e a ação de graças, e a honra, e o poder, e a força ao nosso Deus pelos séculos dos séculos; amém.
+
+[.ler-voz]
+um dos anciãos, a João.
+
+[.ler-p]
+[[ler-ap7-v13]]link:{tsa-ref}trad-ap7-v13[13,role=vn] E respondeu um dos anciãos, dizendo-me: Estes, os envoltos nas túnicas brancas, quem são, e de onde vieram?
+
+[.ler-voz]
+João, ao ancião; depois, o ancião.
+
+[.ler-p]
+[[ler-ap7-v14]]link:{tsa-ref}trad-ap7-v14[14,role=vn] E disse-lhe: Senhor meu, tu sabes. E disse-me: Estes são os que vêm da tribulação, a grande, e lavaram as suas túnicas e as embranqueceram no sangue do cordeiro. [[ler-ap7-v15]]link:{tsa-ref}trad-ap7-v15[15,role=vn] Por isso estão diante do trono de Deus, e prestam-lhe culto de dia e de noite no seu santuário; e o que está sentado sobre o trono armará tenda sobre eles. [[ler-ap7-v16]]link:{tsa-ref}trad-ap7-v16[16,role=vn] Não terão fome mais, nem terão sede mais, nem de modo nenhum cairá sobre eles o sol, nem calor nenhum, [[ler-ap7-v17]]link:{tsa-ref}trad-ap7-v17[17,role=vn] porque o cordeiro que ⸢está⸣ no meio do trono os apascentará, e os guiará a fontes de águas de vida; e Deus apagará toda lágrima dos seus olhos.
+
+[[ler-ap8]]
+=== Apocalipse 8
+
+[.ler-links]
+link:{tsa-ref}tsa-ap8-9[Introdução e notas] · link:{tsa-ref}trad-ap8-9-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+João, que narra.
+
+[.ler-p]
+[[ler-ap8-v1]]link:{tsa-ref}trad-ap8-v1[1,role=vn] E, quando abriu o selo, o sétimo, aconteceu silêncio no céu, cerca de meia hora. [[ler-ap8-v2]]link:{tsa-ref}trad-ap8-v2[2,role=vn] E vi os sete anjos que estão de pé° diante de Deus, e foram-lhes dadas sete trombetas. [[ler-ap8-v3]]link:{tsa-ref}trad-ap8-v3[3,role=vn] E outro anjo veio e ficou de pé° junto ao altar, tendo turíbulo de ouro, e foram-lhe dados muitos incensos, para que ⸢os⸣ desse às orações de todos os [.enl.enl-w-santo.enl-disputa]#^3^santos^2^# sobre o altar, o de ouro, o que ⸢está⸣ diante do trono. [[ler-ap8-v4]]link:{tsa-ref}trad-ap8-v4[4,role=vn] E subiu a fumaça dos incensos com as orações dos [.enl.enl-w-santo.enl-disputa]#^3^santos^2^#, da mão do anjo, diante de Deus. [[ler-ap8-v5]]link:{tsa-ref}trad-ap8-v5[5,role=vn] E o anjo tomou o turíbulo, e encheu-o do fogo do altar, e lançou na terra; e aconteceram trovões, e vozes, e relâmpagos, e abalo. [[ler-ap8-v6]]link:{tsa-ref}trad-ap8-v6[6,role=vn] E os sete anjos, os que tinham as sete trombetas, prepararam-se para que tocassem a trombeta.
+
+[.ler-p]
+[[ler-ap8-v7]]link:{tsa-ref}trad-ap8-v7[7,role=vn] E o primeiro tocou a trombeta; e aconteceu saraiva e fogo, [.enl.enl-w-mesclar.enl-disputa]#mesclados^1^# com sangue, e foi lançado na terra; e a terça ⸢parte⸣ da terra foi queimada, e a terça ⸢parte⸣ das árvores foi queimada, e toda erva verde foi queimada. [[ler-ap8-v8]]link:{tsa-ref}trad-ap8-v8[8,role=vn] E o segundo anjo tocou a trombeta; e como monte grande ardendo em fogo foi lançado no mar; e a terça ⸢parte⸣ do mar tornou-se sangue, [[ler-ap8-v9]]link:{tsa-ref}trad-ap8-v9[9,role=vn] e morreu a terça ⸢parte⸣ das criaturas que ⸢estão⸣ no mar, as que têm almas, e a terça ⸢parte⸣ dos navios foram [.enl.enl-w-destruir.enl-disputa]#^1^destruídos^2^#. [[ler-ap8-v10]]link:{tsa-ref}trad-ap8-v10[10,role=vn] E o terceiro anjo tocou a trombeta; e caiu do céu estrela grande, ardendo como tocha, e caiu sobre a terça ⸢parte⸣ dos rios e sobre as fontes das águas. [[ler-ap8-v11]]link:{tsa-ref}trad-ap8-v11[11,role=vn] E o nome da estrela diz-se: o Absinto. E a terça ⸢parte⸣ das águas tornou-se em absinto, e muitos dos homens morreram das águas, porque foram amargadas. [[ler-ap8-v12]]link:{tsa-ref}trad-ap8-v12[12,role=vn] E o quarto anjo tocou a trombeta; e foi ferida a terça ⸢parte⸣ do sol, e a terça ⸢parte⸣ da lua, e a terça ⸢parte⸣ das estrelas, para que a terça ⸢parte⸣ deles se escurecesse, e o dia não brilhasse ⸢na⸣ terça ⸢parte⸣ dele, e a noite do mesmo modo.
+
+[.ler-voz]
+João, que narra; depois, uma águia.
+
+[.ler-p]
+[[ler-ap8-v13]]link:{tsa-ref}trad-ap8-v13[13,role=vn] E vi, e ouvi uma águia voando no zênite, dizendo com voz grande: Ai, ai, ai dos que habitam sobre a terra, por causa das demais vozes da trombeta dos três anjos que estão para tocar a trombeta!
+
+[[ler-ap9]]
+=== Apocalipse 9
+
+[.ler-links]
+link:{tsa-ref}tsa-ap8-9[Introdução e notas] · link:{tsa-ref}trad-ap8-9-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-p]
+[[ler-ap9-v1]]link:{tsa-ref}trad-ap9-v1[1,role=vn] E o quinto anjo tocou a trombeta; e vi uma estrela do céu caída na terra, e foi-lhe dada a chave do poço do abismo. [[ler-ap9-v2]]link:{tsa-ref}trad-ap9-v2[2,role=vn] E abriu o poço do abismo, e subiu fumaça do poço como fumaça de fornalha grande, e entenebreceu-se o sol, e o ar, pela fumaça do poço. [[ler-ap9-v3]]link:{tsa-ref}trad-ap9-v3[3,role=vn] E da fumaça saíram gafanhotos para a terra, e foi-lhes dado [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^#, como têm domínio os escorpiões da terra.
+
+[.ler-voz]
+João, que narra; a ordem dada aos gafanhotos vem em discurso indireto.
+
+[.ler-p]
+[[ler-ap9-v4]]link:{tsa-ref}trad-ap9-v4[4,role=vn] E foi-lhes dito que não causassem dano à erva da terra, nem a coisa nenhuma verde, nem a árvore nenhuma, senão aos homens que não têm o selo de Deus sobre as frontes. [[ler-ap9-v5]]link:{tsa-ref}trad-ap9-v5[5,role=vn] E foi-lhes dado que não os matassem, mas que fossem atormentados cinco meses; e o tormento deles ⸢é⸣ como tormento de escorpião, quando pica um homem. [[ler-ap9-v6]]link:{tsa-ref}trad-ap9-v6[6,role=vn] E naqueles dias os homens procurarão a morte, e de modo nenhum a acharão; e desejarão morrer, e a morte foge deles. [[ler-ap9-v7]]link:{tsa-ref}trad-ap9-v7[7,role=vn] E as semelhanças dos gafanhotos ⸢eram⸣ semelhantes a cavalos preparados para a guerra, e sobre as suas cabeças, como coroas semelhantes a [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#, e os seus rostos, como rostos de homens, [[ler-ap9-v8]]link:{tsa-ref}trad-ap9-v8[8,role=vn] e tinham cabelos como cabelos de mulheres, e os seus dentes eram como de leões, [[ler-ap9-v9]]link:{tsa-ref}trad-ap9-v9[9,role=vn] e tinham couraças como couraças de ferro, e a voz das suas asas ⸢era⸣ como voz de carros de muitos cavalos correndo para a guerra. [[ler-ap9-v10]]link:{tsa-ref}trad-ap9-v10[10,role=vn] e têm caudas semelhantes a escorpiões, e aguilhões; e nas suas caudas ⸢está⸣ o seu [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# de causar dano aos homens cinco meses. [[ler-ap9-v11]]link:{tsa-ref}trad-ap9-v11[11,role=vn] Têm sobre eles por rei o anjo do abismo; o seu nome, em hebraico, ⸢é⸣ Abadom, e no grego tem por nome Apoliom.
+
+[.ler-voz]
+João, que narra, ou a voz da águia de 8:13; o texto não diz.
+
+[.ler-p]
+[[ler-ap9-v12]]link:{tsa-ref}trad-ap9-v12[12,role=vn] O primeiro ai se foi; eis que vêm ainda dois ais depois destas coisas.
+
+[.ler-voz]
+João, que narra; depois, uma voz dos chifres do altar.
+
+[.ler-p]
+[[ler-ap9-v13]]link:{tsa-ref}trad-ap9-v13[13,role=vn] E o sexto anjo tocou a trombeta; e ouvi uma voz dos chifres do altar, o de ouro, o que ⸢está⸣ diante de Deus, [[ler-ap9-v14]]link:{tsa-ref}trad-ap9-v14[14,role=vn] dizendo ao sexto anjo, o que tinha a trombeta: Desata os quatro anjos, os atados junto ao rio, o grande, Eufrates. [[ler-ap9-v15]]link:{tsa-ref}trad-ap9-v15[15,role=vn] E foram desatados os quatro anjos, os preparados para a hora, e dia, e mês, e ano, para que matassem a terça ⸢parte⸣ dos homens.
+
+[.ler-voz]
+João, que narra.
+
+[.ler-p]
+[[ler-ap9-v16]]link:{tsa-ref}trad-ap9-v16[16,role=vn] E o número dos exércitos da cavalaria ⸢era⸣ duas miríades de miríades; ouvi o número deles. [[ler-ap9-v17]]link:{tsa-ref}trad-ap9-v17[17,role=vn] E assim vi, na vista, os cavalos e os que estão sentados sobre eles, tendo couraças de fogo, e de jacinto, e de enxofre; e as cabeças dos cavalos ⸢eram⸣ como cabeças de leões, e das suas bocas sai fogo, e fumaça, e enxofre. [[ler-ap9-v18]]link:{tsa-ref}trad-ap9-v18[18,role=vn] Por estas três chagas foram mortos a terça ⸢parte⸣ dos homens, pelo fogo, e pela fumaça, e pelo enxofre que sai das suas bocas. [[ler-ap9-v19]]link:{tsa-ref}trad-ap9-v19[19,role=vn] Porque o [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# dos cavalos está na boca deles e nas suas caudas; porque as suas caudas ⸢são⸣ semelhantes a serpentes, tendo cabeças, e com elas causam dano. [[ler-ap9-v20]]link:{tsa-ref}trad-ap9-v20[20,role=vn] E os demais dos homens, que não foram mortos por estas chagas, nem se arrependeram das obras das suas mãos, para que não se prostrassem diante dos demônios e dos ídolos de ouro, e de prata, e de bronze, e de pedra, e de lenho, que nem podem ver, nem ouvir, nem andar; [[ler-ap9-v21]]link:{tsa-ref}trad-ap9-v21[21,role=vn] e não se arrependeram dos seus homicídios, nem dos seus feitiços, nem da sua prostituição, nem dos seus furtos.
+
+[[ler-ap10]]
+=== Apocalipse 10
+
+[.ler-links]
+link:{tsa-ref}tsa-ap10-11[Introdução e notas] · link:{tsa-ref}trad-ap10-11-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+João, que narra.
+
+[.ler-p]
+[[ler-ap10-v1]]link:{tsa-ref}trad-ap10-v1[1,role=vn] E vi outro anjo forte descendo do céu, envolto em nuvem, e o arco-íris sobre a sua cabeça, e o seu rosto como o sol, e os seus pés como colunas de fogo, [[ler-ap10-v2]]link:{tsa-ref}trad-ap10-v2[2,role=vn] e tendo na sua mão um livrinho aberto. E pôs o seu pé, o direito, sobre o mar, e o esquerdo sobre a terra, [[ler-ap10-v3]]link:{tsa-ref}trad-ap10-v3[3,role=vn] e clamou com voz grande, como leão ruge. E, quando clamou, os sete trovões falaram as suas vozes.
+
+[.ler-voz]
+João, que narra; depois, uma voz do céu.
+
+[.ler-p]
+[[ler-ap10-v4]]link:{tsa-ref}trad-ap10-v4[4,role=vn] E, quando os sete trovões falaram, eu estava para escrever; e ouvi voz do céu, dizendo: Sela as coisas que os sete trovões falaram, e não as escrevas. [[ler-ap10-v5]]link:{tsa-ref}trad-ap10-v5[5,role=vn] E o anjo que vi de pé° sobre o mar e sobre a terra levantou a sua mão, a direita, ao céu, [[ler-ap10-v6]]link:{tsa-ref}trad-ap10-v6[6,role=vn] e jurou por aquele que vive pelos séculos dos séculos, que criou o céu e as coisas que ⸢estão⸣ nele, e a terra e as coisas que ⸢estão⸣ nela, e o mar e as coisas que ⸢estão⸣ nele: que [.enl.enl-w-espaco.enl-disputa]#espaço^1^# já não haverá; [[ler-ap10-v7]]link:{tsa-ref}trad-ap10-v7[7,role=vn] mas, nos dias da voz do sétimo anjo, quando estiver para tocar a trombeta, foi consumado o mistério de Deus, como anunciou a boa-nova aos seus servos, os profetas.
+
+[.ler-voz]
+João, que narra; depois, a voz do céu.
+
+[.ler-p]
+[[ler-ap10-v8]]link:{tsa-ref}trad-ap10-v8[8,role=vn] E a voz que ouvi do céu, de novo falando comigo e dizendo: Vai, toma o livro, o aberto, na mão do anjo, o que está de pé° sobre o mar e sobre a terra.
+
+[.ler-voz]
+João, que narra; depois, o anjo.
+
+[.ler-p]
+[[ler-ap10-v9]]link:{tsa-ref}trad-ap10-v9[9,role=vn] E fui-me ao anjo, dizendo-lhe que me desse o livrinho. E diz-me: Toma e devora-o, e amargará o teu ventre, mas na tua boca será doce como mel.
+
+[.ler-voz]
+João, que narra.
+
+[.ler-p]
+[[ler-ap10-v10]]link:{tsa-ref}trad-ap10-v10[10,role=vn] E tomei o livrinho da mão do anjo e devorei-o, e era na minha boca doce como mel; e, quando o comi, foi amargado o meu ventre.
+
+[.ler-voz]
+João, que narra; depois, alguém não nomeado ("dizem-me").
+
+[.ler-p]
+[[ler-ap10-v11]]link:{tsa-ref}trad-ap10-v11[11,role=vn] E dizem-me: É preciso que de novo profetizes sobre povos, e nações, e línguas, e reis muitos.
+
+[[ler-ap11]]
+=== Apocalipse 11
+
+[.ler-links]
+link:{tsa-ref}tsa-ap10-11[Introdução e notas] · link:{tsa-ref}trad-ap10-11-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+João, que narra; depois, alguém que o texto não nomeia ("dizendo").
+
+[.ler-p]
+[[ler-ap11-v1]]link:{tsa-ref}trad-ap11-v1[1,role=vn] E foi-me dada cana semelhante a vara, dizendo: Levanta-te, e mede o santuário de Deus, e o altar, e os que se prostram nele. [[ler-ap11-v2]]link:{tsa-ref}trad-ap11-v2[2,role=vn] E o átrio, o de fora do santuário, lança-o fora, e não o meças, porque foi dado às nações; e a cidade, a [.enl.enl-w-santo.enl-disputa]#^3^santa^2^#, pisotearão quarenta e dois meses.
+
+[.ler-voz]
+A voz de 11:1, ainda sem nome.
+
+[.ler-p]
+[[ler-ap11-v3]]link:{tsa-ref}trad-ap11-v3[3,role=vn] E darei às minhas duas testemunhas que profetizem mil duzentos e sessenta dias, envoltos em sacos. [[ler-ap11-v4]]link:{tsa-ref}trad-ap11-v4[4,role=vn] Estes são as duas oliveiras e os dois candelabros que estão de pé° diante do Senhor da terra. [[ler-ap11-v5]]link:{tsa-ref}trad-ap11-v5[5,role=vn] E, se alguém lhes quer causar dano, fogo sai da boca deles e devora os seus inimigos; e, se alguém quiser causar-lhes dano, assim é preciso que ele seja morto. [[ler-ap11-v6]]link:{tsa-ref}trad-ap11-v6[6,role=vn] Estes têm o [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# de fechar o céu, para que não caia chuva nos dias da sua profecia; e domínio têm sobre as águas, de convertê-las em sangue, e de golpear a terra com toda chaga, quantas vezes quiserem. [[ler-ap11-v7]]link:{tsa-ref}trad-ap11-v7[7,role=vn] E, quando consumarem o seu testemunho, a [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, a que sobe do abismo, fará guerra com eles, e os [.enl.enl-w-vencer.enl-disputa]#vencerá^1^#, e os matará. [[ler-ap11-v8]]link:{tsa-ref}trad-ap11-v8[8,role=vn] E o cadáver deles sobre a praça da cidade, a grande, que se chama, espiritualmente, Sodoma e Egito, onde também o Senhor deles foi crucificado. [[ler-ap11-v9]]link:{tsa-ref}trad-ap11-v9[9,role=vn] E, dos povos, e tribos, e línguas, e nações, veem o cadáver deles três dias e meio, e não deixam que os seus cadáveres sejam postos em sepulcro. [[ler-ap11-v10]]link:{tsa-ref}trad-ap11-v10[10,role=vn] E os que habitam sobre a terra alegram-se sobre eles e regozijam-se, e mandarão presentes uns aos outros, porque estes dois profetas atormentaram os que habitam sobre a terra. [[ler-ap11-v11]]link:{tsa-ref}trad-ap11-v11[11,role=vn] E, depois dos três dias e meio, espírito de vida da parte de Deus entrou neles, e ficaram de pé° sobre os seus pés, e temor grande caiu sobre os que os contemplavam; [[ler-ap11-v12]]link:{tsa-ref}trad-ap11-v12[12,role=vn] E ouviram voz grande do céu, dizendo-lhes: Subi aqui. E subiram ao céu na nuvem, e contemplaram-nos os seus inimigos. [[ler-ap11-v13]]link:{tsa-ref}trad-ap11-v13[13,role=vn] E naquela hora aconteceu grande abalo, e a décima ⸢parte⸣ da cidade caiu, e foram mortos no abalo nomes de homens, sete milhares; e os demais ficaram atemorizados e deram glória ao Deus do céu. [[ler-ap11-v14]]link:{tsa-ref}trad-ap11-v14[14,role=vn] O segundo ai se foi; eis que o terceiro ai [.enl.enl-w-vem.enl-disputa]#vem^2^# depressa.
+
+[.ler-voz]
+João, que narra; depois, vozes grandes no céu.
+
+[.ler-p]
+[[ler-ap11-v15]]link:{tsa-ref}trad-ap11-v15[15,role=vn] E o sétimo anjo tocou a trombeta; e aconteceram vozes grandes no céu, dizendo: Tornou-se o reino do mundo do nosso Senhor e do seu Cristo, e reinará pelos séculos dos séculos. [[ler-ap11-v16]]link:{tsa-ref}trad-ap11-v16[16,role=vn] E os vinte e quatro anciãos, os que estão sentados diante de Deus sobre os seus tronos, caíram sobre os seus rostos e prostraram-se diante de Deus,
+
+[.ler-voz]
+Os vinte e quatro anciãos.
+
+[.ler-p]
+[[ler-ap11-v17]]link:{tsa-ref}trad-ap11-v17[17,role=vn] dizendo: Damos-te graças, Senhor Deus, o Soberano de tudo, o que é e o que era, porque tomaste o teu poder, o grande, e reinaste. [[ler-ap11-v18]]link:{tsa-ref}trad-ap11-v18[18,role=vn] E as nações iraram-se, e veio a tua ira, e o [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# dos mortos serem julgados, e de dar a recompensa aos teus servos, os profetas, e aos [.enl.enl-w-santo.enl-disputa]#^3^santos^2^#, e aos que temem o teu nome, os pequenos e os grandes, e de [.enl.enl-w-destruir.enl-disputa]#^1^destruir^2^# os que destroem a terra. [[ler-ap11-v19]]link:{tsa-ref}trad-ap11-v19[19,role=vn] E foi aberto o santuário de Deus, o que ⸢está⸣ no céu, e foi vista a arca da sua aliança no seu santuário; e aconteceram relâmpagos, e vozes, e trovões, e abalo, e saraiva grande.
+
+[[ler-ap12]]
+=== Apocalipse 12
+
+[.ler-links]
+link:{tsa-ref}tsa-ap12[Introdução e notas] · link:{tsa-ref}trad-ap12-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+João, que narra.
+
+[.ler-p]
+[[ler-ap12-v1]]link:{tsa-ref}trad-ap12-v1[1,role=vn] E grande sinal foi visto no céu: uma mulher envolta no sol, e a lua debaixo dos seus pés, e sobre a sua cabeça coroa de doze estrelas; [[ler-ap12-v2]]link:{tsa-ref}trad-ap12-v2[2,role=vn] e, estando grávida, clama, em dores de parto e atormentada para dar à luz. [[ler-ap12-v3]]link:{tsa-ref}trad-ap12-v3[3,role=vn] E foi visto outro sinal no céu, e eis um dragão grande, cor de fogo, tendo sete cabeças e dez chifres, e sobre as suas cabeças sete diademas; [[ler-ap12-v4]]link:{tsa-ref}trad-ap12-v4[4,role=vn] e a sua cauda arrasta a terça ⸢parte⸣ das estrelas do céu, e lançou-as na terra. E o dragão está de pé° diante da mulher que está para dar à luz, para que, quando der à luz, devore o seu [.enl.enl-w-filho.enl-coincid]#^2^filho^2^#. [[ler-ap12-v5]]link:{tsa-ref}trad-ap12-v5[5,role=vn] E deu à luz um [.enl.enl-w-filho.enl-coincid]#^2^filho^2^#, [.enl.enl-w-macho.enl-disputa]#macho^1^#, que está para apascentar todas as nações com vara de ferro; e o seu filho foi arrebatado para Deus e para o seu trono. [[ler-ap12-v6]]link:{tsa-ref}trad-ap12-v6[6,role=vn] E a mulher fugiu para o deserto, onde tem ali lugar preparado da parte de Deus, para que ali a alimentem mil duzentos e sessenta dias.
+
+[.ler-p]
+[[ler-ap12-v7]]link:{tsa-ref}trad-ap12-v7[7,role=vn] E aconteceu guerra no céu: Miguel e os seus anjos guerrearam com o dragão. E o dragão guerreou, e os seus anjos, [[ler-ap12-v8]]link:{tsa-ref}trad-ap12-v8[8,role=vn] e não [.enl.enl-w-prevalecer.enl-disputa]#^3^prevaleceu^2^#, nem o lugar deles foi achado mais no céu. [[ler-ap12-v9]]link:{tsa-ref}trad-ap12-v9[9,role=vn] E foi lançado o dragão, o grande, a serpente, a [.enl.enl-w-princ.enl-disputa]#do princípio^1^#, o que se chama Diabo e o Satanás, o que extravia o mundo habitado inteiro — foi lançado na terra, e os seus anjos foram lançados com ele.
+
+[.ler-voz]
+João, que narra; depois, uma voz grande no céu.
+
+[.ler-p]
+[[ler-ap12-v10]]link:{tsa-ref}trad-ap12-v10[10,role=vn] E ouvi voz grande no céu, dizendo: Agora aconteceu a salvação, e o poder, e o reino do nosso Deus, e o [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# do seu Cristo, porque foi lançado o acusador dos nossos irmãos, o que os acusa diante do nosso Deus dia e noite. [[ler-ap12-v11]]link:{tsa-ref}trad-ap12-v11[11,role=vn] E eles o [.enl.enl-w-vencer.enl-disputa]#venceram^1^# por causa do sangue do cordeiro e por causa da palavra do seu testemunho, e não amaram a sua alma até a morte.
+
+[.ler-voz]
+A voz grande no céu.
+
+[.ler-p]
+[[ler-ap12-v12]]link:{tsa-ref}trad-ap12-v12[12,role=vn] Por isso regozijai-vos, ó céus, e os que neles armam tenda. Ai da terra e do mar, porque o diabo desceu a vós, tendo grande [.enl.enl-w-furia.enl-disputa]#fúria^1^#, sabendo que pouco [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# tem.
+
+[.ler-voz]
+João, que narra.
+
+[.ler-p]
+[[ler-ap12-v13]]link:{tsa-ref}trad-ap12-v13[13,role=vn] E, quando o dragão viu que foi lançado na terra, perseguiu a mulher que deu à luz o [.enl.enl-w-macho.enl-disputa]#macho^1^#. [[ler-ap12-v14]]link:{tsa-ref}trad-ap12-v14[14,role=vn] E foram dadas à mulher as duas asas da águia, a grande, para que voasse para o deserto, para o seu lugar, onde é alimentada ali um [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^#, e tempos, e metade de um tempo, fora do rosto da serpente. [[ler-ap12-v15]]link:{tsa-ref}trad-ap12-v15[15,role=vn] E a serpente lançou da sua boca, atrás da mulher, água como rio, para que a fizesse levada pelo rio. [[ler-ap12-v16]]link:{tsa-ref}trad-ap12-v16[16,role=vn] E a terra socorreu a mulher, e a terra abriu a sua boca e engoliu o rio que o dragão lançou da sua boca. [[ler-ap12-v17]]link:{tsa-ref}trad-ap12-v17[17,role=vn] E o dragão irou-se contra a mulher, e foi-se fazer guerra com os demais da semente dela, os que guardam os mandamentos de Deus e têm o testemunho de Jesus.
+
+[.ler-voz]
+João, que narra a visão.
+
+[.ler-p]
+[[ler-ap12-v18]]link:{tsa-ref}trad-ap12-v18[18,role=vn] E ficou de pé° sobre a areia do mar.
+
+[[ler-ap13]]
+=== Apocalipse 13
+
+[.ler-links]
+link:{tsa-ref}tsa-ap13[Introdução e notas] · link:{tsa-ref}trad-ap13-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-p]
+[[ler-ap13-v1]]link:{tsa-ref}trad-ap13-v1[1,role=vn] E vi, do mar, uma [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# subindo, tendo dez chifres e sete cabeças, e sobre os seus chifres dez diademas, e sobre as suas cabeças nomes de blasfêmia. [[ler-ap13-v2]]link:{tsa-ref}trad-ap13-v2[2,role=vn] E a [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# que vi era semelhante a um leopardo, e os seus pés, como de urso, e a sua boca, como boca de leão. E o dragão deu-lhe o seu poder, e o seu trono, e [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# grande. [[ler-ap13-v3]]link:{tsa-ref}trad-ap13-v3[3,role=vn] e uma das suas cabeças, como degolada para a morte; e a chaga da sua morte foi curada. E maravilhou-se toda a terra atrás da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, [[ler-ap13-v4]]link:{tsa-ref}trad-ap13-v4[4,role=vn] e prostraram-se diante do dragão, porque deu o [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# à [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#; e prostraram-se diante da fera, dizendo: Quem ⸢é⸣ semelhante à fera? E quem pode guerrear com ela?
+
+[.ler-p]
+[[ler-ap13-v5]]link:{tsa-ref}trad-ap13-v5[5,role=vn] E foi-lhe dada boca falando coisas grandes e blasfêmias; e foi-lhe dado [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# para fazer quarenta e dois meses. [[ler-ap13-v6]]link:{tsa-ref}trad-ap13-v6[6,role=vn] E abriu a sua boca para blasfêmias contra Deus, para blasfemar o seu nome e a sua tenda, os que armam tenda no céu. [[ler-ap13-v7]]link:{tsa-ref}trad-ap13-v7[7,role=vn] E foi-lhe dado fazer guerra com os [.enl.enl-w-santo.enl-disputa]#^3^santos^2^# e [.enl.enl-w-vencer.enl-disputa]#vencê-los^1^#; e foi-lhe dado [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# sobre toda tribo, e povo, e língua, e nação. [[ler-ap13-v8]]link:{tsa-ref}trad-ap13-v8[8,role=vn] E prostrar-se-ão diante dele todos os que habitam sobre a terra, de quem não está escrito o seu nome no livro da vida do cordeiro degolado desde a fundação do mundo.
+
+[.ler-voz]
+uma voz que não se identifica, dirigida a quem lê ou ouve, até o v. 10.
+
+[.ler-p]
+[[ler-ap13-v9]]link:{tsa-ref}trad-ap13-v9[9,role=vn] Se alguém tem ouvido, ouça. [[ler-ap13-v10]]link:{tsa-ref}trad-ap13-v10[10,role=vn] Se alguém ⸢é⸣ para cativeiro, para cativeiro vai; se alguém com espada ⸢há de⸣ ser morto, ele com espada ⸢há de⸣ ser morto. Aqui está a perseverança e a fé dos [.enl.enl-w-santo.enl-disputa]#^3^santos^2^#.
+
+[.ler-voz]
+João, que narra a visão.
+
+[.ler-p]
+[[ler-ap13-v11]]link:{tsa-ref}trad-ap13-v11[11,role=vn] E vi outra [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# subindo da terra; e tinha dois chifres semelhantes a cordeiro, e falava como dragão. [[ler-ap13-v12]]link:{tsa-ref}trad-ap13-v12[12,role=vn] E todo o [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# da primeira [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# faz diante dela. E faz a terra e os que nela habitam para que se prostrem diante da fera, a primeira, da qual foi curada a chaga da sua morte.
+
+[.ler-p]
+[[ler-ap13-v13]]link:{tsa-ref}trad-ap13-v13[13,role=vn] E faz sinais grandes, para que até fogo faça descer do céu para a terra, diante dos homens. [[ler-ap13-v14]]link:{tsa-ref}trad-ap13-v14[14,role=vn] E extravia os que habitam sobre a terra por causa dos sinais que lhe foi dado fazer diante da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, dizendo aos que habitam sobre a terra que façam uma imagem à fera que tem a chaga da espada e viveu. [[ler-ap13-v15]]link:{tsa-ref}trad-ap13-v15[15,role=vn] E foi-lhe dado dar espírito à imagem da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, para que também falasse a imagem da fera, e fizesse que quantos não se prostrassem diante da imagem da fera fossem mortos.
+
+[.ler-p]
+[[ler-ap13-v16]]link:{tsa-ref}trad-ap13-v16[16,role=vn] E faz todos, os pequenos e os grandes, e os ricos e os pobres, e os livres e os servos, para que lhes deem marca sobre a mão deles, a direita, ou sobre a fronte deles, [[ler-ap13-v17]]link:{tsa-ref}trad-ap13-v17[17,role=vn] e para que ninguém possa comprar ou vender, senão o que tem a marca, o nome da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# ou o número do seu nome.
+
+[.ler-voz]
+uma voz que não se identifica, dirigida a quem lê ou ouve.
+
+[.ler-p]
+[[ler-ap13-v18]]link:{tsa-ref}trad-ap13-v18[18,role=vn] Aqui está a sabedoria: quem tem inteligência calcule o número da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, porque é número de homem; e o seu número ⸢é⸣ seiscentos e sessenta e seis.
+
+[[ler-ap14]]
+=== Apocalipse 14
+
+[.ler-links]
+link:{tsa-ref}tsa-ap14-16[Introdução e notas] · link:{tsa-ref}trad-ap14-16-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+João.
+
+[.ler-p]
+[[ler-ap14-v1]]link:{tsa-ref}trad-ap14-v1[1,role=vn] E vi, e eis o cordeiro de pé° sobre o monte Sião, e com ele cento e quarenta e quatro milhares, tendo o nome dele e o nome do seu Pai escrito sobre as suas frontes. [[ler-ap14-v2]]link:{tsa-ref}trad-ap14-v2[2,role=vn] E ouvi uma voz do céu como voz de muitas águas e como voz de grande trovão; e a voz que ouvi ⸢era⸣ como de citaredos tocando cítara nas suas cítaras. [[ler-ap14-v3]]link:{tsa-ref}trad-ap14-v3[3,role=vn] E cantam como que um cântico novo diante do trono, e diante dos quatro [.enl.enl-w-vivente.enl-disputa]#viventes^1^# e dos anciãos; e ninguém podia aprender o cântico, senão os cento e quarenta e quatro milhares, os comprados da terra. [[ler-ap14-v4]]link:{tsa-ref}trad-ap14-v4[4,role=vn] Estes são os que com mulheres não se mancharam, porque são virgens. Estes, os que seguem o cordeiro aonde quer que vá. Estes foram comprados dentre os homens, primícias para Deus e para o cordeiro; [[ler-ap14-v5]]link:{tsa-ref}trad-ap14-v5[5,role=vn] e na sua boca não foi achada mentira; são sem defeito.
+
+[.ler-p]
+[[ler-ap14-v6]]link:{tsa-ref}trad-ap14-v6[6,role=vn] E vi outro anjo voando no zênite, tendo boa-nova eterna para anunciar a boa-nova sobre os que estão sentados sobre a terra, e sobre toda nação, e tribo, e língua, e povo,
+
+[.ler-voz]
+João; depois, o primeiro anjo.
+
+[.ler-p]
+[[ler-ap14-v7]]link:{tsa-ref}trad-ap14-v7[7,role=vn] dizendo com voz grande: Temei a Deus e dai-lhe glória, porque veio a hora do seu [.enl.enl-w-julgamento.enl-disputa]#julgamento^1^#; e prostrai-vos diante daquele que fez o céu, e a terra, e mar, e fontes de águas.
+
+[.ler-voz]
+João; depois, o segundo anjo.
+
+[.ler-p]
+[[ler-ap14-v8]]link:{tsa-ref}trad-ap14-v8[8,role=vn] E outro, um segundo anjo, seguiu, dizendo: Caiu, caiu Babilônia, a grande, que do vinho da [.enl.enl-w-furia.enl-disputa]#fúria^1^# da sua prostituição deu a beber a todas as nações.
+
+[.ler-voz]
+João; depois, o terceiro anjo, até o v. 11.
+
+[.ler-p]
+[[ler-ap14-v9]]link:{tsa-ref}trad-ap14-v9[9,role=vn] E outro anjo, um terceiro, seguiu-os, dizendo com voz grande: Se alguém se prostra diante da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# e da sua imagem, e recebe marca sobre a sua fronte ou sobre a sua mão, [[ler-ap14-v10]]link:{tsa-ref}trad-ap14-v10[10,role=vn] também ele beberá do vinho da [.enl.enl-w-furia.enl-disputa]#fúria^1^# de Deus, do [.enl.enl-w-misturar.enl-disputa]#misturado^2^# sem mistura no cálice da sua ira; e será atormentado com fogo e enxofre diante de anjos [.enl.enl-w-santo.enl-disputa]#^3^santos^2^# e diante do cordeiro. [[ler-ap14-v11]]link:{tsa-ref}trad-ap14-v11[11,role=vn] E a fumaça do seu tormento sobe por séculos de séculos; e não têm descanso de dia e de noite os que se prostram diante da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# e da sua imagem, e se alguém recebe a marca do seu nome.
+
+[.ler-voz]
+João, ou o anjo; o texto não marca a mudança.
+
+[.ler-p]
+[[ler-ap14-v12]]link:{tsa-ref}trad-ap14-v12[12,role=vn] Aqui está a perseverança dos [.enl.enl-w-santo.enl-disputa]#^3^santos^2^#, os que guardam os mandamentos de Deus e a fé de Jesus.
+
+[.ler-voz]
+João; depois, uma voz do céu e o espírito.
+
+[.ler-p]
+[[ler-ap14-v13]]link:{tsa-ref}trad-ap14-v13[13,role=vn] E ouvi uma voz do céu dizendo: Escreve: Bem-aventurados os mortos, os que morrem no Senhor, desde agora. Sim, diz o espírito, para que descansem das suas fadigas, porque as suas obras seguem com eles.
+
+[.ler-voz]
+João.
+
+[.ler-p]
+[[ler-ap14-v14]]link:{tsa-ref}trad-ap14-v14[14,role=vn] E vi, e eis uma nuvem branca, e sobre a nuvem ⸢um⸣ sentado, semelhante a [.enl.enl-w-filho.enl-coincid]#^2^filho^2^# de homem, tendo sobre a sua cabeça coroa de ouro e na sua mão foice afiada.
+
+[.ler-voz]
+João; depois, outro anjo.
+
+[.ler-p]
+[[ler-ap14-v15]]link:{tsa-ref}trad-ap14-v15[15,role=vn] E outro anjo saiu do santuário, clamando com voz grande ao que está sentado sobre a nuvem: Manda a tua foice e ceifa, porque veio a hora de ceifar, porque secou a ceifa da terra.
+
+[.ler-voz]
+João.
+
+[.ler-p]
+[[ler-ap14-v16]]link:{tsa-ref}trad-ap14-v16[16,role=vn] E lançou o que está sentado sobre a nuvem a sua foice sobre a terra, e a terra foi ceifada.
+
+[.ler-p]
+[[ler-ap14-v17]]link:{tsa-ref}trad-ap14-v17[17,role=vn] E outro anjo saiu do santuário que ⸢está⸣ no céu, tendo também ele foice afiada.
+
+[.ler-voz]
+João; depois, outro anjo.
+
+[.ler-p]
+[[ler-ap14-v18]]link:{tsa-ref}trad-ap14-v18[18,role=vn] E outro anjo, do altar, o que tem [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# sobre o fogo; e bradou com voz grande ao que tem a foice, a afiada, dizendo: Manda a tua foice, a afiada, e vindima os cachos da videira da terra, porque amadureceram as suas uvas.
+
+[.ler-voz]
+João.
+
+[.ler-p]
+[[ler-ap14-v19]]link:{tsa-ref}trad-ap14-v19[19,role=vn] E lançou o anjo a sua foice na terra, e vindimou a videira da terra, e lançou ⸢-a⸣ no lagar da [.enl.enl-w-furia.enl-disputa]#fúria^1^# de Deus, o grande. [[ler-ap14-v20]]link:{tsa-ref}trad-ap14-v20[20,role=vn] E foi pisoteado o lagar fora da cidade, e saiu sangue do lagar até os freios dos cavalos, por mil e seiscentos estádios.
+
+[[ler-ap15]]
+=== Apocalipse 15
+
+[.ler-links]
+link:{tsa-ref}tsa-ap14-16[Introdução e notas] · link:{tsa-ref}trad-ap14-16-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-p]
+[[ler-ap15-v1]]link:{tsa-ref}trad-ap15-v1[1,role=vn] E vi outro sinal no céu, grande e maravilhoso: sete anjos tendo sete chagas, as últimas, porque nelas foi consumada a [.enl.enl-w-furia.enl-disputa]#fúria^1^# de Deus.
+
+[.ler-p]
+[[ler-ap15-v2]]link:{tsa-ref}trad-ap15-v2[2,role=vn] E vi como mar de vidro [.enl.enl-w-mesclar.enl-disputa]#mesclado^1^# com fogo, e os que [.enl.enl-w-vencer.enl-disputa]#vencem^1^# da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, e da sua imagem, e do número do seu nome, de pé° sobre o mar de vidro, tendo cítaras de Deus.
+
+[.ler-voz]
+João; depois, os que vencem, até o v. 4.
+
+[.ler-p]
+[[ler-ap15-v3]]link:{tsa-ref}trad-ap15-v3[3,role=vn] E cantam o cântico de Moisés, o servo de Deus, e o cântico do cordeiro, dizendo: Grandes e maravilhosas ⸢são⸣ as tuas obras, Senhor, o Deus, o Soberano de tudo; justos e verdadeiros os teus caminhos, ó Rei dos séculos. [[ler-ap15-v4]]link:{tsa-ref}trad-ap15-v4[4,role=vn] Quem de modo nenhum temerá, Senhor, e glorificará o teu nome? Porque só ⸢tu és⸣ [.enl.enl-w-piedoso.enl-disputa]#piedoso^1^#; porque todas as nações chegarão e se prostrarão diante de ti, porque os teus atos justos foram manifestados.
+
+[.ler-voz]
+João.
+
+[.ler-p]
+[[ler-ap15-v5]]link:{tsa-ref}trad-ap15-v5[5,role=vn] E depois destas coisas vi, e foi aberto o santuário da tenda do testemunho no céu, [[ler-ap15-v6]]link:{tsa-ref}trad-ap15-v6[6,role=vn] e saíram os sete anjos que tinham as sete chagas, do santuário, vestidos de linho puro, resplandecente, e cingidos ao redor dos peitos com cintos de ouro. [[ler-ap15-v7]]link:{tsa-ref}trad-ap15-v7[7,role=vn] E um dos quatro [.enl.enl-w-vivente.enl-disputa]#viventes^1^# deu aos sete anjos sete taças de ouro, cheias da [.enl.enl-w-furia.enl-disputa]#fúria^1^# de Deus, do que vive pelos séculos dos séculos. [[ler-ap15-v8]]link:{tsa-ref}trad-ap15-v8[8,role=vn] E foi enchido o santuário de fumaça, da glória de Deus e do seu poder; e ninguém podia entrar no santuário até que fossem consumadas as sete chagas dos sete anjos.
+
+[[ler-ap16]]
+=== Apocalipse 16
+
+[.ler-links]
+link:{tsa-ref}tsa-ap14-16[Introdução e notas] · link:{tsa-ref}trad-ap14-16-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+João; depois, uma voz grande do santuário.
+
+[.ler-p]
+[[ler-ap16-v1]]link:{tsa-ref}trad-ap16-v1[1,role=vn] E ouvi uma voz grande do santuário dizendo aos sete anjos: Ide e derramai as sete taças da [.enl.enl-w-furia.enl-disputa]#fúria^1^# de Deus na terra.
+
+[.ler-voz]
+João.
+
+[.ler-p]
+[[ler-ap16-v2]]link:{tsa-ref}trad-ap16-v2[2,role=vn] E foi-se o primeiro e derramou a sua taça na terra; e aconteceu úlcera má e perversa nos homens que têm a marca da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# e que se prostram diante da sua imagem. [[ler-ap16-v3]]link:{tsa-ref}trad-ap16-v3[3,role=vn] E o segundo derramou a sua taça no mar; e tornou-se sangue como de morto, e toda alma de vida morreu, as ⸢coisas⸣ que ⸢estão⸣ no mar. [[ler-ap16-v4]]link:{tsa-ref}trad-ap16-v4[4,role=vn] E o terceiro derramou a sua taça nos rios e nas fontes das águas; e tornou-se sangue.
+
+[.ler-voz]
+João; depois, o anjo das águas, até o v. 6.
+
+[.ler-p]
+[[ler-ap16-v5]]link:{tsa-ref}trad-ap16-v5[5,role=vn] E ouvi o anjo das águas dizendo: Justo és, o que é e o que era, o [.enl.enl-w-piedoso.enl-disputa]#piedoso^1^#, porque julgaste estas coisas; [[ler-ap16-v6]]link:{tsa-ref}trad-ap16-v6[6,role=vn] porque derramaram sangue de [.enl.enl-w-santo.enl-disputa]#^3^santos^2^# e de profetas, e sangue lhes deste a beber; dignos são.
+
+[.ler-voz]
+João; depois, o altar.
+
+[.ler-p]
+[[ler-ap16-v7]]link:{tsa-ref}trad-ap16-v7[7,role=vn] E ouvi o altar dizendo: Sim, Senhor, o Deus, o Soberano de tudo, verdadeiros e justos ⸢são⸣ os teus [.enl.enl-w-julgamento.enl-disputa]#julgamentos^1^#.
+
+[.ler-voz]
+João.
+
+[.ler-p]
+[[ler-ap16-v8]]link:{tsa-ref}trad-ap16-v8[8,role=vn] E o quarto derramou a sua taça sobre o sol; e foi-lhe dado abrasar os homens com fogo. [[ler-ap16-v9]]link:{tsa-ref}trad-ap16-v9[9,role=vn] E os homens foram abrasados com grande calor, e blasfemaram o nome de Deus, que tem o [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# sobre estas chagas, e não se arrependeram para lhe dar glória.
+
+[.ler-p]
+[[ler-ap16-v10]]link:{tsa-ref}trad-ap16-v10[10,role=vn] E o quinto derramou a sua taça sobre o trono da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#; e o seu reino tornou-se entenebrecido, e mordiam as suas línguas por causa da dor, [[ler-ap16-v11]]link:{tsa-ref}trad-ap16-v11[11,role=vn] e blasfemaram o Deus do céu por causa das suas dores e por causa das suas úlceras, e não se arrependeram das suas obras.
+
+[.ler-p]
+[[ler-ap16-v12]]link:{tsa-ref}trad-ap16-v12[12,role=vn] E o sexto derramou a sua taça sobre o rio, o grande, Eufrates; e foi secada a sua água, para que fosse preparado o caminho dos reis do nascente do sol. [[ler-ap16-v13]]link:{tsa-ref}trad-ap16-v13[13,role=vn] E vi ⸢sair⸣ da boca do dragão, e da boca da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, e da boca do falso profeta três espíritos impuros como rãs; [[ler-ap16-v14]]link:{tsa-ref}trad-ap16-v14[14,role=vn] pois são espíritos de demônios, fazendo sinais, que saem sobre os reis do mundo habitado inteiro, para reuni-los para a guerra do dia, o grande, de Deus, o Soberano de tudo —
+
+[.ler-voz]
+Alguém em primeira pessoa; o texto não diz quem.
+
+[.ler-p]
+[[ler-ap16-v15]]link:{tsa-ref}trad-ap16-v15[15,role=vn] Eis que venho como ladrão. Bem-aventurado o que vigia e guarda as suas vestes, para que não ande nu, e vejam a sua indecência —
+
+[.ler-voz]
+João.
+
+[.ler-p]
+[[ler-ap16-v16]]link:{tsa-ref}trad-ap16-v16[16,role=vn] e reuniu-os no lugar chamado, em hebraico, Harmagedom.
+
+[.ler-p]
+[[ler-ap16-v17]]link:{tsa-ref}trad-ap16-v17[17,role=vn] E o sétimo derramou a sua taça sobre o ar; e saiu uma voz grande do santuário, do trono, dizendo: Aconteceu. [[ler-ap16-v18]]link:{tsa-ref}trad-ap16-v18[18,role=vn] E aconteceram relâmpagos, e vozes, e trovões; e grande abalo aconteceu, tal qual não houve desde que houve homens sobre a terra, abalo tão grande, assim grande. [[ler-ap16-v19]]link:{tsa-ref}trad-ap16-v19[19,role=vn] E a cidade, a grande, tornou-se três partes, e as cidades das nações caíram. E Babilônia, a grande, foi lembrada diante de Deus, para lhe dar o cálice do vinho da [.enl.enl-w-furia.enl-disputa]#fúria^1^# da sua ira. [[ler-ap16-v20]]link:{tsa-ref}trad-ap16-v20[20,role=vn] E toda ilha fugiu, e montes não foram achados. [[ler-ap16-v21]]link:{tsa-ref}trad-ap16-v21[21,role=vn] E saraiva grande, como do peso de um talento, desce do céu sobre os homens; e blasfemaram os homens a Deus por causa da chaga da saraiva, porque grande é a chaga dela, muito.
+
+[[ler-ap17]]
+=== Apocalipse 17
+
+[.ler-links]
+link:{tsa-ref}tsa-ap17-18[Introdução e notas] · link:{tsa-ref}trad-ap17-18-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+João, que narra; depois, um dos sete anjos das taças.
+
+[.ler-p]
+[[ler-ap17-v1]]link:{tsa-ref}trad-ap17-v1[1,role=vn] E veio um dos sete anjos que tinham as sete taças, e falou comigo, dizendo: Vem cá, mostrar-te-ei o [.enl.enl-w-juizo.enl-disputa]#^2^juízo^2^# da prostituta, a grande, que está sentada sobre muitas águas, [[ler-ap17-v2]]link:{tsa-ref}trad-ap17-v2[2,role=vn] com a qual se prostituíram os reis da terra, e foram embriagados do vinho da sua prostituição os que habitam a terra.
+
+[.ler-voz]
+João.
+
+[.ler-p]
+[[ler-ap17-v3]]link:{tsa-ref}trad-ap17-v3[3,role=vn] E levou-me em espírito a um deserto. E vi uma mulher sentada sobre uma [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# escarlate, cheia de nomes de blasfêmia, tendo sete cabeças e dez chifres. [[ler-ap17-v4]]link:{tsa-ref}trad-ap17-v4[4,role=vn] E a mulher estava envolta em púrpura e escarlate, e dourada de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#, e de pedra preciosa, e de pérolas, tendo na sua mão um cálice de ouro cheio de abominações e das impurezas da sua prostituição; [[ler-ap17-v5]]link:{tsa-ref}trad-ap17-v5[5,role=vn] e sobre a sua fronte, um nome escrito, mistério: Babilônia, a grande, a mãe das prostitutas e das abominações da terra. [[ler-ap17-v6]]link:{tsa-ref}trad-ap17-v6[6,role=vn] E vi a mulher embriagada do sangue dos [.enl.enl-w-santo.enl-disputa]#^3^santos^2^# e do sangue das testemunhas de Jesus. E maravilhei-me, vendo-a, ⸢com⸣ grande maravilha.
+
+[.ler-voz]
+o anjo, até o fim do capítulo.
+
+[.ler-p]
+[[ler-ap17-v7]]link:{tsa-ref}trad-ap17-v7[7,role=vn] E disse-me o anjo: Por que te maravilhaste? Eu te direi o mistério da mulher e da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# que a suporta, a que tem as sete cabeças e os dez chifres. [[ler-ap17-v8]]link:{tsa-ref}trad-ap17-v8[8,role=vn] A [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# que viste era, e não é, e está para subir do abismo, e vai para a [.enl.enl-w-perder.enl-disputa]#perdição^2^#. E maravilhar-se-ão os que habitam sobre a terra, de quem não está escrito o nome no livro da vida desde a fundação do mundo, vendo a fera, que era, e não é, e estará presente.
+
+[.ler-p]
+[[ler-ap17-v9]]link:{tsa-ref}trad-ap17-v9[9,role=vn] Aqui ⸢está⸣ a inteligência que tem sabedoria. As sete cabeças são sete montes, onde a mulher está sentada sobre eles. E são sete reis: [[ler-ap17-v10]]link:{tsa-ref}trad-ap17-v10[10,role=vn] os cinco caíram, um é, o outro ainda não veio; e, quando vier, é preciso que permaneça pouco. [[ler-ap17-v11]]link:{tsa-ref}trad-ap17-v11[11,role=vn] E a [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# que era e não é. E ele é oitavo, e é dos sete, e vai para a [.enl.enl-w-perder.enl-disputa]#perdição^2^#.
+
+[.ler-p]
+[[ler-ap17-v12]]link:{tsa-ref}trad-ap17-v12[12,role=vn] E os dez chifres que viste são dez reis, que ainda não receberam reino, mas recebem [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# como reis ⸢por⸣ uma hora com a [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#. [[ler-ap17-v13]]link:{tsa-ref}trad-ap17-v13[13,role=vn] Estes têm um ⸢só⸣ intento, e dão o seu poder e [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# à [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#. [[ler-ap17-v14]]link:{tsa-ref}trad-ap17-v14[14,role=vn] Estes guerrearão com o cordeiro, e o cordeiro os [.enl.enl-w-vencer.enl-disputa]#vencerá^1^#, porque é Senhor de senhores e Rei de reis; e os que ⸢estão⸣ com ele, chamados, e escolhidos, e fiéis.
+
+[.ler-p]
+[[ler-ap17-v15]]link:{tsa-ref}trad-ap17-v15[15,role=vn] E diz-me: As águas que viste, onde a prostituta está sentada, são povos, e multidões, e nações, e línguas. [[ler-ap17-v16]]link:{tsa-ref}trad-ap17-v16[16,role=vn] E os dez chifres que viste, e a [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, estes odiarão a prostituta, e a farão desolada e nua, e comerão as suas carnes, e a queimarão com fogo; [[ler-ap17-v17]]link:{tsa-ref}trad-ap17-v17[17,role=vn] porque Deus deu aos seus corações fazer o intento dele, e fazer um ⸢só⸣ intento, e dar o seu reino à [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, até que sejam consumadas as palavras de Deus. [[ler-ap17-v18]]link:{tsa-ref}trad-ap17-v18[18,role=vn] E a mulher que viste é a cidade, a grande, a que tem reino sobre os reis da terra.
+
+[[ler-ap18]]
+=== Apocalipse 18
+
+[.ler-links]
+link:{tsa-ref}tsa-ap17-18[Introdução e notas] · link:{tsa-ref}trad-ap17-18-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+João; depois, o anjo que desce do céu.
+
+[.ler-p]
+[[ler-ap18-v1]]link:{tsa-ref}trad-ap18-v1[1,role=vn] Depois destas coisas, vi outro anjo descendo do céu, tendo [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# grande; e a terra foi iluminada pela sua glória. [[ler-ap18-v2]]link:{tsa-ref}trad-ap18-v2[2,role=vn] E clamou com voz forte, dizendo: Caiu, caiu Babilônia, a grande, e tornou-se habitação de demônios, e prisão de todo espírito impuro, e prisão de toda ave impura, e prisão de toda [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# impura e odiada, [[ler-ap18-v3]]link:{tsa-ref}trad-ap18-v3[3,role=vn] porque do vinho da [.enl.enl-w-furia.enl-disputa]#fúria^1^# da sua prostituição caíram todas as nações, e os reis da terra se prostituíram com ela, e os mercadores da terra enriqueceram do poder da sua luxúria.
+
+[.ler-voz]
+outra voz do céu, que não diz de quem é.
+
+[.ler-p]
+[[ler-ap18-v4]]link:{tsa-ref}trad-ap18-v4[4,role=vn] E ouvi outra voz do céu, dizendo: Saí dela, povo meu, para que não tomeis parte nos seus pecados, e para que não recebais das suas chagas; [[ler-ap18-v5]]link:{tsa-ref}trad-ap18-v5[5,role=vn] porque os seus pecados se ajuntaram até o céu, e Deus lembrou-se das suas injustiças. [[ler-ap18-v6]]link:{tsa-ref}trad-ap18-v6[6,role=vn] Retribuí-lhe como também ela retribuiu, e dobrai-lhe o dobro segundo as suas obras; no cálice em que [.enl.enl-w-misturar.enl-disputa]#misturou^2^#, misturai-lhe o dobro; [[ler-ap18-v7]]link:{tsa-ref}trad-ap18-v7[7,role=vn] Quanto se glorificou e luxuriou, tanto dai-lhe de tormento e de [.enl.enl-w-luto.enl-disputa]#luto^2^#. Porque diz no seu coração: Estou sentada ⸢como⸣ rainha, e viúva não sou, e luto de modo nenhum verei. [[ler-ap18-v8]]link:{tsa-ref}trad-ap18-v8[8,role=vn] Por isso, num ⸢só⸣ dia chegarão as suas chagas: morte, e [.enl.enl-w-luto.enl-disputa]#luto^2^#, e fome; e com fogo será queimada, porque forte ⸢é⸣ o Senhor Deus, o que a julgou.
+
+[.ler-p]
+[[ler-ap18-v9]]link:{tsa-ref}trad-ap18-v9[9,role=vn] E chorarão e [.enl.enl-w-lamentar.enl-disputa]#lamentar-se^2^#-ão por ela os reis da terra, os que com ela se prostituíram e luxuriaram, quando virem a fumaça do seu incêndio, [[ler-ap18-v10]]link:{tsa-ref}trad-ap18-v10[10,role=vn] de pé° de longe, por causa do temor do seu tormento, dizendo: Ai, ai, a cidade, a grande, Babilônia, a cidade, a forte, porque numa ⸢só⸣ hora veio o teu [.enl.enl-w-julgamento.enl-disputa]#julgamento^1^#.
+
+[.ler-p]
+[[ler-ap18-v11]]link:{tsa-ref}trad-ap18-v11[11,role=vn] E os mercadores da terra choram e estão de [.enl.enl-w-luto.enl-disputa]#luto^2^# por ela, porque a carga deles ninguém compra mais: [[ler-ap18-v12]]link:{tsa-ref}trad-ap18-v12[12,role=vn] carga de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#, e de prata, e de pedra preciosa, e de pérolas, e de linho fino, e de púrpura, e de seda, e de escarlate; e todo lenho de tuia, e todo vaso de marfim, e todo vaso de lenho preciosíssimo, e de bronze, e de ferro, e de mármore; [[ler-ap18-v13]]link:{tsa-ref}trad-ap18-v13[13,role=vn] e canela, e amomo, e incensos, e unguento, e olíbano, e vinho, e azeite, e flor de farinha, e trigo, e gado, e ovelhas; e de cavalos, e de carruagens, e de corpos; e almas de homens. [[ler-ap18-v14]]link:{tsa-ref}trad-ap18-v14[14,role=vn] E o teu fruto maduro, do desejo da alma, foi-se de ti, e todas as coisas opulentas e as resplandecentes [.enl.enl-w-perder.enl-disputa]#perderam-se^2^# de ti, e já de modo nenhum as acharão. [[ler-ap18-v15]]link:{tsa-ref}trad-ap18-v15[15,role=vn] Os mercadores destas coisas, os que enriqueceram por ela, estarão de pé° de longe, por causa do temor do seu tormento, chorando e estando de [.enl.enl-w-luto.enl-disputa]#luto^2^#, [[ler-ap18-v16]]link:{tsa-ref}trad-ap18-v16[16,role=vn] dizendo: Ai, ai, a cidade, a grande, a envolta em linho fino, e púrpura, e escarlate, e dourada de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#, e de pedra preciosa, e de pérola,
+
+[.ler-p]
+[[ler-ap18-v17]]link:{tsa-ref}trad-ap18-v17[17,role=vn] porque numa ⸢só⸣ hora foi desolada tamanha riqueza. E todo piloto, e todo o que navega para um lugar, e marinheiros, e quantos trabalham o mar, de longe ficaram de pé°, [[ler-ap18-v18]]link:{tsa-ref}trad-ap18-v18[18,role=vn] e clamaram, vendo a fumaça do seu incêndio, dizendo: Qual ⸢é⸣ semelhante à cidade, a grande? [[ler-ap18-v19]]link:{tsa-ref}trad-ap18-v19[19,role=vn] E lançaram pó sobre as suas cabeças, e clamaram, chorando e estando de [.enl.enl-w-luto.enl-disputa]#luto^2^#, dizendo: Ai, ai, a cidade, a grande, na qual enriqueceram todos os que têm os navios no mar, da sua preciosidade, porque numa ⸢só⸣ hora foi desolada.
+
+[.ler-p]
+[[ler-ap18-v20]]link:{tsa-ref}trad-ap18-v20[20,role=vn] Regozija-te sobre ela, ó céu, e os [.enl.enl-w-santo.enl-disputa]#^3^santos^2^#, e os apóstolos, e os profetas, porque Deus julgou o vosso [.enl.enl-w-juizo.enl-disputa]#^2^juízo^2^# a partir dela.
+
+[.ler-voz]
+João; depois, o anjo forte.
+
+[.ler-p]
+[[ler-ap18-v21]]link:{tsa-ref}trad-ap18-v21[21,role=vn] E um anjo forte levantou uma pedra como ⸢uma⸣ grande ⸢pedra⸣ de moinho, e lançou-a no mar, dizendo: Assim, com ímpeto, será lançada Babilônia, a grande cidade, e de modo nenhum será achada mais. [[ler-ap18-v22]]link:{tsa-ref}trad-ap18-v22[22,role=vn] E voz de citaredos, e de músicos, e de flautistas, e de trombeteiros de modo nenhum será ouvida mais em ti; e todo artífice de toda arte de modo nenhum será achado mais em ti; e voz de mó de modo nenhum será ouvida mais em ti; [[ler-ap18-v23]]link:{tsa-ref}trad-ap18-v23[23,role=vn] e luz de lâmpada de modo nenhum brilhará mais em ti; e voz de noivo e de noiva de modo nenhum será ouvida mais em ti; porque os teus mercadores eram os magnatas da terra, porque pela tua feitiçaria foram extraviadas todas as nações, [[ler-ap18-v24]]link:{tsa-ref}trad-ap18-v24[24,role=vn] e nela foi achado sangue de profetas e de [.enl.enl-w-santo.enl-disputa]#^3^santos^2^#, e de todos os que foram degolados sobre a terra.
+
+[[ler-ap19]]
+=== Apocalipse 19
+
+[.ler-links]
+link:{tsa-ref}tsa-ap19-20[Introdução e notas] · link:{tsa-ref}trad-ap19-20-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+João; depois, uma multidão no céu.
+
+[.ler-p]
+[[ler-ap19-v1]]link:{tsa-ref}trad-ap19-v1[1,role=vn] Depois destas coisas, ouvi como voz grande de multidão numerosa no céu, dizendo: Aleluia! A salvação, e a glória, e o poder ⸢são⸣ do nosso Deus, [[ler-ap19-v2]]link:{tsa-ref}trad-ap19-v2[2,role=vn] porque verdadeiros e justos ⸢são⸣ os seus [.enl.enl-w-julgamento.enl-disputa]#julgamentos^1^#; porque julgou a prostituta, a grande, a que corrompia a terra com a sua prostituição, e vingou o sangue dos seus servos da mão dela. [[ler-ap19-v3]]link:{tsa-ref}trad-ap19-v3[3,role=vn] E disseram segunda vez: Aleluia! E a fumaça dela sobe pelos séculos dos séculos.
+
+[.ler-voz]
+os anciãos e os viventes.
+
+[.ler-p]
+[[ler-ap19-v4]]link:{tsa-ref}trad-ap19-v4[4,role=vn] E caíram os anciãos, os vinte e quatro, e os quatro [.enl.enl-w-vivente.enl-disputa]#viventes^1^#, e prostraram-se diante de Deus, o que está sentado sobre o trono, dizendo: Amém, Aleluia!
+
+[.ler-voz]
+uma voz que sai do trono.
+
+[.ler-p]
+[[ler-ap19-v5]]link:{tsa-ref}trad-ap19-v5[5,role=vn] E saiu do trono uma voz, dizendo: Louvai ao nosso Deus, todos os seus servos, e os que o temeis, os pequenos e os grandes.
+
+[.ler-voz]
+João; depois, de novo, a multidão.
+
+[.ler-p]
+[[ler-ap19-v6]]link:{tsa-ref}trad-ap19-v6[6,role=vn] E ouvi como voz de multidão numerosa, e como voz de muitas águas, e como voz de trovões fortes, dizendo: Aleluia! Porque reinou o Senhor, o Deus, o Soberano de tudo. [[ler-ap19-v7]]link:{tsa-ref}trad-ap19-v7[7,role=vn] Alegremo-nos e exultemos, e dar-lhe-emos a glória, porque veio a boda do cordeiro, e a sua mulher preparou-se a si mesma; [[ler-ap19-v8]]link:{tsa-ref}trad-ap19-v8[8,role=vn] e foi-lhe dado que se envolvesse em linho fino, resplandecente, puro; porque o linho fino são os atos justos dos [.enl.enl-w-santo.enl-disputa]#^3^santos^2^#.
+
+[.ler-voz]
+alguém que o texto não nomeia (ver o v. 10).
+
+[.ler-p]
+[[ler-ap19-v9]]link:{tsa-ref}trad-ap19-v9[9,role=vn] E diz-me: Escreve: Bem-aventurados os que foram chamados à ceia da boda do cordeiro. E diz-me: Estas são palavras verdadeiras de Deus. [[ler-ap19-v10]]link:{tsa-ref}trad-ap19-v10[10,role=vn] E caí diante dos seus pés para me prostrar diante dele. E diz-me: Vê, não ⸢o faças⸣! Sou teu conservo e dos teus irmãos, os que têm o testemunho de Jesus. Prostra-te diante de Deus. Porque o testemunho de Jesus é o espírito da profecia.
+
+[.ler-voz]
+João.
+
+[.ler-p]
+[[ler-ap19-v11]]link:{tsa-ref}trad-ap19-v11[11,role=vn] E vi o céu aberto, e eis um cavalo branco, e o que está sentado sobre ele, chamado fiel e verdadeiro; e com justiça julga e guerreia. [[ler-ap19-v12]]link:{tsa-ref}trad-ap19-v12[12,role=vn] E os seus olhos, chama de fogo, e sobre a sua cabeça muitos diademas, tendo um nome escrito que ninguém sabe, senão ele mesmo; [[ler-ap19-v13]]link:{tsa-ref}trad-ap19-v13[13,role=vn] e envolto numa veste tingida de sangue; e o seu nome é chamado: a Palavra de Deus. [[ler-ap19-v14]]link:{tsa-ref}trad-ap19-v14[14,role=vn] E os exércitos que ⸢estão⸣ no céu o seguiam sobre cavalos brancos, vestidos de linho fino branco, puro. [[ler-ap19-v15]]link:{tsa-ref}trad-ap19-v15[15,role=vn] E da sua boca sai um gládio afiado, para que com ele golpeie as nações; e ele as apascentará com vara de ferro; e ele pisoteia o lagar do vinho da [.enl.enl-w-furia.enl-disputa]#fúria^1^# da ira de Deus, o Soberano de tudo. [[ler-ap19-v16]]link:{tsa-ref}trad-ap19-v16[16,role=vn] E tem sobre a veste e sobre a sua coxa um nome escrito: Rei de reis e Senhor de senhores.
+
+[.ler-voz]
+João; depois, o anjo de pé° no sol.
+
+[.ler-p]
+[[ler-ap19-v17]]link:{tsa-ref}trad-ap19-v17[17,role=vn] E vi um anjo de pé° no sol, e clamou com voz grande, dizendo a todas as aves que voam no zênite: Vinde, reuni-vos para a ceia, a grande, de Deus, [[ler-ap19-v18]]link:{tsa-ref}trad-ap19-v18[18,role=vn] para que comais carnes de reis, e carnes de chefes de milhar, e carnes de fortes, e carnes de cavalos e dos que estão sentados sobre eles, e carnes de todos, livres e servos, e pequenos e grandes.
+
+[.ler-voz]
+João.
+
+[.ler-p]
+[[ler-ap19-v19]]link:{tsa-ref}trad-ap19-v19[19,role=vn] E vi a [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, e os reis da terra, e os seus exércitos, reunidos para fazer a guerra com o que está sentado sobre o cavalo e com o seu exército. [[ler-ap19-v20]]link:{tsa-ref}trad-ap19-v20[20,role=vn] E foi presa a [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, e com ela o falso profeta, o que fez os sinais diante dela, com os quais extraviou os que receberam a marca da fera e os que se prostram diante da sua imagem; vivos foram lançados os dois no lago do fogo que arde com enxofre. [[ler-ap19-v21]]link:{tsa-ref}trad-ap19-v21[21,role=vn] E os demais foram mortos com o gládio do que está sentado sobre o cavalo, o que saiu da sua boca; e todas as aves fartaram-se das carnes deles.
+
+[[ler-ap20]]
+=== Apocalipse 20
+
+[.ler-links]
+link:{tsa-ref}tsa-ap19-20[Introdução e notas] · link:{tsa-ref}trad-ap19-20-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-p]
+[[ler-ap20-v1]]link:{tsa-ref}trad-ap20-v1[1,role=vn] E vi um anjo descendo do céu, tendo a chave do abismo e uma cadeia grande sobre a sua mão. [[ler-ap20-v2]]link:{tsa-ref}trad-ap20-v2[2,role=vn] E reteve o dragão — a serpente, a [.enl.enl-w-princ.enl-disputa]#do princípio^1^#, que é Diabo e o Satanás — e atou-o ⸢por⸣ mil anos, [[ler-ap20-v3]]link:{tsa-ref}trad-ap20-v3[3,role=vn] e lançou-o no abismo, e fechou, e selou sobre ele, para que não extraviasse mais as nações, até que sejam consumados os mil anos. Depois destas coisas é preciso que ele seja desatado ⸢por⸣ pequeno [.enl.enl-w-espaco.enl-disputa]#espaço^1^#.
+
+[.ler-p]
+[[ler-ap20-v4]]link:{tsa-ref}trad-ap20-v4[4,role=vn] E vi tronos, e assentaram-se sobre eles, e foi-lhes dado [.enl.enl-w-juizo.enl-disputa]#^2^juízo^2^#; e as almas dos decapitados por causa do testemunho de Jesus e por causa da palavra de Deus, e os que não se prostraram diante da [.enl.enl-w-fera.enl-disputa]#^2^fera^2^#, nem diante da sua imagem, e não receberam a marca sobre a fronte e sobre a sua mão; e viveram e reinaram com o Cristo mil anos. [[ler-ap20-v5]]link:{tsa-ref}trad-ap20-v5[5,role=vn] Os demais dos mortos não viveram até que sejam consumados os mil anos. Esta ⸢é⸣ a ressurreição, a primeira. [[ler-ap20-v6]]link:{tsa-ref}trad-ap20-v6[6,role=vn] Bem-aventurado e [.enl.enl-w-santo.enl-disputa]#^3^santo^2^# o que tem parte na ressurreição, a primeira. Sobre estes a segunda morte não tem [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^#, mas serão sacerdotes de Deus e do Cristo, e reinarão com ele mil anos.
+
+[.ler-p]
+[[ler-ap20-v7]]link:{tsa-ref}trad-ap20-v7[7,role=vn] E, quando forem consumados os mil anos, Satanás será desatado da sua prisão, [[ler-ap20-v8]]link:{tsa-ref}trad-ap20-v8[8,role=vn] e sairá para extraviar as nações que ⸢estão⸣ nos quatro cantos da terra, Gogue e Magogue, para reuni-las para a guerra, dos quais o número deles ⸢é⸣ como a areia do mar. [[ler-ap20-v9]]link:{tsa-ref}trad-ap20-v9[9,role=vn] E subiram sobre a largura da terra, e cercaram o acampamento dos [.enl.enl-w-santo.enl-disputa]#^3^santos^2^# e a cidade, a amada; e desceu fogo do céu, e devorou-os. [[ler-ap20-v10]]link:{tsa-ref}trad-ap20-v10[10,role=vn] E o diabo, o que os extraviava, foi lançado no lago do fogo e do enxofre, onde também ⸢estão⸣ a [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# e o falso profeta; e serão atormentados de dia e de noite pelos séculos dos séculos.
+
+[.ler-p]
+[[ler-ap20-v11]]link:{tsa-ref}trad-ap20-v11[11,role=vn] E vi um trono grande, branco, e o que está sentado sobre ele, de cujo rosto fugiram a terra e o céu, e lugar não foi achado para eles. [[ler-ap20-v12]]link:{tsa-ref}trad-ap20-v12[12,role=vn] E vi os mortos, os grandes e os pequenos, de pé° diante do trono; e livros foram abertos; e outro livro foi aberto, que é o da vida; e foram julgados os mortos pelas coisas escritas nos livros, segundo as suas obras. [[ler-ap20-v13]]link:{tsa-ref}trad-ap20-v13[13,role=vn] E o mar deu os mortos que ⸢estavam⸣ nele, e a morte e o Hades deram os mortos que ⸢estavam⸣ neles, e foram julgados, cada um, segundo as suas obras. [[ler-ap20-v14]]link:{tsa-ref}trad-ap20-v14[14,role=vn] E a morte e o Hades foram lançados no lago do fogo. Esta é a morte, a segunda: o lago do fogo. [[ler-ap20-v15]]link:{tsa-ref}trad-ap20-v15[15,role=vn] E, se alguém não foi achado escrito no livro da vida, foi lançado no lago do fogo.
+
+[[ler-ap21]]
+=== Apocalipse 21
+
+[.ler-links]
+link:{tsa-ref}tsa-ap21-22[Introdução e notas] · link:{tsa-ref}trad-ap21-22-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-voz]
+João.
+
+[.ler-p]
+[[ler-ap21-v1]]link:{tsa-ref}trad-ap21-v1[1,role=vn] E vi um céu novo e uma terra nova; porque o primeiro céu e a primeira terra foram-se, e o mar não é mais. [[ler-ap21-v2]]link:{tsa-ref}trad-ap21-v2[2,role=vn] E a cidade, a [.enl.enl-w-santo.enl-disputa]#^3^santa^2^#, Jerusalém nova, vi descendo do céu, da parte de Deus, preparada como noiva adornada para o seu marido.
+
+[.ler-voz]
+João; depois, uma voz grande do trono, até o v. 4.
+
+[.ler-p]
+[[ler-ap21-v3]]link:{tsa-ref}trad-ap21-v3[3,role=vn] E ouvi uma voz grande do trono, dizendo: Eis a tenda de Deus com os homens, e armará tenda com eles, e eles serão povos dele, e o próprio Deus estará com eles, [[ler-ap21-v4]]link:{tsa-ref}trad-ap21-v4[4,role=vn] e apagará toda lágrima dos seus olhos, e a morte não será mais, nem [.enl.enl-w-luto.enl-disputa]#luto^2^#, nem clamor, nem dor será mais. As primeiras coisas foram-se.
+
+[.ler-voz]
+João; depois, o que está sentado sobre o trono, até o v. 8.
+
+[.ler-p]
+[[ler-ap21-v5]]link:{tsa-ref}trad-ap21-v5[5,role=vn] E disse o que está sentado sobre o trono: Eis que faço novas todas as coisas. E diz: Escreve, porque estas palavras são fiéis e verdadeiras. [[ler-ap21-v6]]link:{tsa-ref}trad-ap21-v6[6,role=vn] E disse-me: Aconteceram. Eu, o Alfa e o Ômega, o princípio e o fim. Eu, ao que tem sede, darei da fonte da água da vida gratuitamente. [[ler-ap21-v7]]link:{tsa-ref}trad-ap21-v7[7,role=vn] O que [.enl.enl-w-vencer.enl-disputa]#vence^1^# herdará estas coisas, e serei para ele Deus, e ele será para mim [.enl.enl-w-filho.enl-coincid]#^2^filho^2^#. [[ler-ap21-v8]]link:{tsa-ref}trad-ap21-v8[8,role=vn] Mas aos covardes, e incrédulos, e que se tornaram abomináveis, e homicidas, e prostitutos, e feiticeiros, e idólatras, e a todos os mentirosos, a parte deles ⸢será⸣ no lago que arde com fogo e enxofre, que é a morte, a segunda.
+
+[.ler-voz]
+João; depois, um dos sete anjos.
+
+[.ler-p]
+[[ler-ap21-v9]]link:{tsa-ref}trad-ap21-v9[9,role=vn] E veio um dos sete anjos que tinham as sete taças, as cheias das sete chagas, as últimas, e falou comigo, dizendo: Vem cá, mostrar-te-ei a noiva, a mulher do cordeiro.
+
+[.ler-voz]
+João.
+
+[.ler-p]
+[[ler-ap21-v10]]link:{tsa-ref}trad-ap21-v10[10,role=vn] E levou-me em espírito a um monte grande e alto, e mostrou-me a cidade, a [.enl.enl-w-santo.enl-disputa]#^3^santa^2^#, Jerusalém, descendo do céu, da parte de Deus, [[ler-ap21-v11]]link:{tsa-ref}trad-ap21-v11[11,role=vn] tendo a glória de Deus; o seu luzeiro, semelhante a pedra preciosíssima, como pedra de jaspe cristalina; [[ler-ap21-v12]]link:{tsa-ref}trad-ap21-v12[12,role=vn] tendo muro grande e alto, tendo doze portões, e sobre os portões doze anjos, e nomes inscritos, que são os das doze tribos dos [.enl.enl-w-filho.enl-coincid]#^2^filhos^2^# de Israel; [[ler-ap21-v13]]link:{tsa-ref}trad-ap21-v13[13,role=vn] do nascente, três portões; e do norte, três portões; e do sul, três portões; e do poente, três portões. [[ler-ap21-v14]]link:{tsa-ref}trad-ap21-v14[14,role=vn] E o muro da cidade tendo doze fundamentos, e sobre eles doze nomes dos doze apóstolos do cordeiro.
+
+[.ler-p]
+[[ler-ap21-v15]]link:{tsa-ref}trad-ap21-v15[15,role=vn] E o que falava comigo tinha uma medida, cana de ouro, para medir a cidade, e os seus portões, e o seu muro. [[ler-ap21-v16]]link:{tsa-ref}trad-ap21-v16[16,role=vn] E a cidade está posta em quadrado, e o seu comprimento ⸢é⸣ tanto quanto a largura. E mediu a cidade com a cana: doze mil estádios; o comprimento, e a largura, e a altura dela são iguais. [[ler-ap21-v17]]link:{tsa-ref}trad-ap21-v17[17,role=vn] E mediu o seu muro: cento e quarenta e quatro côvados, medida de homem, que é ⸢a⸣ de anjo. [[ler-ap21-v18]]link:{tsa-ref}trad-ap21-v18[18,role=vn] E a construção do seu muro ⸢era⸣ jaspe, e a cidade, [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# puro, semelhante a vidro puro. [[ler-ap21-v19]]link:{tsa-ref}trad-ap21-v19[19,role=vn] Os fundamentos do muro da cidade, adornados com toda pedra preciosa: o primeiro fundamento, jaspe; o segundo, safira; o terceiro, calcedônia; o quarto, esmeralda; [[ler-ap21-v20]]link:{tsa-ref}trad-ap21-v20[20,role=vn] o quinto, sardônica; o sexto, sárdio; o sétimo, crisólito; o oitavo, berilo; o nono, topázio; o décimo, crisópraso; o undécimo, jacinto; o duodécimo, ametista. [[ler-ap21-v21]]link:{tsa-ref}trad-ap21-v21[21,role=vn] E os doze portões, doze pérolas; cada um dos portões era de uma ⸢só⸣ pérola. E a praça da cidade, [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# puro como vidro transparente.
+
+[.ler-p]
+[[ler-ap21-v22]]link:{tsa-ref}trad-ap21-v22[22,role=vn] E santuário não vi nela, porque o Senhor, o Deus, o Soberano de tudo, é o seu santuário, e o cordeiro. [[ler-ap21-v23]]link:{tsa-ref}trad-ap21-v23[23,role=vn] E a cidade não tem necessidade do sol, nem da lua, para que brilhem nela, porque a glória de Deus a iluminou, e a sua lâmpada ⸢é⸣ o cordeiro. [[ler-ap21-v24]]link:{tsa-ref}trad-ap21-v24[24,role=vn] E andarão as nações por meio da sua luz; e os reis da terra trazem a sua glória para ela; [[ler-ap21-v25]]link:{tsa-ref}trad-ap21-v25[25,role=vn] e os seus portões de modo nenhum serão fechados de dia, porque noite não haverá ali; [[ler-ap21-v26]]link:{tsa-ref}trad-ap21-v26[26,role=vn] e trarão a glória e a honra das nações para ela. [[ler-ap21-v27]]link:{tsa-ref}trad-ap21-v27[27,role=vn] E de modo nenhum entrará nela coisa alguma comum, e o que faz abominação e mentira, senão os escritos no livro da vida do cordeiro.
+
+[[ler-ap22]]
+=== Apocalipse 22
+
+[.ler-links]
+link:{tsa-ref}tsa-ap21-22[Introdução e notas] · link:{tsa-ref}trad-ap21-22-glossario[Glossário] · link:{url-grafo}[Grafo dos enlaces]
+
+[.ler-p]
+[[ler-ap22-v1]]link:{tsa-ref}trad-ap22-v1[1,role=vn] E mostrou-me um rio de água da vida, resplandecente como cristal, saindo do trono de Deus e do cordeiro, [[ler-ap22-v2]]link:{tsa-ref}trad-ap22-v2[2,role=vn] no meio da sua praça. E do rio, de um lado e do outro, lenho da vida, fazendo doze frutos, rendendo o seu fruto a cada mês; e as folhas do lenho ⸢são⸣ para cura das nações. [[ler-ap22-v3]]link:{tsa-ref}trad-ap22-v3[3,role=vn] E todo anátema não haverá mais. E o trono de Deus e do cordeiro estará nela, e os seus servos lhe prestarão culto, [[ler-ap22-v4]]link:{tsa-ref}trad-ap22-v4[4,role=vn] e verão o seu rosto, e o seu nome ⸢estará⸣ sobre as suas frontes. [[ler-ap22-v5]]link:{tsa-ref}trad-ap22-v5[5,role=vn] E noite não haverá mais, e não têm necessidade de luz de lâmpada e de luz de sol, porque o Senhor Deus iluminará sobre eles; e reinarão pelos séculos dos séculos.
+
+[.ler-voz]
+João; depois, o anjo.
+
+[.ler-p]
+[[ler-ap22-v6]]link:{tsa-ref}trad-ap22-v6[6,role=vn] E disse-me: Estas palavras ⸢são⸣ fiéis e verdadeiras; e o Senhor, o Deus dos espíritos dos profetas, enviou o seu anjo para mostrar aos seus servos as coisas que é preciso que aconteçam em breve.
+
+[.ler-voz]
+Alguém em primeira pessoa; o texto não diz quem (cf. 22:16).
+
+[.ler-p]
+[[ler-ap22-v7]]link:{tsa-ref}trad-ap22-v7[7,role=vn] E eis que venho depressa. Bem-aventurado o que guarda as palavras da profecia deste livro.
+
+[.ler-voz]
+João.
+
+[.ler-p]
+[[ler-ap22-v8]]link:{tsa-ref}trad-ap22-v8[8,role=vn] E eu, João, ⸢sou⸣ o que ouve e vê estas coisas. E, quando ouvi e vi, caí para me prostrar diante dos pés do anjo que me mostrava estas coisas.
+
+[.ler-voz]
+João; depois, o anjo.
+
+[.ler-p]
+[[ler-ap22-v9]]link:{tsa-ref}trad-ap22-v9[9,role=vn] E diz-me: Vê, não ⸢o faças⸣! Sou teu conservo, e dos teus irmãos, os profetas, e dos que guardam as palavras deste livro. Prostra-te diante de Deus.
+
+[.ler-p]
+[[ler-ap22-v10]]link:{tsa-ref}trad-ap22-v10[10,role=vn] E diz-me: Não seles as palavras da profecia deste livro, porque o [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# está próximo. [[ler-ap22-v11]]link:{tsa-ref}trad-ap22-v11[11,role=vn] O que causa dano, cause dano ainda; e o imundo, torne-se imundo ainda; e o justo, faça justiça ainda; e o [.enl.enl-w-santo.enl-disputa]#^3^santo^2^#, seja santificado ainda.
+
+[.ler-voz]
+Alguém em primeira pessoa, que no v. 16 se nomeia: Jesus.
+
+[.ler-p]
+[[ler-ap22-v12]]link:{tsa-ref}trad-ap22-v12[12,role=vn] Eis que venho depressa, e a minha recompensa ⸢está⸣ comigo, para retribuir a cada um conforme é a sua obra. [[ler-ap22-v13]]link:{tsa-ref}trad-ap22-v13[13,role=vn] Eu, o Alfa e o Ômega, o primeiro e o último, o princípio e o fim. [[ler-ap22-v14]]link:{tsa-ref}trad-ap22-v14[14,role=vn] Bem-aventurados os que lavam as suas túnicas, para que seja o seu [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# sobre o lenho da vida, e pelos portões entrem na cidade. [[ler-ap22-v15]]link:{tsa-ref}trad-ap22-v15[15,role=vn] Fora os cães, e os feiticeiros, e os prostitutos, e os homicidas, e os idólatras, e todo o que quer bem à mentira e ⸢a⸣ faz.
+
+[.ler-p]
+[[ler-ap22-v16]]link:{tsa-ref}trad-ap22-v16[16,role=vn] Eu, Jesus, mandei o meu anjo para vos testemunhar estas coisas sobre as igrejas. Eu sou a raiz e a linhagem de Davi, a estrela, a resplandecente, a matutina.
+
+[.ler-voz]
+O espírito e a noiva; o texto não marca onde a fala termina.
+
+[.ler-p]
+[[ler-ap22-v17]]link:{tsa-ref}trad-ap22-v17[17,role=vn] E o espírito e a noiva dizem: [.enl.enl-w-vem.enl-disputa]#Vem^2^#. E o que ouve, diga: Vem. E o que tem sede, venha; o que quer, tome a água da vida gratuitamente.
+
+[.ler-voz]
+Alguém em primeira pessoa; o v. 20 chama-o "o que testemunha estas coisas".
+
+[.ler-p]
+[[ler-ap22-v18]]link:{tsa-ref}trad-ap22-v18[18,role=vn] Testemunho eu a todo o que ouve as palavras da profecia deste livro: Se alguém puser ⸢algo⸣ sobre elas, Deus porá sobre ele as chagas escritas neste livro; [[ler-ap22-v19]]link:{tsa-ref}trad-ap22-v19[19,role=vn] e, se alguém tirar das palavras do livro desta profecia, Deus tirará a sua parte do lenho da vida e da cidade, a [.enl.enl-w-santo.enl-disputa]#^3^santa^2^#, das coisas escritas neste livro.
+
+[.ler-voz]
+O que testemunha estas coisas; depois, João.
+
+[.ler-p]
+[[ler-ap22-v20]]link:{tsa-ref}trad-ap22-v20[20,role=vn] Diz o que testemunha estas coisas: Sim, venho depressa. Amém; [.enl.enl-w-vem.enl-disputa]#vem^2^#, Senhor Jesus. [[ler-ap22-v21]]link:{tsa-ref}trad-ap22-v21[21,role=vn] A graça do Senhor Jesus ⸢seja⸣ com todos.

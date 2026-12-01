@@ -1,0 +1,61 @@
+:doctype: book
+:lang: pt-BR
+:docinfo: shared
+:!chapter-signifier:
+:hardbreaks!:
+:sectanchors:
+:toc: left
+:toc-title: Conteúdo
+:toclevels: 2
+:table-caption: Tabela
+= Tradução Semântica Anotada: Daniel e Apocalipse
+A. P. Rodrigues
+
+
+include::abertura.adoc[]
+
+include::dn01.adoc[]
+
+include::dn02.adoc[]
+
+include::dn03.adoc[]
+
+include::dn04.adoc[]
+
+include::dn05.adoc[]
+
+include::dn06.adoc[]
+
+include::dn07.adoc[]
+
+include::dn08.adoc[]
+
+include::dn09.adoc[]
+
+include::dn10-12.adoc[]
+
+include::apocalipse.adoc[]
+
+include::ap01.adoc[]
+
+include::ap02-03.adoc[]
+
+include::ap04-05.adoc[]
+
+include::ap06-07.adoc[]
+
+include::ap08-09.adoc[]
+
+include::ap10-11.adoc[]
+
+include::ap12.adoc[]
+
+include::ap13.adoc[]
+
+include::ap14-16.adoc[]
+
+include::ap17-18.adoc[]
+
+include::ap19-20.adoc[]
+
+include::ap21-22.adoc[]

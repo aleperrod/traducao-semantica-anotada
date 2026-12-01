@@ -1,0 +1,1035 @@
+[[tsa-ap8-9]]
+== Apocalipse 8–9
+
+[[trad-ap8-9-divisao]]
+=== A Divisão do Texto e as Vozes
+
+O cordeiro abre o sétimo selo, e aos sete anjos que estão de pé° diante de Deus são dadas sete trombetas. Os dois capítulos trazem seis delas; a sétima só soa em 11:15:
+
+. **8:1–6**, o sétimo selo: o silêncio no céu, as trombetas dadas, o anjo do altar e o turíbulo;
+. **8:7–12**, as quatro primeiras trombetas: a terra, o mar, os rios e as fontes, o sol, a lua e as estrelas, cada um na sua terça ⸢parte⸣;
+. **8:13**, a águia que anuncia três ais;
+. **9:1–12**, a quinta trombeta, o primeiro ai: o poço do abismo e os gafanhotos;
+. **9:13–21**, a sexta trombeta: os quatro anjos do Eufrates e os cavalos; os demais homens não se arrependem.
+
+João narra em primeira pessoa ("vi", "ouvi"). As falas:
+
+[cols="1,2,3",options="header"]
+|===
+|Lugar |Quem fala |A quem, ou de quem
+|8:13 |uma águia que voa no zênite |"Ai, ai, ai dos que habitam sobre a terra"
+|9:4 |alguém não nomeado ("foi-lhes dito") |aos gafanhotos
+|9:13–14 |"uma voz" dos chifres do altar de ouro |ao sexto anjo: "Desata os quatro anjos"
+|===
+
+Em 9:12, "o primeiro ai se foi; eis que vêm ainda dois ais" pode ser a voz de quem narra ou a continuação do anúncio da águia (8:13); o grego não tem aspas. O mesmo em 11:14.
+
+[[trad-ap8-9-estruturas]]
+=== O Grego de Apocalipse 8–9
+
+[[trad-ap8-9-tempos]]
+==== Tempos e aspectos
+
+Sobre os aspectos do verbo grego, ver <<trad-ap13-tempos,Tempos e aspectos>> de Apocalipse 13. Em Apocalipse 8–9:
+
+* **A narrativa no aoristo** ("abriu", "tocou a trombeta", "foi lançado", "caiu", "morreu"), com um **perfeito** em 8:5: "e o anjo tomou" (εἴληφεν). O grego usa o perfeito como tempo narrativo, como em 5:7.
+* **8:2, um perfeito de ἵστημι:** "os sete anjos que estão de pé° diante de Deus" (ἑστήκασιν). É um estado: estão ali, de pé°. Em 8:3, o aoristo passivo do mesmo verbo é um ato: o outro anjo "ficou de pé°".
+* **9:1, um particípio perfeito:** "uma estrela do céu caída na terra". João não a vê cair; vê-a já caída.
+* **9:6, o futuro e o presente:** "procurarão… e de modo nenhum ⸢a⸣ acharão, e desejarão morrer, e a morte foge deles". O último verbo está no presente. RP tem o futuro.
+* **9:7–10, as descrições sem verbo, e um presente:** "as semelhanças dos gafanhotos ⸢eram⸣ semelhantes a cavalos"; "e têm caudas" (9:10), no presente, depois de "tinham cabelos", "tinham couraças" (9:8–9), no imperfeito. A tradução conserva a troca.
+* **9:11, o presente:** "têm sobre eles por rei o anjo do abismo".
+* **9:7 e 9:15, o particípio perfeito de ἑτοιμάζω, "preparar":** os gafanhotos "preparados para a guerra"; os quatro anjos "preparados para a hora". Um estado, que já vinha de antes.
+* **9:17–19, o presente:** "das suas bocas sai fogo", "o domínio dos cavalos está na boca deles", "e com elas causam dano". João narra o que viu e o descreve no presente.
+
+[[trad-ap8-9-passivos]]
+==== Passivos e sujeitos e objetos não expressos
+
+* **"Foi dado"** (ἐδόθη, ἐδόθησαν), sem agente: as trombetas (8:2); os incensos (8:3); a chave do poço do abismo (9:1); domínio aos gafanhotos (9:3); "que não os matassem" (9:5). Ver <<trad-ap6-7-passivos,Passivos>> de Apocalipse 6–7.
+* **Outros passivos sem agente:** "foi lançado" (8:7, 8); "foi queimada", três vezes (8:7); "foram destruídos" (8:9); "foram amargadas" (8:11); "foi ferida" (8:12); "foi-lhes dito" (9:4); "que fossem atormentados" (9:5); "foram desatados" (9:15); "foi morta" (9:18). O texto não diz quem lança, fere ou desata. Em 8:5 e 8:7, o que é lançado na terra é nomeado; em 8:5 há agente: o anjo.
+* **8:3,** "para que desse às orações": o objeto não é repetido; em 8:5, "e lançou na terra": também não. Pelo contexto, são os incensos e o fogo do turíbulo.
+* **9:1,** "uma estrela… e foi-lhe dada a chave… e abriu": o sujeito de "abriu" (9:2) não é repetido; o último nomeado é a estrela.
+* **9:14,** "dizendo ao sexto anjo": a voz não diz de quem é.
+
+A tradução não supre o agente, nem o objeto.
+
+[[trad-ap8-9-genero]]
+==== Gênero e número
+
+* **8:9 e 9:18,** "a terça ⸢parte⸣ dos navios foram destruídos" e "foram mortos a terça ⸢parte⸣ dos homens": o sujeito, τὸ τρίτον, "a terça ⸢parte⸣", é neutro singular, e o verbo está no plural. O grego concorda com o sentido, e o português também o admite.
+* **9:5,** "foi-lhes dado": em αὐτοῖς, "a eles", o pronome está no masculino, e "gafanhotos" (ἀκρίδες) é feminino; o texto passa a tratá-los como alguém. WH e RP têm o feminino. Em 9:4, "foi dito a elas" (αὐταῖς) estava no feminino. O português, que tem "gafanhotos" no masculino, não mostra a troca.
+* **9:12,** "o primeiro ai": οὐαί, "ai", que não se declina, recebe aqui o artigo feminino (ἡ οὐαί), como em 11:14. Ver a nota.
+* **9:12,** "eis que vêm ainda dois ais": o verbo está no singular (ἔρχεται), com sujeito plural. A tradução usa o plural, e a nota registra o singular.
+* **9:20,** "os ídolos… que nem podem ver": o neutro plural "ídolos" recebe o verbo no plural (δύνανται). Em grego, o neutro plural pede em geral o verbo no singular, e RP o tem. Ver a nota a <<trad-ap3-v2,3:2>>.
+
+[[trad-ap8-9-gramatica]]
+==== Construções que infringem a gramática
+
+Segundo a regra exposta em <<tsa-ap-lingua,O grego do Apocalipse>>:
+
+* **8:1,** "quando abriu": ὅταν, "quando", que pede o subjuntivo, vem com o indicativo aoristo. RP tem ὅτε, que admite o indicativo. O sentido é o mesmo.
+* **8:3, 9:4, 9:5 e 9:20,** "para que desse", "que não causassem dano", "que fossem atormentados", "para que não se prostrassem": depois de ἵνα, "para que", o grego tem o futuro do indicativo, onde a gramática pede o subjuntivo, como em 6:4, 11. A tradução usa o subjuntivo, e a nota registra o futuro.
+* **8:9,** "das criaturas…, as que têm almas": a aposição está no nominativo, depois de um genitivo, como os títulos de 1:5. O português não mostra o caso.
+* **8:13,** "ai dos que habitam": οὐαί, "ai", vem com o acusativo, como em 12:12. RP tem o dativo. O português não mostra o caso.
+* **9:14,** "uma voz… dizendo ao sexto anjo, o que tinha a trombeta": "dizendo" (λέγοντα) está no masculino, e "voz" é feminino; "o que tinha" (ὁ ἔχων) está no nominativo, depois do dativo "ao sexto anjo". RP corrige o primeiro. O português não mostra nem um nem outro.
+* **9:4,** "nem coisa nenhuma verde, nem árvore nenhuma": o grego tem "nem todo verde, nem toda árvore" com a negação, como em 7:1, 16. A tradução usa a construção portuguesa.
+
+[[trad-ap8-9-glossario]]
+=== Glossário de Apocalipse 8–9
+
+As palavras são as do vocabulário fixo do livro (ver <<tsa-ap-vocabulario,O vocabulário fixo>>). Aqui ficam as que pesam nos dois capítulos, com os lugares em que aparecem. As contagens são do texto do SBLGNT.
+
+[[trad-ap8-9-termos]]
+==== Termos-chave
+
+[.trad-glossario,cols="2,2,2,5",options="header"]
+|===
+|Grego |Português |Em Ap 8–9 |Observação
+|σάλπιγξ, σαλπίζω |**trombeta**, **tocar a trombeta** |8:2, 6, 13; 9:14; 8:6, 7, 8, 10, 12, 13; 9:1, 13 |σάλπιγξ já em 1:10 e 4:1 ("voz como de trombeta"). O verbo volta em 10:7 e 11:15.
+|τὸ τρίτον |**a terça ⸢parte⸣** |8:7 (2), 8, 9 (2), 10, 11, 12 (5); 9:15, 18 |Catorze vezes nos dois capítulos, e uma em 12:4. τρίτος, "terceiro", 23 vezes no livro.
+|ἵστημι |**estar de pé°**, **ficar de pé°** |8:2, 3 |
+|θυσιαστήριον |**altar** |8:3 (2), 5; 9:13 |"O altar de ouro" (8:3; 9:13).
+|λιβανωτός, θυμίαμα |**turíbulo**, **incenso** |8:3, 5; 8:3, 4 |Ver a nota a 8:3.
+|προσευχή |**oração** |8:3, 4 |Como em 5:8.
+|καπνός |**fumaça** |8:4; 9:2 (3), 3, 17, 18 |
+|σεισμός |**abalo** |8:5 |
+|καίω, κατακαίω |**arder**, **queimar** |8:8, 10; 8:7 (3) |Dois verbos, duas palavras.
+|αἷμα |**sangue** |8:7, 8 |
+|ψυχή |**alma** |8:9 |"As que têm almas". Ver a nota.
+|ἀστήρ |**estrela** |8:10, 11, 12; 9:1 |
+|λαμπάς |**tocha** |8:10 |Como em 4:5.
+|ἄψινθος, πικραίνω |**absinto**, **amargar** |8:11 (2) |πικραίνω volta em 10:9–10.
+|πλήσσω, παίω |**ferir**, **picar** |8:12; 9:5 |πλήσσω é da família de πληγή, "chaga".
+|σκοτίζομαι, σκοτόομαι |**escurecer-se**, **entenebrecer-se** |8:12; 9:2 |Dois verbos, duas palavras.
+|οὐαί |**ai** |8:13 (3); 9:12 (2) |
+|ἄβυσσος, φρέαρ, κλείς |**abismo**, **poço**, **chave** |9:1, 2, 11; 9:1, 2 (3); 9:1 |"O poço do abismo".
+|ἐξουσία |**domínio** |9:3 (2), 10, 19 |O que têm os escorpiões, os gafanhotos e os cavalos.
+|ἀδικέω |**causar dano** |9:4, 10, 19 |
+|σφραγίς, μέτωπον |**selo**, **fronte** |9:4 |"O selo de Deus" (7:2–3).
+|βασανίζω, βασανισμός |**atormentar**, **tormento** |9:5 (2) |
+|θάνατος, ἀποκτείνω |**morte**, **matar** |9:6 (2); 9:5, 15, 18, 20 |
+|ὁμοίωμα, ὅμοιος |**semelhança**, **semelhante** |9:7; 9:7 (2), 10, 19 |A mesma família.
+|ἑτοιμάζω |**preparar** |8:6; 9:7, 15 |
+|πόλεμος |**guerra** |9:7, 9 |
+|ἵππος |**cavalo** |9:7, 9, 17 (2), 19 |
+|βασιλεύς |**rei** |9:11 |
+|ἀπέρχομαι |**ir-se** |9:12 |Como em 11:14; 21:1, 4.
+|λύω, δέω |**desatar**, **atar** |9:14, 15; 9:14 |λύω como em 1:5; 5:2.
+|μυριάς |**miríade** |9:16 |Como em 5:11 e Dn 7:10.
+|ὅρασις |**vista** |9:17 |Como em 4:3.
+|θεῖον |**enxofre** |9:17, 18 |
+|πληγή |**chaga** |9:18, 20 |Ver a nota a <<trad-ap13-v3,13:3>>.
+|μετανοέω |**arrepender-se** |9:20, 21 |
+|προσκυνέω |**prostrar-se** diante de |9:20 |
+|πορνεία |**prostituição** |9:21 |
+|===
+
+[[trad-ap8-9-texto]]
+=== O Texto de Apocalipse 8–9
+
+[[trad-ap8-setimo]]
+==== O sétimo selo e o altar (8:1–6)
+
+[[trad-ap8-v1]]
+[discrete]
+==== 8:1
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ ὅταν ἤνοιξεν τὴν σφραγῖδα τὴν ἑβδόμην, ἐγένετο σιγὴ ἐν τῷ οὐρανῷ ὡς ἡμιώριον.
+
+|TB (1917)
+|Quando ele abriu o sétimo selo, houve um silêncio no céu quase por meia hora.
+
+|Tradução
+|[.trad-nossa]
+**E, quando abriu o selo, o sétimo, aconteceu silêncio no céu, cerca de meia hora.**
+
+|Notas
+|
+. "Quando abriu": ὅταν com o indicativo (ver <<trad-ap8-9-gramatica,Construções que infringem a gramática>>). O sujeito não é repetido; o último nomeado é o cordeiro (6:1, 16).
+. "O selo, o sétimo": o grego repete o artigo, e a tradução também. É o último dos selos do livro de 5:1 (ver <<trad-ap6-v1,6:1>>).
+. σιγή, "silêncio": só aqui no livro. Nos capítulos 4–7, no céu, os viventes "não têm descanso, dia e noite, dizendo" (4:8), e as vozes se sucedem. O texto não diz o que o silêncio significa.
+. "Cerca de meia hora": ἡμιώριον, só aqui no livro. ὡς, "como", com um número, aproxima; "como meia hora" faria o português comparar. Por isso aqui "cerca de".
+|===
+
+[[trad-ap8-v2]]
+[discrete]
+==== 8:2
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ εἶδον τοὺς ἑπτὰ ἀγγέλους οἳ ἐνώπιον τοῦ θεοῦ ἑστήκασιν, καὶ ἐδόθησαν αὐτοῖς ἑπτὰ σάλπιγγες.
+
+|TB (1917)
+|Vi os sete anjos que estão em pé diante de Deus; e lhes foram dadas sete trombetas.
+
+|Tradução
+|[.trad-nossa]
+**E vi os sete anjos que estão de pé° diante de Deus, e foram-lhes dadas sete trombetas.**
+
+|Notas
+|
+. "Os sete anjos": o artigo os apresenta como conhecidos, embora o texto não os tenha nomeado antes.
+. "Que estão de pé°": ἑστήκασιν, perfeito de ἵστημι (ver <<trad-ap8-9-tempos,Tempos e aspectos>>).
+. "Foram-lhes dadas": sem agente (ver <<trad-ap8-9-passivos,Passivos e sujeitos e objetos não expressos>>).
+. σάλπιγξ, "trombeta": em 1:10 e 4:1, a voz que fala com João é "como de trombeta". Cf. Jl 2:1, "Tocai a trombeta em Sião… porque vem vindo o dia de Jeová" (TB), e Êx 19:16, 19, a voz da trombeta no Sinai.
+|===
+
+[[trad-ap8-v3]]
+[discrete]
+==== 8:3
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ ἄλλος ἄγγελος ἦλθεν καὶ ἐστάθη ἐπὶ τοῦ θυσιαστηρίου ἔχων λιβανωτὸν χρυσοῦν, καὶ ἐδόθη αὐτῷ θυμιάματα πολλὰ ἵνα δώσει ταῖς προσευχαῖς τῶν ἁγίων πάντων ἐπὶ τὸ θυσιαστήριον τὸ χρυσοῦν τὸ ἐνώπιον τοῦ θρόνου.
+
+|TB (1917)
+|Veio outro anjo e parou diante do altar, tendo um turíbulo de ouro; e foi-lhe dado muito incenso para o ajuntar às orações de todos os santos sobre o altar de ouro, que estava diante do trono.
+
+|Tradução
+|[.trad-nossa]
+**E outro anjo veio e ficou de pé° junto ao altar, tendo turíbulo de ouro, e foram-lhe dados muitos incensos, para que ⸢os⸣ desse às orações de todos os [.enl.enl-w-santo.enl-disputa]#^3^santos^2^# sobre o altar, o de ouro, o que ⸢está⸣ diante do trono.**
+
+|Notas
+|
+. "Ficou de pé°": ἐστάθη, aoristo passivo de ἵστημι, com sentido ativo. Um ato, diante do estado de 8:2.
+. "Junto ao altar": ἐπί com o genitivo, que pode ser "sobre" ou "junto a". Na mesma frase, "sobre o altar" traduz ἐπί com o acusativo.
+. θυσιαστήριον, "altar": o de 6:9, debaixo do qual estão as almas dos degolados. Aqui é "o altar, o de ouro, o que ⸢está⸣ diante do trono", e de novo em 9:13.
+. λιβανωτός, "turíbulo": o vaso em que se queima o incenso. É da família de λίβανος, "olíbano", a resina aromática (18:13). Só aqui e em 8:5 no livro.
+. "Muitos incensos": θυμίαμα, "incenso", no plural, como em 5:8, "taças de ouro cheias de incensos, que são as orações dos santos" (ver a nota a <<trad-ap5-v8,5:8>>).
+. "Para que ⸢os⸣ desse às orações": o grego tem o futuro do indicativo depois de ἵνα (ver <<trad-ap8-9-gramatica,Construções que infringem a gramática>>), e não diz o objeto. O dativo "às orações" pode indicar que o incenso é dado às orações, ou que é dado com elas; o português "às orações" deixa as duas leituras.
+|===
+
+[[trad-ap8-v4]]
+[discrete]
+==== 8:4
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἀνέβη ὁ καπνὸς τῶν θυμιαμάτων ταῖς προσευχαῖς τῶν ἁγίων ἐκ χειρὸς τοῦ ἀγγέλου ἐνώπιον τοῦ θεοῦ.
+
+|TB (1917)
+|Subiu o fumo do incenso com as orações dos santos da mão do anjo diante de Deus.
+
+|Tradução
+|[.trad-nossa]
+**E subiu a fumaça dos incensos com as orações dos [.enl.enl-w-santo.enl-disputa]#^3^santos^2^#, da mão do anjo, diante de Deus.**
+
+|Notas
+|
+. "Com as orações": o mesmo dativo de 8:3, ταῖς προσευχαῖς, sem preposição. Pode ser "com as orações", ou "para as orações", isto é, em favor delas. O português precisa de uma preposição, e a nota mostra a outra leitura.
+. καπνός, "fumaça": volta em 9:2–3, 17–18, a fumaça do poço do abismo e das bocas dos cavalos; em 14:11; 18:9, 18; 19:3, a do tormento e do incêndio; e em 15:8, a que enche o santuário. A TB tem "fumo".
+|===
+
+[[trad-ap8-v5]]
+[discrete]
+==== 8:5
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ εἴληφεν ὁ ἄγγελος τὸν λιβανωτόν, καὶ ἐγέμισεν αὐτὸν ἐκ τοῦ πυρὸς τοῦ θυσιαστηρίου, καὶ ἔβαλεν εἰς τὴν γῆν· καὶ ἐγένοντο βρονταὶ καὶ φωναὶ καὶ ἀστραπαὶ καὶ σεισμός.
+
+|TB (1917)
+|O anjo tomou o turíbulo, e o encheu do fogo do altar e o lançou sobre a terra; e houve trovões, vozes, relâmpago e terremoto.
+
+|Tradução
+|[.trad-nossa]
+**E o anjo tomou o turíbulo, e encheu-o do fogo do altar, e lançou na terra; e aconteceram trovões, e vozes, e relâmpagos, e abalo.**
+
+|Notas
+|
+. "Tomou": εἴληφεν, perfeito, com valor narrativo (ver <<trad-ap8-9-tempos,Tempos e aspectos>>).
+. "E lançou na terra": o grego não diz o objeto (ver <<trad-ap8-9-passivos,Passivos e sujeitos e objetos não expressos>>). εἰς τὴν γῆν, "na terra" ou "para a terra". Cf. Ez 10:2, o homem vestido de linho que enche as mãos de brasas de entre os querubins e as espalha sobre a cidade.
+. "Trovões, e vozes, e relâmpagos, e abalo": a série de 4:5, "relâmpagos, e vozes, e trovões", saídos do trono, aqui com outra ordem e com o abalo (σεισμός; ver a nota a <<trad-ap6-v12,6:12>>). Volta em 11:19, com "saraiva grande", e em 16:18, com "abalo grande".
+|===
+
+[[trad-ap8-v6]]
+[discrete]
+==== 8:6
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ οἱ ἑπτὰ ἄγγελοι οἱ ἔχοντες τὰς ἑπτὰ σάλπιγγας ἡτοίμασαν αὑτοὺς ἵνα σαλπίσωσιν.
+
+|TB (1917)
+|Os sete anjos que tinham as sete trombetas prepararam-se para as fazer soar.
+
+|Tradução
+|[.trad-nossa]
+**E os sete anjos, os que tinham as sete trombetas, prepararam-se para que tocassem a trombeta.**
+
+|Notas
+|
+. "Prepararam-se": ἑτοιμάζω, "preparar", o verbo de 9:7, 15, os gafanhotos e os anjos "preparados".
+. "Tocassem a trombeta": σαλπίζω, um verbo só, da família de σάλπιγξ, "trombeta". O português precisa de verbo e objeto.
+|===
+
+[[trad-ap8-trombetas]]
+==== As quatro primeiras trombetas e a águia (8:7–13)
+
+[[trad-ap8-v7]]
+[discrete]
+==== 8:7
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ ὁ πρῶτος ἐσάλπισεν· καὶ ἐγένετο χάλαζα καὶ πῦρ μεμιγμένα ἐν αἵματι, καὶ ἐβλήθη εἰς τὴν γῆν· καὶ τὸ τρίτον τῆς γῆς κατεκάη, καὶ τὸ τρίτον τῶν δένδρων κατεκάη, καὶ πᾶς χόρτος χλωρὸς κατεκάη.
+
+|TB (1917)
+|Tocou o primeiro a trombeta. Seguiu-se saraiva e fogo, misturados com sangue, e foram lançados sobre a terra: foi queimada a terça parte da terra, e a terça parte das árvores, e toda a erva verde.
+
+|Tradução
+|[.trad-nossa]
+**E o primeiro tocou a trombeta; e aconteceu saraiva e fogo, [.enl.enl-w-mesclar.enl-disputa]#mesclados^1^# com sangue, e foi lançado na terra; e a terça ⸢parte⸣ da terra foi queimada, e a terça ⸢parte⸣ das árvores foi queimada, e toda erva verde foi queimada.**
+
+|Notas
+|
+. Cf. Êx 9:23–24, a sétima chaga do Egito: "Jeová enviou trovões e chuva de pedras, e fogo desceu à terra… e fogo misturado com a chuva de pedras" (TB). Ver o Esclarecimento ao fim do capítulo 9.
+. "Mesclados com sangue": μίγνυμι, "mesclar", distinto de κεράννυμι, "misturar" (14:10; 18:6); ἐν αἵματι, "em sangue". χάλαζα, "saraiva": volta em 11:19 e 16:21.
+. "Foi lançado": no singular; "saraiva e fogo" são lançados como uma coisa só. Sem agente.
+. "A terça ⸢parte⸣": τὸ τρίτον, "o terceiro", neutro, como "a quarta ⸢parte⸣" de 6:8. O português precisa de "parte".
+. "Foi queimada", três vezes: κατακαίω, "queimar", distinto de καίω, "arder" (8:8, 10).
+. "Toda erva verde": χλωρός, "verde", a cor do cavalo de 6:8. Em 9:4, aos gafanhotos é dito que não causem dano "à erva da terra, nem a coisa nenhuma verde". O texto não explica como a erva queimada aqui está ali de novo.
+|===
+
+[[trad-ap8-v8]]
+[discrete]
+==== 8:8
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ ὁ δεύτερος ἄγγελος ἐσάλπισεν· καὶ ὡς ὄρος μέγα πυρὶ καιόμενον ἐβλήθη εἰς τὴν θάλασσαν· καὶ ἐγένετο τὸ τρίτον τῆς θαλάσσης αἷμα,
+
+|TB (1917)
+|O segundo anjo tocou a trombeta. Foi lançado no mar um como grande monte ardendo de fogo; a terça parte do mar tornou-se em sangue,
+
+|Tradução
+|[.trad-nossa]
+**E o segundo anjo tocou a trombeta; e como monte grande ardendo em fogo foi lançado no mar; e a terça ⸢parte⸣ do mar tornou-se sangue,**
+
+|Notas
+|
+. "Como monte grande": ὡς, "como". O texto não diz que é um monte; diz que é como um monte. Cf. Jr 51:25, contra Babilônia: "ó monte destruidor… te tornarei em um monte queimado" (TB). RP não tem "em fogo".
+. "Tornou-se sangue": cf. Êx 7:20, "todas as águas que estavam no rio tornaram-se em sangue" (TB). Em 16:3, a segunda taça: o mar "tornou-se sangue como de morto".
+|===
+
+[[trad-ap8-v9]]
+[discrete]
+==== 8:9
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἀπέθανε τὸ τρίτον τῶν κτισμάτων τῶν ἐν τῇ θαλάσσῃ, τὰ ἔχοντα ψυχάς, καὶ τὸ τρίτον τῶν πλοίων διεφθάρησαν.
+
+|TB (1917)
+|e a terça parte das criaturas que estavam no mar, a saber, das que tinham vida, morreu, e a terça parte dos navios foi destruída.
+
+|Tradução
+|[.trad-nossa]
+**e morreu a terça ⸢parte⸣ das criaturas que ⸢estão⸣ no mar, as que têm almas, e a terça ⸢parte⸣ dos navios foram [.enl.enl-w-destruir.enl-disputa]#^1^destruídos^2^#.**
+
+|Notas
+|
+. κτίσμα, "criatura": como em 5:13, "toda criatura que ⸢está⸣ no céu, e sobre a terra… e sobre o mar".
+. "As que têm almas": τὰ ἔχοντα ψυχάς, no nominativo (ver <<trad-ap8-9-gramatica,Construções que infringem a gramática>>). ψυχή, "alma", é aqui o que faz viver; a mesma palavra das "almas dos degolados" de 6:9. Em 16:3, "toda alma de vida morreu, as ⸢coisas⸣ no mar". Cf. Êx 7:21, "Morreram os peixes que estavam no rio" (TB).
+. "Foram destruídos": o plural, com sujeito singular (ver <<trad-ap8-9-genero,Gênero e número>>); RP tem o singular. διαφθείρω, "destruir", volta em 11:18: "destruir os que destroem a terra".
+|===
+
+[[trad-ap8-v10]]
+[discrete]
+==== 8:10
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ ὁ τρίτος ἄγγελος ἐσάλπισεν· καὶ ἔπεσεν ἐκ τοῦ οὐρανοῦ ἀστὴρ μέγας καιόμενος ὡς λαμπάς, καὶ ἔπεσεν ἐπὶ τὸ τρίτον τῶν ποταμῶν καὶ ἐπὶ τὰς πηγὰς τῶν ὑδάτων.
+
+|TB (1917)
+|O terceiro anjo tocou a trombeta. Caiu do céu uma grande estrela, ardendo como um facho, e caiu sobre a terça parte dos rios, e sobre as fontes das águas.
+
+|Tradução
+|[.trad-nossa]
+**E o terceiro anjo tocou a trombeta; e caiu do céu estrela grande, ardendo como tocha, e caiu sobre a terça ⸢parte⸣ dos rios e sobre as fontes das águas.**
+
+|Notas
+|
+. "Caiu do céu estrela": em 6:13, "as estrelas do céu caíram sobre a terra"; em 9:1, João vê "uma estrela do céu caída na terra"; em 12:4, a cauda do dragão arrasta "a terça ⸢parte⸣ das estrelas do céu".
+. "Ardendo como tocha": καίω, "arder", e λαμπάς, "tocha", as palavras de 4:5, "sete tochas de fogo ardendo diante do trono".
+. "As fontes das águas": em 7:17, o cordeiro guia os que vêm da tribulação "a fontes de águas de vida". Em 14:7, Deus é o que fez "fontes de águas"; em 16:4, a terceira taça cai sobre "os rios e as fontes das águas".
+|===
+
+[[trad-ap8-v11]]
+[discrete]
+==== 8:11
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ τὸ ὄνομα τοῦ ἀστέρος λέγεται· ὁ Ἄψινθος. καὶ ἐγένετο τὸ τρίτον τῶν ὑδάτων εἰς ἄψινθον, καὶ πολλοὶ τῶν ἀνθρώπων ἀπέθανον ἐκ τῶν ὑδάτων, ὅτι ἐπικράνθησαν.
+
+|TB (1917)
+|A estrela é chamada Absinto. A terça parte das águas converteu-se em absinto, e muitos homens morreram pelas águas, porque elas se tornaram amargosas.
+
+|Tradução
+|[.trad-nossa]
+**E o nome da estrela diz-se: o Absinto. E a terça ⸢parte⸣ das águas tornou-se em absinto, e muitos dos homens morreram das águas, porque foram amargadas.**
+
+|Notas
+|
+. "O Absinto": ἄψινθος, a planta amarga, e a bebida que dela se faz. O nome tem artigo; Treg não o tem. É o nome da estrela, e logo depois a palavra é comum: "tornou-se em absinto".
+. Cf. Jr 9:15, "Eis que alimentarei a este povo com absinto, e lhe darei de beber água de fel" (TB), e 23:15, contra os profetas. O hebraico é לַעֲנָה (__laʿănāh__).
+. "Morreram das águas": ἐκ, "de", a causa. Nas trombetas anteriores morrem as criaturas do mar (8:9); aqui, pela primeira vez, os homens.
+. "Foram amargadas": πικραίνω, "amargar", no passivo, sem agente. Volta em 10:9–10: o livrinho "amargará o teu ventre".
+|===
+
+[[trad-ap8-v12]]
+[discrete]
+==== 8:12
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ ὁ τέταρτος ἄγγελος ἐσάλπισεν· καὶ ἐπλήγη τὸ τρίτον τοῦ ἡλίου καὶ τὸ τρίτον τῆς σελήνης καὶ τὸ τρίτον τῶν ἀστέρων, ἵνα σκοτισθῇ τὸ τρίτον αὐτῶν καὶ ἡ ἡμέρα μὴ φάνῃ τὸ τρίτον αὐτῆς, καὶ ἡ νὺξ ὁμοίως.
+
+|TB (1917)
+|O quarto anjo tocou a trombeta. Foi ferida a terça parte do sol, a terça parte da lua e a terça parte das estrelas, para que a terça parte deles se escurecesse, e faltasse a terça parte da luz do dia e do mesmo modo da noite.
+
+|Tradução
+|[.trad-nossa]
+**E o quarto anjo tocou a trombeta; e foi ferida a terça ⸢parte⸣ do sol, e a terça ⸢parte⸣ da lua, e a terça ⸢parte⸣ das estrelas, para que a terça ⸢parte⸣ deles se escurecesse, e o dia não brilhasse ⸢na⸣ terça ⸢parte⸣ dele, e a noite do mesmo modo.**
+
+|Notas
+|
+. "Foi ferida": πλήσσω, "ferir", só aqui no livro. É da família de πληγή, "chaga" (9:18, 20; ver a nota a <<trad-ap13-v3,13:3>>). O português não tem como mostrar o parentesco.
+. Cf. Êx 10:21–22, "para que haja trevas sobre a terra do Egito… e houve trevas espessas em toda a terra do Egito por três dias" (TB), e Jl 2:10, "o sol e a lua escurecem, e as estrelas retiram o seu resplandor" (TB). Em 6:12–13, no sexto selo, o sol se torna negro, a lua como sangue, e as estrelas caem.
+. "Para que se escurecesse": σκοτίζομαι, "escurecer-se", distinto de σκοτόομαι, "entenebrecer-se" (9:2; 16:10).
+. "E o dia não brilhasse ⸢na⸣ terça ⸢parte⸣ dele": φαίνω, "brilhar", o verbo de 1:16, "como o sol brilha". O texto não diz se o dia perde a terça parte da sua luz ou a terça parte das suas horas; as duas leituras ficam abertas. RP tem outra ordem, com o mesmo sentido.
+|===
+
+[[trad-ap8-v13]]
+[discrete]
+==== 8:13
+
+[.trad-voz]
+__Quem fala:__ João, que narra; depois, uma águia.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ εἶδον, καὶ ἤκουσα ἑνὸς ἀετοῦ πετομένου ἐν μεσουρανήματι λέγοντος φωνῇ μεγάλῃ· Οὐαὶ οὐαὶ οὐαὶ τοὺς κατοικοῦντας ἐπὶ τῆς γῆς ἐκ τῶν λοιπῶν φωνῶν τῆς σάλπιγγος τῶν τριῶν ἀγγέλων τῶν μελλόντων σαλπίζειν.
+
+|TB (1917)
+|Olhei, e ouvi uma águia que voava pelo meio do céu, dizendo com uma grande voz: Ai, ai, ai dos que habitam sobre a terra por causa das outras vozes da trombeta dos três anjos, que ainda têm de tocar!
+
+|Tradução
+|[.trad-nossa]
+**E vi, e ouvi uma águia voando no zênite, dizendo com voz grande: Ai, ai, ai dos que habitam sobre a terra, por causa das demais vozes da trombeta dos três anjos que estão para tocar a trombeta!**
+
+|Notas
+|
+. "Uma águia": ἑνὸς ἀετοῦ, "de uma águia"; εἷς, "um", como artigo indefinido. O quarto vivente é "semelhante a águia voando" (4:7). Em 12:14, à mulher são dadas "as duas asas da águia, a grande".
+. μεσουράνημα, "zênite": o ponto mais alto do céu, de onde a voz é ouvida por toda a terra. Volta em 14:6, o anjo "voando no zênite" com o evangelho eterno, e em 19:17. "Zênite" distingue a palavra de ἐν μέσῳ, "no meio".
+. "Ai, ai, ai": οὐαί, três vezes; e são três as trombetas que faltam. Em 9:12 e 11:14, os ais se contam: "o primeiro ai se foi", "o segundo ai se foi". Volta em 12:12 e, duas vezes cada, em 18:10, 16, 19.
+. "Dos que habitam sobre a terra": o acusativo (ver <<trad-ap8-9-gramatica,Construções que infringem a gramática>>). A expressão é a de 3:10; 6:10 (ver a nota a <<trad-ap6-v10,6:10>>).
+. "Das demais vozes": λοιπός, "demais", como em 2:24 e 9:20. "Que estão para tocar a trombeta": μέλλω, como em 6:11.
+|===
+
+[[trad-ap9-quinta]]
+==== A quinta trombeta: o poço do abismo (9:1–12)
+
+[[trad-ap9-v1]]
+[discrete]
+==== 9:1
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ ὁ πέμπτος ἄγγελος ἐσάλπισεν· καὶ εἶδον ἀστέρα ἐκ τοῦ οὐρανοῦ πεπτωκότα εἰς τὴν γῆν, καὶ ἐδόθη αὐτῷ ἡ κλεὶς τοῦ φρέατος τῆς ἀβύσσου·
+
+|TB (1917)
+|O quinto anjo tocou a trombeta. Vi uma estrela caída do céu na terra, e foi-lhe dada a chave do poço do abismo.
+
+|Tradução
+|[.trad-nossa]
+**E o quinto anjo tocou a trombeta; e vi uma estrela do céu caída na terra, e foi-lhe dada a chave do poço do abismo.**
+
+|Notas
+|
+. "Caída": πεπτωκότα, particípio perfeito (ver <<trad-ap8-9-tempos,Tempos e aspectos>>). O texto não diz quem é a estrela, nem quando caiu. Em 1:20, "as sete estrelas são anjos das sete igrejas"; em 20:1, um anjo desce do céu "tendo a chave do abismo". A TB tem "caída do céu na terra".
+. "Foi-lhe dada a chave": sem agente. κλείς, "chave", como em 1:18, "as chaves da morte e do Hades", e 3:7, "a chave de Davi".
+. φρέαρ, "poço", só neste capítulo. ἄβυσσος, "abismo", o lugar sem fundo: daí sobe a fera em 11:7 e 17:8; nele é lançado o dragão em 20:3. "O anjo do abismo" é o rei dos gafanhotos (9:11).
+|===
+
+[[trad-ap9-v2]]
+[discrete]
+==== 9:2
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἤνοιξεν τὸ φρέαρ τῆς ἀβύσσου, καὶ ἀνέβη καπνὸς ἐκ τοῦ φρέατος ὡς καπνὸς καμίνου μεγάλης, καὶ ἐσκοτώθη ὁ ἥλιος καὶ ὁ ἀὴρ ἐκ τοῦ καπνοῦ τοῦ φρέατος.
+
+|TB (1917)
+|Ele abriu o poço do abismo; do poço subiu um fumo como o fumo duma grande fornalha, e o sol e o ar escureceram-se com o fumo do poço.
+
+|Tradução
+|[.trad-nossa]
+**E abriu o poço do abismo, e subiu fumaça do poço como fumaça de fornalha grande, e entenebreceu-se o sol, e o ar, pela fumaça do poço.**
+
+|Notas
+|
+. "E abriu": o sujeito não é repetido (ver <<trad-ap8-9-passivos,Passivos e sujeitos e objetos não expressos>>).
+. "Como fumaça de fornalha grande": κάμινος, "fornalha", a palavra de 1:15 (ver a nota a <<trad-ap1-v15,1:15>>). Cf. Gn 19:28, sobre Sodoma, "o fumo da terra subia como o fumo duma fornalha", e Êx 19:18, no Sinai, "subiu o fumo, como o fumo duma fornalha" (TB). RP tem "fornalha ardente".
+. "Entenebreceu-se": σκοτόομαι, "entenebrecer-se", distinto de σκοτίζομαι, "escurecer-se" (8:12). Volta em 16:10, "o seu reino ficou entenebrecido". Treg e RP têm aqui σκοτίζομαι. ἀήρ, "ar": também em 16:17.
+|===
+
+[[trad-ap9-v3]]
+[discrete]
+==== 9:3
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἐκ τοῦ καπνοῦ ἐξῆλθον ἀκρίδες εἰς τὴν γῆν, καὶ ἐδόθη αὐταῖς ἐξουσία ὡς ἔχουσιν ἐξουσίαν οἱ σκορπίοι τῆς γῆς.
+
+|TB (1917)
+|Do fumo saíram gafanhotos para a terra; e foi-lhes dado poder como têm poder os escorpiões da terra.
+
+|Tradução
+|[.trad-nossa]
+**E da fumaça saíram gafanhotos para a terra, e foi-lhes dado [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^#, como têm domínio os escorpiões da terra.**
+
+|Notas
+|
+. ἀκρίς, "gafanhoto". Cf. Êx 10:12–15, a oitava chaga do Egito, e Jl 1–2. Ver o Esclarecimento ao fim do capítulo.
+. "Foi-lhes dado domínio": ἐξουσία, "domínio", a palavra de 6:8 e de 13:5, 7, como o aramaico שָׁלְטָן de Dn 7:6. Aqui é o que os escorpiões "têm": o poder de causar dano, que os vv. 5 e 10 dizem qual é. O português "domínio" é forte para os escorpiões; a palavra se conserva porque o texto a repete nos vv. 10 e 19, e porque o que é dado aos gafanhotos é o que é dado aos outros no livro.
+|===
+
+[[trad-ap9-v4]]
+[discrete]
+==== 9:4
+
+[.trad-voz]
+__Quem fala:__ João, que narra; a ordem dada aos gafanhotos vem em discurso indireto.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἐρρέθη αὐταῖς ἵνα μὴ ἀδικήσουσιν τὸν χόρτον τῆς γῆς οὐδὲ πᾶν χλωρὸν οὐδὲ πᾶν δένδρον, εἰ μὴ τοὺς ἀνθρώπους οἵτινες οὐκ ἔχουσι τὴν σφραγῖδα τοῦ θεοῦ ἐπὶ τῶν μετώπων.
+
+|TB (1917)
+|Foi-lhes ordenado que não fizessem dano à erva da terra, nem a qualquer coisa verde, nem a árvore alguma, mas somente àqueles homens que não têm o selo de Deus nas suas testas.
+
+|Tradução
+|[.trad-nossa]
+**E foi-lhes dito que não causassem dano à erva da terra, nem a coisa nenhuma verde, nem a árvore nenhuma, senão aos homens que não têm o selo de Deus sobre as frontes.**
+
+|Notas
+|
+. "Foi-lhes dito": ἐρρέθη, sem agente, como em 6:11.
+. "Que não causassem dano": ἀδικέω, "causar dano", o verbo de 7:2–3, "não causeis dano à terra, nem ao mar, nem às árvores, até que selemos os servos do nosso Deus sobre as suas frontes". O grego tem o futuro do indicativo depois de ἵνα (ver <<trad-ap8-9-gramatica,Construções que infringem a gramática>>).
+. "À erva da terra, nem a coisa nenhuma verde": ver a nota a 8:7.
+. "Senão aos homens": εἰ μή, "senão". A erva, o verde, as árvores e os homens são todos objeto do mesmo verbo.
+. "O selo de Deus sobre as frontes": o de 7:2–3. RP tem "as suas frontes".
+|===
+
+[[trad-ap9-v5]]
+[discrete]
+==== 9:5
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἐδόθη αὐτοῖς ἵνα μὴ ἀποκτείνωσιν αὐτούς, ἀλλ’ ἵνα βασανισθήσονται μῆνας πέντε· καὶ ὁ βασανισμὸς αὐτῶν ὡς βασανισμὸς σκορπίου, ὅταν παίσῃ ἄνθρωπον.
+
+|TB (1917)
+|Foi-lhes permitido, não que os matassem, mas somente que os atormentassem cinco meses; e o seu tormento era como o tormento do escorpião, quando fere ao homem.
+
+|Tradução
+|[.trad-nossa]
+**E foi-lhes dado que não os matassem, mas que fossem atormentados cinco meses; e o tormento deles ⸢é⸣ como tormento de escorpião, quando pica um homem.**
+
+|Notas
+|
+. "Foi-lhes dado": αὐτοῖς no masculino (ver <<trad-ap8-9-genero,Gênero e número>>).
+. "Que não os matassem, mas que fossem atormentados": os gafanhotos não matam; os homens são atormentados, no passivo, sem agente. O grego tem o futuro do indicativo depois do segundo ἵνα; RP tem o subjuntivo.
+. βασανίζω, βασανισμός, "atormentar", "tormento": voltam em 11:10, os que habitam sobre a terra "atormentados" pelos dois profetas; 12:2, a mulher "atormentada para dar à luz"; 14:10–11; 18:7, 10, 15; 20:10.
+. "Cinco meses": também no v. 10. O texto não explica o número.
+. "Pica": παίω, "golpear", só aqui no livro. Dito do escorpião, é a picada.
+|===
+
+[[trad-ap9-v6]]
+[discrete]
+==== 9:6
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἐν ταῖς ἡμέραις ἐκείναις ζητήσουσιν οἱ ἄνθρωποι τὸν θάνατον καὶ οὐ μὴ εὑρήσουσιν αὐτόν, καὶ ἐπιθυμήσουσιν ἀποθανεῖν καὶ φεύγει ὁ θάνατος ἀπ’ αὐτῶν.
+
+|TB (1917)
+|Naqueles dias os homens procurarão a morte, e não a acharão; desejarão morrer, mas a morte foge deles.
+
+|Tradução
+|[.trad-nossa]
+**E naqueles dias os homens procurarão a morte, e de modo nenhum a acharão; e desejarão morrer, e a morte foge deles.**
+
+|Notas
+|
+. "Naqueles dias": a única vez em que o livro diz assim. O futuro interrompe a narrativa no aoristo: o que João vê se torna anúncio.
+. "De modo nenhum a acharão": οὐ μή com o futuro (ver <<tsa-ap-vocabulario,O vocabulário fixo>>).
+. "Foge": o presente (ver <<trad-ap8-9-tempos,Tempos e aspectos>>). RP tem o futuro, "fugirá". φεύγω, "fugir", volta em 12:6, a mulher que foge para o deserto, e em 16:20; 20:11.
+|===
+
+[[trad-ap9-v7]]
+[discrete]
+==== 9:7
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ τὰ ὁμοιώματα τῶν ἀκρίδων ὅμοια ἵπποις ἡτοιμασμένοις εἰς πόλεμον, καὶ ἐπὶ τὰς κεφαλὰς αὐτῶν ὡς στέφανοι ὅμοιοι χρυσῷ, καὶ τὰ πρόσωπα αὐτῶν ὡς πρόσωπα ἀνθρώπων,
+
+|TB (1917)
+|As figuras dos gafanhotos eram semelhantes a cavalos preparados para a guerra; sobre as suas cabeças tinham umas como coroas semelhantes ao ouro, e os seus rostos eram como rostos de homens,
+
+|Tradução
+|[.trad-nossa]
+**E as semelhanças dos gafanhotos ⸢eram⸣ semelhantes a cavalos preparados para a guerra, e sobre as suas cabeças, como coroas semelhantes a [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#, e os seus rostos, como rostos de homens,**
+
+|Notas
+|
+. "As semelhanças… semelhantes": ὁμοίωμα, "semelhança", só aqui no livro, é da família de ὅμοιος, "semelhante". A descrição dos vv. 7–10 se faz quase toda por comparações: "semelhantes", "como".
+. Cf. Jl 2:4, "A sua aparência é como a aparência de cavalos; e como cavaleiros, assim correm" (TB). Em Joel, os gafanhotos são "um povo grande e poderoso" que vem contra a terra (Jl 2:2).
+. "Preparados para a guerra": ἑτοιμάζω (ver a nota a 8:6). πόλεμος, "guerra", como em 9:9; 11:7; 12:7.
+. "Como coroas semelhantes a ouro": não são coroas de ouro; são como coroas, e semelhantes a ouro. RP tem "coroas de ouro". στέφανος, "coroa", como em 4:4; 6:2.
+. "Rostos de homens": ἄνθρωπος, "homem", o ser humano.
+|===
+
+[[trad-ap9-v8]]
+[discrete]
+==== 9:8
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ εἶχον τρίχας ὡς τρίχας γυναικῶν, καὶ οἱ ὀδόντες αὐτῶν ὡς λεόντων ἦσαν,
+
+|TB (1917)
+|tinham os cabelos como os cabelos das mulheres, e os seus dentes eram como os dentes dos leões;
+
+|Tradução
+|[.trad-nossa]
+**e tinham cabelos como cabelos de mulheres, e os seus dentes eram como de leões,**
+
+|Notas
+|
+. θρίξ, "cabelo", como em 1:14.
+. "Como de leões": cf. Jl 1:6, do povo que sobe contra a terra: "os seus dentes são dentes de leão" (שִׁנָּיו שִׁנֵּי אַרְיֵה). Em 9:17, as cabeças dos cavalos são "como cabeças de leões". O primeiro vivente é "semelhante a leão" (4:7), e em 5:5 "venceu o leão da tribo de Judá"; em 13:2, a fera tem "a boca como boca de leão".
+|===
+
+[[trad-ap9-v9]]
+[discrete]
+==== 9:9
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ εἶχον θώρακας ὡς θώρακας σιδηροῦς, καὶ ἡ φωνὴ τῶν πτερύγων αὐτῶν ὡς φωνὴ ἁρμάτων ἵππων πολλῶν τρεχόντων εἰς πόλεμον·
+
+|TB (1917)
+|e tinham couraças como couraças de ferro, e o estrondo das suas asas era como o estrondo de carros de muitos cavalos que correm ao combate.
+
+|Tradução
+|[.trad-nossa]
+**e tinham couraças como couraças de ferro, e a voz das suas asas ⸢era⸣ como voz de carros de muitos cavalos correndo para a guerra.**
+
+|Notas
+|
+. θώραξ, "couraça": a armadura do peito. Volta em 9:17.
+. "A voz das suas asas": φωνή, "voz", é também o som, como em 1:15, "a sua voz, como voz de muitas águas". A TB tem "o estrondo". Cf. Jl 2:5, "Saltam como o estrondo de carros sobre os cumes dos montes" (TB).
+. ἅρμα, "carro": o carro de guerra. Só aqui no livro.
+|===
+
+[[trad-ap9-v10]]
+[discrete]
+==== 9:10
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἔχουσιν οὐρὰς ὁμοίας σκορπίοις καὶ κέντρα, καὶ ἐν ταῖς οὐραῖς αὐτῶν ἡ ἐξουσία αὐτῶν ἀδικῆσαι τοὺς ἀνθρώπους μῆνας πέντε.
+
+|TB (1917)
+|Têm caudas semelhantes às dos escorpiões, e aguilhões; e nas suas caudas acha-se o seu poder de fazer dano aos homens cinco meses.
+
+|Tradução
+|[.trad-nossa]
+**e têm caudas semelhantes a escorpiões, e aguilhões; e nas suas caudas ⸢está⸣ o seu [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# de causar dano aos homens cinco meses.**
+
+|Notas
+|
+. "Têm": o presente, depois dos imperfeitos dos vv. 8–9 (ver <<trad-ap8-9-tempos,Tempos e aspectos>>).
+. "Caudas semelhantes a escorpiões": o grego compara as caudas com os próprios escorpiões, e não com as caudas deles. A construção é breve, e o sentido, claro; o português a admite. Também em 9:19, "caudas semelhantes a serpentes".
+. κέντρον, "aguilhão": a ponta que fere.
+. "O seu domínio de causar dano": ver a nota ao v. 3. RP tem "têm domínio".
+|===
+
+[[trad-ap9-v11]]
+[discrete]
+==== 9:11
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+ἔχουσιν ἐπ’ αὐτῶν βασιλέα τὸν ἄγγελον τῆς ἀβύσσου· ὄνομα αὐτῷ Ἑβραϊστὶ Ἀβαδδών καὶ ἐν τῇ Ἑλληνικῇ ὄνομα ἔχει Ἀπολλύων.
+
+|TB (1917)
+|Eles têm sobre si como rei o anjo do abismo, chamado em hebraico Abadom, e em grego Apoliom.
+
+|Tradução
+|[.trad-nossa]
+**Têm sobre eles por rei o anjo do abismo; o seu nome, em hebraico, ⸢é⸣ Abadom, e no grego tem por nome Apoliom.**
+
+|Notas
+|
+. "O anjo do abismo": ver a nota ao v. 1. O texto não diz se é a estrela do v. 1.
+. Ἀβαδδών, "Abadom": o hebraico אֲבַדּוֹן (__ʾăbaddôn__), da raiz de "perecer", a perdição, o lugar dos mortos. Está cinco vezes no Antigo Testamento, sempre ao lado do Seol ou da morte (Jó 26:6; 28:22; 31:12; Sl 88:11 [heb. 88:12]; Pv 15:11). Jó 26:6: "O Cheol está nu diante dele, E Abadom não tem o que lhe cubra" (TB).
+. Ἀπολλύων, "Apoliom": o que faz perecer, da família de ἀπόλλυμι, "perder", "fazer perecer" (18:14). Não é tradução literal de Abadom: o hebraico nomeia o lugar, e o grego, quem age. Ἑβραϊστί, "em hebraico", volta em 16:16.
+. "No grego": τῇ Ἑλληνικῇ, no feminino, subentendida a língua. RP tem outra ordem no começo do versículo, "tendo sobre eles um rei".
+|===
+
+[[trad-ap9-v12]]
+[discrete]
+==== 9:12
+
+[.trad-voz]
+__Quem fala:__ João, que narra, ou a voz da águia de 8:13; o texto não diz.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Ἡ οὐαὶ ἡ μία ἀπῆλθεν· ἰδοὺ ἔρχεται ἔτι δύο οὐαὶ μετὰ ταῦτα.
+
+|TB (1917)
+|O primeiro ai já passou; eis que vêm ainda dois ais depois destas coisas.
+
+|Tradução
+|[.trad-nossa]
+**O primeiro ai se foi; eis que vêm ainda dois ais depois destas coisas.**
+
+|Notas
+|
+. "O primeiro ai": o grego diz "o ai, o um" (ἡ οὐαὶ ἡ μία), com o numeral cardinal em lugar do ordinal, como o hebraico em Gn 1:5, יוֹם אֶחָד, "dia um". Em 11:14 vem o ordinal, "o segundo ai". οὐαί recebe o artigo feminino (ver <<trad-ap8-9-genero,Gênero e número>>).
+. "Se foi": ἀπέρχομαι, "ir-se", como em 11:14 e em 21:1, 4, "o primeiro céu e a primeira terra se foram".
+. "Eis que vêm": o verbo está no singular (ver <<trad-ap8-9-genero,Gênero e número>>).
+. "Depois destas coisas": μετὰ ταῦτα, como em 4:1; 7:9.
+|===
+
+[[trad-ap9-sexta]]
+==== A sexta trombeta: os anjos do Eufrates (9:13–21)
+
+[[trad-ap9-v13]]
+[discrete]
+==== 9:13
+
+[.trad-voz]
+__Quem fala:__ João, que narra; depois, uma voz dos chifres do altar.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ ὁ ἕκτος ἄγγελος ἐσάλπισεν· καὶ ἤκουσα φωνὴν μίαν ἐκ τῶν κεράτων τοῦ θυσιαστηρίου τοῦ χρυσοῦ τοῦ ἐνώπιον τοῦ θεοῦ,
+
+|TB (1917)
+|O sexto anjo tocou a trombeta. Ouvi uma voz que saía dos quatro chifres do altar de ouro, que está diante de Deus,
+
+|Tradução
+|[.trad-nossa]
+**E o sexto anjo tocou a trombeta; e ouvi uma voz dos chifres do altar, o de ouro, o que ⸢está⸣ diante de Deus,**
+
+|Notas
+|
+. "Uma voz": φωνὴν μίαν, com o numeral εἷς, "um". Pode ser só o indefinido, "uma voz", como em 8:13, ou "uma só voz", saída dos chifres.
+. "Dos chifres do altar": RP e NA28 têm "dos quatro chifres"; WH, Treg e NIV não têm "quatro". κέρας, "chifre": as pontas nos cantos do altar.
+. "O altar, o de ouro, o que ⸢está⸣ diante de Deus": o de 8:3, sobre o qual foram dadas as orações dos santos.
+|===
+
+[[trad-ap9-v14]]
+[discrete]
+==== 9:14
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+λέγοντα τῷ ἕκτῳ ἀγγέλῳ, ὁ ἔχων τὴν σάλπιγγα· Λῦσον τοὺς τέσσαρας ἀγγέλους τοὺς δεδεμένους ἐπὶ τῷ ποταμῷ τῷ μεγάλῳ Εὐφράτῃ.
+
+|TB (1917)
+|a qual dizia ao sexto anjo que tinha a trombeta: Solta os quatro anjos que estão atados junto ao grande rio Eufrates.
+
+|Tradução
+|[.trad-nossa]
+**dizendo ao sexto anjo, o que tinha a trombeta: Desata os quatro anjos, os atados junto ao rio, o grande, Eufrates.**
+
+|Notas
+|
+. "Dizendo… o que tinha": as duas infrações de concordância (ver <<trad-ap8-9-gramatica,Construções que infringem a gramática>>).
+. "Desata": λύω, "desatar", o verbo de 5:2, "desatar os seus selos", e de 1:5, "nos desatou dos nossos pecados". Em 20:3, 7, Satanás "será desatado" depois dos mil anos. δέω, "atar": em 20:2, o anjo "atou" o dragão.
+. "Os quatro anjos": o artigo os apresenta como conhecidos. Em 7:1, quatro anjos estão de pé° sobre os quatro cantos da terra, retendo os quatro ventos; o texto não diz se são os mesmos.
+. "Junto ao rio, o grande, Eufrates": ἐπί com o dativo. O grego repete o artigo, e a tradução também. Volta em 16:12, a sexta taça.
+|===
+
+[[trad-ap9-v15]]
+[discrete]
+==== 9:15
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἐλύθησαν οἱ τέσσαρες ἄγγελοι οἱ ἡτοιμασμένοι εἰς τὴν ὥραν καὶ ἡμέραν καὶ μῆνα καὶ ἐνιαυτόν, ἵνα ἀποκτείνωσιν τὸ τρίτον τῶν ἀνθρώπων.
+
+|TB (1917)
+|Foram soltos os quatros anjos que haviam sido preparados para a hora e dia e mês e ano, a fim de matarem a terça parte dos homens.
+
+|Tradução
+|[.trad-nossa]
+**E foram desatados os quatro anjos, os preparados para a hora, e dia, e mês, e ano, para que matassem a terça ⸢parte⸣ dos homens.**
+
+|Notas
+|
+. "Foram desatados": sem agente.
+. "Os preparados para a hora, e dia, e mês, e ano": um só artigo para os quatro termos. Não são quatro prazos, mas um momento só, marcado até a hora. RP repete "para o".
+. "Para que matassem a terça ⸢parte⸣ dos homens": os gafanhotos não podiam matar (9:5); estes anjos, sim.
+|===
+
+[[trad-ap9-v16]]
+[discrete]
+==== 9:16
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ὁ ἀριθμὸς τῶν στρατευμάτων τοῦ ἱππικοῦ δισμυριάδες μυριάδων· ἤκουσα τὸν ἀριθμὸν αὐτῶν.
+
+|TB (1917)
+|O número das tropas de cavalaria era de duas miríades de miríades; eu ouvi o número deles.
+
+|Tradução
+|[.trad-nossa]
+**E o número dos exércitos da cavalaria ⸢era⸣ duas miríades de miríades; ouvi o número deles.**
+
+|Notas
+|
+. στράτευμα, "exército", e ἱππικόν, "cavalaria", só aqui no livro; στράτευμα volta em 19:14, 19. RP tem "do cavalo".
+. "Duas miríades de miríades": μυριάς, "miríade", dez mil. "Miríades de miríades" está em 5:11, na volta do trono, e em Dn 7:10 (ver <<trad-dn7-v10,7:10>> de Daniel). Treg tem "duas miríades", em duas palavras; RP, "miríades de miríades", sem "duas".
+. "Ouvi o número deles": como em 7:4, "ouvi o número dos selados". João ouve o número, e no versículo seguinte vê.
+|===
+
+[[trad-ap9-v17]]
+[discrete]
+==== 9:17
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ οὕτως εἶδον τοὺς ἵππους ἐν τῇ ὁράσει καὶ τοὺς καθημένους ἐπ’ αὐτῶν, ἔχοντας θώρακας πυρίνους καὶ ὑακινθίνους καὶ θειώδεις· καὶ αἱ κεφαλαὶ τῶν ἵππων ὡς κεφαλαὶ λεόντων, καὶ ἐκ τῶν στομάτων αὐτῶν ἐκπορεύεται πῦρ καὶ καπνὸς καὶ θεῖον.
+
+|TB (1917)
+|Vi assim na visão os cavalos, e os que estavam montados sobre eles, os quais tinham couraças de fogo, de jacinto e de enxofre; as cabeças dos cavalos eram como as cabeças de leões, e das suas bocas saíam fogo, fumo e enxofre.
+
+|Tradução
+|[.trad-nossa]
+**E assim vi, na vista, os cavalos e os que estão sentados sobre eles, tendo couraças de fogo, e de jacinto, e de enxofre; e as cabeças dos cavalos ⸢eram⸣ como cabeças de leões, e das suas bocas sai fogo, e fumaça, e enxofre.**
+
+|Notas
+|
+. "Na vista": ὅρασις, "vista", a palavra de 4:3, "semelhante, à vista, a pedra de jaspe". Aqui é o que João vê, a visão. "Assim" anuncia a descrição que segue.
+. "Os que estão sentados sobre eles": κάθημαι, como em 6:2–8.
+. "Tendo couraças": o particípio pode se referir aos que estão sentados, aos cavalos, ou a ambos; o português deixa as três leituras.
+. "De fogo, e de jacinto, e de enxofre": o grego tem três adjetivos (πύρινος, ὑακίνθινος, θειώδης), só aqui no livro, que podem designar a matéria ou a cor: o vermelho do fogo, o azul-escuro do jacinto, o amarelo do enxofre. Logo depois, os substantivos: "fogo, e fumaça, e enxofre". O português, com "de", não mostra a diferença entre o adjetivo e o substantivo. πύρινος é distinto de πυρρός, "cor de fogo" (6:4; 12:3). ὑάκινθος, "jacinto", é uma das pedras do muro em 21:20.
+. "Sai": o singular, para os três sujeitos, e o presente (ver <<trad-ap8-9-tempos,Tempos e aspectos>>). θεῖον, "enxofre": volta com o fogo em 14:10; 19:20; 20:10; 21:8, "o lago de fogo e enxofre". ἐκπορεύομαι, "sair", como em 1:16, "da sua boca saindo um gládio".
+|===
+
+[[trad-ap9-v18]]
+[discrete]
+==== 9:18
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+ἀπὸ τῶν τριῶν πληγῶν τούτων ἀπεκτάνθησαν τὸ τρίτον τῶν ἀνθρώπων, ἐκ τοῦ πυρὸς καὶ τοῦ καπνοῦ καὶ τοῦ θείου τοῦ ἐκπορευομένου ἐκ τῶν στομάτων αὐτῶν.
+
+|TB (1917)
+|Por estas três pragas: pelo fogo, pelo fumo e pelo enxofre, que saíam das suas bocas, foi morta a terça parte dos homens.
+
+|Tradução
+|[.trad-nossa]
+**Por estas três chagas foram mortos a terça ⸢parte⸣ dos homens, pelo fogo, e pela fumaça, e pelo enxofre que sai das suas bocas.**
+
+|Notas
+|
+. πληγή, "chaga": ver a nota a <<trad-ap13-v3,13:3>>. É a primeira vez que a palavra designa o que cai sobre a terra; volta em 11:6; 15:1, 6, 8; 16:9, 21; 18:4, 8; 21:9; 22:18.
+. "Foram mortos": o plural com sujeito singular (ver <<trad-ap8-9-genero,Gênero e número>>), sem agente.
+. "Que sai": o particípio singular, de novo para os três.
+|===
+
+[[trad-ap9-v19]]
+[discrete]
+==== 9:19
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+ἡ γὰρ ἐξουσία τῶν ἵππων ἐν τῷ στόματι αὐτῶν ἐστιν καὶ ἐν ταῖς οὐραῖς αὐτῶν· αἱ γὰρ οὐραὶ αὐτῶν ὅμοιαι ὄφεσιν, ἔχουσαι κεφαλάς, καὶ ἐν αὐταῖς ἀδικοῦσιν.
+
+|TB (1917)
+|Pois o poder dos cavalos está nas suas bocas, e nas suas caudas; porque as suas caudas são semelhantes a serpentes, e têm cabeças; e com elas causam dano.
+
+|Tradução
+|[.trad-nossa]
+**Porque o [.enl.enl-w-dominio.enl-disputa]#^3^domínio^2^# dos cavalos está na boca deles e nas suas caudas; porque as suas caudas ⸢são⸣ semelhantes a serpentes, tendo cabeças, e com elas causam dano.**
+
+|Notas
+|
+. "O domínio": ver a nota ao v. 3. "Na boca deles": o singular, como em 1:16; 2:16.
+. "Semelhantes a serpentes": a construção do v. 10. RP tem "a ⸢caudas⸣ de serpentes". ὄφις, "serpente", volta em 12:9, "a serpente, a antiga", e em 12:14–15; 20:2.
+. "Tendo cabeças, e com elas causam dano": "elas" pode ser as cabeças ou as caudas.
+|===
+
+[[trad-ap9-v20]]
+[discrete]
+==== 9:20
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ οἱ λοιποὶ τῶν ἀνθρώπων, οἳ οὐκ ἀπεκτάνθησαν ἐν ταῖς πληγαῖς ταύταις, οὐδὲ μετενόησαν ἐκ τῶν ἔργων τῶν χειρῶν αὐτῶν, ἵνα μὴ προσκυνήσουσιν τὰ δαιμόνια καὶ τὰ εἴδωλα τὰ χρυσᾶ καὶ τὰ ἀργυρᾶ καὶ τὰ χαλκᾶ καὶ τὰ λίθινα καὶ τὰ ξύλινα, ἃ οὔτε βλέπειν δύνανται οὔτε ἀκούειν οὔτε περιπατεῖν,
+
+|TB (1917)
+|Os outros homens que não foram mortos por estas pragas, não se arrependeram das obras das suas mãos, para que não adorassem aos demônios, e aos ídolos de ouro, de prata, de cobre, de pedra e de pau, que nem podem ver, nem ouvir, nem andar;
+
+|Tradução
+|[.trad-nossa]
+**E os demais dos homens, que não foram mortos por estas chagas, nem se arrependeram das obras das suas mãos, para que não se prostrassem diante dos demônios e dos ídolos de ouro, e de prata, e de bronze, e de pedra, e de lenho, que nem podem ver, nem ouvir, nem andar;**
+
+|Notas
+|
+. "Os demais dos homens": os dois terços que restam (9:15, 18). λοιπός, "demais", como em 8:13.
+. "Nem se arrependeram": οὐδέ, "nem", como se esperasse que se arrependessem ao menos depois disso. É a leitura de NA28; WH e RP têm οὐ, "não se arrependeram"; Treg tem οὔτε. μετανοέω, "arrepender-se", o verbo das cartas (2:5, 16, 21–22; 3:3, 19) e de 16:9, 11.
+. "Das obras das suas mãos": ἔργον, "obra". "Para que não se prostrassem": o futuro do indicativo depois de ἵνα (ver <<trad-ap8-9-gramatica,Construções que infringem a gramática>>). O ἵνα pode indicar o fim do arrependimento que não houve, ou a consequência: continuam a prostrar-se. προσκυνέω, "prostrar-se diante de", o verbo de 13:4, 8, 12, 15.
+. δαιμόνιον, "demônio": volta em 16:14, "espíritos de demônios", e 18:2.
+. "De ouro, e de prata, e de bronze, e de pedra, e de lenho, que nem podem ver, nem ouvir, nem andar": cf. Dn 5:23, "os deuses de prata e de ouro, de bronze, de ferro, de lenho e de pedra, que não veem, e não ouvem, e não conhecem, louvaste" (ver <<trad-dn5-v23,5:23>> de Daniel; também 5:4), e Sl 115:4–7, "Os ídolos deles são prata e ouro… Têm olhos, mas não vêem; Têm ouvidos, mas não ouvem… Têm pés, mas não andam" (TB). "Bronze" é a palavra de Daniel 2 para o metal da imagem (ver a nota a <<trad-dn2-v32,2:32>> de Daniel); a TB tem "cobre". ξύλινος, "de lenho", é da família de ξύλον, "lenho" (2:7; 22:2).
+. "Podem": o plural (ver <<trad-ap8-9-genero,Gênero e número>>).
+|===
+
+[[trad-ap9-v21]]
+[discrete]
+==== 9:21
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ οὐ μετενόησαν ἐκ τῶν φόνων αὐτῶν οὔτε ἐκ τῶν φαρμάκων αὐτῶν οὔτε ἐκ τῆς πορνείας αὐτῶν οὔτε ἐκ τῶν κλεμμάτων αὐτῶν.
+
+|TB (1917)
+|e não se arrependeram dos seus homicídios, nem das suas feitiçarias, nem da sua fornicação, nem dos seus furtos.
+
+|Tradução
+|[.trad-nossa]
+**e não se arrependeram dos seus homicídios, nem dos seus feitiços, nem da sua prostituição, nem dos seus furtos.**
+
+|Notas
+|
+. φόνος, "homicídio", e κλέμμα, "furto", só aqui no livro.
+. "Feitiços": φάρμακον, a droga, a poção, o feitiço. Treg e RP têm φαρμακεία, "feitiçaria", a palavra de 18:23, "pela tua feitiçaria foram extraviadas todas as nações". Da mesma família, φάρμακος, "feiticeiro" (21:8; 22:15).
+. πορνεία, "prostituição", como em 2:21, "e não quer arrepender-se da sua prostituição".
+. Nas cartas, o "arrepende-te" é dirigido às igrejas (2:5, 16; 3:3, 19). Aqui e em 16:9, 11, o texto diz que os homens não se arrependeram.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: As trombetas, o Egito e Joel
+****
+Várias trombetas retomam as chagas do Egito, e a quinta, os gafanhotos de Joel. As palavras lado a lado:
+
+[cols="1,2",options="header"]
+|===
+|Apocalipse 8–9 |Êxodo e Joel (TB)
+|"saraiva e fogo, mesclados com sangue… e toda erva verde foi queimada" (8:7) |"Jeová enviou trovões e chuva de pedras, e fogo desceu à terra… fogo misturado com a chuva de pedras… a chuva de pedras feriu toda a erva do campo" (Êx 9:23–25)
+|"a terça ⸢parte⸣ do mar tornou-se sangue, e morreu a terça ⸢parte⸣ das criaturas que ⸢estão⸣ no mar" (8:8–9) |"todas as águas que estavam no rio tornaram-se em sangue. Morreram os peixes que estavam no rio" (Êx 7:20–21)
+|"foi ferida a terça ⸢parte⸣ do sol… para que se escurecesse" (8:12) |"para que haja trevas sobre a terra do Egito… e houve trevas espessas em toda a terra do Egito por três dias" (Êx 10:21–22); "o sol e a lua escurecem, e as estrelas retiram o seu resplandor" (Jl 2:10)
+|"e da fumaça saíram gafanhotos para a terra" (9:3) |"para que subam os gafanhotos sobre a terra do Egito e comam toda a erva" (Êx 10:12); "cobriram a face de toda a terra, de modo que a terra se escureceu" (Êx 10:15)
+|"as semelhanças dos gafanhotos ⸢eram⸣ semelhantes a cavalos preparados para a guerra" (9:7) |"A sua aparência é como a aparência de cavalos; e como cavaleiros, assim correm" (Jl 2:4)
+|"a voz das suas asas ⸢era⸣ como voz de carros de muitos cavalos" (9:9) |"Saltam como o estrondo de carros sobre os cumes dos montes" (Jl 2:5)
+|===
+
+Há também diferenças. No Egito, a chuva de pedras fere "toda a erva do campo", e os gafanhotos comem o que ela deixou (Êx 10:12); no Apocalipse, os gafanhotos são proibidos de causar dano à erva e ferem só os homens que não têm o selo de Deus (9:4). No Egito, as chagas caem sobre toda a terra; aqui, cada uma das quatro primeiras sobre a terça ⸢parte⸣. E no fim do Egito vem a saída do povo; aqui, o texto diz que os demais homens não se arrependeram (9:20–21).
+
+Já se leram as trombetas como acontecimentos de uma época determinada, como uma sequência que se repete ao longo da história, ou como figuras do juízo, à maneira das chagas do Egito. As quatro primeiras e as duas seguintes também já foram lidas como um paralelo das sete taças do capítulo 16, que atingem a terra, o mar, os rios e as fontes, o sol, o trono da fera, e o Eufrates.
+****

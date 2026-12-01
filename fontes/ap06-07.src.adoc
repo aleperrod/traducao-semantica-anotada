@@ -1,0 +1,1095 @@
+[[tsa-ap6-7]]
+== Apocalipse 6–7
+
+[[trad-ap6-7-divisao]]
+=== A Divisão do Texto e as Vozes
+
+O cordeiro abre seis dos sete selos do livro de 5:1. O sétimo só se abre em 8:1. Entre o sexto e o sétimo, o capítulo 7 traz duas visões:
+
+. **6:1–8**, os quatro primeiros selos: a cada um, um vivente diz "Vem", e sai um cavalo com quem está sentado sobre ele;
+. **6:9–11**, o quinto selo: as almas debaixo do altar;
+. **6:12–17**, o sexto selo: o abalo, o sol, a lua, as estrelas e o céu; os habitantes da terra se escondem;
+. **7:1–8**, os quatro anjos que retêm os ventos, e os selados das doze tribos;
+. **7:9–17**, a multidão diante do trono.
+
+João narra em primeira pessoa ("vi", "ouvi", "disse-lhe"). As falas:
+
+[cols="1,2,3",options="header"]
+|===
+|Lugar |Quem fala |A quem, ou de quem
+|6:1, 3, 5, 7 |cada um dos quatro viventes |"Vem"; o texto não diz a quem
+|6:6 |"como voz no meio dos quatro viventes" |a alguém não nomeado: "e o azeite e o vinho não danifiques"
+|6:10 |as almas dos degolados |ao Amo: "Até quando…?"
+|6:11 |alguém não nomeado ("foi-lhes dito") |às almas
+|6:16–17 |os reis da terra e os demais |aos montes e às rochas: "Caí sobre nós"
+|7:2–3 |outro anjo, que sobe do nascente do sol |aos quatro anjos: "Não causeis dano"
+|7:10 |a multidão |"A salvação ao nosso Deus… e ao cordeiro"
+|7:11–12 |todos os anjos |"Amém; a bênção, e a glória…"
+|7:13–17 |um dos anciãos, e João |diálogo: "Estes… quem são?"; "Senhor meu, tu sabes"
+|===
+
+Em 6:11 e em 6:6 o texto não diz de quem é a voz. Em 6:17, a frase "porque veio o dia, o grande, da ira deles" pode ser ainda a fala dos que se escondem ou já a voz de quem narra; o grego não tem aspas.
+
+[[trad-ap6-7-estruturas]]
+=== O Grego de Apocalipse 6–7
+
+[[trad-ap6-7-tempos]]
+==== Tempos e aspectos
+
+Sobre os aspectos do verbo grego, ver <<trad-ap13-tempos,Tempos e aspectos>> de Apocalipse 13. Em Apocalipse 6–7:
+
+* **A narrativa no aoristo** ("abriu", "ouvi", "vi", "saiu", "foi dado", "caíram"), com **presentes no meio dela:** "e dizem aos montes" (6:16), depois de "esconderam-se" (6:15); "e clamam com voz grande" (7:10). A tradução conserva o presente.
+* **6:2, um particípio presente e um aoristo:** "saiu vencendo e para que vencesse". O vencer é ao mesmo tempo o que ele já faz e a finalidade da saída.
+* **6:8, um imperfeito:** "e o Hades seguia com ele".
+* **6:9, um perfeito e um imperfeito:** "dos degolados" (ἐσφαγμένων, particípio perfeito) e "o testemunho que tinham" (εἶχον).
+* **6:13, um presente na comparação:** "como figueira lança os seus figos verdes": o que sempre acontece.
+* **6:17, um aoristo:** "veio o dia". O dia já veio, para quem fala.
+* **7:1, 7:9 e 7:11, ἵστημι no perfeito e no mais-que-perfeito:** os anjos "de pé°" (7:1), a multidão "de pé°" (7:9), os anjos que "estavam de pé°" em roda do trono (7:11). São estados: estão ali, de pé°.
+* **7:14, um perfeito:** "e disse-lhe" (εἴρηκα). O grego usa o perfeito como tempo narrativo, como em 5:7 ("tomou"). Ver a nota.
+* **7:14, o presente:** "estes são os que vêm da tribulação". O particípio presente pode descrever os que vêm agora, ou os que vieram, nomeados pelo que fazem.
+* **7:15–17, do presente ao futuro:** "estão diante do trono… e prestam-lhe culto" (presentes); "armará tenda", "não terão fome", "apascentará", "guiará", "apagará" (futuros). Em 7:17, RP tem o presente em "apascenta" e "guia".
+
+[[trad-ap6-7-passivos]]
+==== Passivos e sujeitos e objetos não expressos
+
+* **"Foi dado"** (ἐδόθη), sem agente, seis vezes: a coroa (6:2); "tomar a paz da terra" e a espada (6:4); domínio sobre a quarta ⸢parte⸣ da terra (6:8); as túnicas (6:11); "causar dano à terra" (7:2). É a fórmula de Daniel 7: "domínio lhe foi dado" (Dn 7:6; ver <<trad-dn7-v6,7:6>> de Daniel) e de Apocalipse 13 (ver <<trad-ap13-passivos,Passivos>> de Apocalipse 13).
+* **6:11,** "foi-lhes dito", "até que se completem", "que estão para ser mortos": sem agente.
+* **6:14,** "todo monte e ilha foram movidos": sem agente.
+* **7:4–8,** "os selados", cinco vezes: o agente não é dito. Em 7:3 o anjo diz "até que selemos", na primeira pessoa do plural, sem dizer quem são os outros.
+* **6:1, 3, 5, 7,** "Vem": o vivente não diz a quem fala. Pode ser a João, ou a quem está sentado sobre cada cavalo, que "sai" em seguida (6:2, 4). RP acrescenta "e vê", e então a ordem é dirigida a João.
+* **6:6,** "não danifiques": a quem a voz fala não é dito.
+* **6:3, 5, 7, 9, 12,** "quando abriu": o sujeito não é repetido. O último nomeado é o cordeiro (6:1).
+* **7:14,** "tu sabes": sem objeto.
+
+A tradução não supre o agente, nem o objeto.
+
+[[trad-ap6-7-genero]]
+==== Gênero e número
+
+* **6:1,** "um dos quatro viventes dizendo": "vivente" é neutro, e "dizendo" (λέγοντος) pode ser neutro ou masculino; a forma é a mesma.
+* **6:8,** "foi-lhes dado domínio": "lhes", no plural, abrange a Morte e o Hades. RP tem "foi-lhe dado", só a quem está sentado sobre o cavalo.
+* **6:11,** "foi dada a eles, a cada um, túnica branca": o plural e o singular juntos.
+* **6:17,** "da ira deles": a ira "do que está sentado sobre o trono" e "do cordeiro" (6:16). RP lê "da ira dele".
+* **7:4–8,** os números estão no feminino (χιλιάδες, "milhares"), e "selados", no masculino: concorda com as pessoas, e não com a palavra "milhares". Em 7:5 e 7:8, RP tem o feminino.
+* **7:9–10,** "multidão", no singular, recebe verbos e particípios no plural: "de pé°", "envoltos", "clamam". O grego concorda com o sentido, e o português também o admite.
+* **7:12,** os sete termos do louvor dos anjos, cada um com o seu artigo, como os quatro de 5:13, e ao contrário dos sete de 5:12, que têm um só.
+
+[[trad-ap6-7-gramatica]]
+==== Construções que infringem a gramática
+
+Segundo a regra exposta em <<tsa-ap-lingua,O grego do Apocalipse>>:
+
+* **6:4 e 6:11,** "para que se degolem" e "que descansassem": depois de ἵνα, "para que", o grego tem o futuro do indicativo, onde a gramática pede o subjuntivo, como em 3:9 e 13:12. A tradução usa o subjuntivo, e a nota registra o futuro.
+* **6:4 e 7:2,** "ao que está sentado sobre ele foi-lhe dado" e "aos quais foi dado a eles": o pronome repete o que já foi dito. É reflexo do hebraico, sem função aqui, e a tradução não o repete. Também em 7:9: "que ninguém podia numerá-la".
+* **6:10,** "ó Amo": o grego tem o nominativo com artigo, "o Amo", em lugar do vocativo, como em 4:11.
+* **7:1 e 7:16,** "árvore nenhuma" e "calor nenhum": o grego tem "toda árvore" e "todo calor" com a negação, à maneira hebraica. A tradução usa a construção portuguesa.
+* **7:4,** "ouvi o número dos selados: cento e quarenta e quatro milhares": "o número" está no acusativo, como objeto de "ouvi", e o que segue, no nominativo, como frase à parte. O português, com os dois-pontos, não mostra o caso.
+* **7:9,** "de pé°" está no nominativo, e "envoltos", no acusativo, como objeto de "vi"; "palmas", de novo no nominativo. O português não mostra os casos. RP tem o acusativo nos três.
+
+[[trad-ap6-7-glossario]]
+=== Glossário de Apocalipse 6–7
+
+As palavras são as do vocabulário fixo do livro (ver <<tsa-ap-vocabulario,O vocabulário fixo>>). Aqui ficam as que pesam nos dois capítulos, com os lugares em que aparecem. As contagens são do texto do SBLGNT.
+
+[[trad-ap6-7-termos]]
+==== Termos-chave
+
+[.trad-glossario,cols="2,2,2,5",options="header"]
+|===
+|Grego |Português |Em Ap 6–7 |Observação
+|σφραγίς, σφραγίζω |**selo**, **selar** |6:1, 3, 5, 7, 9, 12; 7:2; 7:3, 4 (2), 5, 8 |Como o hebraico חָתַם de Dn 12:4, 9. Os selos do livro (cap. 6) e o selo de Deus vivo (cap. 7).
+|ἀρνίον |**cordeiro** |6:1, 16; 7:9, 10, 14, 17 |
+|ζῷον |**vivente** |6:1, 3, 5, 6, 7; 7:11 |
+|ἔρχομαι |**vir** |6:1, 3, 5, 7, 17; 7:13, 14 |"Vem" (6:1 etc.); "veio o dia" (6:17); "os que vêm da tribulação" (7:14).
+|ἵππος |**cavalo** |6:2, 4, 5, 8 |16 vezes no livro.
+|κάθημαι |**estar sentado** |6:2, 4, 5, 8, 16; 7:10, 15 |Os que estão sentados sobre os cavalos e "o que está sentado sobre o trono" (6:16).
+|δίδωμι |**dar**; passivo: **ser dado** |6:2, 4 (2), 8, 11; 7:2 |"Foi dado", sem agente.
+|νικάω |**vencer** |6:2 (2) |
+|στέφανος |**coroa** |6:2 |Distinta de διάδημα, "diadema".
+|πυρρός, μέλας, χλωρός |**cor de fogo**, **negro**, **verde** |6:4; 6:5, 12; 6:8 |As cores dos cavalos. Ver as notas.
+|σφάζω |**degolar** |6:4, 9 |O verbo do cordeiro "degolado" (5:6, 9, 12).
+|μάχαιρα, ῥομφαία |**espada**, **gládio** |6:4; 6:8 |Duas palavras, uma em cada selo.
+|ἀδικέω |**causar dano** |6:6; 7:2, 3 |
+|ἐξουσία |**domínio** |6:8 |Como o aramaico שָׁלְטָן (Dn 7:6).
+|θάνατος, ᾅδης |**morte**, **Hades** |6:8 (2) |Ver a nota a 6:8.
+|θηρίον |**fera** |6:8 |
+|θυσιαστήριον, ψυχή |**altar**, **alma** |6:9 |
+|μαρτυρία |**testemunho** |6:9 |
+|κράζω |**clamar** |6:10; 7:2, 10 |
+|δεσπότης |**Amo** |6:10 |Só aqui no livro. Ver a nota.
+|ἐκδικέω, κρίνω |**vingar**, **julgar** |6:10 |
+|στολή |**túnica** |6:11; 7:9, 13, 14 |Distinta de ἱμάτιον, "veste". Ver a nota a 6:11.
+|χρόνος |**espaço** |6:11 |Distinto de καιρός, "tempo". Ver a nota.
+|σύνδουλος |**conservo** |6:11 |Da família de δοῦλος, "servo".
+|σεισμός, σείω |**abalo**, **abalar** |6:12; 6:13 |Ver a nota a 6:12.
+|κινέω |**mover** |6:14 |Como em 2:5.
+|ὀργή |**ira** |6:16, 17 |
+|ἵστημι |**ficar de pé°**, **estar de pé°** |6:17; 7:1, 9, 11 |
+|ἄνεμος |**vento** |6:13; 7:1 (2) |"Os quatro ventos", como em Dn 7:2.
+|κρατέω |**reter** |7:1 |
+|ξύλον, δένδρον |**lenho**, **árvore** |7:1, 3 |Aqui só δένδρον.
+|δοῦλος, μέτωπον |**servo**, **fronte** |6:15; 7:3 |
+|φυλή, χιλιάς |**tribo**, **milhar** |14 vezes; 13 vezes |"Doze milhares", como em Dn 7:10, "milhares de milhares".
+|ὄχλος, ἀριθμέω |**multidão**, **numerar** |7:9 |ἀριθμέω é da família de ἀριθμός, "número" (7:4).
+|περιβάλλω |**envolver** |7:9, 13 |
+|θλῖψις |**tribulação** |7:14 |Ver a nota a 7:14.
+|λατρεύω, ναός |**prestar culto**, **santuário** |7:15 |
+|σκηνόω |**armar tenda** |7:15 |
+|ποιμαίνω |**apascentar** |7:17 |
+|ἐξαλείφω |**apagar** |7:17 |Como em 3:5.
+|===
+
+[[trad-ap6-7-texto]]
+=== O Texto de Apocalipse 6–7
+
+[[trad-ap6-cavalos]]
+==== Os quatro primeiros selos (6:1–8)
+
+[[trad-ap6-v1]]
+[discrete]
+==== 6:1
+
+[.trad-voz]
+__Quem fala:__ João, que narra; depois, um dos quatro viventes.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:6.1}}
+
+|TB (1917)
+|{{TB:6.1}}
+
+|Tradução
+|[.trad-nossa]
+**E vi quando o cordeiro abriu um dos sete selos, e ouvi um dos quatro viventes dizendo, como em voz de trovão: Vem.**
+
+|Notas
+|
+. "Os sete selos": os do livro de 5:1 (ver a nota e o Esclarecimento ali). O cordeiro é o que foi achado digno de abri-lo (5:5, 9).
+. "Como em voz de trovão": ὡς φωνῇ βροντῆς. Os trovões saem do trono em 4:5. RP lê ὅτι em lugar de ὅτε, "vi que o cordeiro abriu".
+. "Dizendo": ver <<trad-ap6-7-genero,Gênero e número>>.
+. ἔρχου, "vem": o imperativo de ἔρχομαι, "vir", o verbo do título "o que vem" (1:4, 8; 4:8). O texto não diz a quem o vivente fala (ver <<trad-ap6-7-passivos,Passivos e sujeitos e objetos não expressos>>). RP acrescenta "e vê". Em 22:17, "o espírito e a noiva dizem: Vem".
+|===
+
+[[trad-ap6-v2]]
+[discrete]
+==== 6:2
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:6.2}}
+
+|TB (1917)
+|{{TB:6.2}}
+
+|Tradução
+|[.trad-nossa]
+**E vi, e eis um cavalo branco, e o que está sentado sobre ele, tendo arco; e foi-lhe dada coroa, e saiu vencendo e para que vencesse.**
+
+|Notas
+|
+. "Um cavalo branco": cf. Zc 1:8, "eis um homem montado num cavalo vermelho… atrás dele estavam cavalos vermelhos, baios e brancos", e 6:1–5, os quatro carros, com cavalos vermelhos, pretos, brancos e "baios com malhas", que "são os quatro ventos do céu" (TB). Ver o Esclarecimento. Em 19:11, João vê outro cavalo branco, e quem está sentado sobre ele se chama "Fiel e Verdadeiro". λευκός, "branco", é a cor das vestes, das túnicas e do cabelo em 1:14; 3:4–5; 4:4; 6:11; 7:9.
+. "O que está sentado sobre ele": κάθημαι, "estar sentado", é o verbo de "o que está sentado sobre o trono" (4:2 etc.; 6:16). A TB tem "montado".
+. "Tendo arco": ἔχων, particípio, sem verbo principal, como em 4:7. τόξον, "arco", a arma, só aqui no livro. Em hebraico, קֶשֶׁת é tanto o arco da arma como o das nuvens (Gn 9:13; Ez 1:28); o grego do Apocalipse tem para o arco das nuvens outra palavra, ἶρις, "arco-íris" (4:3; 10:1).
+. "Foi-lhe dada": ver <<trad-ap6-7-passivos,Passivos e sujeitos e objetos não expressos>>.
+. στέφανος, "coroa": a coroa do vencedor, distinta do diadema (ver a nota a <<trad-ap2-v10,2:10>>). Os anciãos têm "coroas de ouro" (4:4).
+. "Saiu vencendo e para que vencesse": νικάω, "vencer", duas vezes, no particípio presente e no subjuntivo aoristo (ver <<trad-ap6-7-tempos,Tempos e aspectos>>). É o verbo das promessas "ao que vence" (2:7 etc.) e de 5:5, "venceu o leão". Em 11:7 e 13:7, é a fera que vence os santos. O texto não diz quem é o que está sentado sobre o cavalo branco nem a quem vence. Já se propôs que é o mesmo de 19:11, e também que é o contrário dele, ou uma figura da conquista. A tradução deixa as leituras abertas.
+. RP não tem "e vi".
+|===
+
+[[trad-ap6-v3]]
+[discrete]
+==== 6:3
+
+[.trad-voz]
+__Quem fala:__ João, que narra; depois, o segundo vivente.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:6.3}}
+
+|TB (1917)
+|{{TB:6.3}}
+
+|Tradução
+|[.trad-nossa]
+**E, quando abriu o segundo selo, ouvi o segundo vivente dizendo: Vem.**
+
+|Notas
+|
+. "Quando abriu": o sujeito não é repetido (ver <<trad-ap6-7-passivos,Passivos e sujeitos e objetos não expressos>>).
+. "O segundo vivente": o que é "semelhante a novilho" (4:7). O texto não relaciona a figura de cada vivente com o cavalo que sai.
+|===
+
+[[trad-ap6-v4]]
+[discrete]
+==== 6:4
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:6.4}}
+
+|TB (1917)
+|{{TB:6.4}}
+
+|Tradução
+|[.trad-nossa]
+**E saiu outro cavalo, cor de fogo; e ao que está sentado sobre ele foi dado tomar a paz da terra, e que se degolem uns aos outros; e foi-lhe dada espada grande.**
+
+|Notas
+|
+. πυρρός, "cor de fogo": da família de πῦρ, "fogo". É a cor do dragão em 12:3, "um dragão grande, cor de fogo". A TB tem "vermelho".
+. "Ao que está sentado sobre ele foi dado": o grego repete o pronome, "ao que está sentado sobre ele, foi dado a ele". Ver <<trad-ap6-7-gramatica,Construções que infringem a gramática>>.
+. λαβεῖν, "tomar": λαμβάνω é "tomar" onde o sujeito toma por ação sua (ver <<tsa-ap-vocabulario,O vocabulário fixo>>). "A paz": a palavra da saudação de 1:4, "graça a vós e paz".
+. "E que se degolem uns aos outros": σφάζω, "degolar", o verbo do cordeiro "como degolado" (5:6, 9, 12) e das almas "dos degolados" (6:9). O grego tem o futuro depois de ἵνα, "para que se degolarão" (ver <<trad-ap6-7-gramatica,Construções que infringem a gramática>>); RP tem o subjuntivo. O texto não diz quem se degola: "uns aos outros" é tudo o que diz. A TB supre "os homens".
+. μάχαιρα, "espada": distinta de ῥομφαία, "gládio" (6:8; ver a nota a <<trad-ap1-v16,1:16>>). Em 13:14, a fera tem "a chaga da espada".
+|===
+
+[[trad-ap6-v5]]
+[discrete]
+==== 6:5
+
+[.trad-voz]
+__Quem fala:__ João, que narra; o terceiro vivente; de novo João.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:6.5}}
+
+|TB (1917)
+|{{TB:6.5}}
+
+|Tradução
+|[.trad-nossa]
+**E, quando abriu o terceiro selo, ouvi o terceiro vivente dizendo: Vem. E vi, e eis um cavalo negro, e o que está sentado sobre ele, tendo balança na sua mão.**
+
+|Notas
+|
+. "O terceiro vivente": o que tem "o rosto como de homem" (4:7).
+. μέλας, "negro": a cor do sol em 6:12, "negro como saco de pelos". Só nesses dois lugares. A TB tem "preto". RP lê "e vê", em lugar de "e vi".
+. ζυγός, "balança": a palavra designa o jugo e também o travessão da balança. Aqui, com os preços do v. 6, é a balança. Cf. Dn 5:27, "pesado na balança, e achado em falta" (TB).
+|===
+
+[[trad-ap6-v6]]
+[discrete]
+==== 6:6
+
+[.trad-voz]
+__Quem fala:__ uma voz no meio dos quatro viventes.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:6.6}}
+
+|TB (1917)
+|{{TB:6.6}}
+
+|Tradução
+|[.trad-nossa]
+**E ouvi como voz no meio dos quatro viventes, dizendo: Quênice de trigo por denário, e três quênices de cevada por denário; e o azeite e o vinho não danifiques.**
+
+|Notas
+|
+. "Como voz": o texto não diz de quem é. Os viventes estão "no meio do trono e em roda do trono" (4:6). RP não tem "como".
+. χοῖνιξ, "quênice": medida grega de grãos, pouco mais de um litro, a ração de um dia para um homem. δηνάριον, "denário": moeda romana de prata, o salário de um dia: "o ajuste de um denário por dia" (Mt 20:2, TB). Pelo preço de um dia de trabalho, compra-se o trigo de um dia, ou três vezes a mesma medida de cevada, grão mais barato.
+. "Não danifiques": ἀδικέω, "causar dano" (ver <<tsa-ap-vocabulario,O vocabulário fixo>>), na segunda pessoa do singular. A quem a voz fala não é dito. O texto não explica por que o azeite e o vinho ficam de fora.
+|===
+
+[[trad-ap6-v7]]
+[discrete]
+==== 6:7
+
+[.trad-voz]
+__Quem fala:__ João, que narra; depois, o quarto vivente.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:6.7}}
+
+|TB (1917)
+|{{TB:6.7}}
+
+|Tradução
+|[.trad-nossa]
+**E, quando abriu o quarto selo, ouvi voz do quarto vivente dizendo: Vem.**
+
+|Notas
+|
+. "O quarto vivente": o "semelhante a águia voando" (4:7).
+. "Voz do quarto vivente dizendo": "dizendo" concorda com "vivente", e não com "voz". RP não tem "voz", e acrescenta "e vê".
+|===
+
+[[trad-ap6-v8]]
+[discrete]
+==== 6:8
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:6.8}}
+
+|TB (1917)
+|{{TB:6.8}}
+
+|Tradução
+|[.trad-nossa]
+**E vi, e eis um cavalo verde, e o que está sentado acima dele, o nome dele, a Morte, e o Hades seguia com ele; e foi-lhes dado domínio sobre a quarta ⸢parte⸣ da terra, para matar com gládio, e com fome, e com morte, e pelas feras da terra.**
+
+|Notas
+|
+. χλωρός, "verde": a cor da erva, a palavra de 8:7, "toda erva verde", e de 9:4. Dita de um rosto, é a palidez esverdeada do medo e da doença. A tradução conserva "verde", para que o leitor veja que é a mesma cor da erva. A TB tem "amarelo".
+. ἐπάνω, "acima de": distinto de ἐπί, "sobre", dos vv. 2, 4, 5.
+. "O nome dele, a Morte": o grego diz "nome a ele, a Morte", sem verbo. θάνατος, "morte", com artigo, e aqui como nome de alguém. A maiúscula é dos editores do SBLGNT. Em 1:18, o que fala tem "as chaves da morte e do Hades"; em 20:13–14, "a morte e o Hades" entregam os seus mortos e são lançados no lago de fogo.
+. ᾅδης, "Hades": ver a nota a <<trad-ap1-v18,1:18>>. O texto não diz se o Hades vem montado nem como "seguia com ele". RP lê "seguia-o".
+. "Foi-lhes dado domínio": "domínio lhe foi dado" é a frase de Dn 7:6, dita da terceira fera (ver <<trad-dn7-v6,7:6>> de Daniel); em Ap 13:5, 7, é dada à fera. "Lhes": ver <<trad-ap6-7-genero,Gênero e número>>.
+. "A quarta ⸢parte⸣ da terra": o grego diz "o quarto da terra". As trombetas atingirão "a terça ⸢parte⸣" (8:7–12).
+. "Com gládio, e com fome, e com morte, e pelas feras da terra": cf. Ez 14:21, "os meus quatro juízos violentos, a espada, e a fome, e as feras, e a peste" (TB); o hebraico tem ali דֶּבֶר, "peste", e o grego aqui θάνατος, "morte", que designa também a peste (ver a nota a <<trad-ap2-v23,2:23>>). A tradução conserva "morte", que deixa as duas leituras. ῥομφαία, "gládio", e não μάχαιρα, "espada", do v. 4. θηρίον, "fera", é a palavra das feras de Daniel 7 e de Apocalipse 13.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Os quatro cavalos e os profetas
+****
+Os cavalos de cores diferentes vêm de duas visões de Zacarias:
+
+[cols="1,2",options="header"]
+|===
+|Apocalipse 6 |Zacarias (TB)
+|branco, cor de fogo, negro, verde (vv. 2, 4, 5, 8); cada um com quem está sentado sobre ele |"eis um homem montado num cavalo vermelho… atrás dele estavam cavalos vermelhos, baios e brancos" (Zc 1:8)
+|quatro cavalos, quatro viventes que dizem "Vem" |"No primeiro carro eram cavalos vermelhos, no segundo carro cavalos pretos, no terceiro carro cavalos brancos, e no quarto carro cavalos baios com malhas… Estes são os quatro ventos do céu" (Zc 6:2–3, 5)
+|"gládio, fome, morte, feras da terra" (v. 8) |"a espada, e a fome, e as feras, e a peste" (Ez 14:21)
+|===
+
+Em Zacarias, os cavalos percorrem a terra e voltam com notícias (Zc 1:10–11), e os carros são "os quatro ventos do céu". Em Apocalipse 7:1, logo depois dos selos, quatro anjos retêm "os quatro ventos da terra". Os quatro ventos também estão em Dn 7:2, onde agitam o grande mar de onde sobem as quatro feras (ver <<trad-dn7-v2,7:2>> de Daniel).
+
+O texto não diz quem são os que estão sentados sobre os cavalos, salvo o quarto, que se chama a Morte. Já se leram os quatro como guerra, conquista, fome e morte; como acontecimentos de uma época determinada; ou como o que se repete em toda a história. Também o primeiro cavaleiro, o do cavalo branco, já foi lido de modos contrários (ver a nota ao v. 2).
+****
+
+[[trad-ap6-quinto]]
+==== O quinto selo (6:9–11)
+
+[[trad-ap6-v9]]
+[discrete]
+==== 6:9
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:6.9}}
+
+|TB (1917)
+|{{TB:6.9}}
+
+|Tradução
+|[.trad-nossa]
+**E, quando abriu o quinto selo, vi debaixo do altar as almas dos degolados por causa da palavra de Deus e por causa do testemunho que tinham.**
+
+|Notas
+|
+. θυσιαστήριον, "altar": o lugar do sacrifício. Volta em 8:3, 5; 9:13; 11:1; 14:18; 16:7. O texto não diz que altar é este.
+. ψυχή, "alma": a vida, a pessoa viva. O texto vê "as almas", e elas falam (v. 10).
+. "Dos degolados": σφάζω, particípio perfeito, os que foram degolados. É o verbo do cordeiro "como degolado" (5:6) e do v. 4. A TB tem "mortos".
+. "Por causa da palavra de Deus e por causa do testemunho": as palavras de 1:9, "por causa da palavra de Deus e do testemunho de Jesus". RP acrescenta "do cordeiro" depois de "testemunho".
+. "Que tinham": imperfeito. O testemunho era deles; o texto não diz se é o que davam ou o que tinham recebido.
+|===
+
+[[trad-ap6-v10]]
+[discrete]
+==== 6:10
+
+[.trad-voz]
+__Quem fala:__ as almas dos degolados.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:6.10}}
+
+|TB (1917)
+|{{TB:6.10}}
+
+|Tradução
+|[.trad-nossa]
+**E clamaram com voz grande, dizendo: Até quando, ó Amo, o santo e verdadeiro, não julgas e não vingas o nosso sangue dos que habitam sobre a terra?**
+
+|Notas
+|
+. κράζω, "clamar": gritar alto. Volta em 7:2, 10.
+. "Até quando": ἕως πότε. É a pergunta de Dn 8:13, "Até quando ⸢é⸣ a visão…?", e de Dn 12:6, "Até quando ⸢será⸣ o fim das coisas espantosas?" (ver <<trad-dn8-v13,8:13>> e <<trad-dn12-v6,12:6>> de Daniel). Em Daniel, quem pergunta é um santo ou alguém junto ao homem vestido de linhos; aqui, os degolados.
+. δεσπότης, "Amo": o senhor que tem servos, o dono da casa. Só aqui no livro. A palavra é distinta de κύριος, "Senhor", e de παντοκράτωρ, "Soberano de tudo"; tem a sua tradução para que o português não as confunda. Faz par com "conservos" no v. 11: os degolados falam como servos ao seu amo. A TB tem "Senhor". O grego tem o nominativo com artigo em lugar do vocativo (ver <<trad-ap6-7-gramatica,Construções que infringem a gramática>>).
+. "O santo e verdadeiro": os títulos de 3:7, "o santo, o verdadeiro".
+. "Não julgas e não vingas": presentes. A pergunta é sobre o que ainda não acontece. ἐκδικέω, "vingar", volta em 19:2, "vingou o sangue dos seus servos da mão dela".
+. "Os que habitam sobre a terra": a expressão de 3:10 e de 13:8, 12, 14. Volta em 8:13; 11:10; 17:8; em 17:2, sem "sobre": "os que habitam a terra".
+|===
+
+[[trad-ap6-v11]]
+[discrete]
+==== 6:11
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:6.11}}
+
+|TB (1917)
+|{{TB:6.11}}
+
+|Tradução
+|[.trad-nossa]
+**E foi dada a eles, a cada um, túnica branca; e foi-lhes dito que descansassem ainda por pequeno espaço, até que se completassem também os seus conservos e os seus irmãos, os que estão para ser mortos como também eles.**
+
+|Notas
+|
+. στολή, "túnica": a veste longa, a que se usa em festa ou com honra. É distinta de ἱμάτιον, "veste" (3:4–5, 18; 4:4), e a tradução as conserva separadas. Volta em 7:9, 13–14 e 22:14. A TB tem "vestidura".
+. "Foi dada… foi-lhes dito": sem agente (ver <<trad-ap6-7-passivos,Passivos e sujeitos e objetos não expressos>>).
+. "Que descansassem": ἀναπαύω, da família de ἀνάπαυσις, "descanso" (4:8). O grego tem o futuro depois de ἵνα (ver <<trad-ap6-7-gramatica,Construções que infringem a gramática>>). Em 14:13, os que morrem no Senhor "descansarão dos seus trabalhos".
+. "Ainda por pequeno espaço": χρόνος, "espaço", o tempo que se concede, como em 2:21 (ver a nota ali). É distinto de καιρός, "tempo". Em 20:3, o dragão é solto "por pequeno espaço". RP não tem "pequeno".
+. "Até que se completassem": o texto não diz o que se completa. Pode ser o número dos conservos e irmãos, que a TB supre, ou eles próprios, que chegam ao termo. Treg e RP leem πληρώσωσιν, "até que completem", ativo, também sem objeto.
+. σύνδουλος, "conservo": "servo com ⸢eles⸣", da família de δοῦλος, "servo". Em 19:10 e 22:9, o anjo diz a João: "sou teu conservo".
+. "Os que estão para ser mortos": μέλλω, "estar para", como em 2:10 e 3:2. A expressão pode referir-se só aos irmãos ou aos conservos e irmãos juntos. "Como também eles": o grego não tem o verbo, e a tradução não o supre.
+|===
+
+[[trad-ap6-sexto]]
+==== O sexto selo (6:12–17)
+
+[[trad-ap6-v12]]
+[discrete]
+==== 6:12
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:6.12}}
+
+|TB (1917)
+|{{TB:6.12}}
+
+|Tradução
+|[.trad-nossa]
+**E vi, quando abriu o sexto selo, e aconteceu grande abalo, e o sol tornou-se negro como saco de pelos, e a lua inteira tornou-se como sangue,**
+
+|Notas
+|
+. σεισμός, "abalo": o sacudir, da família de σείω, "abalar" (v. 13). A palavra designa o terremoto e também outros abalos, como o do mar agitado. A tradução usa "abalo" para conservar a família e para não dizer mais do que o grego. Volta em 8:5; 11:13, 19; 16:18. A TB tem "terremoto".
+. "Aconteceu… tornou-se": γίνομαι, "acontecer", três vezes no versículo. Com predicado ("negro", "como sangue"), a tradução usa "tornar-se", que é o sentido do verbo nessa construção.
+. "Negro como saco de pelos": σάκκος τρίχινος, o pano grosso de pelos de cabra, que se vestia no luto. Em 11:3, as duas testemunhas profetizam "vestidas de sacos". Cf. Jl 2:10, "o sol e a lua escurecem", e 2:31, "O sol se converterá em trevas, e a lua em sangue, antes que venha o grande e terrível dia de Jeová" (TB). μέλας, "negro", como o cavalo do v. 5.
+|===
+
+[[trad-ap6-v13]]
+[discrete]
+==== 6:13
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:6.13}}
+
+|TB (1917)
+|{{TB:6.13}}
+
+|Tradução
+|[.trad-nossa]
+**e as estrelas do céu caíram para a terra, como figueira lança os seus figos verdes, abalada por vento grande;**
+
+|Notas
+|
+. "As estrelas do céu caíram para a terra": cf. Dn 8:10, onde o chifre pequeno "fez cair por terra" parte do exército e das estrelas (ver <<trad-dn8-v10,8:10>> de Daniel), e Ap 12:4, a cauda do dragão que "lançou à terra" a terça parte das estrelas. πίπτω, "cair".
+. "Como figueira lança os seus figos verdes": cf. Is 34:4, "os céus se enrolarão como um livro: todo o seu exército desvanecerá, como cai a folha da vide e da figueira" (TB). ὄλυνθος, "figo verde": o figo que não amadurece e cai no inverno. βάλλω, "lançar", em todo o livro; RP tem o particípio.
+. "Abalada": σείω, da família de σεισμός, "abalo" (v. 12). ἄνεμος, "vento": os "quatro ventos" de 7:1.
+|===
+
+[[trad-ap6-v14]]
+[discrete]
+==== 6:14
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:6.14}}
+
+|TB (1917)
+|{{TB:6.14}}
+
+|Tradução
+|[.trad-nossa]
+**e o céu apartou-se como livro que se enrola, e todo monte e ilha foram movidos dos seus lugares.**
+
+|Notas
+|
+. ἀπεχωρίσθη, "apartou-se": a forma é passiva, e o sentido, o de afastar-se, separar-se. A TB tem "recolheu-se".
+. "Como livro que se enrola": βιβλίον, "livro", a palavra do livro selado de 5:1, que tem a forma de rolo (ver a nota a <<trad-ap1-v11,1:11>>). Cf. Is 34:4, "os céus se enrolarão como um livro" (TB). A TB tem aqui "pergaminho".
+. "Foram movidos dos seus lugares": κινέω, "mover", o verbo de 2:5, "moverei o teu candelabro do seu lugar". Sem agente. Em 16:20, "toda ilha fugiu, e montes não foram achados".
+|===
+
+[[trad-ap6-v15]]
+[discrete]
+==== 6:15
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:6.15}}
+
+|TB (1917)
+|{{TB:6.15}}
+
+|Tradução
+|[.trad-nossa]
+**E os reis da terra, e os magnatas, e os chefes de milhar, e os ricos, e os fortes, e todo servo e livre esconderam-se nas cavernas e nas rochas dos montes;**
+
+|Notas
+|
+. Sete grupos, do mais alto ao mais baixo, e no fim "todo servo e livre": ninguém fica de fora. A lista se parece com a de 13:16, "os pequenos e os grandes, e os ricos e os pobres, e os livres e os servos", e com a de 19:18.
+. "Os reis da terra": a expressão de 1:5, onde Jesus Cristo é "o príncipe dos reis da terra".
+. μεγιστάν, "magnata": o grande, o poderoso da corte. A palavra é distinta de μέγας, "grande". Volta em 18:23, "os teus mercadores eram os magnatas da terra". A TB tem "príncipes".
+. χιλίαρχος, "chefe de milhar": o comandante de mil soldados, da família de χιλιάς, "milhar" (7:4–8). Volta em 19:18. A TB tem "quiliarcas".
+. ἰσχυρός, "forte": ver a nota a <<trad-ap5-v2,5:2>>. δοῦλος, "servo".
+. "Esconderam-se nas cavernas e nas rochas dos montes": cf. Is 2:19, "Os homens meter-se-ão nas cavernas das rochas e nos buracos da terra, para evitar o terror de Jeová", e 2:21 (TB). πέτρα, "rocha".
+|===
+
+[[trad-ap6-v16]]
+[discrete]
+==== 6:16
+
+[.trad-voz]
+__Quem fala:__ os reis da terra e todos os do v. 15.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:6.16}}
+
+|TB (1917)
+|{{TB:6.16}}
+
+|Tradução
+|[.trad-nossa]
+**e dizem aos montes e às rochas: Caí sobre nós, e escondei-nos do rosto do que está sentado sobre o trono e da ira do cordeiro,**
+
+|Notas
+|
+. "Dizem": presente, depois do aoristo "esconderam-se" (ver <<trad-ap6-7-tempos,Tempos e aspectos>>). A TB tem "diziam".
+. "Caí sobre nós": cf. Os 10:8, "e dirão aos montes: Cobri-nos; e aos outeiros: Caí sobre nós" (TB).
+. "Do rosto": πρόσωπον, "rosto". O grego diz "do rosto", à maneira do hebraico, "da presença". A tradução conserva "rosto", que o português admite. A TB tem "da face".
+. "O que está sentado sobre o trono": o de 4:2–3, 9–10; 5:1, 7, 13. É o mesmo verbo dos que estão sentados sobre os cavalos (vv. 2, 4, 5, 8).
+. ὀργή, "ira": só aqui e no v. 17 nestes capítulos; volta em 11:18; 14:10; 16:19; 19:15. "A ira do cordeiro": o cordeiro "como degolado" (5:6) é também o que tem ira.
+|===
+
+[[trad-ap6-v17]]
+[discrete]
+==== 6:17
+
+[.trad-voz]
+__Quem fala:__ os mesmos, ou João (ver <<trad-ap6-7-divisao,A Divisão do Texto e as Vozes>>).
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:6.17}}
+
+|TB (1917)
+|{{TB:6.17}}
+
+|Tradução
+|[.trad-nossa]
+**porque veio o dia, o grande, da ira deles, e quem pode ficar de pé°?**
+
+|Notas
+|
+. "Veio o dia, o grande": aoristo (ver <<trad-ap6-7-tempos,Tempos e aspectos>>). O grego repete o artigo: "o dia, o grande". Cf. Jl 2:11, "o dia de Jeová é grande e mui terrível: e quem o poderá suportar?", e 2:31 (TB); Ml 3:2, "Mas quem pode suportar o dia da sua vinda? quem subsistirá quando ele aparecer?" (TB). Em 16:14, "o dia, o grande, de Deus, o Soberano de tudo".
+. "Deles": ver <<trad-ap6-7-genero,Gênero e número>>. RP lê "dele".
+. "Quem pode ficar de pé°?": σταθῆναι, de ἵστημι, o verbo-eixo, que recebe ° (ver <<tsa-ap-convencoes,Convenções>>). Em Dn 8:4, diante do carneiro, "nenhuma fera ficava de pé° diante dele", e em 8:7 "não havia força no carneiro para ficar de pé° diante dele" (ver <<trad-dn8-v4,8:4>> de Daniel); o hebraico tem עָמַד. Em 7:9, logo depois da pergunta, a multidão está "de pé° diante do trono e diante do cordeiro". A TB tem "subsistir".
+|===
+
+[[trad-ap7-selados]]
+==== Os selados (7:1–8)
+
+[[trad-ap7-v1]]
+[discrete]
+==== 7:1
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:7.1}}
+
+|TB (1917)
+|{{TB:7.1}}
+
+|Tradução
+|[.trad-nossa]
+**Depois disto vi quatro anjos de pé° sobre os quatro cantos da terra, retendo os quatro ventos da terra, para que não soprasse vento sobre a terra, nem sobre o mar, nem sobre árvore nenhuma.**
+
+|Notas
+|
+. μετὰ τοῦτο, "depois disto", no singular; a fórmula de 1:19 e 4:1 está no plural, μετὰ ταῦτα, "depois destas coisas" (v. 9). A tradução conserva a diferença. Treg e RP leem "E depois disto".
+. "De pé°": ἵστημι, particípio perfeito (ver <<trad-ap6-7-tempos,Tempos e aspectos>>).
+. "Os quatro cantos da terra": γωνία, "canto". Volta em 20:8, "as nações que ⸢estão⸣ nos quatro cantos da terra".
+. "Retendo os quatro ventos": κρατέω, "reter" (ver a nota a <<trad-ap2-v1,2:1>>). "Os quatro ventos dos céus" agitam o grande mar em Dn 7:2 (ver <<trad-dn7-v2,7:2>> de Daniel) e são as direções em Dn 8:8 e 11:4; em Zc 6:5, os carros "são os quatro ventos do céu" (TB). Aqui são "da terra".
+. "Árvore nenhuma": o grego diz "nem sobre toda árvore" (ver <<trad-ap6-7-gramatica,Construções que infringem a gramática>>). Treg e RP leem "nem sobre árvore alguma". δένδρον, "árvore", distinta de ξύλον, "lenho" (ver <<tsa-ap-vocabulario,O vocabulário fixo>>).
+|===
+
+[[trad-ap7-v2]]
+[discrete]
+==== 7:2
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:7.2}}
+
+|TB (1917)
+|{{TB:7.2}}
+
+|Tradução
+|[.trad-nossa]
+**E vi outro anjo subindo do nascente do sol, tendo selo de Deus vivo; e clamou com voz grande aos quatro anjos a quem foi dado causar dano à terra e ao mar,**
+
+|Notas
+|
+. "Subindo": ἀναβαίνω, "subir", o verbo das feras de Dn 7:3 e de Ap 13:1, 11 (ver <<tsa-ap-vocabulario,O vocabulário fixo>>). Aqui é um anjo que sobe.
+. "Do nascente do sol": ἀνατολή, o lugar onde o sol nasce. Em 16:12, "os reis que ⸢vêm⸣ do nascente do sol". A TB tem "da parte do nascimento do sol".
+. "Selo de Deus vivo": sem artigo, como o grego. σφραγίς, "selo", a palavra dos sete selos do livro (6:1 etc.), designa aqui o instrumento com que se sela. "O Deus vivo": cf. Dn 6:20, "Daniel, servo do Deus vivo", e 6:26, "ele ⸢é⸣ o Deus vivo e permanente pelas eternidades" (ver <<trad-dn6-v20,6:20>> de Daniel). ζάω, "viver": o que está sentado sobre o trono é "o que vive pelos séculos dos séculos" (4:9–10).
+. "A quem foi dado": o grego repete o pronome, "aos quais foi dado a eles" (ver <<trad-ap6-7-gramatica,Construções que infringem a gramática>>). Sem agente.
+. "Causar dano": ἀδικέω, como em 6:6.
+|===
+
+[[trad-ap7-v3]]
+[discrete]
+==== 7:3
+
+[.trad-voz]
+__Quem fala:__ o anjo que sobe do nascente do sol.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:7.3}}
+
+|TB (1917)
+|{{TB:7.3}}
+
+|Tradução
+|[.trad-nossa]
+**dizendo: Não causeis dano à terra, nem ao mar, nem às árvores, até que selemos os servos do nosso Deus sobre as suas frontes.**
+
+|Notas
+|
+. "Até que selemos": σφραγίζω, "selar", na primeira pessoa do plural. O texto não diz quem sela com o anjo.
+. "Os servos do nosso Deus": δοῦλος, "servo", a palavra de 1:1, "para mostrar aos seus servos".
+. "Sobre as suas frontes": cf. Ez 9:4, "marca com um sinal as testas dos homens que suspiram e que gemem por causa de todas as abominações" (TB). μέτωπον, "fronte": em 13:16, a segunda fera faz que todos recebam marca "sobre a fronte"; em 14:1, os cento e quarenta e quatro milhares têm "o nome dele e o nome do seu Pai escrito sobre as suas frontes"; em 22:4, "o seu nome ⸢estará⸣ sobre as suas frontes".
+. Selar também é o verbo de Dn 12:4, 9, "sela o livro" (ver <<trad-dn12-v4,12:4>>), e de 5:1. Lá, sela-se um livro; aqui, pessoas.
+|===
+
+[[trad-ap7-v4]]
+[discrete]
+==== 7:4
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:7.4}}
+
+|TB (1917)
+|{{TB:7.4}}
+
+|Tradução
+|[.trad-nossa]
+**E ouvi o número dos selados: cento e quarenta e quatro milhares, selados de toda tribo dos filhos de Israel:**
+
+|Notas
+|
+. "Ouvi o número": João não vê os selados; ouve o seu número. No v. 9, vê uma multidão que ninguém podia numerar. Ver o Esclarecimento ao v. 17.
+. "Cento e quarenta e quatro milhares": χιλιάς, "milhar", a palavra de 5:11, "milhares de milhares", e de Dn 7:10. A tradução conserva "milhares", em lugar de "mil", para que se veja a mesma palavra de 5:11. É doze vezes doze milhares. Volta em 14:1, 3. Ver <<trad-ap6-7-gramatica,Construções que infringem a gramática>>.
+. "Selados": particípio perfeito, sem agente. RP tem o genitivo, concordando com "dos selados".
+. "De toda tribo dos filhos de Israel": φυλή, "tribo", a palavra de 5:9 e 7:9, "de toda tribo, e língua, e povo, e nação". "Os filhos de Israel": a expressão de 2:14 e 21:12, onde os nomes das doze tribos estão escritos sobre as portas da cidade.
+|===
+
+[[trad-ap7-v5]]
+[discrete]
+==== 7:5
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:7.5}}
+
+|TB (1917)
+|{{TB:7.5}}
+
+|Tradução
+|[.trad-nossa]
+**da tribo de Judá, doze milhares selados; da tribo de Rúben, doze milhares; da tribo de Gade, doze milhares;**
+
+|Notas
+|
+. A lista começa por Judá, e não por Rúben, o primogênito (Gn 49:3). Judá é a tribo do "leão da tribo de Judá" (5:5).
+. Os nomes estão na forma portuguesa. O grego tem Ῥουβήν, "Rubén", e Γάδ, "Gad". RP tem "selados" no feminino, concordando com "milhares".
+|===
+
+[[trad-ap7-v6]]
+[discrete]
+==== 7:6
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:7.6}}
+
+|TB (1917)
+|{{TB:7.6}}
+
+|Tradução
+|[.trad-nossa]
+**da tribo de Aser, doze milhares; da tribo de Naftali, doze milhares; da tribo de Manassés, doze milhares;**
+
+|Notas
+|
+. Νεφθαλίμ, "Neftalim", no grego; a forma portuguesa é Naftali.
+. Manassés é filho de José (Gn 41:51), e José também está na lista (v. 8). Ver a nota ao v. 8.
+|===
+
+[[trad-ap7-v7]]
+[discrete]
+==== 7:7
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:7.7}}
+
+|TB (1917)
+|{{TB:7.7}}
+
+|Tradução
+|[.trad-nossa]
+**da tribo de Simeão, doze milhares; da tribo de Levi, doze milhares; da tribo de Issacar, doze milhares;**
+
+|Notas
+|
+. Levi, a tribo dos sacerdotes, que não recebeu terra (Nm 18:20–24) e falta em algumas listas das tribos, está nesta.
+|===
+
+[[trad-ap7-v8]]
+[discrete]
+==== 7:8
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:7.8}}
+
+|TB (1917)
+|{{TB:7.8}}
+
+|Tradução
+|[.trad-nossa]
+**da tribo de Zebulom, doze milhares; da tribo de José, doze milhares; da tribo de Benjamim, doze milhares selados.**
+
+|Notas
+|
+. A lista tem doze tribos: José e o seu filho Manassés (v. 6) estão nela; Efraim, o outro filho de José, e Dã não estão. O texto não diz por quê. As listas das tribos no Antigo Testamento também variam.
+. "Selados", no fim, fecha a lista como "selados" a abriu (v. 5). RP tem o feminino.
+|===
+
+[[trad-ap7-multidao]]
+==== A multidão diante do trono (7:9–17)
+
+[[trad-ap7-v9]]
+[discrete]
+==== 7:9
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:7.9}}
+
+|TB (1917)
+|{{TB:7.9}}
+
+|Tradução
+|[.trad-nossa]
+**Depois destas coisas vi, e eis uma multidão numerosa, que ninguém podia numerar, de toda nação, e tribos, e povos, e línguas, de pé° diante do trono e diante do cordeiro, envoltos em túnicas brancas, e palmas nas suas mãos;**
+
+|Notas
+|
+. "Depois destas coisas": μετὰ ταῦτα, no plural (ver a nota ao v. 1).
+. ὄχλος πολύς, "multidão numerosa": πολύς é "muito" (5:4, 11), e a tradução diz "numerosa" porque o português não admite "multidão muita". É distinto de μέγας, "grande". A TB tem "grande multidão".
+. "Que ninguém podia numerar": ἀριθμέω, "numerar", da família de ἀριθμός, "número" (v. 4). O grego repete o pronome, "que ninguém podia numerá-la" (ver <<trad-ap6-7-gramatica,Construções que infringem a gramática>>); RP não o repete.
+. "De toda nação, e tribos, e povos, e línguas": o primeiro termo no singular, os outros no plural. A série de 5:9, em outra ordem. Cf. Dn 7:14, "e todos os povos, nações e línguas o servirão" (ver <<trad-dn7-v14,7:14>> de Daniel), e Dn 3:4, 7.
+. "De pé° diante do trono e diante do cordeiro": a resposta, em ato, à pergunta de 6:17, "quem pode ficar de pé°?". ἵστημι, particípio perfeito, no nominativo (ver <<trad-ap6-7-gramatica,Construções que infringem a gramática>>).
+. "Envoltos em túnicas brancas": περιβάλλω, "envolver", e στολή, "túnica", como em 6:11. As túnicas brancas são as das almas debaixo do altar (6:11).
+. φοῖνιξ, "palma": o ramo da palmeira. Só aqui no livro.
+|===
+
+[[trad-ap7-v10]]
+[discrete]
+==== 7:10
+
+[.trad-voz]
+__Quem fala:__ a multidão.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:7.10}}
+
+|TB (1917)
+|{{TB:7.10}}
+
+|Tradução
+|[.trad-nossa]
+**E clamam com voz grande, dizendo: A salvação ao nosso Deus, ao que está sentado sobre o trono, e ao cordeiro.**
+
+|Notas
+|
+. "Clamam": presente (ver <<trad-ap6-7-tempos,Tempos e aspectos>>). κράζω, como em 6:10: lá clamam os degolados, aqui a multidão.
+. σωτηρία, "salvação": a palavra volta em 12:10 e 19:1, também em louvores. O grego não tem verbo: "a salvação ⸢pertence⸣ ao nosso Deus" ou "⸢venha⸣ do nosso Deus" são leituras que a frase admite, e a tradução não escolhe.
+. "Ao que está sentado sobre o trono, e ao cordeiro": como em 5:13. O que está sentado sobre o trono é chamado aqui "o nosso Deus".
+|===
+
+[[trad-ap7-v11]]
+[discrete]
+==== 7:11
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:7.11}}
+
+|TB (1917)
+|{{TB:7.11}}
+
+|Tradução
+|[.trad-nossa]
+**E todos os anjos estavam de pé° em roda do trono, e dos anciãos, e dos quatro viventes; e caíram diante do trono sobre os seus rostos, e prostraram-se diante de Deus,**
+
+|Notas
+|
+. "Estavam de pé°": ἵστημι, mais-que-perfeito (ver <<trad-ap6-7-tempos,Tempos e aspectos>>). "Em roda": κύκλῳ, como em 5:11, onde os anjos estão "em roda do trono, e dos viventes, e dos anciãos".
+. "Caíram… e prostraram-se diante de Deus": o par "cair e prostrar-se" de 4:10 e 5:14 (ver a nota a <<trad-ap4-v10,4:10>>). "Sobre os seus rostos": também em 11:16.
+|===
+
+[[trad-ap7-v12]]
+[discrete]
+==== 7:12
+
+[.trad-voz]
+__Quem fala:__ todos os anjos.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:7.12}}
+
+|TB (1917)
+|{{TB:7.12}}
+
+|Tradução
+|[.trad-nossa]
+**dizendo: Amém; a bênção, e a glória, e a sabedoria, e a ação de graças, e a honra, e o poder, e a força ao nosso Deus pelos séculos dos séculos; amém.**
+
+|Notas
+|
+. "Amém" abre e fecha o louvor. O primeiro responde ao clamor da multidão (v. 10), como o "Amém" dos viventes em 5:14.
+. Sete termos, cada um com o seu artigo (ver <<trad-ap6-7-genero,Gênero e número>>). Seis estão também no louvor dos anjos ao cordeiro em 5:12 ("o poder, e riqueza, e sabedoria, e força, e honra, e glória, e bênção"); "a ação de graças" (εὐχαριστία, 4:9) toma aqui o lugar da "riqueza". A ordem é outra. δύναμις, "poder", e ἰσχύς, "força", são distintos (ver <<tsa-ap-vocabulario,O vocabulário fixo>>).
+|===
+
+[[trad-ap7-v13]]
+[discrete]
+==== 7:13
+
+[.trad-voz]
+__Quem fala:__ um dos anciãos, a João.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:7.13}}
+
+|TB (1917)
+|{{TB:7.13}}
+
+|Tradução
+|[.trad-nossa]
+**E respondeu um dos anciãos, dizendo-me: Estes, os envoltos nas túnicas brancas, quem são, e de onde vieram?**
+
+|Notas
+|
+. "Respondeu": ἀποκρίνομαι. Ninguém tinha perguntado. É uso do hebraico, em que "responder" pode abrir uma fala sem pergunta antes. A tradução conserva "respondeu", porque o português o admite e porque a resposta pode ser também à pergunta que João não fez. A TB tem "me perguntou".
+. "Estes, os envoltos nas túnicas brancas": o grego põe "estes" no começo, com o particípio e o artigo, e a pergunta depois. Em 5:5, também um dos anciãos fala a João.
+|===
+
+[[trad-ap7-v14]]
+[discrete]
+==== 7:14
+
+[.trad-voz]
+__Quem fala:__ João, ao ancião; depois, o ancião.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:7.14}}
+
+|TB (1917)
+|{{TB:7.14}}
+
+|Tradução
+|[.trad-nossa]
+**E disse-lhe: Senhor meu, tu sabes. E disse-me: Estes são os que vêm da tribulação, a grande, e lavaram as suas túnicas e as embranqueceram no sangue do cordeiro.**
+
+|Notas
+|
+. "E disse-lhe": εἴρηκα, perfeito (ver <<trad-ap6-7-tempos,Tempos e aspectos>>). RP tem o aoristo.
+. "Senhor meu": κύριος, a mesma palavra que é "Senhor" em 4:8, 11, dirigida aqui a um dos anciãos, como forma de respeito. A minúscula marca o uso; o grego não distingue. "Tu sabes": sem objeto.
+. "Os que vêm": particípio presente (ver <<trad-ap6-7-tempos,Tempos e aspectos>>).
+. "Da tribulação, a grande": θλῖψις, "tribulação", a palavra de 1:9 e 2:9–10, 22. O grego repete o artigo: "a tribulação, a grande". Em Dn 12:1, haverá "um tempo de angústia qual não houve desde que houve nação até aquele tempo" (ver <<trad-dn12-v1,12:1>>); o hebraico tem ali צָרָה, "angústia". A tradução de Daniel diz "angústia" e esta diz "tribulação", e o português não mostra o paralelo; o texto do Apocalipse também não o declara.
+. "Lavaram as suas túnicas e as embranqueceram": λευκαίνω, "embranquecer", da família de λευκός, "branco". As túnicas ficam brancas no sangue. Em 22:14, "bem-aventurados os que lavam as suas túnicas". Cf. Dn 11:35, "para refinar entre eles, e purificar, e branquear", e 12:10, "branquear-se-ão" (ver <<trad-dn11-v35,11:35>> e <<trad-dn12-v10,12:10>>); o hebraico tem ali לָבַן, "tornar branco", e quem branqueia ou é branqueado são os entendidos e os muitos. RP não tem "as" em "as embranqueceram".
+|===
+
+[[trad-ap7-v15]]
+[discrete]
+==== 7:15
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:7.15}}
+
+|TB (1917)
+|{{TB:7.15}}
+
+|Tradução
+|[.trad-nossa]
+**Por isso estão diante do trono de Deus, e prestam-lhe culto de dia e de noite no seu santuário; e o que está sentado sobre o trono armará tenda sobre eles.**
+
+|Notas
+|
+. λατρεύω, "prestar culto": servir no culto, o serviço dos sacerdotes no santuário. É distinto de δοῦλος, "servo" (v. 3). Volta em 22:3, "e os seus servos lhe prestarão culto". A TB tem "o adoram", que é a palavra que ela usa para προσκυνέω, "prostrar-se".
+. "De dia e de noite": como os viventes em 4:8.
+. ναός, "santuário": ver a nota a <<trad-ap3-v12,3:12>>.
+. "Armará tenda sobre eles": σκηνόω, da família de σκηνή, "tenda" (ver a nota a <<trad-ap13-v6,13:6>>). Em 21:3: "Eis a tenda de Deus com os homens, e armará tenda com eles". A TB tem "estenderá o seu tabernáculo".
+|===
+
+[[trad-ap7-v16]]
+[discrete]
+==== 7:16
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:7.16}}
+
+|TB (1917)
+|{{TB:7.16}}
+
+|Tradução
+|[.trad-nossa]
+**Não terão fome mais, nem terão sede mais, nem de modo nenhum cairá sobre eles o sol, nem calor nenhum,**
+
+|Notas
+|
+. Cf. Is 49:10, "Não terão fome nem sede; não os molestará nem a miragem nem o sol; porque o que deles se compadece, os guiará, sim os conduzirá aos mananciais de água" (TB).
+. "De modo nenhum": οὐ μή, a negação mais forte do grego (ver <<tsa-ap-vocabulario,O vocabulário fixo>>).
+. "Calor nenhum": o grego diz "nem todo calor" (ver <<trad-ap6-7-gramatica,Construções que infringem a gramática>>). καῦμα, "calor", o que queima. Em 16:8–9, ao contrário, é dado ao sol "queimar os homens com fogo".
+|===
+
+[[trad-ap7-v17]]
+[discrete]
+==== 7:17
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:7.17}}
+
+|TB (1917)
+|{{TB:7.17}}
+
+|Tradução
+|[.trad-nossa]
+**porque o cordeiro que ⸢está⸣ no meio do trono os apascentará, e os guiará a fontes de águas de vida; e Deus apagará toda lágrima dos seus olhos.**
+
+|Notas
+|
+. ἀνὰ μέσον, "no meio": outra expressão, com o mesmo sentido de ἐν μέσῳ, "no meio" (5:6).
+. "Apascentará": ποιμαίνω, "apascentar" (ver a nota a <<trad-ap2-v27,2:27>>). O cordeiro é o pastor. Em 2:27; 12:5; 19:15, o mesmo verbo vem com "vara de ferro". RP tem o presente em "apascenta" e "guia".
+. "A fontes de águas de vida": o grego põe "de vida" primeiro: "a de-vida fontes de-águas". A TB tem "às fontes da água da vida". Em 21:6, "da fonte da água da vida"; em 22:1, "rio de água de vida".
+. "Apagará toda lágrima": ἐξαλείφω, "apagar", o verbo de 3:5, "de modo nenhum apagarei o seu nome do livro da vida". Volta em 21:4. Cf. Is 25:8, "enxugará Deus as lágrimas de todos os rostos" (TB). A TB tem aqui "enxugará".
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: O que João ouve e o que João vê
+****
+Em 5:5–6, João ouve falar de um leão e vê um cordeiro. Em 7:4–9, ouve um número e vê uma multidão:
+
+[cols="1,1",options="header"]
+|===
+|O que João ouve (7:4–8) |O que João vê (7:9)
+|"o número dos selados" |"uma multidão numerosa, que ninguém podia numerar"
+|cento e quarenta e quatro milhares |sem número
+|"de toda tribo dos filhos de Israel", doze milhares de cada uma |"de toda nação, e tribos, e povos, e línguas"
+|"os servos do nosso Deus", selados "sobre as suas frontes" (7:3) |"de pé° diante do trono e diante do cordeiro, envoltos em túnicas brancas"
+|===
+
+O texto não diz como as duas visões se relacionam. Já se propôs que são dois grupos distintos, um de Israel e outro de todas as nações; também que são o mesmo grupo, ouvido como número e visto como multidão, como o leão ouvido e o cordeiro visto de 5:5–6. Os cento e quarenta e quatro milhares voltam em 14:1–5; a multidão, com outras palavras, em 19:1, 6.
+****

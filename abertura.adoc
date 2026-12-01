@@ -1,0 +1,58 @@
+[[tsa-apresentacao]]
+== Apresentação
+
+Esta obra apresenta, versículo por versículo, o texto original dos livros de Daniel e do Apocalipse, a Tradução Brasileira de 1917 e uma tradução nova, com notas e esclarecimentos. Cresce capítulo a capítulo e serve de base aos volumes que elucidam as profecias dos dois livros: o que eles dizem sobre os símbolos parte do que o texto diz, e o texto, aqui, é posto diante do leitor com as suas palavras, as suas relações e as suas ambiguidades.
+
+Daniel foi escrito em duas línguas. De 1:1 a 2:4a e de 8:1 a 12:13, em hebraico; de 2:4b a 7:28, em aramaico, língua irmã do hebraico e idioma comum do Oriente nos impérios babilônico e persa. Cada capítulo traz, antes do texto, o que a sua língua exige da tradução.
+
+O Apocalipse foi escrito em grego e retoma Daniel muitas vezes. O que vale para todo o livro, a sua língua, o seu texto e o modo como a tradução trata as retomadas de Daniel, está em <<tsa-ap,O Apocalipse: a Língua e o Texto>>.
+
+[[tsa-principios]]
+=== Princípios
+
+. **Mapeamento semântico.** Traduzir é levar os conceitos do texto original, e o que deles resulta em sentido, para o português. A forma portuguesa está a serviço dessa transposição; não se copia a forma original por si mesma. É o que o tradutólogo Peter Newmark chamou de __tradução semântica__.
+. **Rigor da transposição.** Cada palavra portuguesa é escolhida por ser a que melhor transpõe o conceito do original, e não por gosto. Quando a transposição rigorosa produz em português alguma estranheza, a tradução a conserva, e a nota a explica.
+. **Preservação de estrutura.** Não basta transpor cada conceito: as __relações__ entre eles também devem passar para o português. São repetições, ecos, jogos de palavras e retomadas de outros capítulos. Daí a regra: **o mesmo termo-chave recebe sempre a mesma palavra portuguesa** (ver o glossário de cada capítulo). A regra vale nos dois sentidos: a mesma palavra portuguesa não deve sugerir um vínculo que o original não tem. Onde a forma carrega sentido, ela deixa de ser serva e passa a fazer parte do próprio sentido. Mas o sentido do original tem precedência: onde a palavra fixa o distorceria num lugar determinado, a tradução usa ali a palavra que o transpõe, e a nota registra a variação. Distorcer é fazer o português afirmar o que o original não afirma, ou criar ou apagar um vínculo; uma conotação que o contexto imediato desfaz não basta, e a nota a registra.
+. **Preservação da ambiguidade.** Onde o original é ambíguo, a tradução também é, se o português o permitir. Quando não permite, a nota mostra as leituras possíveis. Muitas dessas ambiguidades talvez já fossem a experiência do leitor antigo.
+. **Notas e esclarecimentos.** A célula __Notas__ traz o essencial. O que não cabe nela vai para o **Esclarecimento** logo abaixo do versículo.
+
+[[tsa-convencoes]]
+=== Convenções
+
+* ⸢ ⸣ marcam palavras que o português exige mas o original não tem.
+* ° marca as formas do verbo "erguer-se, ficar de pé": עָמַד (__ʿāmad__) no hebraico e קוּם (__qûm__) no aramaico. Os dois estruturam as visões do livro (ver o glossário de cada capítulo).
+* Nomes próprios conservam a forma original quando ela difere do nome português e é nome próprio no original (Javã, Quitim, Cuxe, Hidequel), sempre com explicação.
+* A rubrica __Quem fala__, acima do versículo, indica a voz do texto onde ela muda ou pode ser confundida. Até a rubrica seguinte, a voz é a mesma.
+* Números pequenos antes e depois de uma palavra da tradução, como em ^1^prazo^2^, indicam que ela tem enlaces com mais de um termo do original. Ver <<tsa-enlaces,Os enlaces entre as línguas>>.
+* **Numeração.** Os versículos são citados pela numeração das Bíblias em português. Em Dn 3–4 e Dn 6, a numeração do texto aramaico é outra (3:31–33 aramaico = 4:1–3 em português; 4:1–34 = 4:4–37; 6:1 = 5:31; 6:2–29 = 6:1–28). Quando a diferença importa, a numeração aramaica vem entre colchetes: "4:16 [aram. 4:13]".
+
+[[tsa-enlaces]]
+=== Os enlaces entre as línguas
+
+Esta obra lida com quatro línguas. Daniel está em hebraico e em aramaico, o Apocalipse está em grego, e a tradução está em português. Cada termo do original recebe a sua palavra portuguesa, e a mesma palavra em todo o livro. Mas as línguas não dividem os sentidos do mesmo modo, e o português nem sempre tem uma palavra para cada termo. Daí resultam três situações:
+
+* **termos diferentes, a mesma palavra:** o aramaico עִדָּן (Dn 7) e o hebraico עֵת (Dn 8–12) são termos diferentes, e os dois são "tempo" em português;
+* **um termo, duas palavras:** o aramaico רוּחַ é "vento" em Dn 7:2 e "espírito" em Dn 7:15, porque o sentido muda de um lugar para o outro;
+* **uma palavra negada a um termo:** o grego χρόνος não é "prazo" no Apocalipse, porque "prazo" já é nesta obra o aramaico זְמַן de Daniel. Se fosse, o leitor ligaria dois termos que o original não liga.
+
+Quem lê só o português não vê essas situações. Por isso a tradução as marca. Na primeira vez que uma dessas palavras aparece em cada versículo, ela traz dois números pequenos: o da esquerda conta os termos de Daniel ligados a ela, e o da direita, os do Apocalipse. Os termos afastados da palavra também contam. Assim, ^1^prazo^2^ quer dizer que um termo de Daniel recebe "prazo" (זְמַן) e que dois termos do Apocalipse têm relação com essa palavra (καιρός e χρόνος), embora nenhum dos dois a receba. Quando um dos lados não tem termo nenhum, o seu número não aparece.
+
+A cor dos números indica a situação:
+
+* **vermelho:** um termo foi afastado da palavra, ou a recebeu por ter sido afastado de outra;
+* **âmbar:** termos diferentes do mesmo livro recebem a mesma palavra;
+* **violeta:** um termo recebe a palavra só em alguns lugares, onde o sentido a pede.
+
+Ao clicar na palavra, abre-se um quadro com os termos ligados a ela, o sentido de cada um no original, os versículos e a regra que explica a ligação. Do quadro se passa ao link:enlaces.html[grafo completo dos enlaces,window=_blank], que mostra todas as palavras de uma vez. O botão "Ocultar os enlaces", no canto da página, tira as marcas para quem prefere ler o texto limpo.
+
+Não se marcam as ligações diretas e únicas. Quando o Apocalipse retoma Daniel e a palavra grega herda a palavra portuguesa de Daniel ("imagem", "selar", "tocha"), o vínculo existe no original e o português apenas o mostra. Também não se marcam os termos da mesma raiz no hebraico e no aramaico, que são o mesmo termo nas duas línguas, nem as palavras que Daniel e o Apocalipse têm em comum fora das retomadas, porque cada livro é traduzido pelo sentido que o termo tem nele. Essas ligações aparecem no grafo completo.
+
+[[tsa-fontes]]
+=== Fontes
+
+O texto hebraico e aramaico é o do Códice de Leningrado, na edição eletrônica Westminster Leningrad Codex, com a análise morfológica do projeto Open Scriptures Hebrew Bible (https://github.com/openscriptures/morphhb[]). A Tradução Brasileira (TB) foi feita diretamente do hebraico e do aramaico e publicada em 1917. Aqui ela é citada na ortografia atualizada, segundo a transcrição do Wikisource (https://pt.wikisource.org/wiki/Tradução_Brasileira_da_Bíblia/Daniel[]), preferida à revisão publicada em 2010 pela Sociedade Bíblica do Brasil, que alterou a pontuação e algumas formas do texto de 1917.
+
+[[tsa-autoria]]
+=== Autoria
+
+A tradução da linha __Tradução__, com as notas, os esclarecimentos e os glossários, foi produzida pelo Claude Opus 5.5, modelo de linguagem de grande escala desenvolvido pela Anthropic. O trabalho foi feito a partir do texto original e da sua análise morfológica, sob a direção do autor desta obra. Ao autor coube conceber o projeto e definir o método, exposto nos princípios acima: o mapeamento semântico rigoroso e a preservação da estrutura e das ambiguidades do original. Coube-lhe também fixar as convenções e rever o resultado. Ao modelo coube a execução: a análise do texto, a proposta de cada equivalência, derivada dos princípios, e a redação do aparato. Na terminologia dos estudos de tradução, trata-se de tradução automática com pós-edição completa. Há, porém, uma particularidade: o tradutor humano não se limitou a corrigir o texto de chegada. Estabeleceu de antemão os critérios a que a máquina devia obedecer e conferiu o cumprimento deles versículo por versículo.

@@ -1,0 +1,899 @@
+[[tsa-dn3]]
+== Daniel 3
+
+[[trad-dn3-divisao]]
+=== A Divisão do Texto e as Vozes
+
+Daniel 3 está todo em aramaico. Nas Bíblias em português, o capítulo tem 30 versículos; no texto aramaico, tem 33, e os três últimos são, em português, 4:1–3 (ver <<tsa-convencoes,Convenções>>). Aqui o capítulo vai até 3:30, e 4:1–3 ficam com Daniel 4. O capítulo tem cinco partes:
+
+. **3:1–7**, a imagem de ouro, a reunião dos oficiais, a proclamação e a prostração dos povos;
+. **3:8–12**, a denúncia dos caldeus;
+. **3:13–18**, o rei interroga os três, e os três respondem;
+. **3:19–27**, a fornalha: os três lançados, o quarto no fogo, os três que saem;
+. **3:28–30**, a bênção e o decreto do rei.
+
+O Códice de Leningrado abre parágrafo depois de 3:12, 3:18, 3:23, 3:25 e 3:30, isto é, no fim da denúncia, no fim da resposta dos três, depois da queda na fornalha, depois da visão do quarto e no fim do capítulo.
+
+Daniel não aparece neste capítulo. O narrador fala em terceira pessoa; dentro da narrativa falam o arauto, os caldeus, o rei, os três e os conselheiros do rei. As rubricas "Quem fala" marcam as mudanças.
+
+[[trad-dn3-estruturas]]
+=== O Aramaico de Daniel 3
+
+[[trad-dn3-repeticoes]]
+==== As repetições
+
+O capítulo se constrói por repetição literal. Quatro fórmulas voltam palavra por palavra:
+
+* **"a imagem que o rei Nabucodonosor pôs de pé°"**: o causativo de קוּם (__qûm__), o verbo-eixo, nove vezes (vv. 1, 2, 3 duas vezes, 5, 7, 12, 14, 18), dito pelo narrador, pelo arauto, pelos caldeus, pelo rei e pelos três;
+* **a lista dos oficiais** (vv. 2, 3; abreviada no v. 27);
+* **a lista dos instrumentos** (vv. 5, 7, 10, 15), "e toda espécie de música";
+* **"a fornalha de fogo ardente"** (אַתּוּן נוּרָא יָקִדְתָּא), oito vezes (vv. 6, 11, 15, 17, 20, 21, 23, 26).
+
+A tradução repete as fórmulas com as mesmas palavras, na mesma ordem, onde o aramaico as repete. Onde o aramaico as varia, a tradução também varia: o v. 7 omite um dos instrumentos, e o v. 27 só tem quatro dos oito oficiais.
+
+[[trad-dn3-tempos]]
+==== Tempos e aspectos
+
+O sistema verbal é o de Daniel 7. Os usos próprios do capítulo:
+
+* **A narrativa** usa o perfeito: "fez", "pôs de pé°" (v. 1), "enviou" (v. 2), "foram trazidos" (v. 13). Em três lugares, o narrador passa ao particípio, e a cena se apresenta em curso: os oficiais "reunindo-se" e "de pé°" (v. 3), "caindo… prostrando-se" (v. 7), os três "saem" (v. 26), os oficiais "reunindo-se… estavam vendo" (v. 27). A tradução usa o gerúndio ou o presente, conforme o português o permite.
+* **As ordens e as condições** usam o imperfeito: "caireis e vos prostrareis" (v. 5), "será lançado" (vv. 6, 11), "se… não vos prostrardes" (v. 15).
+* **"Estou vendo"** (v. 25): o rei usa o particípio de "ver" com o pronome, na primeira pessoa. É a palavra da fórmula das visões (2:31; 7:2), mas aqui o rei vê com os olhos, acordado.
+
+[[trad-dn3-passivos]]
+==== Passivos e sujeitos não expressos
+
+* **passivos:** "será lançado" (vv. 6, 11, 15); "foram trazidos" (v. 13); "seja conhecido" (v. 18); "foram amarrados" (v. 21); "em pedaços será feito", "será igualada" (v. 29);
+* **plural sem sujeito:** "a vós dizem" (v. 4), no anúncio do arauto;
+* **infinitivos sem sujeito:** "disse que aquecessem a fornalha" (v. 19); "disse que amarrassem" (v. 20).
+
+O v. 25 não diz quem é o quarto que anda no fogo; o rei diz que a sua aparência é "semelhante a um filho de deuses", e no v. 28 diz que Deus "enviou o seu anjo". O texto não identifica o quarto com o anjo nem o separa dele.
+
+[[trad-dn3-genero]]
+==== Gênero e número
+
+* "Imagem" (צְלֵם, __ṣᵉlēm__) é masculino em aramaico e feminino em português (ver o v. 1).
+* "Fornalha" (אַתּוּן, __ʾattûn__) é masculino; "fogo" (נוּר, __nûr__) pode ser dos dois gêneros, e "ardente" (יָקִדְתָּא, __yāqidtāʾ__) é feminino. O adjetivo concorda com "fogo", não com "fornalha": "a fornalha do fogo ardente". O português não mostra a diferença, e "a fornalha de fogo ardente" deixa as duas leituras.
+* "Rosto" (v. 19, אַנְפּוֹהִי, __ʾanpôhî__) tem aqui a forma dual, "as duas faces".
+* **"Os três"** (v. 23, תְּלָתֵּהוֹן, "os três deles"): o numeral com sufixo.
+
+[[trad-dn3-ketiv]]
+==== O que está escrito e o que se lê
+
+Daniel 3:1–30 tem dezessete divergências entre o que __está escrito__ (__ketiv__) e o que __se lê__ (__qere__): vv. 3, 5, 7, 10 (três), 12 (duas), 15, 18 (duas), 19, 21, 25, 26, 28 e 29. Quase todas são de grafia: o nome do instrumento __qatrôs__ escrito com __yôd__ (vv. 5, 7, 10, 15), o sufixo "teu" na forma hebraica (vv. 12, 18), as terminações aramaicas. Três têm nota: v. 19, onde a escrita tem o verbo no plural e a leitura no singular; v. 25, a grafia de "o quarto"; v. 29, onde a escrita pode ser lida como outra palavra. O texto das tabelas reproduz o que está escrito; a tradução segue o que se lê.
+
+[[trad-dn3-glossario]]
+=== Glossário de Daniel 3
+
+Os termos que Daniel 3 tem em comum com Daniel 2 e 7 conservam a tradução fixada lá: __qûm__ "erguer-se°", "ficar de pé°", causativo "pôr de pé°"; __ʿănâ__ … __wᵉʾāmar__ "pronunciou-se e disse"; __ṣᵉlēm__ "imagem"; __dᵉhab__ "ouro"; __nᵉp̄al__ "cair"; __rᵉmâ__ "lançar" (em 7:9, "colocar"); __nûr__ "fogo"; __šᵉbîb__ "chama"; __gᵉšem__ "corpo"; __lᵉbûš__ "veste"; __šᵉnāʾ__ "mudar"; __ʿădāʾ__ "passar"; __šᵉlēṭ__ "dominar"; __pᵉlaḥ__ "servir"; __ṭᵉʿēm__ "decreto"; __ʿillāy__ "Altíssimo"; __bar__ "filho"; __dᵉmâ__ "ser semelhante"; __yaṣṣîb__ "certo"; __gᵉbar__ "varão"; __rēw__ "aparência"; __haddāmîn__ "em pedaços"; __nᵉwālî__ "monturo"; __sᵉlēq__ causativo "fazer subir"; __qᵉrēb__ "aproximar-se"; __nᵉp̄aq__ "sair"; __bᵉhal__ "pressa"; __ʿăbîdâ__ "administração"; __signîn__ "prefeitos"; "povos, nações e línguas".
+
+[[trad-dn3-termos]]
+==== Termos-chave
+
+[.trad-glossario,cols="2,2,3,2,4",options="header"]
+|===
+|Aramaico |Transliteração |Português |Em Dn 3 |Observação
+|קוּם |__qûm__ |causativo: **pôr de pé°**; **estar de pé°**, **erguer-se°** |1, 2, 3 (três), 5, 7, 12, 14, 18, 24 |O verbo-eixo, onze vezes: nove no causativo (a imagem) e duas na forma simples (v. 3, os oficiais "de pé°"; v. 24, o rei que "se ergueu°").
+|צְלֵם |__ṣᵉlēm__ |**imagem** |1–3, 5, 7, 10, 12, 14, 15, 18, 19 |Onze vezes a imagem de ouro; no v. 19, "a imagem do seu rosto". Ver o Esclarecimento a <<trad-dn2-v31,2:31>>.
+|סְגִד |__sᵉgid__ |**prostrar-se** |5–7, 10–12, 14, 15 (duas), 18, 28 |Onze vezes; dez diante da imagem, uma diante de "deus algum" (v. 28). Cf. 2:46.
+|נְפַל |__nᵉp̄al__ |**cair** |5–7, 10, 11, 15, 23 |Seis vezes com "prostrar-se"; no v. 23, a queda na fornalha.
+|פְּלַח |__pᵉlaḥ__ |**servir** |12, 14, 17, 18, 28 |Sempre a um deus. Ver 7:14, 27.
+|רְמָה |__rᵉmâ__ |**lançar**; passivo: **ser lançado** |6, 11, 15, 20, 21, 24 |Em 7:9, "foram colocados" (tronos).
+|אַתּוּן נוּרָא יָקִדְתָּא |__ʾattûn nûrāʾ yāqidtāʾ__ |**fornalha de fogo ardente** |6, 11, 15, 17, 20, 21, 23, 26 |"Ardente" é da raiz de "queima" em 7:11. "A fornalha" sozinha nos vv. 19, 22.
+|נוּר |__nûr__ |**fogo** |6, 11, 15, 17, 20–27 |14 vezes. A palavra de 7:9–10.
+|שֵׁיזִב; נְצַל |__šêzib__; __nᵉṣal__ |**salvar**; causativo: **livrar** |15, 17 (duas), 28; 29 |Dois verbos, duas palavras. __Nᵉṣal__ é o cognato do hebraico __nāṣal__, "livrar" (8:4, 7).
+|גְּבַר |__gᵉbar__ |**varão** |8, 12, 13, 20–25, 27 |Onze vezes. "Valentes" (v. 20) é outra palavra, __gibbār__, da mesma raiz.
+|עַם, אֻמָּה, לִשָּׁן |__ʿam__, __ʾummâ__, __liššān__ |**povo**, **nação**, **língua** |4, 7, 29 |"Os povos, as nações e as línguas" (vv. 4, 7); "todo povo, nação e língua" (v. 29). Como em 7:14.
+|טְעֵם |__ṭᵉʿēm__ |**decreto** |10, 12, 29 |No v. 12, "não puseram sobre ti juízo" (ver a nota). Em 2:14, "discernimento".
+|קַתְרוֹס |__qatrôs__ |**cítara** |5, 7, 10, 15 |Palavra grega, como __pᵉsantērîn__, "saltério", e __sûmpōnyâ__, "sinfonia".
+|קַרְנָא |__qarnāʾ__ |**chifre** |5, 7, 10, 15 |O instrumento de sopro feito de chifre. É a palavra dos chifres de Dn 7.
+|חֱמָא, רְגַז |__ḥĕmāʾ__, __rᵉgaz__ |**furor**, **cólera** |13, 19; 13 |Distintos de "enraivecer-se" e "irar-se" (2:12).
+|חֲבָל |__ḥăbāl__ |**ruína** |25 |Da raiz de __ḥăbal__, "arruinar" (2:44; 7:14). Ver a nota ao v. 25.
+|מַלְאַךְ |__malʾak__ |**anjo** |28 |"O mensageiro". Volta em 6:22 [aram. 6:23].
+|אֱלָהָא עִלָּאָה |__ʾĕlāhāʾ ʿillāʾâ__ |**o Deus Altíssimo** |26 |O adjetivo de 7:25 ("contra o Altíssimo").
+|===
+
+[[trad-dn3-texto]]
+=== O Texto de Daniel 3
+
+[[trad-dn3-v1]]
+[discrete]
+==== 3:1
+
+[.trad-voz]
+__Quem fala:__ Narrador, em terceira pessoa.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+נְבוּכַדְנֶצַּ֣ר מַלְכָּ֗א עֲבַד֙ צְלֵ֣ם דִּֽי־דְהַ֔ב רוּמֵהּ֙ אַמִּ֣ין שִׁתִּ֔ין פְּתָיֵ֖הּ אַמִּ֣ין שִׁ֑ת אֲקִימֵהּ֙ בְּבִקְעַ֣ת דּוּרָ֔א בִּמְדִינַ֖ת בָּבֶֽל׃
+
+|TB (1917)
+|O rei Nabucodonozor fez uma imagem de ouro, que tinha sessenta cúbitos de alto, e seis cúbitos de largo; levantou-a no campo de Dura, na província de Babilônia.
+
+|Tradução
+|[.trad-nossa]
+**Nabucodonosor, o rei, fez uma imagem de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#: a sua altura, sessenta côvados; a sua largura, seis côvados. Pô-la de pé° na planície de Dura, na província da Babilônia.**
+
+|Notas
+|
+. צְלֵם דִּי־דְהַב, "uma imagem de ouro": a palavra da imagem de 2:31–35, que tinha só a cabeça de ouro (2:32, 38). O texto não diz se a imagem era toda de ouro ou revestida de ouro; diz "de ouro". Ver o Esclarecimento a <<trad-dn2-v31,2:31>>.
+. "Imagem" é masculino em aramaico, e os pronomes que se referem a ela também; em português são femininos ("pô-la").
+. רוּמֵהּ אַמִּין שִׁתִּין פְּתָיֵהּ אַמִּין שִׁת, "a sua altura, sessenta côvados; a sua largura, seis côvados": frases sem verbo. O côvado é a medida do antebraço. A proporção é de dez por um. O texto não diz se as medidas incluem um pedestal, nem se a imagem tinha forma humana, nem faz conta alguma com os números.
+. אֲקִימֵהּ, "pô-la de pé°": o causativo do verbo-eixo, a primeira das nove vezes do capítulo (ver <<trad-dn3-repeticoes,As repetições>>). É o verbo de 2:21, 44: Deus "põe de pé° reis" e "porá de pé° um reino". A TB tem "levantou-a".
+. בְּבִקְעַת דּוּרָא, "na planície de Dura": __biqʿâ__ é o vale largo, a planície entre montes (cf. o hebraico de Ez 37:1). O lugar não foi identificado com segurança. A TB tem "no campo de Dura".
+|===
+
+[[trad-dn3-v2]]
+[discrete]
+==== 3:2
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וּנְבוּכַדְנֶצַּ֣ר מַלְכָּ֡א שְׁלַ֡ח לְמִכְנַ֣שׁ ׀ לַֽאֲחַשְׁדַּרְפְּנַיָּ֡א סִגְנַיָּ֣א וּֽפַחֲוָתָ֡א אֲדַרְגָּזְרַיָּא֩ גְדָ֨בְרַיָּ֤א דְּתָבְרַיָּא֙ תִּפְתָּיֵ֔א וְכֹ֖ל שִׁלְטֹנֵ֣י מְדִֽינָתָ֑א לְמֵתֵא֙ לַחֲנֻכַּ֣ת צַלְמָ֔א דִּ֥י הֲקֵ֖ים נְבוּכַדְנֶצַּ֥ר מַלְכָּֽא׃
+
+|TB (1917)
+|Então o rei Nabucodonozor mandou ajuntar os sátrapas, os deputados, os governadores, os juízes, os tesoureiros, os conselheiros, os magistrados, e todos os régulos das províncias, para que viessem à dedicação da imagem que o rei Nabucodonozor tinha levantado.
+
+|Tradução
+|[.trad-nossa]
+**E Nabucodonosor, o rei, enviou ⸢mensageiros⸣ a reunir os sátrapas, os prefeitos e os governadores, os conselheiros, os tesoureiros, os juízes, os magistrados e todas as autoridades das províncias, para virem à dedicação da imagem que Nabucodonosor, o rei, pôs de pé°.**
+
+|Notas
+|
+. שְׁלַח לְמִכְנַשׁ, literalmente "enviou para reunir": o verbo não tem objeto expresso; o português exige ⸢mensageiros⸣. É o verbo de "enviou o seu anjo" (v. 28).
+. A lista dos oito oficiais volta no v. 3 e, com só quatro nomes, no v. 27. Várias palavras são persas, e o sentido exato de cada cargo é incerto: __ʾăḥašdarpᵉnayyāʾ__, "sátrapas", os governadores das grandes províncias; __signayyāʾ__, "prefeitos" (2:48); __paḥăwātāʾ__, "governadores"; __ʾădargāzᵉrayyāʾ__, "conselheiros"; __gᵉdābᵉrayyāʾ__, "tesoureiros"; __dᵉtābᵉrayyāʾ__, "juízes", literalmente "guardiões da lei" (__dāt__, 2:9, 13, 15); __tip̄tāyēʾ__, "magistrados". A tradução segue o sentido mais provável e a ordem do texto.
+. שִׁלְטֹנֵי מְדִינָתָא, "as autoridades das províncias": __šilṭōn__ é da raiz de __šolṭān__, "domínio", e de "dominar" (2:38–39, 48; v. 27). Só aparece aqui e no v. 3. "Autoridade" distingue a palavra de __šallîṭ__, "dominador" (2:10).
+. לַחֲנֻכַּת צַלְמָא, "à dedicação da imagem": a palavra do hebraico de Nm 7:10 ("a dedicação do altar") e de Ed 6:16–17, em aramaico ("a dedicação desta casa de Deus").
+|===
+
+[[trad-dn3-v3]]
+[discrete]
+==== 3:3
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+בֵּאדַ֡יִן מִֽתְכַּנְּשִׁ֡ין אֲחַשְׁדַּרְפְּנַיָּ֡א סִגְנַיָּ֣א וּֽפַחֲוָתָ֡א אֲדַרְגָּזְרַיָּ֣א גְדָבְרַיָּא֩ דְּתָ֨בְרַיָּ֜א תִּפְתָּיֵ֗א וְכֹל֙ שִׁלְטֹנֵ֣י מְדִֽינָתָ֔א לַחֲנֻכַּ֣ת צַלְמָ֔א דִּ֥י הֲקֵ֖ים נְבוּכַדְנֶצַּ֣ר מַלְכָּ֑א וקאמין לָקֳבֵ֣ל צַלְמָ֔א דִּ֥י הֲקֵ֖ים נְבוּכַדְנֶצַּֽר׃
+
+|TB (1917)
+|Os sátrapas, os deputados, os governadores, os juízes, os tesoureiros, os conselheiros, os magistrados, e todos os régulos das províncias se ajuntaram para a dedicação da imagem que o rei Nabucodonozor tinha levantado; e estavam em pé diante da imagem que o rei Nabucodonozor tinha levantado.
+
+|Tradução
+|[.trad-nossa]
+**Então ⸢estavam⸣ reunindo-se os sátrapas, os prefeitos e os governadores, os conselheiros, os tesoureiros, os juízes, os magistrados e todas as autoridades das províncias para a dedicação da imagem que Nabucodonosor, o rei, pôs de pé°; e ⸢estavam⸣ de pé° diante da imagem que Nabucodonosor pôs de pé°.**
+
+|Notas
+|
+. מִתְכַּנְּשִׁין, "⸢estavam⸣ reunindo-se": o particípio reflexivo, a ação em curso (ver <<trad-dn3-tempos,Tempos e aspectos>>).
+. וְקָיְמִין לָקֳבֵל צַלְמָא, "e ⸢estavam⸣ de pé° diante da imagem": a forma simples do verbo-eixo, entre duas formas causativas. A imagem foi "posta de pé°", e os oficiais "estão de pé°" diante dela. O que está escrito tem uma grafia do particípio que a leitura corrige.
+. A lista e a fórmula "a imagem que… pôs de pé°" repetem-se literalmente, duas vezes neste versículo.
+|===
+
+[[trad-dn3-v4]]
+[discrete]
+==== 3:4
+
+[.trad-voz]
+__Quem fala:__ Narrador; depois, o arauto, até o v. 6.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְכָרוֹזָ֖א קָרֵ֣א בְחָ֑יִל לְכ֤וֹן אָֽמְרִין֙ עַֽמְמַיָּ֔א אֻמַּיָּ֖א וְלִשָּׁנַיָּֽא׃
+
+|TB (1917)
+|Nisto o pregoeiro clamou em alta voz: A vós, ó povos, nações e línguas, se vos ordena,
+
+|Tradução
+|[.trad-nossa]
+**E o arauto proclamava com vigor: A vós dizem, ó povos, nações e línguas:**
+
+|Notas
+|
+. כָרוֹזָא קָרֵא, "o arauto proclamava": __kārôzāʾ__, "o arauto", só aparece aqui. O verbo é o particípio de __qᵉrāʾ__, "chamar, proclamar", que em Dn 5 é "ler" (5:7–17).
+. בְחַיִל, "com vigor": __ḥayil__ é a força e também o exército (v. 20, "no seu exército"). A TB tem "em alta voz".
+. לְכוֹן אָמְרִין, "a vós dizem": o particípio plural, sem sujeito. O arauto não diz quem ordena; o v. 10 dirá que o decreto é do rei.
+. עַמְמַיָּא אֻמַּיָּא וְלִשָּׁנַיָּא, "ó povos, nações e línguas": as três palavras de 7:14 ("todos os povos, nações e línguas a ele servirão"). Voltam no v. 7 e, no singular, no v. 29.
+|===
+
+[[trad-dn3-v5]]
+[discrete]
+==== 3:5
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+בְּעִדָּנָ֡א דִּֽי־תִשְׁמְע֡וּן קָ֣ל קַרְנָ֣א מַ֠שְׁרוֹקִיתָא קיתרוס סַבְּכָ֤א פְּסַנְתֵּרִין֙ סוּמְפֹּ֣נְיָ֔ה וְכֹ֖ל זְנֵ֣י זְמָרָ֑א תִּפְּל֤וּן וְתִסְגְּדוּן֙ לְצֶ֣לֶם דַּהֲבָ֔א דִּ֥י הֲקֵ֖ים נְבוּכַדְנֶצַּ֥ר מַלְכָּֽא׃
+
+|TB (1917)
+|que no ponto em que ouvirdes o som da corneta, da flauta, da harpa, da sacabuxa, do saltério, da sinfonia, e de toda a sorte de música, vos prostrareis e adorareis a imagem de ouro, que o rei Nabucodonozor levantou.
+
+|Tradução
+|[.trad-nossa]
+**No [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# em que ouvirdes o som do chifre, da flauta, da cítara, da sambuca, do saltério, da sinfonia e de toda espécie de música, caireis e vos prostrareis diante da imagem de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# que Nabucodonosor, o rei, pôs de pé°;**
+
+|Notas
+|
+. בְּעִדָּנָא דִּי, "no tempo em que": __ʿiddān__, "tempo", a palavra de 2:8–9, 21 e de 7:12, 25. O v. 7 diz o mesmo com __zᵉman__, "prazo".
+. קַרְנָא, "o chifre": a palavra é a dos chifres de Dn 7 (__qeren__), aqui o instrumento de sopro feito de chifre. A tradução conserva "chifre" para que o leitor veja a palavra. A TB tem "corneta".
+. Os seis instrumentos: __mašrôqîtāʾ__, "flauta", da raiz de "assobiar"; __qatrôs__, "cítara", palavra grega (o que está escrito tem outra grafia); __sabbᵉkāʾ__, "sambuca", instrumento de cordas, também de nome grego; __pᵉsantērîn__, "saltério", palavra grega; __sûmpōnyâ__, "sinfonia", palavra grega cujo sentido aqui é incerto: um instrumento, talvez uma espécie de gaita, ou o toque de todos juntos. A TB tem "a corneta, a flauta, a harpa, a sacabuxa, o saltério, a sinfonia".
+. תִּפְּלוּן וְתִסְגְּדוּן, "caireis e vos prostrareis": dois verbos, o gesto de cair por terra e o de prostrar-se em reverência. __Sᵉgid__ é o verbo de 2:46 (o rei diante de Daniel). A TB tem "vos prostrareis e adorareis", que dá ao primeiro verbo o sentido do segundo e acrescenta um terceiro conceito.
+. לְצֶלֶם דַּהֲבָא, "diante da imagem de ouro": a preposição __lᵉ__, "a, para", que com "prostrar-se" indica diante de quem.
+|===
+
+[[trad-dn3-v6]]
+[discrete]
+==== 3:6
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וּמַן־דִּי־לָ֥א יִפֵּ֖ל וְיִסְגֻּ֑ד בַּהּ־שַׁעֲתָ֣א יִתְרְמֵ֔א לְגֽוֹא־אַתּ֥וּן נוּרָ֖א יָקִֽדְתָּֽא׃
+
+|TB (1917)
+|Todo aquele que não se prostrar e adorar, será na mesma hora lançado no meio duma fornalha de fogo ardente.
+
+|Tradução
+|[.trad-nossa]
+**e quem não cair e não se prostrar, naquela hora será [.enl.enl-w-lancar.enl-coincid]#^2^lançado^1^# dentro da fornalha de fogo ardente.**
+
+|Notas
+|
+. וּמַן־דִּי, "e quem": o pronome indefinido. Volta no v. 11.
+. בַּהּ־שַׁעֲתָא, "naquela hora": literalmente "nela, a hora", o momento mesmo. Volta no v. 15 e em 4:19, 33 [aram. 4:16, 30]; 5:5.
+. יִתְרְמֵא, "será lançado": o passivo de __rᵉmâ__, "lançar", o verbo de 7:9 (ver a nota ali). Sem agente.
+. לְגוֹא־אַתּוּן נוּרָא יָקִדְתָּא, "dentro da fornalha de fogo ardente": a primeira das oito ocorrências da fórmula (ver <<trad-dn3-genero,Gênero e número>>). "Ardente" é da raiz da "queima do fogo" de 7:11, onde o corpo da fera "foi dado" ao fogo.
+|===
+
+[[trad-dn3-v7]]
+[discrete]
+==== 3:7
+
+[.trad-voz]
+__Quem fala:__ Narrador.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+כָּל־קֳבֵ֣ל דְּנָ֡ה בֵּהּ־זִמְנָ֡א כְּדִ֣י שָֽׁמְעִ֣ין כָּֽל־עַמְמַיָּ֡א קָ֣ל קַרְנָא֩ מַשְׁר֨וֹקִיתָ֜א קיתרס שַׂבְּכָא֙ פְּסַנְטֵרִ֔ין וְכֹ֖ל זְנֵ֣י זְמָרָ֑א נָֽפְלִ֨ין כָּֽל־עַֽמְמַיָּ֜א אֻמַיָּ֣א וְלִשָּׁנַיָּ֗א סָֽגְדִין֙ לְצֶ֣לֶם דַּהֲבָ֔א דִּ֥י הֲקֵ֖ים נְבוּכַדְנֶצַּ֥ר מַלְכָּֽא׃
+
+|TB (1917)
+|Portanto no momento em que todos os povos ouviram o som da corneta, da flauta, da harpa, da sacabuxa, do saltério e de toda a sorte de música, se prostraram todos os povos, nações e línguas, e adoraram a imagem de ouro que o rei Nabucodonozor tinha levantado.
+
+|Tradução
+|[.trad-nossa]
+**Por causa disto, naquele [.enl.enl-w-prazo.enl-disputa]#^1^prazo^2^#, assim que todos os povos ouviam o som do chifre, da flauta, da cítara, da sambuca, do saltério e de toda espécie de música, ⸢estavam⸣ caindo todos os povos, nações e línguas, prostrando-se diante da imagem de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# que Nabucodonosor, o rei, pôs de pé°.**
+
+|Notas
+|
+. בֵּהּ־זִמְנָא, "naquele prazo": __zᵉman__, "prazo", a palavra de 2:16, 21 e 7:12, 22, 25. O v. 5 tem __ʿiddān__, "tempo"; o português distingue as duas, como o aramaico.
+. שָׁמְעִין … נָפְלִין … סָגְדִין, "ouviam… ⸢estavam⸣ caindo… prostrando-se": três particípios. A narrativa apresenta a cena em curso.
+. A lista dos instrumentos não tem a "sinfonia". O texto não diz por quê, e a tradução conserva a falta.
+|===
+
+[[trad-dn3-v8]]
+[discrete]
+==== 3:8
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+כָּל־קֳבֵ֤ל דְּנָה֙ בֵּהּ־זִמְנָ֔א קְרִ֖בוּ גֻּבְרִ֣ין כַּשְׂדָּאִ֑ין וַאֲכַ֥לוּ קַרְצֵיה֖וֹן דִּ֥י יְהוּדָיֵֽא׃
+
+|TB (1917)
+|Por isso nesse tempo se chegaram alguns homens caldeus, e acusaram aos judeus.
+
+|Tradução
+|[.trad-nossa]
+**Por causa disto, naquele [.enl.enl-w-prazo.enl-disputa]#^1^prazo^2^#, aproximaram-se [.enl.enl-w-varao.enl-disputa]#^2^varões^1^# caldeus e denunciaram os judeus.**
+
+|Notas
+|
+. גֻּבְרִין כַּשְׂדָּאִין, "varões caldeus": "caldeus" pode ser a classe de sábios de Dn 2 (2:2, 4, 10) ou o povo. O texto não decide.
+. וַאֲכַלוּ קַרְצֵיהוֹן דִּי יְהוּדָיֵא, "e denunciaram os judeus": literalmente "e devoraram os pedaços deles, dos judeus". É uma locução do aramaico para a acusação maliciosa, e "devoraram os pedaços" diria em português que os comeram. Por isso a tradução diz o sentido, e a nota registra a forma. O verbo é "devorar" (__ʾăkal__), o da fera de 7:5, 7, 19, 23. A locução volta em 6:24 [aram. 6:25], onde os acusadores de Daniel são lançados aos leões.
+. יְהוּדָיֵא, "os judeus": a palavra só aparece aqui e no v. 12 no aramaico de Daniel.
+|===
+
+[[trad-dn3-v9]]
+[discrete]
+==== 3:9
+
+[.trad-voz]
+__Quem fala:__ Os caldeus, até o v. 12.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+עֲנוֹ֙ וְאָ֣מְרִ֔ין לִנְבוּכַדְנֶצַּ֖ר מַלְכָּ֑א מַלְכָּ֖א לְעָלְמִ֥ין חֱיִֽי׃
+
+|TB (1917)
+|Disseram ao rei Nabucodonozor: Ó rei, vive eternamente.
+
+|Tradução
+|[.trad-nossa]
+**Pronunciaram-se e diziam a Nabucodonosor, o rei: Ó rei, vive por eternidades!**
+
+|Notas
+|
+. עֲנוֹ וְאָמְרִין, "pronunciaram-se e diziam": a fórmula de 2:7, 10, com o particípio no segundo verbo.
+. מַלְכָּא לְעָלְמִין חֱיִי, "ó rei, vive por eternidades!": a saudação de 2:4.
+|===
+
+[[trad-dn3-v10]]
+[discrete]
+==== 3:10
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+אנתה מַלְכָּא֮ שָׂ֣מְתָּ טְּעֵם֒ דִּ֣י כָל־אֱנָ֡שׁ דִּֽי־יִשְׁמַ֡ע קָ֣ל קַרְנָ֣א מַ֠שְׁרֹקִיתָא קיתרס שַׂבְּכָ֤א פְסַנְתֵּרִין֙ וסיפניה וְכֹ֖ל זְנֵ֣י זְמָרָ֑א יִפֵּ֥ל וְיִסְגֻּ֖ד לְצֶ֥לֶם דַּהֲבָֽא׃
+
+|TB (1917)
+|Tu, ó rei, fizeste um decreto, que todo o homem que ouvir o som da corneta, da flauta, da harpa, da sacabuxa, do saltério e da sinfonia, e de toda a sorte de música, se prostrasse e adorasse a imagem de ouro.
+
+|Tradução
+|[.trad-nossa]
+**Tu, ó rei, puseste um decreto: que todo [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# que ouvir o som do chifre, da flauta, da cítara, da sambuca, do saltério e da sinfonia, e de toda espécie de música, caia e se prostre diante da imagem de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^#;**
+
+|Notas
+|
+. שָׂמְתָּ טְּעֵם, "puseste um decreto": __ṭᵉʿēm__ é o decreto, o juízo de quem manda (cf. 2:14, "discernimento"). Volta no v. 29, no decreto do rei a favor do Deus dos três.
+. כָל־אֱנָשׁ, "todo homem": __ʾĕnāš__, a palavra de 2:10 e de 7:4, 13.
+. O que está escrito tem três grafias que a leitura corrige: "tu" na forma hebraica, __qatrôs__ e __sûmpōnyâ__.
+. יִפֵּל וְיִסְגֻּד, "caia e se prostre": o imperfeito, aqui com valor de ordem.
+|===
+
+[[trad-dn3-v11]]
+[discrete]
+==== 3:11
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וּמַן־דִּי־לָ֥א יִפֵּ֖ל וְיִסְגֻּ֑ד יִתְרְמֵ֕א לְגֽוֹא־אַתּ֥וּן נוּרָ֖א יָקִֽדְתָּֽא׃
+
+|TB (1917)
+|Todo aquele que não se prostrar a adorar, seja lançado no meio duma fornalha de fogo ardente.
+
+|Tradução
+|[.trad-nossa]
+**e quem não cair e não se prostrar será [.enl.enl-w-lancar.enl-coincid]#^2^lançado^1^# dentro da fornalha de fogo ardente.**
+
+|Notas
+|
+. A frase do arauto (v. 6), sem "naquela hora".
+|===
+
+[[trad-dn3-v12]]
+[discrete]
+==== 3:12
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+אִיתַ֞י גֻּבְרִ֣ין יְהוּדָאיִ֗ן דִּֽי־מַנִּ֤יתָ יָתְהוֹן֙ עַל־עֲבִידַת֙ מְדִינַ֣ת בָּבֶ֔ל שַׁדְרַ֥ךְ מֵישַׁ֖ךְ וַעֲבֵ֣ד נְג֑וֹ גֻּבְרַיָּ֣א אִלֵּ֗ךְ לָא־שָׂ֨מֽוּ עליך מַלְכָּא֙ טְעֵ֔ם לאלהיך לָ֣א פָלְחִ֔ין וּלְצֶ֧לֶם דַּהֲבָ֛א דִּ֥י הֲקֵ֖ימְתָּ לָ֥א סָגְדִֽין׃
+
+|TB (1917)
+|Há uns judeus que constituíste sobre os negócios da província de Babilônia, Sadraque, Mesaque e Abede-Nego; estes homens, ó rei, não fizeram caso de ti; não servem aos teus deuses, nem adoram a imagem de ouro que levantaste.
+
+|Tradução
+|[.trad-nossa]
+**Há [.enl.enl-w-varao.enl-disputa]#^2^varões^1^# judeus que designaste sobre a administração da província da Babilônia: Sadraque, Mesaque e Abede-Nego. Esses varões não puseram sobre ti, ó rei, [.enl.enl-w-juizo.enl-disputa]#^2^juízo^2^#: aos teus deuses não servem, e diante da imagem de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# que puseste de pé° não se prostram.**
+
+|Notas
+|
+. דִּי־מַנִּיתָ יָתְהוֹן עַל־עֲבִידַת מְדִינַת בָּבֶל, "que designaste sobre a administração da província da Babilônia": as palavras de 2:49. A acusação lembra ao rei que foi ele quem os pôs ali.
+. לָא־שָׂמוּ עֲלָךְ מַלְכָּא טְעֵם, "não puseram sobre ti, ó rei, juízo": a palavra __ṭᵉʿēm__ do v. 10, onde o rei "pôs um decreto". Aqui o sentido é "não te deram atenção", "não fizeram caso de ti": o rei pôs decreto, e eles não puseram juízo. A tradução conserva o jogo com "pôr", e a nota registra que a palavra é a de "decreto". A TB tem "não fizeram caso de ti".
+. לֵאלָהָךְ, "aos teus deuses": a leitura tem o singular ou o plural, conforme se leia a vocalização; o que está escrito tem a forma de plural. O verbo "servir" (__pᵉlaḥ__) é sempre dito de um deus no livro (ver 7:14).
+. Os particípios "servem", "se prostram" dizem a conduta habitual.
+|===
+
+[[trad-dn3-v13]]
+[discrete]
+==== 3:13
+
+[.trad-voz]
+__Quem fala:__ Narrador.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+בֵּאדַ֤יִן נְבוּכַדְנֶצַּר֙ בִּרְגַ֣ז וַחֲמָ֔ה אֲמַר֙ לְהַיְתָיָ֔ה לְשַׁדְרַ֥ךְ מֵישַׁ֖ךְ וַעֲבֵ֣ד נְג֑וֹ בֵּאדַ֨יִן֙ גֻּבְרַיָּ֣א אִלֵּ֔ךְ הֵיתָ֖יוּ קֳדָ֥ם מַלְכָּֽא׃
+
+|TB (1917)
+|Então Nabucodonozor, na sua raiva e fúria, mandou que fossem trazidos Sadraque, Mesaque e Abede-Nego. Logo foram estes homens trazidos perante o rei.
+
+|Tradução
+|[.trad-nossa]
+**Então Nabucodonosor, com [.enl.enl-w-colera.enl-disputa]#^1^cólera^1^# e [.enl.enl-w-furor.enl-disputa]#^2^furor^1^#, disse que trouxessem Sadraque, Mesaque e Abede-Nego. Então esses [.enl.enl-w-varao.enl-disputa]#^2^varões^1^# foram trazidos diante do rei.**
+
+|Notas
+|
+. בִּרְגַז וַחֲמָה, "com cólera e furor": duas palavras. __Ḥĕmâ__, "furor", volta no v. 19 ("encheu-se de furor") e é o cognato do hebraico __ḥēmâ__, "furor" (8:6; 11:44). A TB tem "na sua raiva e fúria".
+. אֲמַר לְהַיְתָיָה, literalmente "disse para trazer": o infinitivo sem sujeito, como em 2:12.
+. הֵיתָיוּ, "foram trazidos": o passivo do causativo de __ʾătâ__, "vir" (7:13, 22).
+|===
+
+[[trad-dn3-v14]]
+[discrete]
+==== 3:14
+
+[.trad-voz]
+__Quem fala:__ O rei, até o v. 15.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+עָנֵ֤ה נְבֻֽכַדְנֶצַּר֙ וְאָמַ֣ר לְה֔וֹן הַצְדָּ֕א שַׁדְרַ֥ךְ מֵישַׁ֖ךְ וַעֲבֵ֣ד נְג֑וֹ לֵֽאלָהַ֗י לָ֤א אִֽיתֵיכוֹן֙ פָּֽלְחִ֔ין וּלְצֶ֧לֶם דַּהֲבָ֛א דִּ֥י הֲקֵ֖ימֶת לָ֥א סָֽגְדִֽין׃
+
+|TB (1917)
+|Disse-lhes Nabucodonozor: É de propósito, Sadraque, Mesaque e Abede-Nego, que não servis aos meus deuses, nem adorais a imagem que levantei?
+
+|Tradução
+|[.trad-nossa]
+**Nabucodonosor pronunciou-se e disse-lhes: É de propósito, Sadraque, Mesaque e Abede-Nego, que aos meus deuses não servis e diante da imagem de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# que pus de pé° não vos prostrais?**
+
+|Notas
+|
+. הַצְדָּא, "é de propósito?": a partícula interrogativa com __ṣᵉdāʾ__, palavra que só aparece aqui. O sentido é incerto: "é de propósito?", ou "é verdade?". A tradução segue a TB, e a nota registra a outra leitura.
+. לֵאלָהַי, "aos meus deuses": a mesma incerteza de número do v. 12.
+. "Que pus de pé°": a fórmula na primeira pessoa, na boca do próprio rei.
+|===
+
+[[trad-dn3-v15]]
+[discrete]
+==== 3:15
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+כְּעַ֞ן הֵ֧ן אִֽיתֵיכ֣וֹן עֲתִידִ֗ין דִּ֣י בְעִדָּנָ֡א דִּֽי־תִשְׁמְע֡וּן קָ֣ל קַרְנָ֣א מַשְׁרוֹקִיתָ֣א קיתרס שַׂבְּכָ֡א פְּסַנְתֵּרִין֩ וְסוּמְפֹּ֨נְיָ֜ה וְכֹ֣ל ׀ זְנֵ֣י זְמָרָ֗א תִּפְּל֣וּן וְתִסְגְּדוּן֮ לְצַלְמָ֣א דִֽי־עַבְדֵת֒ וְהֵן֙ לָ֣א תִסְגְּד֔וּן בַּהּ־שַׁעֲתָ֣ה תִתְרְמ֔וֹן לְגֽוֹא־אַתּ֥וּן נוּרָ֖א יָקִֽדְתָּ֑א וּמַן־ה֣וּא אֱלָ֔הּ דֵּ֥י יְשֵֽׁיזְבִנְכ֖וֹן מִן־יְדָֽי׃
+
+|TB (1917)
+|Agora, pois, se estais prontos, no momento em que ouvirdes o som da corneta, da flauta, da harpa, da sacabuxa, do saltério e da sinfonia, e de toda a sorte de música, para vos prostrardes e adorardes a imagem que fiz, bem está; se, porém, não adorardes, sereis na mesma hora lançados numa fornalha de fogo ardente. Quem é esse deus que vos livrará das minhas mãos?
+
+|Tradução
+|[.trad-nossa]
+**Agora, se estais prontos para que, no [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# em que ouvirdes o som do chifre, da flauta, da cítara, da sambuca e do saltério, e da sinfonia, e de toda espécie de música, caiais e vos prostreis diante da imagem que fiz…; e se não vos prostrardes, naquela hora sereis [.enl.enl-w-lancar.enl-coincid]#^2^lançados^1^# dentro da fornalha de fogo ardente. E quem é o deus que vos salvará das minhas mãos?**
+
+|Notas
+|
+. הֵן אִיתֵיכוֹן עֲתִידִין, "se estais prontos": a condição fica sem conclusão. O rei não diz o que acontecerá se eles se prostrarem; a frase se interrompe, e a tradução marca a interrupção com reticências. A TB supre: "bem está".
+. לְצַלְמָא דִי־עַבְדֵת, "diante da imagem que fiz": aqui o rei diz "fiz" (como no v. 1), e não "pus de pé°".
+. וּמַן־הוּא אֱלָהּ דֵּי יְשֵׁיזְבִנְכוֹן מִן־יְדָי, "e quem é o deus que vos salvará das minhas mãos?": __šêzib__, "salvar", é palavra de origem acádia; volta nos vv. 17 e 28 e em Daniel 6. É distinta de __nᵉṣal__, "livrar" (v. 29). "Deus" sem artigo: "um deus", "algum deus". A pergunta tem resposta nos vv. 28–29.
+. "Das minhas mãos": o dual. No v. 17, os três dizem "da tua mão", no singular.
+|===
+
+[[trad-dn3-v16]]
+[discrete]
+==== 3:16
+
+[.trad-voz]
+__Quem fala:__ Narrador; depois, os três, até o v. 18.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+עֲנ֗וֹ שַׁדְרַ֤ךְ מֵישַׁךְ֙ וַעֲבֵ֣ד נְג֔וֹ וְאָמְרִ֖ין לְמַלְכָּ֑א נְבֽוּכַדְנֶצַּ֔ר לָֽא־חַשְׁחִ֨ין אֲנַ֧חְנָה עַל־דְּנָ֛ה פִּתְגָ֖ם לַהֲתָבוּתָֽךְ׃
+
+|TB (1917)
+|Responderam ao rei Sadraque, Mesaque e Abede-Nego: Ó Nabucodonozor, não necessitamos de te responder neste particular.
+
+|Tradução
+|[.trad-nossa]
+**Sadraque, Mesaque e Abede-Nego pronunciaram-se e diziam ao rei: Nabucodonosor, não temos necessidade nós, acerca desta questão, de te responder.**
+
+|Notas
+|
+. לְמַלְכָּא נְבוּכַדְנֶצַּר, "ao rei: Nabucodonosor": os acentos massoréticos ligam "Nabucodonosor" ao que segue, e então os três o chamam pelo nome, sem "ó rei". Outra leitura liga o nome a "rei": "ao rei Nabucodonosor". A tradução segue os acentos.
+. לָא־חַשְׁחִין, "não temos necessidade": o particípio de __ḥᵉšaḥ__, "precisar"; só aqui em Daniel. A raiz volta em Ed 6:9; 7:20.
+. פִּתְגָם, "questão": palavra persa, a mensagem, o assunto, a sentença. Distinta de __millâ__, "palavra" (v. 22). Volta em 4:17 [aram. 4:14].
+. לַהֲתָבוּתָךְ, "de te responder": o causativo de __tûb__, "voltar", o verbo de 2:14 ("respondeu com conselho").
+|===
+
+[[trad-dn3-v17]]
+[discrete]
+==== 3:17
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+הֵ֣ן אִיתַ֗י אֱלָהַ֨נָא֙ דִּֽי־אֲנַ֣חְנָא פָֽלְחִ֔ין יָכִ֖ל לְשֵׁיזָבוּתַ֑נָא מִן־אַתּ֨וּן נוּרָ֧א יָקִֽדְתָּ֛א וּמִן־יְדָ֥ךְ מַלְכָּ֖א יְשֵׁיזִֽב׃
+
+|TB (1917)
+|Se assim for, o nosso Deus a quem nós servimos, pode livrar-nos da fornalha de fogo ardente; e ele há de nos livrar das tuas mãos, ó rei.
+
+|Tradução
+|[.trad-nossa]
+**Se há o nosso Deus, a quem nós servimos, ⸢que⸣ pode salvar-nos da fornalha de fogo ardente, também da tua mão, ó rei, salvará.**
+
+|Notas
+|
+. הֵן אִיתַי אֱלָהַנָא, "se há o nosso Deus": a condição tem várias leituras. Ver o Esclarecimento.
+. יָכִל לְשֵׁיזָבוּתַנָא, "⸢que⸣ pode salvar-nos": __yᵉkil__, "poder", o verbo de 2:10, 27, 47. O "que" não está no texto; o português o exige para ligar os dois membros.
+. וּמִן־יְדָךְ מַלְכָּא יְשֵׁיזִב, "também da tua mão, ó rei, salvará": o "e" do aramaico (וּ) é aqui "também": a fornalha e a mão do rei. Responde à pergunta do v. 15, "quem é o deus que vos salvará das minhas mãos?".
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: "Se há o nosso Deus"
+****
+O v. 17 começa com הֵן אִיתַי (__hēn ʾîtay__), "se há", "se existe". A frase pode ser lida de três modos:
+
+* **"Se o nosso Deus, a quem servimos, existe, ele pode salvar-nos…"**: a condição é a existência de Deus. É a leitura mais literal da partícula __ʾîtay__, "há"; mas a dúvida sobre a existência de Deus, na boca dos três, é estranha ao contexto.
+* **"Se é assim (se formos lançados), o nosso Deus, a quem servimos, pode salvar-nos…"**: a condição é a pena anunciada no v. 15. A partícula serviria então de cópula.
+* **"Se o nosso Deus, a quem servimos, pode salvar-nos da fornalha…, também da tua mão, ó rei, salvará"**: a condição é o poder de Deus, e a conclusão está no fim do versículo. O v. 18, "e se não", seria a outra metade: se ele não salvar, mesmo assim não serviremos.
+
+O "se não" do v. 18 pode responder a qualquer das três leituras: "e se não ⸢existir⸣", "e se não ⸢for assim⸣", "e se não ⸢nos salvar⸣". A tradução conserva "se há" e a ordem do texto, e o leitor tem diante de si as mesmas possibilidades que o aramaico deixa.
+****
+
+[[trad-dn3-v18]]
+[discrete]
+==== 3:18
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְהֵ֣ן לָ֔א יְדִ֥יעַ לֶהֱוֵא־לָ֖ךְ מַלְכָּ֑א דִּ֤י לאלהיך לָא־איתינא פָֽלְחִ֔ין וּלְצֶ֧לֶם דַּהֲבָ֛א דִּ֥י הֲקֵ֖ימְתָּ לָ֥א נִסְגֻּֽד׃
+
+|TB (1917)
+|Mas se não, fica tu sabendo, ó rei, que não havemos de servir aos teus deuses, nem adorar a imagem de ouro, que levantaste.
+
+|Tradução
+|[.trad-nossa]
+**E se não, seja conhecido de ti, ó rei, que aos teus deuses não servimos, e diante da imagem de [.enl.enl-w-ouro.enl-coincid]#^3^ouro^2^# que puseste de pé° não nos prostraremos.**
+
+|Notas
+|
+. וְהֵן לָא, "e se não": sem verbo. Ver o Esclarecimento ao v. 17.
+. יְדִיעַ לֶהֱוֵא־לָךְ, "seja conhecido de ti": o particípio passivo de "conhecer" com o imperfeito de "ser". A fórmula oficial dos documentos persas (cf. Ed 4:12–13; 5:8).
+. "Não servimos… não nos prostraremos": o particípio para a conduta de sempre, o imperfeito para o que farão. O que está escrito tem duas grafias que a leitura corrige ("teus deuses", "não ⸢estamos⸣").
+|===
+
+[[trad-dn3-v19]]
+[discrete]
+==== 3:19
+
+[.trad-voz]
+__Quem fala:__ Narrador.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+בֵּאדַ֨יִן נְבוּכַדְנֶצַּ֜ר הִתְמְלִ֣י חֱמָ֗א וּצְלֵ֤ם אַנְפּ֨וֹהִי֙ אשתנו עַל־שַׁדְרַ֥ךְ מֵישַׁ֖ךְ וַעֲבֵ֣ד נְג֑וֹ עָנֵ֤ה וְאָמַר֙ לְמֵזֵ֣א לְאַתּוּנָ֔א חַ֨ד־שִׁבְעָ֔ה עַ֛ל דִּ֥י חֲזֵ֖ה לְמֵזְיֵֽהּ׃
+
+|TB (1917)
+|Então Nabucodonozor se encheu de furor, e se mudou o aspecto do seu semblante contra Sadraque, Mesaque e Abede-Nego; portanto falou e ordenou que se acendesse a fornalha sete vezes mais do que se costumava acender.
+
+|Tradução
+|[.trad-nossa]
+**Então Nabucodonosor encheu-se de [.enl.enl-w-furor.enl-disputa]#^2^furor^1^#, e a imagem do seu rosto mudou-se contra Sadraque, Mesaque e Abede-Nego; pronunciou-se e disse que aquecessem a fornalha uma ⸢vez⸣ sete ⸢vezes⸣ mais do que se [.enl.enl-w-ver.enl-coincid]#^2^via^1^# aquecê-la.**
+
+|Notas
+|
+. הִתְמְלִי חֱמָא, "encheu-se de furor": "encher" é o verbo da pedra que "encheu toda a terra" (2:35). "Furor" é a palavra do v. 13.
+. וּצְלֵם אַנְפּוֹהִי, "e a imagem do seu rosto": __ṣᵉlēm__, "imagem", a palavra da imagem de ouro, aqui o semblante, a forma do rosto. É a razão de a tradução dizer "imagem" e não "estátua" (ver o Esclarecimento a <<trad-dn2-v31,2:31>>). O rei pôs de pé° uma imagem, e agora a imagem do seu próprio rosto se muda. "Rosto" está no dual.
+. אשתנו, "mudou-se": o que está escrito tem o plural, concordando com "rosto"; o que se lê tem o singular, concordando com "imagem". É o verbo de 2:9, 21 e 7:25, 28.
+. חַד־שִׁבְעָה עַל דִּי חֲזֵה לְמֵזְיֵהּ, literalmente "uma, sete, sobre o que era visto ⸢necessário⸣ para aquecê-la": "sete vezes mais", com o numeral "um" antes de "sete". O particípio passivo de "ver" pode ser "o que se costumava" ou "o que convinha". A tradução conserva "se via".
+|===
+
+[[trad-dn3-v20]]
+[discrete]
+==== 3:20
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וּלְגֻבְרִ֤ין גִּבָּֽרֵי־חַ֨יִל֙ דִּ֣י בְחַיְלֵ֔הּ אֲמַר֙ לְכַפָּתָ֔ה לְשַׁדְרַ֥ךְ מֵישַׁ֖ךְ וַעֲבֵ֣ד נְג֑וֹ לְמִרְמֵ֕א לְאַתּ֥וּן נוּרָ֖א יָקִֽדְתָּֽא׃
+
+|TB (1917)
+|Deu ordem a uns valentes que estavam no seu exército que atassem a Sadraque, Mesaque e Abede-Nego e os lançassem na fornalha de fogo ardente.
+
+|Tradução
+|[.trad-nossa]
+**E a [.enl.enl-w-varao.enl-disputa]#^2^varões^1^#, valentes de vigor, que ⸢havia⸣ no seu [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^#, disse que amarrassem Sadraque, Mesaque e Abede-Nego, para os [.enl.enl-w-lancar.enl-coincid]#^2^lançar^1^# na fornalha de fogo ardente.**
+
+|Notas
+|
+. גִּבָּרֵי־חַיִל דִּי בְחַיְלֵהּ, "valentes de vigor, que ⸢havia⸣ no seu exército": __ḥayil__ duas vezes, "vigor" e "exército" (ver a nota ao v. 4). __Gibbār__, "valente", é da raiz de __gᵉbar__, "varão", e do hebraico __gibbôr__ (11:3).
+. לְכַפָּתָה, "que amarrassem": o infinitivo intensivo de __kᵉpat__, "amarrar". Volta nos vv. 21, 23, 24.
+|===
+
+[[trad-dn3-v21]]
+[discrete]
+==== 3:21
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+בֵּאדַ֜יִן גֻּבְרַיָּ֣א אִלֵּ֗ךְ כְּפִ֨תוּ֙ בְּסַרְבָּלֵיהוֹן֙ פטישיהון וְכַרְבְּלָתְה֖וֹן וּלְבֻשֵׁיה֑וֹן וּרְמִ֕יו לְגֽוֹא־אַתּ֥וּן נוּרָ֖א יָקִֽדְתָּֽא׃
+
+|TB (1917)
+|Então estes homens foram ligados, vestidos de seus calções, suas túnicas, suas capas e suas outras roupas, e foram lançados no meio da fornalha de fogo ardente.
+
+|Tradução
+|[.trad-nossa]
+**Então esses [.enl.enl-w-varao.enl-disputa]#^2^varões^1^# foram amarrados nos seus calções, nas suas túnicas, e nos seus gorros, e nas suas vestes, e foram [.enl.enl-w-lancar.enl-coincid]#^2^lançados^1^# dentro da fornalha de fogo ardente.**
+
+|Notas
+|
+. כְּפִתוּ … וּרְמִיו, "foram amarrados… e foram lançados": dois passivos, sem agente.
+. As quatro peças de roupa: __sarbālîn__, "calções", talvez "mantos" (volta no v. 27); __paṭṭîšîn__, "túnicas" (o que está escrito tem outra grafia); __karbᵉlān__, "gorros", ou "mantos"; __lᵉbûšîn__, "vestes", a palavra de 7:9. As três primeiras são persas ou de origem incerta, e a tradução segue o sentido mais provável.
+. O texto diz que foram lançados vestidos. No v. 27, as vestes saem do fogo sem mudança.
+|===
+
+[[trad-dn3-v22]]
+[discrete]
+==== 3:22
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+כָּל־קֳבֵ֣ל דְּנָ֗ה מִן־דִּ֞י מִלַּ֤ת מַלְכָּא֙ מַחְצְפָ֔ה וְאַתּוּנָ֖א אֵזֵ֣ה יַתִּ֑ירָא גֻּבְרַיָּ֣א אִלֵּ֗ךְ דִּ֤י הַסִּ֨קוּ֙ לְשַׁדְרַ֤ךְ מֵישַׁךְ֙ וַעֲבֵ֣ד נְג֔וֹ קַטִּ֣ל הִמּ֔וֹן שְׁבִיבָ֖א דִּ֥י נוּרָֽא׃
+
+|TB (1917)
+|Visto que a ordem do rei era urgente e a fornalha estava sobremaneira acesa, as chamas do fogo mataram aqueles homens que carregaram a Sadraque, Mesaque e Abede-Nego.
+
+|Tradução
+|[.trad-nossa]
+**Por causa disto, visto que a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# do rei ⸢era⸣ severa e a fornalha ⸢estava⸣ aquecida extraordinariamente, aqueles [.enl.enl-w-varao.enl-disputa]#^2^varões^1^# que fizeram subir Sadraque, Mesaque e Abede-Nego, matou-os a chama do fogo.**
+
+|Notas
+|
+. מִלַּת מַלְכָּא מַחְצְפָה, "a palavra do rei ⸢era⸣ severa": a palavra de 2:15 ("por que a lei ⸢é⸣ tão severa?").
+. אֵזֵה יַתִּירָא, "aquecida extraordinariamente": __yattîr__, "extraordinário", a palavra do brilho da imagem (2:31) e da quarta fera (7:7, 19).
+. דִּי הַסִּקוּ, "que fizeram subir": o causativo de __sᵉlēq__, "subir" (2:29; 7:3). Os soldados subiram com os três até a boca da fornalha.
+. קַטִּל הִמּוֹן שְׁבִיבָא דִּי נוּרָא, "matou-os a chama do fogo": __šᵉbîb__, "chama", a palavra de 7:9 ("o seu trono, chamas de fogo"). "Matou" é a forma intensiva de __qᵉṭal__ (2:13–14). O fogo mata os que lançam e não os lançados.
+|===
+
+[[trad-dn3-v23]]
+[discrete]
+==== 3:23
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וְגֻבְרַיָּ֤א אִלֵּךְ֙ תְּלָ֣תֵּה֔וֹן שַׁדְרַ֥ךְ מֵישַׁ֖ךְ וַעֲבֵ֣ד נְג֑וֹ נְפַ֛לוּ לְגֽוֹא־אַתּוּן־נוּרָ֥א יָֽקִדְתָּ֖א מְכַפְּתִֽין׃
+
+|TB (1917)
+|Estes três homens, Sadraque, Mesaque e Abede-Nego, caíram ligados no meio da fornalha de fogo ardente.
+
+|Tradução
+|[.trad-nossa]
+**E esses [.enl.enl-w-varao.enl-disputa]#^2^varões^1^#, os três deles, Sadraque, Mesaque e Abede-Nego, caíram dentro da fornalha de fogo ardente, amarrados.**
+
+|Notas
+|
+. נְפַלוּ, "caíram": o verbo de "caireis e vos prostrareis" (vv. 5–15). Os que não caíram diante da imagem caem na fornalha.
+. מְכַפְּתִין, "amarrados": o particípio passivo, no fim da frase.
+. O códice abre parágrafo depois deste versículo (ver <<trad-dn3-divisao,A Divisão do Texto>>).
+|===
+
+[[trad-dn3-v24]]
+[discrete]
+==== 3:24
+
+[.trad-voz]
+__Quem fala:__ Narrador; depois, o rei e os conselheiros.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+אֱדַ֨יִן֙ נְבוּכַדְנֶצַּ֣ר מַלְכָּ֔א תְּוַ֖הּ וְקָ֣ם בְּהִתְבְּהָלָ֑ה עָנֵ֨ה וְאָמַ֜ר לְהַדָּֽבְר֗וֹהִי הֲלָא֩ גֻבְרִ֨ין תְּלָתָ֜א רְמֵ֤ינָא לְגוֹא־נוּרָא֙ מְכַפְּתִ֔ין עָנַ֤יִן וְאָמְרִין֙ לְמַלְכָּ֔א יַצִּיבָ֖א מַלְכָּֽא׃
+
+|TB (1917)
+|O rei Nabucodonozor ficou espantado, e levantou-se depressa; disse aos seus conselheiros: Não lançamos nós no meio do fogo três homens ligados? Responderam ao rei: Verdade é, ó rei.
+
+|Tradução
+|[.trad-nossa]
+**Então Nabucodonosor, o rei, espantou-se e ergueu-se° com pressa; pronunciou-se e disse aos seus conselheiros: Não ⸢foram⸣ três [.enl.enl-w-varao.enl-disputa]#^2^varões^1^# ⸢que⸣ [.enl.enl-w-lancar.enl-coincid]#^2^lançamos^1^# dentro do fogo, amarrados? Pronunciaram-se e diziam ao rei: Certo, ó rei.**
+
+|Notas
+|
+. תְּוַהּ, "espantou-se": só aqui no aramaico bíblico.
+. וְקָם, "e ergueu-se°": a forma simples do verbo-eixo, dita do rei que pôs de pé° a imagem. Ver <<trad-dn3-termos,Termos-chave>>.
+. בְּהִתְבְּהָלָה, "com pressa": a palavra de 2:25 (ver a nota ali).
+. לְהַדָּבְרוֹהִי, "aos seus conselheiros": __haddābᵉrîn__, palavra persa; volta no v. 27, em 4:36 [aram. 4:33] e em 6:7 [aram. 6:8]. É distinta de __ʾădargāzᵉrayyāʾ__, "conselheiros" na lista dos vv. 2–3; o português não tem duas palavras correntes para o conceito, e a nota registra a diferença.
+. יַצִּיבָא, "certo": a palavra de 2:8, 45 e de 7:16, 19.
+|===
+
+[[trad-dn3-v25]]
+[discrete]
+==== 3:25
+
+[.trad-voz]
+__Quem fala:__ O rei.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+עָנֵ֣ה וְאָמַ֗ר הָֽא־אֲנָ֨ה חָזֵ֜ה גֻּבְרִ֣ין אַרְבְּעָ֗ה שְׁרַ֨יִן֙ מַהְלְכִ֣ין בְּגֽוֹא־נוּרָ֔א וַחֲבָ֖ל לָא־אִיתַ֣י בְּה֑וֹן וְרֵוֵהּ֙ דִּ֣י רביעיא דָּמֵ֖ה לְבַר־אֱלָהִֽין׃
+
+|TB (1917)
+|Disse ele: Eis que eu vejo quatro homens soltos, que andam no meio do fogo, e não recebem dano; e o aspecto do quarto é semelhante a um filho dos deuses.
+
+|Tradução
+|[.trad-nossa]
+**Pronunciou-se e disse: Eis, eu estou [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^# quatro [.enl.enl-w-varao.enl-disputa]#^2^varões^1^# soltos, andando no meio do fogo, e ruína não há neles; e a aparência do quarto é semelhante a um filho de deuses.**
+
+|Notas
+|
+. הָא־אֲנָה חָזֵה, "eis, eu estou vendo": o particípio de "ver" (ver <<trad-dn3-tempos,Tempos e aspectos>>).
+. שְׁרַיִן, "soltos": o particípio passivo de __šᵉrāʾ__, "soltar", o verbo de 2:22 ("a luz com ele pousa") e dos nós "desatados" (5:12, 16). Os três foram lançados "amarrados" (vv. 21, 23, 24).
+. מַהְלְכִין, "andando": o causativo de __hᵉlak__, "andar", que volta em 4:29, 37 [aram. 4:26, 34].
+. וַחֲבָל לָא־אִיתַי בְּהוֹן, "e ruína não há neles": __ḥăbāl__ é o substantivo de __ḥăbal__, "arruinar" (2:44; 7:14). Volta em 6:23 [aram. 6:24] ("nenhuma ruína foi achada nele"), e o verbo em 6:22 [aram. 6:23] ("não me arruinaram"). "Ruína" conserva a família; a TB tem "não recebem dano".
+. וְרֵוֵהּ דִּי רְבִיעָאָה, "e a aparência do quarto": __rēw__, "aparência", a palavra da imagem de 2:31. O que está escrito tem outra grafia do numeral.
+. דָּמֵה לְבַר־אֱלָהִין, "é semelhante a um filho de deuses": __dᵉmâ__, "ser semelhante", o verbo de 7:5. __Bar__, "filho", é a palavra de 7:13. __ʾĔlāhîn__ é o plural, "deuses", a palavra dos caldeus em 2:11; a mesma forma pode designar o Deus único, mas o rei fala de "deuses" (v. 14). A TB tem "a um filho dos deuses". Ver o Esclarecimento.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: "Semelhante a um filho de deuses"
+****
+O rei descreve o quarto pela aparência: "semelhante a um filho de deuses" (בַר־אֱלָהִין, __bar ʾĕlāhîn__). Três coisas o texto deixa abertas:
+
+* **"Um filho"**, sem artigo, como "um filho de homem" em 7:13. Em aramaico, "filho de" diz também a classe: "filho de deuses" pode ser "um ser divino", como "filho de homem" é "um ser humano".
+* **"Deuses"**: a palavra está no plural. Na boca do rei, que tem os seus deuses (vv. 12, 14, 18), o plural é natural. A mesma forma serve, no hebraico e no aramaico, para o Deus de Israel, mas no aramaico de Daniel o Deus de Israel é sempre __ʾĕlāh__ ou __ʾĕlāhāʾ__, no singular (2:18–47; v. 26).
+* **Quem é o quarto**: no v. 28, o rei diz que Deus "enviou o seu anjo e salvou os seus servos". O texto não diz se o quarto é esse anjo.
+
+A tradução diz "um filho de deuses", com a falta de artigo e o plural do original.
+****
+
+[[trad-dn3-v26]]
+[discrete]
+==== 3:26
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+בֵּאדַ֜יִן קְרֵ֣ב נְבוּכַדְנֶצַּ֗ר לִתְרַע֮ אַתּ֣וּן נוּרָ֣א יָקִֽדְתָּא֒ עָנֵ֣ה וְאָמַ֗ר שַׁדְרַ֨ךְ מֵישַׁ֧ךְ וַעֲבֵד־נְג֛וֹ עַבְד֛וֹהִי דִּֽי־אֱלָהָ֥א עליא פֻּ֣קוּ וֶאֱת֑וֹ בֵּאדַ֣יִן נָֽפְקִ֗ין שַׁדְרַ֥ךְ מֵישַׁ֛ךְ וַעֲבֵ֥ד נְג֖וֹ מִן־גּ֥וֹא נוּרָֽא׃
+
+|TB (1917)
+|Então chegando-se Nabucodonozor à porta da fornalha de fogo ardente, falou e disse: Sadraque, Mesaque e Abede-Nego, servos do Deus Altíssimo, saí e vinde. Logo Sadraque, Mesaque e Abede-Nego saíram do meio do fogo.
+
+|Tradução
+|[.trad-nossa]
+**Então Nabucodonosor aproximou-se da porta da fornalha de fogo ardente; pronunciou-se e disse: Sadraque, Mesaque e Abede-Nego, servos do Deus Altíssimo, saí e vinde! Então saem Sadraque, Mesaque e Abede-Nego do meio do fogo.**
+
+|Notas
+|
+. קְרֵב, "aproximou-se": o verbo de 7:13, 16 e do v. 8 ("aproximaram-se varões caldeus").
+. לִתְרַע, "da porta": a palavra de 2:49 ("na porta do rei"). A fornalha tinha uma abertura.
+. עַבְדוֹהִי דִּי־אֱלָהָא עִלָּאָה, "servos do Deus Altíssimo": __ʿillāʾâ__, "Altíssimo", é o adjetivo de 7:25 ("palavras contra o Altíssimo"); o que está escrito tem outra grafia. É a primeira vez que o título aparece no livro. Volta em 4:2 [aram. 3:32] e em Daniel 4–5.
+. פֻּקוּ וֶאֱתוֹ, "saí e vinde": dois imperativos. "Sair" (__nᵉp̄aq__) é o verbo de 2:13–14 ("a lei saiu").
+. נָפְקִין, "saem": o particípio, a cena em curso.
+|===
+
+[[trad-dn3-v27]]
+[discrete]
+==== 3:27
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וּ֠מִֽתְכַּנְּשִׁין אֲחַשְׁדַּרְפְּנַיָּ֞א סִגְנַיָּ֣א וּפַחֲוָתָא֮ וְהַדָּבְרֵ֣י מַלְכָּא֒ חָזַ֣יִן לְגֻבְרַיָּ֣א אִלֵּ֡ךְ דִּי֩ לָֽא־שְׁלֵ֨ט נוּרָ֜א בְּגֶשְׁמְה֗וֹן וּשְׂעַ֤ר רֵֽאשְׁהוֹן֙ לָ֣א הִתְחָרַ֔ךְ וְסָרְבָּלֵיה֖וֹן לָ֣א שְׁנ֑וֹ וְרֵ֣יחַ נ֔וּר לָ֥א עֲדָ֖ת בְּהֽוֹן׃
+
+|TB (1917)
+|Os sátrapas, os deputados, os governadores e os conselheiros do rei, estando reunidos, viram estes homens, que o fogo não teve poder sobre os seus corpos, nem foram chamuscados os cabelos da sua cabeça, nem sofreram mudança os seus calções, nem por eles tinha passado o cheiro de fogo.
+
+|Tradução
+|[.trad-nossa]
+**E, reunindo-se, os sátrapas, os prefeitos e os governadores, e os conselheiros do rei estavam [.enl.enl-w-ver.enl-coincid]#^2^vendo^1^# esses [.enl.enl-w-varao.enl-disputa]#^2^varões^1^#, que o fogo não [.enl.enl-w-dominar.enl-coincid]#^2^dominou# sobre os seus corpos, e o cabelo da sua cabeça não se chamuscou, e os seus calções não se mudaram, e cheiro de fogo não passou neles.**
+
+|Notas
+|
+. וּמִתְכַּנְּשִׁין, "e, reunindo-se": o particípio do v. 3. Os mesmos oficiais que se reuniram diante da imagem se reúnem diante dos três. A lista só tem quatro dos oito nomes; o último, "os conselheiros do rei", é a palavra do v. 24.
+. חָזַיִן, "estavam vendo": o particípio de "ver".
+. דִּי לָא־שְׁלֵט נוּרָא בְּגֶשְׁמְהוֹן, "que o fogo não dominou sobre os seus corpos": __šᵉlēṭ__, "dominar", o verbo de 2:38–39, 48. Em 6:24 [aram. 6:25], os leões "dominaram sobre" os acusadores de Daniel. __Gᵉšem__, "corpo", é a palavra de 7:11 ("o seu corpo foi destruído") e do v. 28.
+. וְסָרְבָּלֵיהוֹן לָא שְׁנוֹ, "e os seus calções não se mudaram": __šᵉnāʾ__, "mudar", o verbo do rosto do rei no v. 19 e da palavra do rei no v. 28.
+. וְרֵיחַ נוּר לָא עֲדָת בְּהוֹן, "e cheiro de fogo não passou neles": __ʿădāʾ__, "passar", o verbo de 7:14 ("domínio… que não passará").
+|===
+
+[[trad-dn3-v28]]
+[discrete]
+==== 3:28
+
+[.trad-voz]
+__Quem fala:__ O rei, até o v. 29.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+עָנֵ֨ה נְבֽוּכַדְנֶצַּ֜ר וְאָמַ֗ר בְּרִ֤יךְ אֱלָהֲהוֹן֙ דִּֽי־שַׁדְרַ֤ךְ מֵישַׁךְ֙ וַעֲבֵ֣ד נְג֔וֹ דִּֽי־שְׁלַ֤ח מַלְאֲכֵהּ֙ וְשֵׁיזִ֣ב לְעַבְד֔וֹהִי דִּ֥י הִתְרְחִ֖צוּ עֲל֑וֹהִי וּמִלַּ֤ת מַלְכָּא֙ שַׁנִּ֔יו וִיהַ֣בוּ גשמיהון דִּ֠י לָֽא־יִפְלְח֤וּן וְלָֽא־יִסְגְּדוּן֙ לְכָל־אֱלָ֔הּ לָהֵ֖ן לֵאלָֽהֲהֽוֹן׃
+
+|TB (1917)
+|Falou Nabucodonozor e disse: Bendito seja o Deus de Sadraque, Mesaque e Abede-Nego, que enviou ao seu anjo e livrou os seus servos que confiaram nele, os quais violaram a palavra do rei, e entregaram os seus corpos, para que não servissem nem adorassem deus algum, senão o seu Deus.
+
+|Tradução
+|[.trad-nossa]
+**Nabucodonosor pronunciou-se e disse: Bendito ⸢seja⸣ o Deus deles, de Sadraque, Mesaque e Abede-Nego, que enviou o seu anjo e salvou os seus servos, que confiaram nele e a [.enl.enl-w-palavra.enl-coincid]#^2^palavra^1^# do rei mudaram, e [.enl.enl-w-dado.enl-coincid]#^2^deram^1^# os seus corpos para não servirem e não se prostrarem diante de deus algum, senão do seu Deus.**
+
+|Notas
+|
+. בְּרִיךְ, "bendito": o particípio passivo de __bᵉrak__, o verbo de 2:19–20.
+. דִּי שְׁלַח מַלְאֲכֵהּ, "que enviou o seu anjo": __šᵉlaḥ__, "enviar", o verbo do v. 2; __malʾak__ é o mensageiro, e no livro o mensageiro de Deus. A mesma frase volta em 6:22 [aram. 6:23], na boca de Daniel.
+. וְשֵׁיזִב, "e salvou": a resposta à pergunta do v. 15, "quem é o deus que vos salvará?".
+. וּמִלַּת מַלְכָּא שַׁנִּיו, "e a palavra do rei mudaram": a forma intensiva de __šᵉnāʾ__, "mudar". Mudar a palavra do rei é transgredi-la; o verbo é o de 7:25 ("intentará mudar os prazos e a lei"). A TB tem "violaram a palavra do rei".
+. וִיהַבוּ גֶשְׁמְהוֹן, "e deram os seus corpos": __yᵉhab__, "dar", o verbo de 7:11, onde o corpo da fera "foi dado" ao fogo. O que está escrito tem outra grafia de "corpos".
+. "Diante de deus algum, senão do seu Deus": a mesma palavra, __ʾĕlāh__, sem artigo e com sufixo.
+|===
+
+[[trad-dn3-v29]]
+[discrete]
+==== 3:29
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+וּמִנִּי֮ שִׂ֣ים טְעֵם֒ דִּי֩ כָל־עַ֨ם אֻמָּ֜ה וְלִשָּׁ֗ן דִּֽי־יֵאמַ֤ר שלה עַ֣ל אֱלָהֲה֗וֹן דִּֽי־שַׁדְרַ֤ךְ מֵישַׁךְ֙ וַעֲבֵ֣ד נְג֔וֹא הַדָּמִ֣ין יִתְעֲבֵ֔ד וּבַיְתֵ֖הּ נְוָלִ֣י יִשְׁתַּוֵּ֑ה כָּל־קֳבֵ֗ל דִּ֣י לָ֤א אִיתַי֙ אֱלָ֣ה אָחֳרָ֔ן דִּֽי־יִכֻּ֥ל לְהַצָּלָ֖ה כִּדְנָֽה׃
+
+|TB (1917)
+|Portanto faço um decreto, que todo o povo, nação e língua que proferir alguma blasfêmia contra o Deus de Sadraque, Mesaque e Abede-Nego, seja despedaçado, e as suas casas sejam feitas um monturo; porque não há outro deus, que possa livrar desta maneira.
+
+|Tradução
+|[.trad-nossa]
+**E de mim é posto decreto, que todo povo, nação e língua que disser erro contra o Deus deles, de Sadraque, Mesaque e Abede-Nego, em pedaços será feito, e a sua casa a monturo será igualada; visto que não há outro deus que possa livrar assim.**
+
+|Notas
+|
+. וּמִנִּי שִׂים טְעֵם, "e de mim é posto decreto": o passivo de "pôr", e o __ṭᵉʿēm__ do v. 10. O primeiro decreto obrigava a prostrar-se diante da imagem; este protege o Deus dos três.
+. כָל־עַם אֻמָּה וְלִשָּׁן, "todo povo, nação e língua": o singular, sem artigo (cf. vv. 4, 7).
+. שָׁלוּ, "erro": o que se lê é __šālû__, "erro, negligência", a palavra de 6:4 [aram. 6:5] ("nenhum erro e corrupção"); o que está escrito, שלה, pode ser outra grafia da mesma palavra. A TB tem "blasfêmia", que diz mais que o texto.
+. הַדָּמִין יִתְעֲבֵד וּבַיְתֵהּ נְוָלִי יִשְׁתַּוֵּה, "em pedaços será feito, e a sua casa a monturo será igualada": as palavras da ameaça aos sábios (2:5), com outro verbo no fim: __šᵉwâ__, "igualar", que volta em 5:21 (o coração do rei "igualado" às feras).
+. לְהַצָּלָה כִּדְנָה, "livrar assim": o causativo de __nᵉṣal__, distinto de __šêzib__, "salvar" (vv. 15, 17, 28). A pergunta do v. 15, "quem é o deus que vos salvará?", tem aqui a resposta do próprio rei.
+|===
+
+[[trad-dn3-v30]]
+[discrete]
+==== 3:30
+
+[.trad-voz]
+__Quem fala:__ Narrador.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+בֵּאדַ֣יִן מַלְכָּ֗א הַצְלַ֛ח לְשַׁדְרַ֥ךְ מֵישַׁ֛ךְ וַעֲבֵ֥ד נְג֖וֹ בִּמְדִינַ֥ת בָּבֶֽל׃
+
+|TB (1917)
+|Então o rei deu promoção a Sadraque, Mesaque e Abede-Nego na província de Babilônia.
+
+|Tradução
+|[.trad-nossa]
+**Então o rei fez prosperar Sadraque, Mesaque e Abede-Nego na província da Babilônia.**
+
+|Notas
+|
+. הַצְלַח, "fez prosperar": o causativo de __ṣᵉlaḥ__, o cognato do hebraico __ṣālaḥ__, "prosperar" (8:12, 24–25; 11:27, 36). Volta em 6:28 [aram. 6:29], dito de Daniel. A TB tem "deu promoção".
+. "Na província da Babilônia": onde Daniel os designara (2:49) e onde os caldeus os denunciaram (v. 12).
+|===

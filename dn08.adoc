@@ -1,0 +1,908 @@
+[[tsa-dn8]]
+== Daniel 8
+
+[[trad-dn8-divisao]]
+=== A Divisão do Texto e as Vozes
+
+Daniel 8 é o primeiro capítulo do livro depois do aramaico. O hebraico, que se interrompera em 2:4a, volta em 8:1 e segue até o fim do livro. A visão é datada no reinado de Belsazar, como a de Daniel 7 (7:1), e se refere a ela: é a que veio "depois da que me apareceu no princípio" (v. 1). O capítulo tem seis partes:
+
+. **8:1–2**, a data e o lugar;
+. **8:3–12**, a visão: o carneiro (vv. 3–4), o bode (vv. 5–8) e o chifre que sai de um dos quatro (vv. 9–12);
+. **8:13–14**, o diálogo de dois santos;
+. **8:15–19**, a chegada do que tem aspecto de varão, a ordem a Gabriel e a queda de Daniel;
+. **8:20–26**, a explicação;
+. **8:27**, o efeito sobre Daniel.
+
+O Códice de Leningrado abre parágrafo antes de 8:1 e depois de 8:27. Dentro do capítulo não há divisão alguma.
+
+Daniel narra todo o capítulo em primeira pessoa. Dentro da narrativa falam outros: um santo pergunta e outro responde (vv. 13–14); uma "voz de homem" chama Gabriel (v. 16); e alguém, que o texto não nomeia de novo, fala com Daniel do v. 17 ao v. 26. A voz ordenou a Gabriel que explicasse a aparição, e o que vem depois é a explicação; mas o texto não repete o nome de quem fala. As rubricas "Quem fala" marcam as mudanças.
+
+[[trad-dn8-estruturas]]
+=== O Hebraico de Daniel 8
+
+[[trad-dn8-tempos]]
+==== Tempos e aspectos
+
+O sistema verbal é o descrito em Daniel 10–12. Em Daniel 8 as formas se distribuem assim:
+
+* **A narrativa** usa o __wayyiqtol__: "e levantei os meus olhos e vi" (v. 3); "e veio", "e correu" (v. 6); "e enfureceu-se", "e feriu", "e quebrou" (v. 7). Em três formas de primeira pessoa, o hebraico acrescenta uma terminação: "e ouvi" (v. 13), "e busquei" (v. 15), "e caí" (v. 17). É uso do hebraico tardio, que volta em 9:3–4, e não altera o sentido; a tradução não a marca.
+* **A visão usa particípios** para o que Daniel vê acontecer: o carneiro "de pé°" (vv. 3, 6) e "marrando" (v. 4); o bode "vindo" e "não tocando na terra" (v. 5), "chegando" (v. 7); o mais alto dos chifres "subindo por último" (v. 3). A tradução os recebe no gerúndio, como em Daniel 7.
+* **O imperfeito e o perfeito com "e"** aparecem duas vezes no meio da narrativa, onde se esperaria o __wayyiqtol__. No v. 4: "nenhuma fera ficava de pé°", "e fazia segundo a sua vontade, e se engrandecia". No v. 12: "e um exército era dado", "e lançava", "e agia, e prosperava". Num contexto passado, essas formas descrevem a ação habitual ou continuada, e o imperfeito português, que também apresenta a ação em curso, as transpõe. No v. 12 a mudança pode ter outro sentido: a passagem da visão ao anúncio, e então os verbos pedem o futuro (ver o Esclarecimento ao v. 12).
+* **"E vi-o"** (v. 7) tem a forma do perfeito com "e", que no hebraico clássico continua uma linha voltada para o futuro. No hebraico tardio a forma já funciona como simples passado, e a tradução a trata assim.
+* **A explicação** (vv. 19–26) avança por __yiqtol__ e __weqatal__, que pedem o futuro: "se erguerão°" (v. 22), "se erguerá°" (v. 23), "arruinará", "prosperará" (v. 24), "será quebrado" (v. 25). Dentro dela, o v. 22 tem um passado na visão ("e se ergueram° quatro") e um futuro na explicação ("quatro reinos… se erguerão°").
+
+[[trad-dn8-genero]]
+==== Gênero e concordância
+
+"Chifre" (קֶרֶן, __qeren__) é feminino em hebraico, como em aramaico, e masculino em português. Os verbos e os pronomes que se referem ao chifre do v. 9 são femininos, e por eles o leitor do hebraico sabe de quem se fala. Em português, essa marca se perde, e as notas a registram onde importa:
+
+* v. 9: "saiu" é masculino, embora o sujeito seja "um chifre"; "cresceu" já é feminino;
+* v. 10: "cresceu", "fez cair", "pisoteou" são femininos: é o chifre;
+* v. 11: "se engrandeceu" e, na escrita, "levantou" são **masculinos**; "do seu santuário" também;
+* v. 12: "era dado", "lançava", "agia", "prosperava" são femininos de novo.
+
+O texto não diz por que o v. 11 passa ao masculino. O sujeito pode ser ainda o chifre, com o verbo concordando com o sentido (o chifre é um rei, v. 23), ou outro, e o "seu" do "seu santuário" pode ser o do chifre ou o do príncipe do exército. A tradução deixa as duas leituras abertas, e o Esclarecimento ao v. 12 as expõe.
+
+O mesmo acontece no v. 9 com "de uma delas": "uma" é feminino e "delas" (__mēhem__) é masculino, e o texto não diz se o chifre sai de um dos quatro chifres ou de um dos quatro ventos. O português "de um deles" conserva a ambiguidade, porque "chifres" e "ventos" são ambos masculinos.
+
+[[trad-dn8-numero]]
+==== Número e artigo
+
+* **O dual.** O hebraico tem uma forma própria para os pares. "Dois chifres" (קְרָנַיִם, __qᵉrānayim__, vv. 3, 6, 20) é dual, e a tradução diz "dois chifres" onde o hebraico só tem a forma dual, sem o numeral. No v. 7 o numeral está no texto: "os seus dois chifres".
+* **"Um"** (אֶחָד, __ʾeḥād__) faz no hebraico tardio as vezes do artigo indefinido: "um carneiro" (v. 3), "um chifre" (v. 9), "um santo… um santo" (v. 13). O português "um" o transpõe. A TB tem "outro santo" no v. 13; o texto repete "um santo".
+* **O artigo** falta em vários lugares onde o português o pede: "um exército" (v. 12), "sagrado e exército" (vv. 13–14), "tempo do fim" (v. 17), "prazo marcado do fim" (v. 19), "povo de santos" (v. 24), "muitos" (v. 25). Onde o português o exige, ele vai entre ⸢ ⸣. "Do fim", nos vv. 17 e 19, é a forma portuguesa da expressão sem artigo, como em Daniel 10–12 ("tempo do fim", 11:35, 40; 12:4, 9).
+* **"Tarde-manhã"** (v. 14) está no singular, sem "e" entre as duas palavras, seguida do número. O português exigiria o plural ("duas mil e trezentas tardes e manhãs"), que acrescenta uma conjunção e desfaz o composto. A tradução conserva o singular e une as duas palavras por hífen, que não é palavra (ver o Esclarecimento ao v. 14). No v. 26 o texto tem "a tarde e a manhã", com artigo e conjunção.
+
+[[trad-dn8-passivos]]
+==== Passivos e sujeitos não expressos
+
+O texto cala muitas vezes quem age, e a tradução não supre:
+
+* **passivos:** o chifre grande "foi quebrado" (v. 8); o contínuo "foi levantado", o lugar firme do santuário "foi lançado" (v. 11); um exército "era dado" (v. 12); o sagrado "será justificado" (v. 14); a aparição "que foi dita" (v. 26); o rei "será quebrado", "sem mão" (v. 25);
+* **verbos sem sujeito expresso:** "e chamou, e disse" (v. 16); "e veio junto ao meu lugar°" (v. 17); "e disse" (v. 19);
+* **infinitivo sem sujeito:** "dar sagrado e exército ⸢a⸣ pisoteio" (v. 13);
+* **possessivos ambíguos:** "o seu santuário" (v. 11); "a força dele" (vv. 22, 24).
+
+[[trad-dn8-ketiv]]
+==== O que está escrito e o que se lê
+
+O texto de Daniel 8 tem uma só divergência entre o que __está escrito__ (__ketiv__) e o que __se lê__ (__qere__). No v. 11, a escrita tem הרים, "levantou", forma ativa cujo sujeito é o mesmo de "se engrandeceu"; a leitura, הוּרַם, "foi levantado", passiva. O texto hebraico da tabela reproduz o que está escrito; a tradução segue o que se lê e registra a escrita na nota.
+
+[[trad-dn8-acentos]]
+==== Os acentos
+
+O acento principal, que divide o versículo em duas metades, decide três passagens:
+
+* v. 12: "por transgressão" fecha a primeira metade, com "um exército era dado sobre o contínuo";
+* v. 13: "e ouvi um santo falando" é a primeira metade; toda a pergunta está na segunda;
+* v. 14: "duas mil e trezentas" fecha a primeira metade, e "e ⸢o⸣ sagrado será justificado" é a segunda.
+
+[[trad-dn8-glossario]]
+=== Glossário de Daniel 8
+
+Os termos que Daniel 8 tem em comum com Daniel 9–12 conservam a tradução fixada lá: __ḥāzôn__ "visão", __marʾeh__ "aparição" e, quando descreve a figura, "aspecto", __bîn__ "compreender", __bînâ__ "compreensão", __qēṣ__ "fim", __ʿēt__ "tempo", __môʿēd__ "prazo marcado", __ʾaḥărît__ "termo", __zaʿam__ "indignação", __ṣᵉbî__ "Formosura", __śar__ "príncipe", __tāmîd__ "o contínuo", __pešaʿ__ "transgressão", __šmm__ "desolar", __qōdeš__ "sagrado", __miqdāš__ "santuário", __ʾĕmet__ "verdade", __šḥt__ "arruinar", __plʾ__ "coisas espantosas", __ṣlḥ__ "prosperar", __šābar__ "quebrar", __nāgaʿ__ "tocar" (causativo: "chegar"), __ʿāśâ__ sem objeto "agir", __mirmâ__ "engano", __šalwâ__ "tranquilidade", __rabbîm__ "muitos", __sātam__ "cerrar". Com o aramaico de Daniel 7, conservam a tradução os conceitos comuns às duas línguas: "chifre" (__qeren__ nas duas), "fera" (__ḥayyâ__, aram. __ḥêwâ__), "pequeno" (__ṣāʿîr__, aram. __zᵉʿêr__), "santos" (__qᵉdōšîm__, aram. __qaddîšîn__) e "pisotear" (__rāmas__, aram. __rᵉp̄as__).
+
+[[trad-dn8-termos]]
+==== Termos-chave
+
+[.trad-glossario,cols="2,2,3,2,4",options="header"]
+|===
+|Hebraico |Transliteração |Português |Em Dn 8 |Observação
+|עָמַד, עֹמֶד |__ʿāmad__, __ʿōmed__ |**erguer-se°**, **ficar de pé°**; causativo: **pôr de pé°**; substantivo: **lugar°** |3, 4, 6, 7, 15, 17, 18, 22, 23, 25 |O verbo-eixo, dez vezes como verbo e duas como substantivo (vv. 17, 18). Ver <<trad-amad,O verbo-eixo>> em Daniel 10–12.
+|חָזוֹן |__ḥāzôn__ |**visão** |1, 2, 13, 15, 17, 26 |Distinto de __marʾeh__.
+|מַרְאֶה |__marʾeh__ |**aparição**; **aspecto**, quando descreve a figura |15, 16, 26, 27 |"Como o aspecto de um varão" (v. 15); "a aparição da tarde e da manhã" (v. 26).
+|ראה |__rʾh__ |**ver**; passivo: **aparecer** |1–4, 6, 7, 15, 20 |"Uma visão apareceu" (v. 1) é a forma passiva de "ver".
+|בִּין, בִּינָה |__bîn__, __bînâ__ |**compreender**, **compreensão**; causativo: **fazer compreender** |5, 15, 16, 17, 23, 27 |Sem objeto, a forma causativa é "compreender" (vv. 5, 17, 23, 27); com objeto, "fazer compreender" (v. 16).
+|קֶרֶן |__qeren__ |**chifre** |3, 5–9, 20, 21 |Feminino, como em aramaico.
+|אַיִל |__ʾayil__ |**carneiro** |3, 4, 6, 7, 20 |
+|צְפִיר, שָׂעִיר |__ṣᵉp̄îr__, __śāʿîr__ |**bode**; **peludo** |5, 8, 21 |"O bode das cabras" (vv. 5, 8); "o bode peludo" (v. 21).
+|חָזוּת |__ḥāzût__ |**vistoso** |5, 8 |Substantivo da raiz de "ver" e de __ḥāzôn__. Ver a nota ao v. 5.
+|גָּדַל |__gādal__ |**crescer**; causativo: **engrandecer-se** |4, 8–11, 25 |A forma simples é a do chifre (vv. 9, 10); a causativa, a do carneiro, do bode e do rei (vv. 4, 8, 11, 25).
+|צָבָא |__ṣābāʾ__ |**exército** |10–13 |"O exército dos céus" (v. 10); "o príncipe do exército" (v. 11).
+|שַׂר |__śar__ |**príncipe** |11, 25 |"Chefe, comandante". Ver o Esclarecimento a <<trad-dn10-v13,10:13>>.
+|תָּמִיד |__tāmîd__ |**o contínuo** |11, 12, 13 |Ver o Esclarecimento ao v. 11.
+|פֶּשַׁע, פֹּשְׁעִים |__pešaʿ__, __pōšᵉʿîm__ |**transgressão**, **os transgressores** |12, 13, 23 |Como em 9:24.
+|שׁמם |__šmm__ |**desolar**: **desoladora**; reflexivo: **ficar atônito** |13, 27 |Como em 9:27; 11:31; 12:11.
+|קֹדֶשׁ |__qōdeš__ |**sagrado** |13, 14 |Distinto de __qādôš__ e de __miqdāš__.
+|קָדוֹשׁ |__qādôš__ |**santo** |13, 24 |Para pessoas: "um santo" (v. 13); "povo de santos" (v. 24).
+|מִקְדָּשׁ |__miqdāš__ |**santuário** |11 |Como em 9:17; 11:31.
+|רָמַס, מִרְמָס |__rāmas__, __mirmās__ |**pisotear**, **pisoteio** |7, 10, 13 |
+|שׁלך |__šlk__ |causativo: **lançar** |7, 11, 12 |"Lançou-o por terra" (v. 7); "foi lançado" (v. 11); "lançava por terra" (v. 12).
+|נפל |__npl__ |**cair**; causativo: **fazer cair** |10, 17 |
+|כֹּחַ |__kōaḥ__ |**força** |6, 7, 22, 24 |"Não com a força dele" (vv. 22, 24).
+|עָצַם, עָצוּם |__ʿāṣam__, __ʿāṣûm__ |**tornar-se poderoso**, **ser poderoso**; **poderosos** |8, 24 |Como em 11:23.
+|שָׁבַר |__šābar__ |**quebrar**; passivo: **ser quebrado** |7, 8, 22, 25 |
+|צלח |__ṣlḥ__ |causativo: **prosperar**; com objeto, **fazer prosperar** |12, 24, 25 |Como em 11:27, 36.
+|שׁחת |__šḥt__ |causativo: **arruinar** |24, 25 |Como em 9:26; 11:17.
+|פלא |__plʾ__ |**coisas espantosas** |24 |Como em 11:36; 12:6.
+|קֵץ |__qēṣ__ |**fim** |17, 19 |"Tempo do fim" (v. 17); "prazo marcado do fim" (v. 19).
+|אַחֲרִית |__ʾaḥărît__ |**termo** |19, 23 |Distinto de __qēṣ__.
+|זַעַם |__zaʿam__ |**indignação** |19 |Como em 11:36.
+|אֱמֶת |__ʾĕmet__ |**verdade** |12, 26 |
+|עֶרֶב, בֹּקֶר |__ʿereb__, __bōqer__ |**tarde**, **manhã** |14, 26 |Ver o Esclarecimento ao v. 14.
+|צדק |__ṣdq__ |passivo: **ser justificado** |14 |Da raiz de "justiça" (9:24) e de "os que justificam" (12:3). Ver o Esclarecimento ao v. 14.
+|גֶּבֶר, אָדָם |__geber__, __ʾādām__ |**varão**; **homem** |15; 16, 17 |__geber__ é da raiz do nome Gabriel.
+|מַלְכוּת |__malkût__ |**reino** |1, 22, 23 |No v. 1, o tempo do reinar.
+|===
+
+[[trad-dn8-texto]]
+=== O Texto de Daniel 8
+
+[[trad-dn8-v1]]
+[discrete]
+==== 8:1
+
+[.trad-voz]
+__Quem fala:__ Daniel, em primeira pessoa, até o fim do capítulo.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+בִּשְׁנַ֣ת שָׁל֔וֹשׁ לְמַלְכ֖וּת בֵּלְאשַׁצַּ֣ר הַמֶּ֑לֶךְ חָז֞וֹן נִרְאָ֤ה אֵלַי֙ אֲנִ֣י דָנִיֵּ֔אל אַחֲרֵ֛י הַנִּרְאָ֥ה אֵלַ֖י בַּתְּחִלָּֽה׃
+
+|TB (1917)
+|No terceiro ano do reinado do rei Belsazar apareceu-me uma visão, a mim Daniel, depois daquela que me apareceu no princípio.
+
+|Tradução
+|[.trad-nossa]
+**No ano terceiro do reino de Belsazar, o rei, uma visão apareceu a mim, eu, Daniel, depois da que me apareceu no princípio.**
+
+|Notas
+|
+. לְמַלְכוּת, "do reino": __malkût__ é o reino e o tempo em que se reina. A palavra é a dos "quatro reinos" (v. 22) e do "reino deles" (v. 23). A TB tem "do reinado".
+. חָזוֹן נִרְאָה, "uma visão apareceu": "apareceu" é a forma passiva de "ver", literalmente "foi vista". A TB tem "apareceu-me uma visão".
+. אֵלַי אֲנִי דָנִיֵּאל, "a mim, eu, Daniel": o pronome repetido, no caso reto, põe em relevo quem viu. O português exige "a mim" e conserva o "eu".
+. הַנִּרְאָה אֵלַי בַּתְּחִלָּה, "a que me apareceu no princípio": o texto não diz qual é. A data do v. 1 (o terceiro ano) vem depois da de 7:1 (o primeiro ano de Belsazar). "No princípio" é a expressão de 9:21 ("que eu tinha visto na visão no princípio").
+|===
+
+[[trad-dn8-v2]]
+[discrete]
+==== 8:2
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וָֽאֶרְאֶה֮ בֶּחָזוֹן֒ וַיְהִי֙ בִּרְאֹתִ֔י וַאֲנִי֙ בְּשׁוּשַׁ֣ן הַבִּירָ֔ה אֲשֶׁ֖ר בְּעֵילָ֣ם הַמְּדִינָ֑ה וָאֶרְאֶה֙ בֶּֽחָז֔וֹן וַאֲנִ֥י הָיִ֖יתִי עַל־אוּבַ֥ל אוּלָֽי׃
+
+|TB (1917)
+|Eu vi na visão (ora foi assim, que quando vi, eu estava no castelo de Susã, que é na província de Elão) vi na visão, e eu estava junto ao rio Ulai.
+
+|Tradução
+|[.trad-nossa]
+**E [.enl.enl-w-ver.enl-coincid]#^2^vi^1^# na visão; e sucedeu, ao ver eu, que eu ⸢estava⸣ em Susã, a fortaleza, que ⸢está⸣ em Elão, a província; e vi na visão, e eu estava junto ao canal Ulai.**
+
+|Notas
+|
+. "Vi na visão" duas vezes, com artigo: a visão do v. 1.
+. בְּשׁוּשַׁן הַבִּירָה, "em Susã, a fortaleza": a expressão de Ne 1:1 e de Ester (Et 1:2). __Bîrâ__ é a cidadela, a parte fortificada da cidade. A TB tem "no castelo de Susã".
+. בְּעֵילָם הַמְּדִינָה, "em Elão, a província". "Província" é a palavra de 11:24.
+. עַל־אוּבַל אוּלָי, "junto ao canal Ulai": __ʾûbal__ só aparece neste capítulo (vv. 2, 3, 6). É da raiz de "levar, conduzir" (cf. __yûbal__, "corrente", Jr 17:8) e designa um curso de água, talvez um canal. Já se propôs também "porta", por uma palavra acádia parecida. É distinto de "rio" (__nāhār__), a palavra de 10:4. A TB tem "junto ao rio Ulai".
+. O texto não diz se Daniel estava em Susã ou se se viu lá na visão: "na visão" vem antes das duas frases.
+|===
+
+[[trad-dn8-v3]]
+[discrete]
+==== 8:3
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וָאֶשָּׂ֤א עֵינַי֙ וָאֶרְאֶ֔ה וְהִנֵּ֣ה ׀ אַ֣יִל אֶחָ֗ד עֹמֵ֛ד לִפְנֵ֥י הָאֻבָ֖ל וְל֣וֹ קְרָנָ֑יִם וְהַקְּרָנַ֣יִם גְּבֹה֗וֹת וְהָאַחַת֙ גְּבֹהָ֣ה מִן־הַשֵּׁנִ֔ית וְהַ֨גְּבֹהָ֔ה עֹלָ֖ה בָּאַחֲרֹנָֽה׃
+
+|TB (1917)
+|Então levantei os meus olhos e vi, e eis que estava em pé diante do rio um carneiro que tinha dois chifres: os dois chifres eram altos; mas um era mais alto do que o outro, e o mais alto subiu por último.
+
+|Tradução
+|[.trad-nossa]
+**E levantei os meus olhos e [.enl.enl-w-ver.enl-coincid]#^2^vi^1^#; e eis um carneiro de pé° diante do canal, e dele ⸢eram⸣ dois chifres; e os dois chifres ⸢eram⸣ altos, e um ⸢era⸣ mais alto que o segundo, e o mais alto, subindo por último.**
+
+|Notas
+|
+. "E levantei os meus olhos e vi; e eis" é a fórmula de 10:5.
+. עֹמֵד, "de pé°": o verbo-eixo, no particípio. É a primeira das doze ocorrências do capítulo (ver <<trad-dn8-termos,Termos-chave>>).
+. וְלוֹ קְרָנָיִם, "e dele ⸢eram⸣ dois chifres": a frase nominal de 7:7 ("e dez chifres ⸢eram⸣ dela"). "Dois chifres" é o dual (ver <<trad-dn8-numero,Número e artigo>>).
+. וְהַגְּבֹהָה עֹלָה בָּאַחֲרֹנָה, "e o mais alto, subindo por último": o particípio, sem verbo de ligação. O mais alto foi o último a subir.
+|===
+
+[[trad-dn8-v4]]
+[discrete]
+==== 8:4
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+רָאִ֣יתִי אֶת־הָאַ֡יִל מְנַגֵּחַ֩ יָ֨מָּה וְצָפ֜וֹנָה וָנֶ֗גְבָּה וְכָל־חַיּוֹת֙ לֹֽא־יַֽעַמְד֣וּ לְפָנָ֔יו וְאֵ֥ין מַצִּ֖יל מִיָּד֑וֹ וְעָשָׂ֥ה כִרְצֹנ֖וֹ וְהִגְדִּֽיל׃
+
+|TB (1917)
+|Vi que o carneiro dava marradas para o ocidente e para o norte e para o sul; nenhum animal podia parar diante dele, nem havia quem os pudesse livrar do poder dele; ele, porém, fazia segundo a sua vontade, e assim se engrandeceu.
+
+|Tradução
+|[.trad-nossa]
+**[.enl.enl-w-ver.enl-coincid]#^2^Vi^1^# o carneiro marrando para o mar, e para o norte, e para o sul; e nenhuma [.enl.enl-w-fera.enl-disputa]#^2^fera^2^# ficava de pé° diante dele, e não havia quem livrasse da mão dele; e fazia segundo a sua vontade, e se [.enl.enl-w-engrandecer.enl-coincid]#^2^engrandecia#.**
+
+|Notas
+|
+. מְנַגֵּחַ, "marrando": dar chifradas. É o verbo de 11:40 ("o rei do Sul marrará com ele"). A TB tem "dava marradas".
+. יָמָּה, "para o mar": o ocidente, visto da terra de Israel, onde fica o mar. O v. 5 usa outra palavra, מַעֲרָב, "ocidente", e a tradução distingue as duas. "Para o sul" (נֶגְבָּה) é da palavra de "o rei do Sul" (11:5–40).
+. וְכָל־חַיּוֹת לֹא־יַעַמְדוּ, literalmente "e todas as feras não ficavam de pé°": é o modo hebraico de dizer "nenhuma". O português "todas… não" diria "nem todas", e a tradução usa "nenhuma". "Fera" (חַיָּה, __ḥayyâ__) é o ser vivo selvagem, a palavra aramaica de Daniel 7 (__ḥêwâ__). A TB tem "nenhum animal".
+. "Ficava de pé° diante dele": a permanência, como em 11:16 ("não haverá quem fique de pé° diante dele"). O imperfeito, no meio da narrativa, descreve a ação continuada (ver <<trad-dn8-tempos,Tempos e aspectos>>).
+. מִיָּדוֹ, "da mão dele". A TB tem "do poder dele".
+. וְעָשָׂה כִרְצֹנוֹ, "e fazia segundo a sua vontade": a fórmula de 11:3, 16, 36.
+. וְהִגְדִּיל, "e se engrandecia": a forma causativa de __gādal__, usada sem objeto. Ver <<trad-dn8-termos,Termos-chave>>.
+|===
+
+[[trad-dn8-v5]]
+[discrete]
+==== 8:5
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַאֲנִ֣י ׀ הָיִ֣יתִי מֵבִ֗ין וְהִנֵּ֤ה צְפִיר־הָֽעִזִּים֙ בָּ֤א מִן־הַֽמַּעֲרָב֙ עַל־פְּנֵ֣י כָל־הָאָ֔רֶץ וְאֵ֥ין נוֹגֵ֖עַ בָּאָ֑רֶץ וְהַ֨צָּפִ֔יר קֶ֥רֶן חָז֖וּת בֵּ֥ין עֵינָֽיו׃
+
+|TB (1917)
+|Estando eu considerando, eis que um bode vinha do oriente sobre a face de toda a terra e não tocava na terra; este bode tinha um chifre insigne entre os olhos.
+
+|Tradução
+|[.trad-nossa]
+**E eu estava compreendendo; e eis um bode das cabras vindo do ocidente sobre a face de toda a terra, e não tocando na terra; e o bode — um chifre vistoso entre os seus olhos.**
+
+|Notas
+|
+. וַאֲנִי הָיִיתִי מֵבִין, "e eu estava compreendendo": o particípio da forma causativa de __bîn__, sem objeto. É o verbo de "compreende, filho de homem" (v. 17), de "que compreende enigmas" (v. 23) e de "não havia quem compreendesse" (v. 27). Daniel procura o sentido do que vê. A TB tem "estando eu considerando".
+. צְפִיר הָעִזִּים, "o bode das cabras": a expressão volta no v. 8. No hebraico, fora de Daniel, __ṣᵉp̄îr__ só ocorre no plural, nos bodes oferecidos pelo pecado: "bodes das cabras" (2Cr 29:21) e "bodes do pecado" (Ed 8:35).
+. מִן־הַמַּעֲרָב, "do ocidente". A TB, na transcrição usada, tem "do oriente".
+. וְאֵין נוֹגֵעַ בָּאָרֶץ, "e não tocando na terra": "tocar" é o verbo de 8:18 e 9:21. A TB tem "e não tocava na terra".
+. קֶרֶן חָזוּת, "um chifre vistoso": __ḥāzût__ é substantivo, da raiz de "ver" (__ḥāzâ__) e de "visão" (__ḥāzôn__), e quer dizer aqui "coisa que se vê", "visibilidade": um chifre que chama a vista. O português não tem um substantivo que caiba na frase, e a tradução usa o adjetivo. Em Is 21:2 e 29:11, a mesma palavra quer dizer "visão"; em Is 21:2, no oráculo em que se nomeiam Elão e a Média. A TB tem "um chifre insigne".
+. A frase final não tem verbo: "e o bode — um chifre vistoso entre os seus olhos".
+|===
+
+[[trad-dn8-v6]]
+[discrete]
+==== 8:6
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַיָּבֹ֗א עַד־הָאַ֨יִל֙ בַּ֣עַל הַקְּרָנַ֔יִם אֲשֶׁ֣ר רָאִ֔יתִי עֹמֵ֖ד לִפְנֵ֣י הָאֻבָ֑ל וַיָּ֥רָץ אֵלָ֖יו בַּחֲמַ֥ת כֹּחֽוֹ׃
+
+|TB (1917)
+|Viu ao carneiro que tinha os dois chifres, ao qual vi em pé diante do rio, e correu contra ele no furor do seu poder.
+
+|Tradução
+|[.trad-nossa]
+**E veio até o carneiro, o dono dos dois chifres, que eu tinha [.enl.enl-w-ver.enl-coincid]#^2^visto^1^# de pé° diante do canal; e correu contra ele no [.enl.enl-w-furor.enl-disputa]#^2^furor^1^# da sua [.enl.enl-w-forca.enl-coincid]#^3^força^1^#.**
+
+|Notas
+|
+. בַּעַל הַקְּרָנַיִם, "o dono dos dois chifres": __baʿal__, "senhor, dono, possuidor", é o modo hebraico de dizer "o que tem". A expressão volta no v. 20. A TB tem "que tinha os dois chifres".
+. בַּחֲמַת כֹּחוֹ, "no furor da sua força": "furor" (__ḥēmâ__) é a palavra de 11:44.
+|===
+
+[[trad-dn8-v7]]
+[discrete]
+==== 8:7
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּרְאִיתִ֞יו מַגִּ֣יעַ ׀ אֵ֣צֶל הָאַ֗יִל וַיִּתְמַרְמַ֤ר אֵלָיו֙ וַיַּ֣ךְ אֶת־הָאַ֔יִל וַיְשַׁבֵּר֙ אֶת־שְׁתֵּ֣י קְרָנָ֔יו וְלֹא־הָ֥יָה כֹ֛חַ בָּאַ֖יִל לַעֲמֹ֣ד לְפָנָ֑יו וַיַּשְׁלִיכֵ֤הוּ אַ֨רְצָה֙ וַֽיִּרְמְסֵ֔הוּ וְלֹא־הָיָ֥ה מַצִּ֛יל לָאַ֖יִל מִיָּדֽוֹ׃
+
+|TB (1917)
+|Eu o vi chegar perto do carneiro, e foi movido de cólera contra ele. Feriu ao carneiro e quebrou-lhe os dois chifres; não havia força no carneiro para lhe resistir; mas o bode o lançou por terra, e o pisou aos pés, e não havia quem pudesse livrar o carneiro do poder dele.
+
+|Tradução
+|[.trad-nossa]
+**E [.enl.enl-w-ver.enl-coincid]#^2^vi-o^1^# [.enl.enl-w-chegar.enl-coincid]#^2^chegando^1^# junto ao carneiro; e enfureceu-se contra ele, e feriu o carneiro, e quebrou os seus dois chifres; e não havia [.enl.enl-w-forca.enl-coincid]#^3^força^1^# no carneiro para ficar de pé° diante dele; e [.enl.enl-w-lancar.enl-coincid]#^2^lançou-o^1^# por terra, e [.enl.enl-w-pisotear.enl-coincid]#^2^pisoteou-o^1^#; e não havia quem livrasse o carneiro da mão dele.**
+
+|Notas
+|
+. מַגִּיעַ, "chegando": a forma causativa de __nāgaʿ__, "tocar", usada sem objeto, como em 12:12.
+. וַיִּתְמַרְמַר, "e enfureceu-se": a forma reflexiva intensiva de __mārar__, "ser amargo". Só ocorre aqui e em 11:11 ("se enfurecerá o rei do Sul").
+. "Para ficar de pé° diante dele" e "não havia quem livrasse… da mão dele" retomam o v. 4: o que o carneiro fazia às feras, o bode lhe faz agora.
+. וַיִּרְמְסֵהוּ, "e pisoteou-o": o verbo do v. 10 e o substantivo "pisoteio" do v. 13. A quarta fera de Daniel 7 "pisoteava" o resto com os seus pés (7:7, 19), com o verbo aramaico de mesmo sentido. A TB tem "o pisou aos pés".
+|===
+
+[[trad-dn8-v8]]
+[discrete]
+==== 8:8
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּצְפִ֥יר הָעִזִּ֖ים הִגְדִּ֣יל עַד־מְאֹ֑ד וּכְעָצְמ֗וֹ נִשְׁבְּרָה֙ הַקֶּ֣רֶן הַגְּדוֹלָ֔ה וַֽתַּעֲלֶ֜נָה חָז֤וּת אַרְבַּע֙ תַּחְתֶּ֔יהָ לְאַרְבַּ֖ע רוּח֥וֹת הַשָּׁמָֽיִם׃
+
+|TB (1917)
+|O bode se engrandeceu sobremaneira; e estando forte, quebrou-se-lhe o grande chifre, e em lugar dele quatro chifres insignes saíram para os quatro ventos do céu.
+
+|Tradução
+|[.trad-nossa]
+**E o bode das cabras se [.enl.enl-w-engrandecer.enl-coincid]#^2^engrandeceu# em extremo; e, ao tornar-se poderoso, foi quebrado o chifre grande; e subiram, vistosos, quatro no lugar dele, para os quatro [.enl.enl-w-vento.enl-sentido]#^2^ventos^1^# dos céus.**
+
+|Notas
+|
+. עַד־מְאֹד, "em extremo", literalmente "até muito". Distinto de יֶתֶר, "em excesso" (v. 9).
+. וּכְעָצְמוֹ, "e, ao tornar-se poderoso": infinitivo de __ʿāṣam__, o verbo de "será poderosa a força dele" (v. 24). A TB tem "e estando forte".
+. נִשְׁבְּרָה, "foi quebrado": passivo, e o texto não diz por quem.
+. חָזוּת אַרְבַּע, "vistosos, quatro": a palavra do v. 5, de novo um substantivo. A frase hebraica é dura: "e subiram visibilidade, quatro". O português pede o adjetivo no plural, e a tradução o põe; o hebraico não tem plural.
+. תַּחְתֶּיהָ, "no lugar dele": o pronome hebraico é feminino, o do chifre.
+. "Os quatro ventos dos céus": a expressão de 7:2 e 11:4. A TB tem "do céu".
+|===
+
+[[trad-dn8-v9]]
+[discrete]
+==== 8:9
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּמִן־הָאַחַ֣ת מֵהֶ֔ם יָצָ֥א קֶֽרֶן־אַחַ֖ת מִצְּעִירָ֑ה וַתִּגְדַּל־יֶ֛תֶר אֶל־הַנֶּ֥גֶב וְאֶל־הַמִּזְרָ֖ח וְאֶל־הַצֶּֽבִי׃
+
+|TB (1917)
+|Dum dos chifres saiu um chifre pequeno, e tornou-se muito forte para o sul e para o oriente e para a terra gloriosa.
+
+|Tradução
+|[.trad-nossa]
+**E de um deles saiu um chifre, desde pequeno; e [.enl.enl-w-crescer.enl-coincid]#^2^cresceu# em excesso para o sul, e para o oriente, e para a Formosura.**
+
+|Notas
+|
+. וּמִן־הָאַחַת מֵהֶם, "e de um deles": "um" é feminino, "deles" é masculino. Ver o Esclarecimento.
+. יָצָא, "saiu", é masculino, embora o sujeito, "chifre", seja feminino. O verbo seguinte, "cresceu", já é feminino (ver <<trad-dn8-genero,Gênero e concordância>>).
+. מִצְּעִירָה, "desde pequeno", literalmente "a partir de pequena": a preposição מִן, "de, desde", unida ao adjetivo צְעִירָה, "pequena" (feminino, porque "chifre" é feminino em hebraico). Quando se une à palavra seguinte, a preposição perde o __n__, que se assimila à consoante seguinte e a dobra; o ponto dentro do צ (__dagesh__) marca essa duplicação. No começo do versículo a mesma preposição aparece inteira: וּמִן־הָאַחַת, "e de um deles". O chifre começou pequeno, e o versículo opõe esse começo ao crescimento: "e cresceu em excesso". Já se disse que esta é a explicação menos forçada da forma.footnote:[S. R. Driver, __The Book of Daniel__, Cambridge Bible for Schools and Colleges (Cambridge, 1900), nota a 8:9: "a horn (arising) out of (being) a small one".] __Ṣāʿîr__ é o hebraico do aramaico __zᵉʿêr__, o "chifre pequeno" de 7:8. A TB tem "um chifre pequeno".
+. A mesma forma, com as mesmas vogais e o mesmo ponto, admite outra análise. Ela lê o ponto no צ como enfeite, sem função gramatical, e o מ como a primeira letra da palavra, como em מִצְעָר, "pequenez" (Gn 19:20; Jó 8:7): então não há preposição, e o chifre é "um chifre pequeno".footnote:[Radaq (Davi Qimḥi, séc. XIII), __Sefer Mikhlol__, entre os substantivos do padrão __mifʿāl__: "e o dagesh do __tsade__ é para embelezar". Do mesmo modo o léxico de Strong (H4704), que dá à palavra o sentido de "pequenez", "pequeno".] As duas análises partem do mesmo texto massorético; divergem só no modo de entender a palavra. __Ṣāʿîr__ também quer dizer "novo, jovem"; lida assim, a frase diz "desde novo", o mesmo começo.footnote:[Com artigo, entre irmãos, __ṣāʿîr__ traduz-se "o mais novo" (Gn 19:31; 29:26), porque o hebraico não tem comparativo e o exprime pelo artigo e pelo contexto. Malbim (séc. XIX), comentário a Dn 8:9, apoiado em Isaac Abravanel (séc. XV), lê aqui "a partir do mais novo" (מִן הַצָּעִיר); para isso acrescenta o artigo, que o texto não tem, e com ele a comparação.]
+. Já se propôs também corrigir as consoantes do texto: sem o מ, ter-se-ia "um chifre pequeno"; deslocando e mudando uma letra, "outro chifre, pequeno" (קֶרֶן אַחֶרֶת צְעִירָה), exatamente as palavras do aramaico em 7:8.footnote:[A supressão do מ foi proposta por H. Graetz (1871); a leitura "outro chifre, pequeno", por A. A. Bevan, __A Short Commentary on the Book of Daniel__ (1892). J. A. Montgomery, __A Critical and Exegetical Commentary on the Book of Daniel__, International Critical Commentary (Edimburgo, 1927), p. 338, registra que a correção de Bevan foi aceita por todos os comentadores posteriores, exceto Behrmann, adota-a e lembra a semelhança do מ e do ת na escrita dos papiros; na p. 333 dá a razão: "Se Antíoco Epifânio é o que se tem em vista lá [em 7:8], ele tem de ser encontrado aqui". Na mesma nota (p. 338), observa que a forma sem correção tem paralelo numa construção árabe.] São operações sobre o texto, e não análises dele; esta tradução segue o texto massorético.
+. וַתִּגְדַּל יֶתֶר, "e cresceu em excesso": a forma simples de __gādal__, distinta da causativa ("engrandecer-se", vv. 4, 8, 11, 25).
+. "Para o sul, e para o oriente": não para o mar nem para o norte, como o carneiro (v. 4).
+. הַצֶּבִי, "a Formosura", com artigo, sem "terra": cf. "a terra da Formosura" (11:16, 41) e "o monte da Formosura" (11:45). A TB tem "a terra gloriosa".
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: De um deles
+****
+A frase וּמִן־הָאַחַת מֵהֶם, "e de um deles", tem dois gêneros. "Um" (__hāʾaḥat__) é feminino. "Deles" (__mēhem__) é masculino. As palavras que ela pode retomar estão no v. 8:
+
+* "quatro" chifres: "chifre" é feminino;
+* "os quatro ventos dos céus": "vento" (__rûaḥ__) é quase sempre feminino, às vezes masculino.
+
+Se o chifre sai de um dos quatro chifres, "um" concorda com "chifre", e "deles" não concorda. Se sai de um dos quatro ventos, "um" concorda com "vento", e "deles" não concorda com o uso mais comum. No hebraico tardio, o pronome masculino plural às vezes se refere a femininos, e por isso já se propôs que a frase retome os chifres; já se propôs também que retome os ventos, que estão mais perto no texto, e que o chifre venha de uma das direções do céu. O texto não decide.
+
+O português "de um deles" conserva a ambiguidade, porque "chifres" e "ventos" são ambos masculinos. A TB tem "dum dos chifres", que decide.
+****
+
+[[trad-dn8-v10]]
+[discrete]
+==== 8:10
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַתִּגְדַּ֖ל עַד־צְבָ֣א הַשָּׁמָ֑יִם וַתַּפֵּ֥ל אַ֛רְצָה מִן־הַצָּבָ֥א וּמִן־הַכּוֹכָבִ֖ים וַֽתִּרְמְסֵֽם׃
+
+|TB (1917)
+|Tornou-se forte, até contra o exército do céu; lançou por terra alguns do exército e das estrelas, e pisou-os aos pés.
+
+|Tradução
+|[.trad-nossa]
+**E [.enl.enl-w-crescer.enl-coincid]#^2^cresceu# até o [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^# dos céus; e fez cair por terra ⸢alguns⸣ do exército e das estrelas, e [.enl.enl-w-pisotear.enl-coincid]#^2^pisoteou-os^1^#.**
+
+|Notas
+|
+. "Cresceu até o exército dos céus": a forma simples de __gādal__ (v. 9). A TB tem "tornou-se forte, até contra o exército do céu".
+. צְבָא הַשָּׁמָיִם, "o exército dos céus": no Antigo Testamento, os astros, objeto de culto proibido (Dt 4:19; 17:3), e também a corte celeste que está de pé diante de Deus (1Rs 22:19). Aqui o texto junta "o exército" e "as estrelas".
+. וַתַּפֵּל, "e fez cair": a forma causativa de __nāp̄al__, "cair" (cf. v. 17, "e caí").
+. מִן־הַצָּבָא וּמִן־הַכּוֹכָבִים, "do exército e das estrelas": a preposição indica uma parte, e o português pede ⸢alguns⸣.
+. "E pisoteou-os": o verbo do v. 7.
+|===
+
+[[trad-dn8-v11]]
+[discrete]
+==== 8:11
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְעַ֥ד שַֽׂר־הַצָּבָ֖א הִגְדִּ֑יל וּמִמֶּ֨נּוּ֙ הרים הַתָּמִ֔יד וְהֻשְׁלַ֖ךְ מְכ֥וֹן מִקְדָּשֽׁוֹ׃
+
+|TB (1917)
+|Sim se engrandeceu, até contra o príncipe do exército; tirou dele o holocausto perpétuo, e o lugar do seu santuário foi deitado abaixo.
+
+|Tradução
+|[.trad-nossa]
+**E até o príncipe do [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^# se [.enl.enl-w-engrandecer.enl-coincid]#^2^engrandeceu#; e dele foi levantado o contínuo, e foi [.enl.enl-w-lancar.enl-coincid]#^2^lançado^1^# o lugar firme do seu santuário.**
+
+|Notas
+|
+. "Se engrandeceu" é masculino; os verbos dos vv. 9–10 eram femininos (ver <<trad-dn8-genero,Gênero e concordância>>).
+. שַׂר־הַצָּבָא, "o príncipe do exército": em Js 5:14, "o príncipe do exército de {yhwh}"; em outros lugares, o comandante de um exército humano (1Sm 12:9). Aqui o texto não diz quem é. Em 8:25, "o príncipe dos príncipes". Ver o Esclarecimento a <<trad-dn10-v13,10:13>> sobre __śar__.
+. וּמִמֶּנּוּ, "e dele": "de junto dele", isto é, tirado ao príncipe; ou, como já se propôs, "por ele", e então quem tira é o sujeito de "se engrandeceu".
+. A escrita tem הרים, "levantou", ativo; a leitura, הוּרַם, "foi levantado", passivo. Seguimos a leitura. O verbo é __rûm__, "ser alto", que na forma causativa quer dizer "levantar" e também "retirar". Na linguagem do culto, é o verbo de separar a parte da oferta (Lv 2:9). O português "levantar" tem os dois sentidos ("levantar a mesa", "levantar o acampamento"). A TB tem "tirou dele".
+. הַתָּמִיד, "o contínuo": ver o Esclarecimento.
+. וְהֻשְׁלַךְ, "e foi lançado": o passivo do verbo de "lançou-o por terra" (v. 7) e "lançava por terra" (v. 12).
+. מְכוֹן מִקְדָּשׁוֹ, "o lugar firme do seu santuário": __mākôn__ é da raiz de "estar firme" e designa o lugar estabelecido para habitar, como em Êx 15:17 e 1Rs 8:13, onde é o lugar da morada de Deus. "Seu" é masculino e pode ser o do príncipe ou o de quem se engrandeceu. A TB tem "o lugar do seu santuário foi deitado abaixo".
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: O contínuo
+****
+**תָּמִיד** (__tāmîd__) é, em primeiro lugar, um advérbio: "continuamente, sempre". No culto, o Pentateuco o usa para o que se faz todos os dias, sem interrupção: o holocausto da manhã e da tarde, "holocausto contínuo" (Êx 29:42; Nm 28:3), com a sua oferta; o pão posto sobre a mesa, "o pão do contínuo" (Nm 4:7); a lâmpada que arde no santuário (Êx 27:20). Fora de Daniel, a palavra com artigo sempre se apoia num substantivo: "o holocausto do contínuo" (Nm 28:10, 15, 23, 24, 31; 29:6–38), "a oferta do contínuo" (Nm 4:16; Ne 10:34), "o pão do contínuo".
+
+Daniel é o único livro que usa הַתָּמִיד sozinho, como substantivo: "o contínuo", cinco vezes (8:11, 12, 13; 11:31; 12:11). O texto não diz qual parte do culto contínuo está em vista. Já se propôs que é o holocausto da manhã e da tarde, como na TB, que acrescenta "holocausto perpétuo"; que é todo o serviço diário do santuário; e que é, por extensão, a intercessão ou o culto que o santuário representa. A tradução diz "o contínuo", sem substantivo, como o texto.
+
+Em Daniel 8, o contínuo é "levantado" (v. 11); um exército "era dado sobre o contínuo" (v. 12); e a pergunta do v. 13 o põe na visão ao lado da "transgressão desoladora". Em 11:31 e 12:11, o verbo é outro, "remover".
+****
+
+[[trad-dn8-v12]]
+[discrete]
+==== 8:12
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְצָבָ֛א תִּנָּתֵ֥ן עַל־הַתָּמִ֖יד בְּפָ֑שַׁע וְתַשְׁלֵ֤ךְ אֱמֶת֙ אַ֔רְצָה וְעָשְׂתָ֖ה וְהִצְלִֽיחָה׃
+
+|TB (1917)
+|Por causa da transgressão foi-lhe entregue o exército juntamente com o holocausto perpétuo; lançou por terra a verdade, fez o que era do seu agrado e prosperou.
+
+|Tradução
+|[.trad-nossa]
+**E um [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^# era [.enl.enl-w-dado.enl-coincid]#^2^dado^1^# sobre o contínuo, por transgressão; e [.enl.enl-w-lancar.enl-coincid]#^2^lançava^1^# por terra ⸢a⸣ verdade, e agia, e prosperava.**
+
+|Notas
+|
+. וְצָבָא, "e um exército", sem artigo. Pode ser parte do "exército" dos vv. 10–11 ou outro.
+. תִּנָּתֵן, "era dado": imperfeito passivo, feminino. Ver o Esclarecimento.
+. עַל־הַתָּמִיד, "sobre o contínuo": a preposição pode ser "sobre", "contra" ou "junto com". O português "sobre" deixa abertas as duas primeiras.
+. בְּפָשַׁע, "por transgressão", sem artigo: a preposição pode ser de causa ("por causa de transgressão") ou de meio ("com transgressão"). O acento principal cai aqui. "A transgressão", com artigo, vem no v. 13.
+. וְתַשְׁלֵךְ אֱמֶת אַרְצָה, "e lançava por terra ⸢a⸣ verdade": feminino, o chifre. O hebraico não tem artigo.
+. וְעָשְׂתָה וְהִצְלִיחָה, "e agia, e prosperava": __ʿāśâ__ sem objeto, como em 11:28, 30, 32; "prosperar" é o verbo de 11:27, 36. A TB tem "fez o que era do seu agrado", que supre o objeto.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: As vozes do verbo nos vv. 11–12
+****
+Os vv. 9–12 descrevem o chifre, e o gênero dos verbos muda no meio:
+
+[cols="1,3,1",options="header"]
+|===
+|Versículo |Verbo |Gênero
+|9 |"saiu" |masculino
+|9–10 |"cresceu", "fez cair", "pisoteou" |feminino
+|11 |"se engrandeceu"; na escrita, "levantou" |masculino
+|12 |"era dado", "lançava", "agia", "prosperava" |feminino
+|===
+
+O texto admite mais de uma leitura do v. 11. O sujeito de "se engrandeceu" pode ser o chifre, com o verbo no masculino porque o chifre é um rei (v. 23); ou o v. 11 pode descrever outro agente. "Dele" pode ser "do príncipe" ou "por ele", e "o seu santuário" pode ser o do príncipe ou o de quem se engrandece.
+
+O v. 12 tem duas outras dificuldades. A primeira é o sujeito de "era dado", que é feminino: pode ser "um exército", que em hebraico às vezes concorda no feminino (Is 40:2); ou o chifre, e então a frase diria "e ⸢ele⸣ era posto sobre um exército". A segunda é o tempo. Os vv. 9–11 narram com o __wayyiqtol__ e o perfeito; o v. 12 passa ao imperfeito e ao perfeito com "e". Num contexto passado, essas formas descrevem a ação continuada, e a tradução as transpõe pelo imperfeito português: "era dado", "lançava", "agia", "prosperava". Já se propôs também que, aqui, a visão passa a anunciar, e então os verbos pedem o futuro: "e um exército será dado… e lançará… e agirá, e prosperará". A TB tem o passado.
+****
+
+[[trad-dn8-v13]]
+[discrete]
+==== 8:13
+
+[.trad-voz]
+__Quem fala:__ Daniel narra; dentro da narrativa, um santo pergunta.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וָאֶשְׁמְעָ֥ה אֶֽחָד־קָד֖וֹשׁ מְדַבֵּ֑ר וַיֹּאמֶר֩ אֶחָ֨ד קָד֜וֹשׁ לַפַּֽלְמוֹנִ֣י הַֽמְדַבֵּ֗ר עַד־מָתַ֞י הֶחָז֤וֹן הַתָּמִיד֙ וְהַפֶּ֣שַׁע שֹׁמֵ֔ם תֵּ֛ת וְקֹ֥דֶשׁ וְצָבָ֖א מִרְמָֽס׃
+
+|TB (1917)
+|Então ouvi a um santo falar, e outro santo disse àquele que falava: Até quando durará a visão relativamente ao holocausto perpétuo e à transgressão assoladora, visão na qual são entregues tanto o santuário como o exército para serem pisados aos pés?
+
+|Tradução
+|[.trad-nossa]
+**E ouvi um [.enl.enl-w-santo.enl-disputa]#^3^santo^2^# falando; e disse um santo ao fulano que falava: Até quando ⸢é⸣ a visão — o contínuo, e a transgressão desoladora — [.enl.enl-w-dado.enl-coincid]#^2^dar^1^# sagrado e [.enl.enl-w-exercito.enl-coincid]#^3^exército^1^# ⸢a⸣ [.enl.enl-w-pisotear.enl-coincid]#^2^pisoteio^1^#?**
+
+|Notas
+|
+. וָאֶשְׁמְעָה, "e ouvi", com a terminação de primeira pessoa (ver <<trad-dn8-tempos,Tempos e aspectos>>).
+. אֶחָד קָדוֹשׁ, "um santo", duas vezes: o texto não diz "outro". __Qādôš__ é o adjetivo "santo", usado para pessoas; é o hebraico do aramaico __qaddîš__, "santo", em 4:13 [aram. 4:10] e em Daniel 7. A TB tem "a um santo… e outro santo".
+. לַפַּלְמוֹנִי, "ao fulano": a palavra só aparece aqui. É a contração de פְּלֹנִי אַלְמֹנִי, "fulano de tal", a expressão de quem não quer ou não pode dizer o nome (Rt 4:1; 1Sm 21:3; 2Rs 6:8). A TB tem "àquele que falava".
+. הֶחָזוֹן הַתָּמִיד, "a visão — o contínuo": as duas palavras têm artigo e estão lado a lado. "O contínuo" pode ser o assunto da visão ("a visão do contínuo") ou o primeiro de três itens.
+. וְהַפֶּשַׁע שֹׁמֵם, "e a transgressão desoladora": o particípio da forma simples de __šmm__, ativo aqui, como em 12:11. Ver o Esclarecimento a <<trad-dn9-v27,9:27>>. A TB tem "a transgressão assoladora".
+. תֵּת וְקֹדֶשׁ וְצָבָא מִרְמָס, "dar sagrado e exército ⸢a⸣ pisoteio": o infinitivo não tem sujeito, e a tradução não o supre. "Sagrado" (__qōdeš__) e "exército" não têm artigo. "Pisoteio" (__mirmās__) é da raiz de "pisotear" (vv. 7, 10). Nos profetas, o que vem a ser "pisoteio" é a vinha devastada (Is 5:5), o povo calcado "como a lama das ruas" (Is 10:6; cf. Mq 7:10).
+. "Sagrado" e não "santuário": o texto tem __qōdeš__, "coisa sagrada", e não __miqdāš__ (v. 11). A TB tem "o santuário".
+|===
+
+[[trad-dn8-v14]]
+[discrete]
+==== 8:14
+
+[.trad-voz]
+__Quem fala:__ o santo que foi interrogado, a Daniel.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַיֹּ֣אמֶר אֵלַ֔י עַ֚ד עֶ֣רֶב בֹּ֔קֶר אַלְפַּ֖יִם וּשְׁלֹ֣שׁ מֵא֑וֹת וְנִצְדַּ֖ק קֹֽדֶשׁ׃
+
+|TB (1917)
+|Ele me disse: Até duas mil e trezentas tardes e manhãs; então o santuário será purificado.
+
+|Tradução
+|[.trad-nossa]
+**E disse-me: Até tarde-manhã, duas mil e trezentas; e ⸢o⸣ sagrado será justificado.**
+
+|Notas
+|
+. וַיֹּאמֶר אֵלַי, "e disse-me": a pergunta foi feita entre os dois santos, e a resposta vem a Daniel.
+. עֶרֶב בֹּקֶר, "tarde-manhã": as duas palavras, no singular, sem "e" e sem artigo. Ver <<trad-dn8-numero,Número e artigo>> e o Esclarecimento.
+. וְנִצְדַּק, "será justificado": a forma passiva de __ṣādaq__, "ser justo". Ver o Esclarecimento.
+. קֹדֶשׁ, "sagrado", sem artigo, como no v. 13. A TB tem "o santuário".
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Tarde-manhã, e o sagrado justificado
+****
+**"Tarde-manhã"** (עֶרֶב בֹּקֶר, __ʿereb bōqer__). A expressão junta as duas palavras sem conjunção e sem artigo. Em Gn 1:5, as mesmas palavras medem o dia: "e houve tarde e houve manhã, dia um". No culto, marcam também os dois momentos do holocausto contínuo: um cordeiro "pela manhã" e outro "entre as tardes" (Nm 28:4). No v. 26, o texto volta a elas com artigo e conjunção: "a aparição da tarde e da manhã".
+
+O número, "duas mil e trezentas", admite mais de uma contagem. Já se propôs:
+
+* que cada "tarde-manhã" é um dia, e o número dá dois mil e trezentos dias, como em Gn 1;
+* que tardes e manhãs se contam separadamente, como os dois holocaustos do contínuo, e o número dá mil cento e cinquenta dias;
+* que cada dia vale um ano, pela regra de Nm 14:34 e Ez 4:6 ("um dia por um ano").
+
+O texto não diz qual é a medida nem de quando se conta. A tradução conserva o singular composto, que deixa as contagens abertas.
+
+**"Será justificado"** (וְנִצְדַּק, __wᵉniṣdaq__). A raiz __ṣdq__ é a de "justiça" (9:7, 16, 18, 24) e a de "os que justificam os muitos" (12:3). A forma passiva só ocorre aqui no Antigo Testamento. "Justificar" é declarar justo, dar razão, restabelecer no direito; o passivo diz que o sagrado terá o seu direito restabelecido, sem dizer por quem. As traduções vertem de vários modos: "será purificado" (TB), "será restaurado", "será vindicado", "será posto em seu direito". O verbo da purificação do altar no Dia da Expiação é outro, __ṭāhēr__ (Lv 16:19). A tradução conserva o verbo da raiz de "justiça", para que se veja a relação com 9:24 e 12:3.
+****
+
+[[trad-dn8-v15]]
+[discrete]
+==== 8:15
+
+[.trad-voz]
+__Quem fala:__ Daniel, em primeira pessoa.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַיְהִ֗י בִּרְאֹתִ֛י אֲנִ֥י דָנִיֵּ֖אל אֶת־הֶחָז֑וֹן וָאֲבַקְשָׁ֣ה בִינָ֔ה וְהִנֵּ֛ה עֹמֵ֥ד לְנֶגְדִּ֖י כְּמַרְאֵה־גָֽבֶר׃
+
+|TB (1917)
+|Quando eu, sim eu Daniel, tinha visto a visão, procurei entendê-la; e eis que se me apresentou diante uma como aparência de homem.
+
+|Tradução
+|[.trad-nossa]
+**E sucedeu, ao [.enl.enl-w-ver.enl-coincid]#^2^ver^1^# eu, Daniel, a visão, que busquei compreensão; e eis, de pé° diante de mim, como o [.enl.enl-w-aspecto.enl-coincid]#^2^aspecto^1^# de um [.enl.enl-w-varao.enl-disputa]#^2^varão^1^#.**
+
+|Notas
+|
+. וָאֲבַקְשָׁה בִינָה, "busquei compreensão": "buscar" é o verbo de 9:3 ("para buscar oração"). A TB tem "procurei entendê-la".
+. עֹמֵד לְנֶגְדִּי, "de pé° diante de mim": a expressão de 10:16 ("àquele que estava de pé° diante de mim").
+. כְּמַרְאֵה גָבֶר, "como o aspecto de um varão": __marʾeh__ descreve a figura, e o glossário o verte por "aspecto" (cf. 10:18, "um com o aspecto de homem"). __Geber__, "varão", é o homem na sua força, e é da raiz do nome Gabriel (v. 16) e de "fazer prevalecer" (9:27). A TB tem "uma como aparência de homem".
+. O texto não diz quem é. No v. 16 a voz chama Gabriel; em 9:21, Daniel fala do "homem Gabriel, que eu tinha visto na visão no princípio".
+|===
+
+[[trad-dn8-v16]]
+[discrete]
+==== 8:16
+
+[.trad-voz]
+__Quem fala:__ Daniel narra; dentro da narrativa, uma voz chama Gabriel.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וָאֶשְׁמַ֥ע קוֹל־אָדָ֖ם בֵּ֣ין אוּלָ֑י וַיִּקְרָא֙ וַיֹּאמַ֔ר גַּבְרִיאֵ֕ל הָבֵ֥ן לְהַלָּ֖ז אֶת־הַמַּרְאֶֽה׃
+
+|TB (1917)
+|Ouvi uma voz de homem entre as margens de Ulai, a qual gritou e disse: Gabriel, faze que este homem entenda a visão.
+
+|Tradução
+|[.trad-nossa]
+**E ouvi voz de [.enl.enl-w-homem.enl-coincid]#^3^homem^1^# entre o Ulai; e chamou e disse: Gabriel, faze compreender a este a aparição.**
+
+|Notas
+|
+. קוֹל אָדָם, "voz de homem": __ʾādām__, "homem", distinto de __geber__, "varão" (v. 15). O texto não diz de quem é a voz.
+. בֵּין אוּלָי, "entre o Ulai": a frase é estranha também em hebraico. "Entre" pede dois termos, e o texto só tem um. Já se entendeu "entre as margens do Ulai", como a TB, ou "no meio do Ulai", acima das águas, como em 12:6–7. A tradução conserva "entre".
+. וַיִּקְרָא, "e chamou": o sujeito não está expresso.
+. גַּבְרִיאֵל, "Gabriel": volta em 9:21. No livro, só ele e Miguel (10:13, 21; 12:1) são chamados pelo nome. O nome junta __geber__, "varão", ou __gābar__, "ser forte", e __ʾēl__, "Deus"; ver a nota ao v. 15.
+. הָבֵן לְהַלָּז אֶת־הַמַּרְאֶה, "faze compreender a este a aparição": a forma causativa de __bîn__, com objeto. "A aparição" (__marʾeh__) e não "a visão" (__ḥāzôn__, v. 15). A TB tem "faze que este homem entenda a visão".
+|===
+
+[[trad-dn8-v17]]
+[discrete]
+==== 8:17
+
+[.trad-voz]
+__Quem fala:__ Daniel narra; o que veio junto dele fala-lhe do v. 17 ao v. 26.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַיָּבֹא֙ אֵ֣צֶל עָמְדִ֔י וּבְבֹא֣וֹ נִבְעַ֔תִּי וָאֶפְּלָ֖ה עַל־פָּנָ֑י וַיֹּ֤אמֶר אֵלַי֙ הָבֵ֣ן בֶּן־אָדָ֔ם כִּ֖י לְעֶת־קֵ֥ץ הֶחָזֽוֹן׃
+
+|TB (1917)
+|Veio, pois, perto do lugar em que eu estava; quando ele veio, fiquei amedrontado, e prostrei-me com o rosto em terra. Porém ele me disse: Entende, filho do homem, pois a visão pertence ao tempo do fim.
+
+|Tradução
+|[.trad-nossa]
+**E veio junto ao meu lugar°; e, ao vir ele, fiquei aterrado e caí sobre o meu rosto. E disse-me: Compreende, filho de [.enl.enl-w-homem.enl-coincid]#^3^homem^1^#, porque a visão ⸢é⸣ para [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# do [.enl.enl-w-fim.enl-coincid]#^4^fim^1^#.**
+
+|Notas
+|
+. אֵצֶל עָמְדִי, "junto ao meu lugar°": __ʿōmed__ é o substantivo do verbo-eixo, "o lugar onde se está de pé", como em 10:11 ("fica de pé° no teu lugar°"). Volta no v. 18.
+. נִבְעַתִּי, "fiquei aterrado": a forma passiva de __bāʿat__, "aterrar", como em 1Cr 21:30 e Et 7:6. A TB tem "fiquei amedrontado".
+. "Caí sobre o meu rosto": cf. 10:9, 15.
+. הָבֵן, "compreende": a forma causativa de __bîn__, sem objeto, como em 9:23.
+. בֶּן־אָדָם, "filho de homem": o título com que Deus chama Ezequiel. Em Ez 2:1, o chamado vem com a ordem "fica de pé sobre os teus pés", com o verbo-eixo, como aqui no v. 18. Cf. o aramaico de 7:13, "como um filho de homem". A TB tem "filho do homem".
+. לְעֶת־קֵץ, "para tempo do fim": sem artigo, como em 11:35, 40; 12:4, 9. A TB tem "pertence ao tempo do fim".
+|===
+
+[[trad-dn8-v18]]
+[discrete]
+==== 8:18
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּבְדַבְּר֣וֹ עִמִּ֔י נִרְדַּ֥מְתִּי עַל־פָּנַ֖י אָ֑רְצָה וַיִּ֨גַּע־בִּ֔י וַיַּֽעֲמִידֵ֖נִי עַל־עָמְדִֽי׃
+
+|TB (1917)
+|Ora enquanto ele falava comigo, caí num profundo sono, tendo o meu rosto virado para a terra; ele, porém, me tocou, pôs-me em pé,
+
+|Tradução
+|[.trad-nossa]
+**E, falando ele comigo, fiquei em sono profundo sobre o meu rosto, em terra; e tocou em mim, e pôs-me de pé° sobre o meu lugar°.**
+
+|Notas
+|
+. נִרְדַּמְתִּי, "fiquei em sono profundo": o verbo de 10:9, onde Daniel está "em sono profundo sobre o meu rosto, e o meu rosto em terra". A TB tem "caí num profundo sono".
+. וַיִּגַּע בִּי, "e tocou em mim": cf. 9:21; 10:10, 16, 18.
+. וַיַּעֲמִידֵנִי עַל־עָמְדִי, "e pôs-me de pé° sobre o meu lugar°": a forma causativa do verbo-eixo e o substantivo da mesma raiz, como em 10:11. A TB tem "pôs-me em pé".
+|===
+
+[[trad-dn8-v19]]
+[discrete]
+==== 8:19
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַיֹּ֨אמֶר֙ הִנְנִ֣י מוֹדִֽיעֲךָ֔ אֵ֥ת אֲשֶׁר־יִהְיֶ֖ה בְּאַחֲרִ֣ית הַזָּ֑עַם כִּ֖י לְמוֹעֵ֥ד קֵֽץ׃
+
+|TB (1917)
+|e disse: Eis que te farei saber o que há de acontecer nos últimos dias da indignação, porque pertence ao tempo determinado do fim.
+
+|Tradução
+|[.trad-nossa]
+**E disse: Eis-me fazendo-te saber o que será no termo da [.enl.enl-w-indign.enl-disputa]#^1^indignação^1^#; porque ⸢é⸣ para [.enl.enl-w-prazom.enl-disputa]#^1^prazo marcado^1^# do [.enl.enl-w-fim.enl-coincid]#^4^fim^1^#.**
+
+|Notas
+|
+. הִנְנִי מוֹדִיעֲךָ, "eis-me fazendo-te saber": o particípio, com "eis-me", anuncia o que vai começar.
+. בְּאַחֲרִית הַזָּעַם, "no termo da indignação": __ʾaḥărît__, "termo", é distinto de __qēṣ__, "fim" (vv. 17, 19). "A indignação", com artigo, é a de 11:36 ("até que se tenha consumado a indignação"); o texto não diz de quem é. A TB tem "nos últimos dias da indignação".
+. לְמוֹעֵד קֵץ, "para prazo marcado do fim": "prazo marcado" é a palavra de 11:27, 29, 35 e 12:7. O texto não tem sujeito: "⸢é⸣" pode ser a visão, como no v. 17, ou o que será. A TB tem "porque pertence ao tempo determinado do fim".
+|===
+
+[[trad-dn8-v20]]
+[discrete]
+==== 8:20
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+הָאַ֥יִל אֲשֶׁר־רָאִ֖יתָ בַּ֣עַל הַקְּרָנָ֑יִם מַלְכֵ֖י מָדַ֥י וּפָרָֽס׃
+
+|TB (1917)
+|O carneiro que tu viste, que tinha dois chifres, estes são os reis da Média e da Pérsia.
+
+|Tradução
+|[.trad-nossa]
+**O carneiro que [.enl.enl-w-ver.enl-coincid]#^2^viste^1^#, o dono dos dois chifres: os reis da Média e da Pérsia.**
+
+|Notas
+|
+. A frase não tem verbo: "o carneiro… os reis". A TB acrescenta "estes são".
+. "Os reis", no plural: o carneiro é explicado como reis, e o bode, no v. 21, como "o rei", no singular.
+. מָדַי וּפָרָס, "da Média e da Pérsia": cf. 9:1 ("da semente da Média") e 10:1, 13, 20; 11:2 ("a Pérsia").
+|===
+
+[[trad-dn8-v21]]
+[discrete]
+==== 8:21
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְהַצָּפִ֥יר הַשָּׂעִ֖יר מֶ֣לֶךְ יָוָ֑ן וְהַקֶּ֤רֶן הַגְּדוֹלָה֙ אֲשֶׁ֣ר בֵּין־עֵינָ֔יו ה֖וּא הַמֶּ֥לֶךְ הָרִאשֽׁוֹן׃
+
+|TB (1917)
+|O bode peludo é o rei da Grécia; e o chifre grande que ele tem entre os olhos é o primeiro rei.
+
+|Tradução
+|[.trad-nossa]
+**E o bode peludo ⸢é⸣ o rei de Javã; e o chifre grande que ⸢está⸣ entre os seus olhos, ele ⸢é⸣ o rei, o primeiro.**
+
+|Notas
+|
+. הַצָּפִיר הַשָּׂעִיר, "o bode peludo": __śāʿîr__, "peludo", é também, como substantivo, a palavra comum para "bode", a dos bodes do Dia da Expiação (Lv 16:5). Aqui é adjetivo de __ṣāp̄îr__.
+. מֶלֶךְ יָוָן, "o rei de Javã": "Javã" é a forma hebraica do nome dos jônios, os gregos (cf. 10:20; 11:2; Gn 10:2). A TB tem "o rei da Grécia". Ver, em Daniel 11, a nota sobre Javã ao <<trad-dn11-v2,v. 2>>.
+. "O bode" é "o rei de Javã", e "o chifre grande" é "o rei, o primeiro": o mesmo título se aplica ao animal e ao chifre.
+|===
+
+[[trad-dn8-v22]]
+[discrete]
+==== 8:22
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְהַ֨נִּשְׁבֶּ֔רֶת וַתַּֽעֲמֹ֥דְנָה אַרְבַּ֖ע תַּחְתֶּ֑יהָ אַרְבַּ֧ע מַלְכֻי֛וֹת מִגּ֥וֹי יַעֲמֹ֖דְנָה וְלֹ֥א בְכֹחֽוֹ׃
+
+|TB (1917)
+|Quanto ao chifre que se quebrou, e em cujo lugar se levantaram quatro, levantar-se-ão da nação quatro reinos, porém não com a força dele.
+
+|Tradução
+|[.trad-nossa]
+**E o que foi quebrado, e se ergueram° quatro no lugar dele: quatro reinos de uma nação se erguerão°, e não com a [.enl.enl-w-forca.enl-coincid]#^3^força^1^# dele.**
+
+|Notas
+|
+. וְהַנִּשְׁבֶּרֶת, "e o que foi quebrado": particípio passivo feminino, o chifre (v. 8).
+. וַתַּעֲמֹדְנָה… יַעֲמֹדְנָה, "e se ergueram°… se erguerão°": o mesmo verbo, primeiro no passado da visão, depois no futuro da explicação. É o "erguer-se°" do aparecimento, como em 11:2–3.
+. מִגּוֹי, "de uma nação", sem artigo. A TB tem "da nação".
+. וְלֹא בְכֹחוֹ, "e não com a força dele": "dele" é masculino e pode ser o do rei, o primeiro (v. 21), ou o da nação (__gôy__, masculino). A mesma expressão volta no v. 24.
+|===
+
+[[trad-dn8-v23]]
+[discrete]
+==== 8:23
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּֽבְאַחֲרִית֙ מַלְכוּתָ֔ם כְּהָתֵ֖ם הַפֹּשְׁעִ֑ים יַעֲמֹ֛ד מֶ֥לֶךְ עַז־פָּנִ֖ים וּמֵבִ֥ין חִידֽוֹת׃
+
+|TB (1917)
+|Nos últimos dias dos seus reinos, quando os transgressores tiverem chegado ao auge, levantar-se-á um rei, feroz de cara e entendedor de enigmas.
+
+|Tradução
+|[.trad-nossa]
+**E no termo do reino deles, quando se completarem os transgressores, se erguerá° um rei duro de rosto e que compreende enigmas.**
+
+|Notas
+|
+. מַלְכוּתָם, "do reino deles", no singular. A TB tem "dos seus reinos".
+. כְּהָתֵם הַפֹּשְׁעִים, "quando se completarem os transgressores": "completar" é o verbo da leitura de 9:24 ("para completar pecado"). Os "transgressores" são da raiz de "transgressão" (vv. 12, 13). O texto não diz quem são, nem se a medida que se completa é a do número deles ou a da sua transgressão. A TB tem "quando os transgressores tiverem chegado ao auge".
+. עַז־פָּנִים, "duro de rosto": literalmente "forte de rosto", o insolente, que não se envergonha. Em Dt 28:50, a expressão descreve a nação que virá contra Israel: "nação dura de rosto, que não levantará o rosto ao velho". A TB tem "feroz de cara".
+. וּמֵבִין חִידוֹת, "e que compreende enigmas": o verbo dos vv. 5, 17 e 27. __Ḥîdâ__ é o enigma, a palavra obscura; em Nm 12:8, Deus fala com Moisés "boca a boca, e em aparição, e não em enigmas". A TB tem "entendedor de enigmas".
+|===
+
+[[trad-dn8-v24]]
+[discrete]
+==== 8:24
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְעָצַ֤ם כֹּחוֹ֙ וְלֹ֣א בְכֹח֔וֹ וְנִפְלָא֥וֹת יַשְׁחִ֖ית וְהִצְלִ֣יחַ וְעָשָׂ֑ה וְהִשְׁחִ֥ית עֲצוּמִ֖ים וְעַם־קְדֹשִֽׁים׃
+
+|TB (1917)
+|Grande será a sua força, porém não será de si mesmo; ele destruirá maravilhosamente, prosperará, fará o que quiser, e destruirá os poderosos e o povo santo.
+
+|Tradução
+|[.trad-nossa]
+**E será poderosa a [.enl.enl-w-forca.enl-coincid]#^3^força^1^# dele, e não com a força dele; e coisas espantosas [.enl.enl-w-arruinar.enl-coincid]#^2^arruinará#, e prosperará, e agirá; e arruinará poderosos e povo de [.enl.enl-w-santo.enl-disputa]#^3^santos^2^#.**
+
+|Notas
+|
+. וְעָצַם כֹּחוֹ וְלֹא בְכֹחוֹ, "e será poderosa a força dele, e não com a força dele": o mesmo pronome nas duas vezes. A frase diz que a força não é dele, mas de outro que o texto não nomeia; ou que ele vencerá não pela força, mas por outro meio (cf. v. 25, "pelo seu entendimento"). A expressão é a do v. 22. A TB tem "porém não será de si mesmo".
+. וְנִפְלָאוֹת יַשְׁחִית, "e coisas espantosas arruinará": "coisas espantosas" é a palavra de 11:36 ("falará coisas espantosas") e de 12:6. Pode ser o objeto ("arruinará coisas espantosas") ou dizer o modo ("de modo espantoso arruinará"). A ordem portuguesa deixa as duas leituras. A TB tem "destruirá maravilhosamente".
+. "Prosperará, e agirá": os verbos do v. 12. O acento principal cai depois de "agirá".
+. עֲצוּמִים, "poderosos": da raiz de "será poderosa".
+. וְעַם־קְדֹשִׁים, "e povo de santos", sem artigo. Cf. o aramaico de 7:27, "o povo dos santos do Altíssimo". A TB tem "o povo santo".
+|===
+
+[[trad-dn8-v25]]
+[discrete]
+==== 8:25
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וְעַל־שִׂכְל֗וֹ וְהִצְלִ֤יחַ מִרְמָה֙ בְּיָד֔וֹ וּבִלְבָב֣וֹ יַגְדִּ֔יל וּבְשַׁלְוָ֖ה יַשְׁחִ֣ית רַבִּ֑ים וְעַ֤ל־שַׂר־שָׂרִים֙ יַעֲמֹ֔ד וּבְאֶ֥פֶס יָ֖ד יִשָּׁבֵֽר׃
+
+|TB (1917)
+|Pela sua sutileza fará prosperar o engano na sua mão, e no seu coração se engrandecerá, e destruirá a muitos que vivem em segurança; levantar-se-á contra o príncipe dos príncipes; porém será quebrado sem intervir mão de homem.
+
+|Tradução
+|[.trad-nossa]
+**E, pelo seu entendimento, fará prosperar engano na sua mão; e no seu coração se [.enl.enl-w-engrandecer.enl-coincid]#^2^engrandecerá#, e em tranquilidade [.enl.enl-w-arruinar.enl-coincid]#^2^arruinará# muitos; e contra o príncipe dos príncipes ficará de pé°; e sem mão será quebrado.**
+
+|Notas
+|
+. וְעַל־שִׂכְלוֹ, "e, pelo seu entendimento": __śēkel__ é da raiz de "entender" e de "os entendidos" (11:33, 35; 12:3, 10). A TB tem "pela sua sutileza".
+. וְהִצְלִיחַ מִרְמָה, "fará prosperar engano": o verbo dos vv. 12 e 24, aqui com objeto. "Engano" é a palavra de 11:23.
+. "No seu coração se engrandecerá": a forma causativa de __gādal__ (vv. 4, 8, 11). Cf. 11:36–37, onde o rei "se engrandecerá sobre todo deus", com outra forma do mesmo verbo.
+. בְשַׁלְוָה, "em tranquilidade": como em 11:21, 24. Pode ser a tranquilidade dos que são arruinados, apanhados desprevenidos, ou o modo de quem arruína, sem alarde. A TB tem "a muitos que vivem em segurança".
+. רַבִּים, "muitos", sem artigo (ver <<trad-numero,Número e artigo>> em Daniel 10–12).
+. עַל־שַׂר־שָׂרִים יַעֲמֹד, "contra o príncipe dos príncipes ficará de pé°": a permanência em oposição, como em 10:13 ("esteve de pé° contra mim"). A preposição pode ser também "sobre". "O príncipe dos príncipes" é o superlativo hebraico, "o príncipe supremo"; o texto não diz quem é. Cf. "o príncipe do exército" (v. 11).
+. וּבְאֶפֶס יָד יִשָּׁבֵר, "e sem mão será quebrado": "sem mão" quer dizer sem intervenção humana. Cf. a pedra "que não ⸢foi cortada⸣ por mãos", em aramaico, em 2:34, 45. "Será quebrado" é o verbo dos vv. 7, 8 e 22. A TB tem "sem intervir mão de homem".
+|===
+
+[[trad-dn8-v26]]
+[discrete]
+==== 8:26
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וּמַרְאֵ֨ה הָעֶ֧רֶב וְהַבֹּ֛קֶר אֲשֶׁ֥ר נֶאֱמַ֖ר אֱמֶ֣ת ה֑וּא וְאַתָּה֙ סְתֹ֣ם הֶֽחָז֔וֹן כִּ֖י לְיָמִ֥ים רַבִּֽים׃
+
+|TB (1917)
+|A visão da tarde e da manhã, que foi dita, é verdadeira. Por isso encerra tu a visão, pois será para muitos dias.
+
+|Tradução
+|[.trad-nossa]
+**E a aparição da tarde e da manhã, que foi dita, verdade ela ⸢é⸣. E tu, cerra a visão, porque ⸢é⸣ para muitos dias.**
+
+|Notas
+|
+. וּמַרְאֵה הָעֶרֶב וְהַבֹּקֶר, "e a aparição da tarde e da manhã": com artigo e com "e", ao contrário do v. 14. "Aparição" (__marʾeh__) é a palavra do v. 16.
+. אֱמֶת הוּא, "verdade ela ⸢é⸣": a ordem de 10:1 ("e verdade ⸢é⸣ a palavra").
+. סְתֹם הֶחָזוֹן, "cerra a visão": o verbo de 12:4 ("cerra as palavras") e 12:9. A TB tem "encerra tu a visão".
+. "Porque ⸢é⸣ para muitos dias": cf. 10:14 ("porque ainda ⸢há⸣ visão para os dias").
+|===
+
+[[trad-dn8-v27]]
+[discrete]
+==== 8:27
+
+[.trad-voz]
+__Quem fala:__ Daniel, em primeira pessoa.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Hebraico
+|[.heb]
+וַאֲנִ֣י דָנִיֵּ֗אל נִהְיֵ֤יתִי וְנֶֽחֱלֵ֨יתִי֙ יָמִ֔ים וָאָק֕וּם וָאֶֽעֱשֶׂ֖ה אֶת־מְלֶ֣אכֶת הַמֶּ֑לֶךְ וָאֶשְׁתּוֹמֵ֥ם עַל־הַמַּרְאֶ֖ה וְאֵ֥ין מֵבִֽין׃
+
+|TB (1917)
+|Eu Daniel desmaiei, e fiquei doente por alguns dias; depois me levantei, e tratei dos negócios do rei. Eu estava espantado da visão, porém não havia quem a entendesse.
+
+|Tradução
+|[.trad-nossa]
+**E eu, Daniel, fiquei esgotado e doente ⸢por⸣ dias; e levantei-me, e fiz o serviço do rei; e fiquei atônito por causa da aparição, e não havia quem compreendesse.**
+
+|Notas
+|
+. נִהְיֵיתִי, "fiquei esgotado": a forma passiva de "ser" (__hāyâ__), literalmente "fui feito", "aconteceu-me". Em 2:1, a mesma forma se diz do sono de Nabucodonosor. A TB tem "desmaiei".
+. וְנֶחֱלֵיתִי יָמִים, "e doente ⸢por⸣ dias". A TB tem "por alguns dias".
+. וָאָקוּם, "e levantei-me": o verbo __qûm__, sem °, que no hebraico é só de __ʿāmad__.
+. מְלֶאכֶת הַמֶּלֶךְ, "o serviço do rei": o trabalho que Daniel fazia na corte. O texto não diz qual rei.
+. וָאֶשְׁתּוֹמֵם, "e fiquei atônito": a forma reflexiva de __šmm__, a raiz da "transgressão desoladora" (v. 13). A TB tem "eu estava espantado".
+. עַל־הַמַּרְאֶה, "por causa da aparição": a palavra dos vv. 16 e 26.
+. וְאֵין מֵבִין, "e não havia quem compreendesse": o verbo dos vv. 5, 17 e 23, sem objeto; o texto não diz o quê. A TB tem "porém não havia quem a entendesse".
+|===

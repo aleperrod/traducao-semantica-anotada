@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- GERADO por ferramentas/enlaces.py a partir de enlaces/enlaces.json e enlaces/grafo.template.html. Não editar à mão. -->
+<title>Enlaces da TSA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: cabeçalho curto; grafo em três colunas (Daniel · português · Apocalipse) com painel de leitura ao lado; regras embaixo. */
+:root{
+  --bg:#f5f6f3; --panel:#ffffff; --ink:#1c2220; --mute:#5d6762; --line:#d5dad6; --faint:#e9ece9;
+  --dan:#1f5f5a; --aram:#3d8a83; --grc:#7a3426;
+  --k-fixa:#9aa39e; --k-herda:#2867a8; --k-sentido:#7a4fb0; --k-barra:#c0392b; --k-cede:#d07a12; --k-pend:#9aa39e;
+  --c-disputa:#c0392b; --c-coincid:#b8860b; --c-sentido:#7a4fb0; --c-corresp:#4f8079; --c-heranca:#2867a8; --c-simples:#8a938e;
+  --serif:"EB Garamond", Georgia, "Times New Roman", serif;
+  --heb:"Noto Serif Hebrew","SBL Hebrew","Ezra SIL","Times New Roman",serif;
+  --ui:"IBM Plex Sans", system-ui, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#141917; --panel:#1c2220; --ink:#e6ebe8; --mute:#9aa6a0; --line:#34403b; --faint:#232b28;
+  --dan:#7cc4bb; --aram:#a3dbd3; --grc:#e39a86;
+  --k-fixa:#5f6b66; --k-herda:#6aa8e8; --k-sentido:#b58ae8; --k-barra:#ef6b5b; --k-cede:#f0a640; --k-pend:#5f6b66;
+  --c-disputa:#ef6b5b; --c-coincid:#e2b33a; --c-sentido:#b58ae8; --c-corresp:#7fb8b0; --c-heranca:#6aa8e8; --c-simples:#7d8a84;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141917; --panel:#1c2220; --ink:#e6ebe8; --mute:#9aa6a0; --line:#34403b; --faint:#232b28;
+  --dan:#7cc4bb; --aram:#a3dbd3; --grc:#e39a86;
+  --k-fixa:#5f6b66; --k-herda:#6aa8e8; --k-sentido:#b58ae8; --k-barra:#ef6b5b; --k-cede:#f0a640; --k-pend:#5f6b66;
+  --c-disputa:#ef6b5b; --c-coincid:#e2b33a; --c-sentido:#b58ae8; --c-corresp:#7fb8b0; --c-heranca:#6aa8e8; --c-simples:#7d8a84;
+  color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.5}
+.wrap{max-width:1320px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header h1{font-weight:500;font-size:2.1rem;margin:0;letter-spacing:.01em;text-wrap:balance}
+header p{margin:.35rem 0 0;color:var(--mute);max-width:70ch}
+.he{font-family:var(--heb);direction:rtl;unicode-bidi:isolate}
+.gr{font-family:var(--serif)}
+.tr{font-style:italic}
+.ui{font-family:var(--ui)}
+.stats{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 6px;font-family:var(--ui);font-size:.82rem;color:var(--mute)}
+.stats b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.bar{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 10px;font-family:var(--ui)}
+.bar button{font:inherit;font-size:.82rem;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:6px 12px;border-radius:999px;cursor:pointer}
+.bar button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar button:focus-visible{outline:2px solid var(--k-herda);outline-offset:2px}
+.bar .sep{width:1px;background:var(--line);margin:0 6px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:20px;align-items:start}
+@media (max-width:1000px){.main{grid-template-columns:minmax(0,1fr)}}
+.graphbox{background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow-x:auto;min-width:0}
+svg{display:block;width:100%;min-width:760px;height:auto}
+.colhead{font-family:var(--ui);font-size:11px;letter-spacing:.12em;text-transform:uppercase;fill:var(--mute)}
+.edge{fill:none;stroke-width:1.6;transition:opacity .15s}
+.edge.fixa,.edge.propria{stroke:var(--k-fixa)}
+.edge.herda{stroke:var(--k-herda);stroke-width:2.6}
+.edge.sentido{stroke:var(--k-sentido);stroke-width:2.2}
+.edge.barra{stroke:var(--k-barra);stroke-dasharray:6 5;stroke-width:2}
+.edge.cede{stroke:var(--k-cede);stroke-dasharray:6 5;stroke-width:2.2}
+.edge.pend{stroke:var(--k-pend);stroke-dasharray:2 4;stroke-width:2}
+.xmark{stroke:var(--k-barra);stroke-width:2}
+.xmark.cede{stroke:var(--k-cede)}
+.node{cursor:pointer}
+.node text{transition:opacity .15s}
+.term .form{font-size:21px;fill:var(--ink)}
+.term .form.gr{font-size:19px}
+.term .tl{font-size:12.5px;font-style:italic;fill:var(--mute)}
+.term .lang{font-family:var(--ui);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase}
+.lang.heb{fill:var(--dan)} .lang.arc{fill:var(--aram)} .lang.grc{fill:var(--grc)}
+.pt rect{fill:var(--panel);stroke-width:2}
+.pt text{font-size:17px;fill:var(--ink);font-weight:500}
+.pt.disputa rect{stroke:var(--c-disputa)} .pt.coincid rect{stroke:var(--c-coincid)} .pt.sentido rect{stroke:var(--c-sentido)} .pt.heranca rect{stroke:var(--c-heranca)} .pt.corresp rect{stroke:var(--c-corresp)} .pt.simples rect{stroke:var(--c-simples)}
+.pt.disputa rect,.pt.coincid rect{stroke-width:2.6}
+.node:focus{outline:none}
+.node:focus-visible rect,.node:focus-visible .hit{stroke:var(--ink);stroke-width:2;stroke-dasharray:3 2}
+.hit{fill:transparent}
+svg.focus .edge:not(.on){opacity:.08}
+svg.focus .node:not(.on) text{opacity:.22}
+svg.focus .node:not(.on) rect{opacity:.35}
+.node.sel rect{fill:var(--faint)}
+.node.sel .hit{fill:var(--faint)}
+aside{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px 20px;position:sticky;top:max(12px,env(safe-area-inset-top,0px));max-height:calc(100vh - 24px);overflow:auto;min-width:0}
+@media (max-width:1000px){aside{position:static;max-height:none}}
+aside .eyebrow{font-family:var(--ui);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+aside h2{font-weight:500;font-size:1.8rem;margin:.1rem 0 .4rem;line-height:1.15}
+aside h2 .he{font-size:1.6rem}
+.reading{border-left:3px solid var(--line);padding:2px 0 2px 12px;margin:10px 0 16px;color:var(--ink)}
+.reading.disputa{border-color:var(--c-disputa)} .reading.coincid{border-color:var(--c-coincid)} .reading.sentido{border-color:var(--c-sentido)} .reading.heranca{border-color:var(--c-heranca)} .reading.corresp{border-color:var(--c-corresp)}
+.link{padding:10px 0;border-top:1px solid var(--faint)}
+.link .top{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.link .f{font-size:1.25rem}
+.link .f.he{font-size:1.2rem}
+.link .meta{font-family:var(--ui);font-size:.74rem;color:var(--mute)}
+.link .sense{margin:.15rem 0}
+.link .refs{font-family:var(--ui);font-size:.78rem;color:var(--mute)}
+.chip{display:inline-block;font-family:var(--ui);font-size:.7rem;font-weight:600;letter-spacing:.03em;padding:2px 8px;border-radius:999px;border:1.5px solid currentColor}
+.chip.fixa,.chip.propria{color:var(--mute)} .chip.herda{color:var(--k-herda)} .chip.sentido{color:var(--k-sentido)} .chip.barra{color:var(--k-barra)} .chip.cede{color:var(--k-cede)} .chip.pend{color:var(--mute);border-style:dotted}
+.link .note{font-size:.95rem;color:var(--mute);margin-top:.2rem}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px 24px;margin:18px 0 0;font-family:var(--ui);font-size:.8rem;color:var(--mute)}
+.legend div{display:flex;gap:10px;align-items:center}
+.legend svg{min-width:0;width:44px;height:14px;flex:none}
+.legend .sw{width:26px;height:16px;border:2.4px solid;border-radius:4px;flex:none;margin:0 9px}
+section.rules{margin-top:44px}
+section.rules h2{font-weight:500;font-size:1.5rem;margin:0 0 .3rem}
+section.rules > p{color:var(--mute);max-width:72ch;margin:.2rem 0 1rem}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.rule{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 16px}
+.rule h3{margin:0;font-weight:600;font-size:1.08rem}
+.rule .d{font-family:var(--ui);font-size:.72rem;color:var(--mute);letter-spacing:.04em}
+.rule p{margin:.4rem 0 0;font-size:.98rem}
+.rule .n{font-family:var(--ui);font-size:.75rem;color:var(--mute);margin-top:.5rem}
+.rule button{font:inherit;font-family:var(--ui);font-size:.75rem;background:none;border:0;color:var(--k-herda);cursor:pointer;padding:0;text-decoration:underline}
+footer{margin-top:36px;font-family:var(--ui);font-size:.78rem;color:var(--mute);max-width:80ch}
+@media (prefers-reduced-motion:reduce){.edge,.node text{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Enlaces da TSA</h1>
+  <p>Cada palavra portuguesa no centro; à esquerda, os termos de Daniel (hebraico e aramaico) que a recebem; à direita, os do Apocalipse. A cor da ligação diz por que regra ela existe. Passe o cursor sobre um nó para isolar os seus enlaces; clique para ler.</p>
+</header>
+
+<div class="stats" id="stats"></div>
+
+<div class="bar" id="campos" role="group" aria-label="Campo semântico"></div>
+<div class="bar" id="filtros" role="group" aria-label="Filtro"></div>
+
+<div class="main">
+  <div class="graphbox"><svg id="g" role="img" aria-label="Grafo dos enlaces entre os termos de Daniel, as palavras portuguesas e os termos do Apocalipse"></svg></div>
+  <aside id="panel" aria-live="polite"></aside>
+</div>
+
+<div class="legend" id="legend"></div>
+
+<section class="rules">
+  <h2>As regras</h2>
+  <p>A primeira regra é o próprio método da tradução. As outras resolvem os casos em que ela não basta. Abaixo de cada regra está o número de ligações do grafo que ela produz.</p>
+  <div class="rgrid" id="rules"></div>
+</section>
+
+<footer>Os dados vêm dos glossários de Daniel e da tabela “O vocabulário fixo” do Apocalipse, nesta obra. Os versículos indicados em cada termo são os principais; a lista completa está nos glossários. O grafo mostra só as palavras portuguesas que tocam mais de uma língua ou alguma regra.</footer>
+</div>
+
+<script>
+const D=/*DATA*/null;
+const LANG={heb:"hebraico",arc:"aramaico",grc:"grego"};
+const RULES={};for(const k in D.regras)RULES[k]={n:D.regras[k][0],d:"",t:D.regras[k][1]};
+const KIND=D.tipos, CAMPOS=D.campos, T=D.termos, GRUPO=D.grupos, P=D.palavras, L=D.ligacoes;
+
+// ---- análise ----
+const edges=L.map(([t,p,k,r,n,from],i)=>({i,t,p,k,r,n,from:from?from.split(" "):[]}));
+const byP={},byT={};
+edges.forEach(e=>{(byP[e.p]??=[]).push(e);(byT[e.t]??=[]).push(e)});
+const lang=id=>T[id][0];
+function pairExplained(a,b){ // a,b: arestas positivas para o mesmo nó
+  const ga=T[a.t][5],gb=T[b.t][5];
+  if(ga&&ga===gb) return GRUPO[ga];
+  if(a.k==="herda"&&a.from.some(f=>f===b.t||(T[f][5]&&T[f][5]===gb))) return "herança";
+  if(b.k==="herda"&&b.from.some(f=>f===a.t||(T[f][5]&&T[f][5]===ga))) return "herança";
+  if(a.t===b.t) return "o mesmo termo";
+  return null;
+}
+const NODE={};
+for(const p in P){
+  const es=byP[p]||[];
+  const pos=es.filter(e=>["fixa","propria","herda","sentido"].includes(e.k));
+  const neg=es.filter(e=>["barra","cede"].includes(e.k));
+  const loose=[], cross=[];
+  const book=t=>lang(t)==="grc"?"ap":"dn";
+  for(let i=0;i<pos.length;i++)for(let j=i+1;j<pos.length;j++){
+    if(!pairExplained(pos[i],pos[j])) (book(pos[i].t)===book(pos[j].t)?loose:cross).push([pos[i].t,pos[j].t]);
+  }
+  let cls="simples";
+  const terms=new Set(pos.map(e=>e.t));
+  const refuge=pos.filter(e=>(byT[e.t]||[]).some(x=>x.k==="barra"||x.k==="cede"));
+  if(neg.length) cls="disputa";
+  else if(loose.length) cls="coincid";
+  else if(es.some(e=>e.k==="sentido")) cls="sentido";
+  else if(cross.length) cls="corresp";
+  else if(terms.size>1) cls="heranca";
+  if(["simples","corresp","heranca"].includes(cls)&&refuge.length) cls="disputa";
+  NODE[p]={cls,pos,neg,loose,cross,terms,refuge};
+}
+const CLS=D.classes;
+
+// ---- estatísticas ----
+(function(){
+  const c={};Object.values(NODE).forEach(n=>c[n.cls]=(c[n.cls]||0)+1);
+  const multi=Object.values(NODE).filter(n=>n.terms.size>1).length;
+  const s=document.getElementById("stats");
+  s.innerHTML=`<span><b>${Object.keys(P).length}</b> palavras portuguesas</span><span><b>${Object.keys(T).length}</b> termos-fonte</span><span><b>${multi}</b> palavras com mais de um termo</span>`+
+   ["disputa","coincid","sentido","corresp","heranca"].map(k=>`<span><i class="dot" style="background:var(--c-${k})"></i><b>${c[k]||0}</b> ${CLS[k][0].toLowerCase()}</span>`).join("");
+})();
+
+// ---- filtros ----
+let campo="all", filtro="all", sel={type:"p",id:(location.hash.slice(1) in P)?location.hash.slice(1):"prazo"};
+addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h in P)select("p:"+h)});
+const cb=document.getElementById("campos");
+cb.innerHTML=`<button data-c="all" aria-pressed="true">Todos os campos</button>`+CAMPOS.map(([k,n])=>`<button data-c="${k}" aria-pressed="false">${n}</button>`).join("");
+cb.onclick=e=>{const b=e.target.closest("button");if(!b)return;campo=b.dataset.c;cb.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()};
+const fb=document.getElementById("filtros");
+fb.innerHTML=[["all","Todas as palavras"],["multi","Só as que têm mais de um termo ou algum afastamento"],["prob","Só as com afastamento ou com termos sem vínculo"]].map(([k,n],i)=>`<button data-f="${k}" aria-pressed="${i===0}">${n}</button>`).join("");
+fb.onclick=e=>{const b=e.target.closest("button");if(!b)return;filtro=b.dataset.f;fb.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()};
+
+// ---- desenho ----
+const NS="http://www.w3.org/2000/svg";
+const svg=document.getElementById("g");
+function el(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e}
+const W=1000, XL=262, XC=500, XR=738, ROW=44, TOP=56;
+function visibleP(){
+  const order=CAMPOS.map(c=>c[0]);
+  return Object.keys(P).filter(p=>{
+    if(campo!=="all"&&P[p][1]!==campo) return false;
+    const n=NODE[p];
+    if(filtro==="multi") return n.terms.size>1||n.neg.length;
+    if(filtro==="prob") return n.cls==="disputa"||n.cls==="coincid";
+    return true;
+  }).sort((a,b)=>order.indexOf(P[a][1])-order.indexOf(P[b][1]));
+}
+function draw(){
+  svg.innerHTML="";svg.classList.remove("focus");
+  const ps=visibleP();
+  const pIdx={};ps.forEach((p,i)=>pIdx[p]=i);
+  const es=edges.filter(e=>e.p in pIdx);
+  const tSet={};es.forEach(e=>{(tSet[e.t]??=[]).push(pIdx[e.p])});
+  const bary=id=>tSet[id].reduce((a,b)=>a+b,0)/tSet[id].length;
+  const D=Object.keys(tSet).filter(t=>lang(t)!=="grc").sort((a,b)=>bary(a)-bary(b));
+  const G=Object.keys(tSet).filter(t=>lang(t)==="grc").sort((a,b)=>bary(a)-bary(b));
+  const n=Math.max(ps.length,D.length,G.length,1);
+  const H=TOP+n*ROW+24;
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  const yOf=(i,len)=>TOP+(i+.5)*(n*ROW/len);
+  const Y={};ps.forEach((p,i)=>Y["p:"+p]=yOf(i,ps.length));D.forEach((t,i)=>Y["t:"+t]=yOf(i,D.length));G.forEach((t,i)=>Y["t:"+t]=yOf(i,G.length));
+  el("text",{x:XL,y:28,"text-anchor":"end",class:"colhead"},svg).textContent="Daniel";
+  el("text",{x:XC,y:28,"text-anchor":"middle",class:"colhead"},svg).textContent="Português";
+  el("text",{x:XR,y:28,class:"colhead"},svg).textContent="Apocalipse";
+  if(!ps.length){el("text",{x:XC,y:TOP+20,"text-anchor":"middle",class:"colhead"},svg).textContent="Nada neste filtro";return}
+  const gE=el("g",{},svg), gN=el("g",{},svg);
+  // nós portugueses (primeiro, para medir larguras)
+  const PW={};
+  ps.forEach(p=>{
+    const y=Y["p:"+p];
+    const g=el("g",{class:`node pt ${NODE[p].cls}`,"data-k":"p:"+p,tabindex:0,role:"button","aria-label":P[p][0]},gN);
+    const r=el("rect",{x:XC-50,y:y-15,width:100,height:30,rx:15},g);
+    const tx=el("text",{x:XC,y:y+5.5,"text-anchor":"middle"},g);tx.textContent=P[p][0];
+    const w=Math.max(70,tx.getComputedTextLength()+30);PW[p]=w;
+    r.setAttribute("x",XC-w/2);r.setAttribute("width",w);
+  });
+  // termos
+  [...D,...G].forEach(t=>{
+    const [lg,form,tl]=T[t], y=Y["t:"+t], left=lg!=="grc";
+    const g=el("g",{class:"node term","data-k":"t:"+t,tabindex:0,role:"button","aria-label":`${tl}, ${LANG[lg]}`},gN);
+    el("rect",{class:"hit",x:left?60:XR-6,y:y-20,width:left?XL-54:206,height:40,rx:6},g);
+    const x=left?XL-8:XR+8, anc=left?"end":"start";
+    const f=el("text",{x,y:y+2,"text-anchor":anc,class:"form "+(lg==="grc"?"gr":"he")},g);f.textContent=form;
+    if(lg!=="grc"){f.setAttribute("style","font-family:var(--heb)");}
+    const t2=el("text",{x,y:y+17,"text-anchor":anc,class:"tl"},g);t2.textContent=tl;
+    const lb=el("text",{x:left?66:W-10,y:y+4,"text-anchor":left?"start":"end",class:"lang "+lg},g);lb.textContent=lg==="heb"?"heb":lg==="arc"?"aram":"";
+  });
+  // arestas
+  es.forEach(e=>{
+    const left=lang(e.t)!=="grc", y1=Y["t:"+e.t], y2=Y["p:"+e.p], w=PW[e.p]/2;
+    const x1=left?XL:XR, x2=left?XC-w:XC+w, mx=(x1+x2)/2;
+    const path=el("path",{d:`M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}`,class:`edge ${e.k}`,"data-e":e.i},gE);
+    if(e.k==="barra"||e.k==="cede"){
+      const cx=x2+(left?-9:9), s=4.5;
+      const g=el("g",{class:"edge-x","data-e":e.i},gE);
+      el("path",{d:`M${cx-s},${y2-s} L${cx+s},${y2+s} M${cx+s},${y2-s} L${cx-s},${y2+s}`,class:"xmark "+e.k},g);
+    }
+  });
+  // interação
+  gN.querySelectorAll(".node").forEach(nd=>{
+    const k=nd.dataset.k;
+    nd.addEventListener("mouseenter",()=>focusOn(k));
+    nd.addEventListener("mouseleave",()=>focusOn(null));
+    nd.addEventListener("focus",()=>focusOn(k));
+    nd.addEventListener("blur",()=>focusOn(null));
+    nd.addEventListener("click",()=>select(k));
+    nd.addEventListener("keydown",ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();select(k)}});
+  });
+  markSel();
+}
+function related(k){
+  const [type,id]=k.split(":");
+  const es=type==="p"?(byP[id]||[]):(byT[id]||[]);
+  const nodes=new Set([k]);es.forEach(e=>{nodes.add("p:"+e.p);nodes.add("t:"+e.t)});
+  return {es:new Set(es.map(e=>String(e.i))),nodes};
+}
+function focusOn(k){
+  if(!k){ if(sel&&svg.querySelector(`[data-k="${sel.type}:${sel.id}"]`)) return applyFocus(sel.type+":"+sel.id,false); svg.classList.remove("focus");return}
+  applyFocus(k,true);
+}
+function applyFocus(k){
+  const r=related(k);svg.classList.add("focus");
+  svg.querySelectorAll(".edge").forEach(p=>p.classList.toggle("on",r.es.has(p.dataset.e)));
+  svg.querySelectorAll(".edge-x path").forEach(p=>p.classList.toggle("on",r.es.has(p.parentNode.dataset.e)));
+  svg.querySelectorAll(".edge-x").forEach(g=>g.style.opacity=r.es.has(g.dataset.e)?1:.08);
+  svg.querySelectorAll(".node").forEach(n=>n.classList.toggle("on",r.nodes.has(n.dataset.k)));
+}
+function markSel(){
+  svg.querySelectorAll(".node").forEach(n=>n.classList.toggle("sel",sel&&n.dataset.k===sel.type+":"+sel.id));
+  if(sel&&svg.querySelector(`[data-k="${sel.type}:${sel.id}"]`)) applyFocus(sel.type+":"+sel.id); else {svg.classList.remove("focus");svg.querySelectorAll(".edge-x").forEach(g=>g.style.opacity=1)}
+}
+function select(k){const [type,id]=k.split(":");sel={type,id};markSel();panel()}
+
+// ---- painel ----
+const esc=s=>String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+function formHTML(t,cls){const [lg,f]=T[t];return lg==="grc"?`<span class="gr ${cls||""}">${f}</span>`:`<span class="he ${cls||""}">${f}</span>`}
+function tname(t){return `${formHTML(t)} <span class="tr">${T[t][2]}</span>`}
+function linkHTML(e,showP){
+  const [lg,,tl,sense,refs]=T[e.t];
+  const head=showP?`<span class="f">${esc(P[e.p][0])}</span>`:`${formHTML(e.t,"f")} <span class="tr">${tl}</span>`;
+  const from=e.from.length?` de ${e.from.map(tname).join(" e ")}`:"";
+  return `<div class="link"><div class="top">${head}<span class="chip ${e.k}">${KIND[e.k]}${from}</span></div>
+   <div class="meta">${LANG[lg]} · regra: ${RULES[e.r].n}</div>
+   ${showP?"":`<div class="sense">“${esc(sense)}”</div><div class="refs">${esc(refs)}</div>`}
+   <div class="note">${e.n}</div></div>`;
+}
+function reading(p){
+  const n=NODE[p], w=`“${esc(P[p][0])}”`, out=[];
+  n.neg.forEach(e=>out.push(e.k==="cede"
+    ? `${tname(e.t)} também lembra o termo de Daniel que tem ${w}, mas fica com outra palavra: noutro lugar, o Apocalipse repete a frase de Daniel, e essa retomada prevalece.`
+    : `${tname(e.t)} não recebe ${w}, para que o leitor não ligue termos que o original não liga.`));
+  n.refuge.forEach(e=>{const o=(byT[e.t]||[]).filter(x=>x.k==="barra"||x.k==="cede").map(x=>`“${esc(P[x.p][0])}”`);out.push(`${tname(e.t)} recebe ${w} porque foi afastado de ${o.join(" e ")}.`)});
+  if(n.loose.length) out.push(`São termos diferentes no original, do mesmo livro, e recebem a mesma palavra, ${w}: ${n.loose.map(([a,b])=>`${tname(a)} e ${tname(b)}`).join("; ")}. Quem lê só o português pode supor que o original repete o mesmo termo.`);
+  if(n.cross.length) out.push(`Recebem ${w} termos de livros diferentes, cada um pelo seu sentido no próprio livro: ${n.cross.map(([a,b])=>`${tname(a)} e ${tname(b)}`).join("; ")}. Nesta obra, esses lugares do Apocalipse não são tratados como retomada de Daniel.`);
+  n.pos.forEach(e=>{const g=T[e.t][5];if(!g)return;edges.forEach(x=>{if(x.p!==p&&x.t!==e.t&&["fixa","propria","herda","sentido"].includes(x.k)&&T[x.t][5]===g&&!n.pos.some(y=>y.t===x.t))out.push(`${tname(e.t)} é o mesmo termo que ${tname(x.t)}, que recebe “${esc(P[x.p][0])}”. Aqui o português separa o que o original une.`)})});
+  n.pos.filter(e=>e.k==="herda").forEach(e=>out.push(`${tname(e.t)} herda ${w} de ${e.from.map(tname).join(" e ")}, porque o Apocalipse retoma ali o texto de Daniel.`));
+  n.pos.filter(e=>e.k==="sentido").forEach(e=>out.push(`${tname(e.t)} recebe ${w} só em alguns lugares, onde o sentido a pede.`));
+  const cog=[];for(let i=0;i<n.pos.length;i++)for(let j=i+1;j<n.pos.length;j++){const x=pairExplained(n.pos[i],n.pos[j]);if(x&&x!=="herança"&&x!=="o mesmo termo")cog.push(`${tname(n.pos[i].t)} e ${tname(n.pos[j].t)}: ${x}`)}
+  if(cog.length) out.push(`Ligados pela origem: ${cog.join("; ")}.`);
+  if(!out.length) out.push(`Um só termo recebe ${w}.`);
+  return out.map(x=>`<p style="margin:.2rem 0 .5rem">${x}</p>`).join("");
+}
+function panel(){
+  const a=document.getElementById("panel");
+  if(sel.type==="p"){
+    const p=sel.id,n=NODE[p],es=byP[p]||[];
+    const order={fixa:0,sentido:1,herda:2,propria:3,cede:4,barra:5,pend:6};
+    const ds=es.filter(e=>lang(e.t)!=="grc").sort((a,b)=>order[a.k]-order[b.k]);
+    const gs=es.filter(e=>lang(e.t)==="grc").sort((a,b)=>order[a.k]-order[b.k]);
+    a.innerHTML=`<div class="eyebrow"><i class="dot" style="background:var(--c-${n.cls})"></i>${CLS[n.cls][0]} · ${CLS[n.cls][1]}</div>
+      <h2>${esc(P[p][0])}</h2>
+      <div class="reading ${n.cls}">${reading(p)}</div>
+      ${ds.length?`<div class="eyebrow">De Daniel</div>${ds.map(e=>linkHTML(e)).join("")}`:""}
+      ${gs.length?`<div class="eyebrow" style="margin-top:14px">Do Apocalipse</div>${gs.map(e=>linkHTML(e)).join("")}`:""}`;
+  } else {
+    const t=sel.id,[lg,f,tl,sense,refs]=T[t],es=byT[t]||[];
+    a.innerHTML=`<div class="eyebrow">${LANG[lg]}${T[t][5]?" · "+GRUPO[T[t][5]]:""}</div>
+      <h2>${formHTML(t)} <span class="tr" style="font-size:1.1rem">${tl}</span></h2>
+      <div class="reading"><p style="margin:.2rem 0">“${esc(sense)}”</p><p class="ui" style="margin:.2rem 0;font-size:.8rem;color:var(--mute)">${esc(refs)}</p></div>
+      <div class="eyebrow">Palavras portuguesas</div>${es.map(e=>linkHTML(e,true)).join("")}`;
+  }
+}
+
+// ---- legenda e regras ----
+document.getElementById("legend").innerHTML=
+ [["herda","herdada de Daniel (regra 3)"],["fixa","palavra fixa do termo"],["sentido","por sentido, em parte dos lugares (regra 1)"],["barra","afastada desta palavra"],["cede","cedeu a outra retomada (regra 6)"],["pend","pendente (capítulo não traduzido)"]]
+ .map(([k,t])=>`<div><svg viewBox="0 0 44 14" aria-hidden="true"><path d="M2,7 L42,7" class="edge ${k}"/>${k==="barra"||k==="cede"?`<path d="M34,3 L42,11 M42,3 L34,11" class="xmark ${k}"/>`:""}</svg>${t}</div>`).join("")+
+ ["disputa","coincid","sentido","corresp","heranca"].map(k=>`<div><span class="sw" style="border-color:var(--c-${k})"></span>${CLS[k][0]}: ${CLS[k][1]}</div>`).join("");
+(function(){
+  const cnt={};edges.forEach(e=>cnt[e.r]=(cnt[e.r]||0)+1);
+  document.getElementById("rules").innerHTML=Object.entries(RULES).map(([k,r])=>{
+    const ex=edges.find(e=>e.r===k&&e.k!=="fixa")||edges.find(e=>e.r===k);
+    return `<div class="rule"><h3>${r.n}</h3><p>${r.t}</p>
+     <div class="n">${cnt[k]||0} ligação${(cnt[k]||0)===1?"":"ões"} no grafo${ex?` · <button data-p="${ex.p}">ver um exemplo: ${esc(P[ex.p][0])}</button>`:""}</div></div>`}).join("");
+  document.getElementById("rules").onclick=e=>{const b=e.target.closest("button[data-p]");if(!b)return;
+    campo="all";filtro="all";cb.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c==="all"));fb.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.f==="all"));
+    draw();select("p:"+b.dataset.p);document.querySelector(".graphbox").scrollIntoView({behavior:"smooth",block:"start"})};
+})();
+
+function boot(){draw();panel()}
+(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(boot);
+</script>
+</body>
+</html>

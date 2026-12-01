@@ -1,0 +1,885 @@
+[[tsa-ap4-5]]
+== Apocalipse 4–5
+
+[[trad-ap4-5-divisao]]
+=== A Divisão do Texto e as Vozes
+
+Os dois capítulos trazem uma só visão, em duas partes:
+
+. **4:1–11**, o trono:
+.. 4:1–2a, a porta aberta e a voz;
+.. 4:2b–8a, o que João vê: o trono e quem está sentado, os vinte e quatro anciãos, os quatro viventes;
+.. 4:8b–11, o louvor dos viventes e dos anciãos;
+. **5:1–14**, o livro e o cordeiro:
+.. 5:1–5, o livro selado e quem é digno de abri-lo;
+.. 5:6–7, o cordeiro, que toma o livro;
+.. 5:8–14, o louvor, em três círculos que se alargam.
+
+João narra em primeira pessoa ("vi", "ouvi", "chorava"). Dentro da visão falam seis vozes, e cada uma tem a sua fala:
+
+[cols="1,2,3",options="header"]
+|===
+|Lugar |Quem fala |A quem, ou de quem
+|4:1 |a primeira voz, "como de trombeta" |a João: "Sobe aqui"
+|4:8 |os quatro viventes |"Santo, santo, santo, Senhor, o Deus, o Soberano de tudo"
+|4:10–11 |os vinte e quatro anciãos |ao Senhor e Deus: "Digno és… porque tu criaste"
+|5:2 |um anjo forte |a ninguém nomeado: "Quem ⸢é⸣ digno…?"
+|5:5 |um dos anciãos |a João: "Não chores"
+|5:9–10 |os que têm as cítaras (os viventes e os anciãos, v. 8) |ao cordeiro: "Digno és… porque foste degolado"
+|5:11–12 |muitos anjos |do cordeiro: "Digno é o cordeiro degolado"
+|5:13 |toda criatura |"Ao que está sentado sobre o trono e ao cordeiro"
+|5:14 |os quatro viventes |"Amém"
+|===
+
+A voz de 4:1 é chamada "a primeira", a que João ouviu em 1:10; o texto não diz de quem é. Quem está sentado sobre o trono não fala nestes capítulos, e o texto não lhe dá nome: é "o que está sentado sobre o trono" (4:2, 9–10; 5:1, 7, 13). Os louvores o chamam "Senhor, o Deus, o Soberano de tudo" (4:8) e "Senhor e Deus nosso" (4:11).
+
+[[trad-ap4-5-estruturas]]
+=== O Grego de Apocalipse 4–5
+
+[[trad-ap4-5-tempos]]
+==== Tempos e aspectos
+
+Sobre os aspectos do verbo grego, ver <<trad-ap13-tempos,Tempos e aspectos>> de Apocalipse 13. Em Apocalipse 4–5:
+
+* **A narrativa no aoristo** ("vi", "ouvi", "estive", "veio", "caíram") e **a descrição no presente:** "do trono saem relâmpagos" (4:5); os viventes "estão cheios de olhos" e "não têm descanso" (4:8). O que João viu é narrado como fato; o que há diante do trono, como o que é sempre.
+* **4:9–10, futuros que se repetem:** "quando os viventes derem glória…, cairão os vinte e quatro anciãos… e prostrar-se-ão… e lançarão". O grego tem o futuro depois de ὅταν, "quando", e os futuros podem indicar o que acontece cada vez que os viventes dão glória ou o que ainda há de acontecer. Ver a nota ao v. 9.
+* **Imperfeitos:** "um trono estava posto" (4:2); "eu chorava" (5:4); "ninguém podia" (5:3); "os viventes diziam" (5:14).
+* **5:5 e 5:9, presentes no meio do passado:** "um dos anciãos diz-me"; "e cantam um cântico novo". O grego narra assim com frequência, e a tradução conserva o presente.
+* **5:7, um aoristo e um perfeito:** "veio", aoristo, e "tomou", perfeito. Ver a nota.
+* **4:11, um imperfeito e um aoristo:** "eram e foram criadas". Ver a nota.
+* **5:10, "e reinam":** presente no SBLGNT, com WH e Treg; futuro em NA28 e RP. Ver a nota.
+* **Os particípios perfeitos** descrevem estados: a porta "aberta" (4:1); os anciãos "envoltos" (4:4); o livro "escrito" e "selado" (5:1); o cordeiro "de pé°" e "degolado" (5:6, 12); os espíritos "enviados" (5:6).
+
+[[trad-ap4-5-passivos]]
+==== Passivos e sujeitos e objetos não expressos
+
+* **passivos sem agente:** "um trono estava posto" (4:2); "foram criadas" (4:11; o agente está na mesma frase: "tu criaste"); o livro "selado" (5:1); "ninguém foi achado digno" (5:4); "enviados a toda a terra" (5:6).
+* **4:4,** "vinte e quatro anciãos sentados": o grego passa ao acusativo, como objeto de um "vi" que não está na frase (ver <<trad-ap4-5-gramatica,Construções que infringem a gramática>>). A TB supre "vi".
+* **5:7,** "e tomou da direita": o objeto não é expresso. O v. 8 diz que era o livro. A TB supre "o livro".
+* **5:9,** "compraste para Deus… de toda tribo": o objeto não é expresso. Treg e RP leem "compraste-nos". Ver a nota.
+* **5:14,** "e prostraram-se": sem objeto.
+
+A tradução não supre o agente, nem o objeto.
+
+[[trad-ap4-5-genero]]
+==== Gênero e número
+
+* **"Vivente"** (ζῷον) é neutro em grego. Duas vezes o texto lhe dá um particípio masculino: "o terceiro vivente, tendo" (ἔχων, 4:7); "cada um deles tendo" (ἔχων, 4:8); e os quatro "dizendo" (λέγοντες, masculino plural, 4:8). Como com a fera de Ap 13 (ver <<trad-ap13-genero,Gênero e número>> de Apocalipse 13), o masculino trata o vivente como alguém. Em português, "vivente" é masculino, e a passagem não se vê. RP tem o neutro nos dois primeiros lugares.
+* **"Cordeiro"** (ἀρνίον) também é neutro, e em 5:6 recebe o particípio masculino "tendo" (ἔχων). RP tem o neutro.
+* **"Voz"** (φωνή) é feminina, e em 4:1 recebe o particípio masculino "dizendo" (λέγων): a voz é tratada como alguém.
+* **"Que são os sete espíritos de Deus"** (4:5): o relativo é neutro e concorda com "espíritos" (πνεύματα), e não com "tochas" (λαμπάδες, feminino). Treg tem o feminino.
+* **"Toda criatura… ouvi dizendo"** (5:13): "criatura" (κτίσμα) é neutro e singular; "dizendo" é masculino e plural.
+* **"Cada um"** (5:8): "tendo cada um cítara" está no masculino, e o texto não diz se inclui os viventes ou só os anciãos.
+* **5:12 e 5:13:** no primeiro louvor dos anjos, um só artigo rege as sete palavras ("o poder, e riqueza, e sabedoria…"); no louvor de toda criatura, cada uma das quatro palavras tem o seu ("a bênção, e a honra, e a glória, e a soberania"). A tradução conserva a diferença.
+
+[[trad-ap4-5-gramatica]]
+==== Construções que infringem a gramática
+
+Segundo a regra exposta em <<tsa-ap-lingua,O grego do Apocalipse>>:
+
+* **4:4,** "e ao redor do trono, vinte e quatro tronos; e sobre os tronos, vinte e quatro anciãos sentados": "tronos" está no nominativo, e "anciãos", no acusativo, como se dependesse de "vi". O português não mostra o caso. A nota o registra.
+* **4:8,** "o que era, e o que é, e o que vem": o título de 1:4, 8, com a ordem dos dois primeiros invertida, e com o mesmo artigo diante do verbo pessoal "era". Ver o Esclarecimento a <<trad-ap1-v4,1:4>>.
+* **4:9,** "quando… derem": depois de ὅταν, "quando", a gramática pede o subjuntivo, e o texto tem o futuro do indicativo. O português exige o futuro do subjuntivo. RP tem o subjuntivo.
+* **4:11,** "Senhor e Deus nosso": o grego tem o nominativo com artigo, "o Senhor e o Deus nosso", em lugar do vocativo. É uso da __koiné__ e do hebraico, e a tradução usa o vocativo português.
+* **5:6,** "enviados a toda a terra": o particípio está no masculino, como "olhos", e no nominativo, enquanto "olhos" está no acusativo. RP tem o neutro, como "espíritos".
+* **5:11–12,** "ouvi voz de muitos anjos… dizendo": "dizendo" está no nominativo, e "anjos", no genitivo. O português não mostra o caso.
+
+[[trad-ap4-5-pontuacao]]
+==== A pontuação
+
+A pontuação é dos editores (ver <<tsa-ap-texto,O texto grego e as suas fontes>>). Em Apocalipse 4–5 ela pesa em quatro lugares:
+
+* **4:1–2,** o segundo "depois destas coisas": o SBLGNT o põe no começo da frase seguinte, "Depois destas coisas, imediatamente estive em espírito"; outras edições e a TB o ligam ao que precede, "as coisas que é preciso que aconteçam depois destas coisas", como em 1:19;
+* **4:6,** "no meio do trono e em roda do trono": a frase pode dizer onde estão os viventes, ou começar a sua descrição sem verbo;
+* **4:8,** "Santo, santo, santo, Senhor, o Deus, o Soberano de tudo": o SBLGNT separa por vírgulas o que em 1:8 vai junto, "o Senhor Deus";
+* **5:1,** "um livro escrito por dentro e por detrás, selado": "por detrás" pode ligar-se a "escrito" ou a "selado": "escrito por dentro, e por detrás selado".
+
+[[trad-ap4-5-glossario]]
+=== Glossário de Apocalipse 4–5
+
+As palavras são as do vocabulário fixo do livro (ver <<tsa-ap-vocabulario,O vocabulário fixo>>). Aqui ficam as que pesam nos dois capítulos, com os lugares em que aparecem. As contagens são do texto do SBLGNT.
+
+[[trad-ap4-5-termos]]
+==== Termos-chave
+
+[.trad-glossario,cols="2,2,2,5",options="header"]
+|===
+|Grego |Português |Em Ap 4–5 |Observação
+|θρόνος |**trono** |19 vezes |4:2 a 5:13. Também os 24 tronos dos anciãos (4:4).
+|κάθημαι |**estar sentado** |4:2, 3, 4, 9, 10; 5:1, 7, 13 |"O que está sentado sobre o trono". Distinto de καθίζω, "sentar-se" (3:21).
+|κεῖμαι |**estar posto** |4:2 |
+|ὅρασις |**vista** |4:3 |Distinta de ὄψις, "aspecto" (1:16).
+|ἶρις |**arco-íris** |4:3 |Também 10:1.
+|κυκλόθεν, κύκλῳ |**ao redor**, **em roda** |4:3, 4, 8; 4:6; 5:11 |Duas palavras, duas expressões.
+|πρεσβύτερος |**ancião** |4:4, 10; 5:5, 6, 8, 11, 14 |"Mais velho". 12 vezes no livro.
+|περιβάλλω, ἱμάτιον |**envolver**, **veste** |4:4 |Ver a nota a <<trad-ap3-v5,3:5>>.
+|στέφανος |**coroa** |4:4, 10 |
+|ἀστραπή, φωνή, βροντή |**relâmpago**, **voz**, **trovão** |4:5 |A mesma série em 8:5; 11:19; 16:18.
+|λαμπάς |**tocha** |4:5 |Como לַפִּיד em Dn 10:6. Distinta de λύχνος, "lâmpada".
+|πνεῦμα |**espírito** |4:2, 5; 5:6 |"Os sete espíritos de Deus".
+|ζῷον |**vivente** |11 vezes |Distinto de θηρίον, "fera". Ver a nota a 4:6.
+|ἔσωθεν, ὄπισθεν |**por dentro**, **por detrás** |4:6, 8; 5:1 |As duas palavras dos olhos dos viventes e da escrita do livro.
+|ἀνάπαυσις |**descanso** |4:8 |Também 14:11.
+|ἅγιος |**santo** |4:8; 5:8 |"Santo, santo, santo"; "os santos".
+|παντοκράτωρ |**Soberano de tudo** |4:8 |
+|δόξα, τιμή |**glória**, **honra** |4:9, 11; 5:12, 13 |τιμή como o aramaico יְקָר de Dn 7:14.
+|εὐχαριστία, εὐλογία |**ação de graças**, **bênção** |4:9; 5:12, 13 |
+|ζάω |**viver** |4:9, 10 |"Ao que vive pelos séculos dos séculos". Cf. Dn 12:7.
+|πίπτω, προσκυνέω |**cair**, **prostrar-se** |4:10; 5:8, 14 |
+|ἄξιος |**digno** |4:11; 5:2, 4, 9, 12 |
+|κτίζω, κτίσμα |**criar**, **criatura** |4:11; 5:13 |Da família de κτίσις, "criação" (3:14).
+|βιβλίον |**livro** |5:1–5, 7–9 |O livro de Dn 7:10; 12:4.
+|σφραγίς, κατασφραγίζω |**selo**, **selar** |5:1, 2, 5, 9 |Ver a nota a 5:1.
+|ἀνοίγω, λύω |**abrir**, **desatar** |5:2–5, 9; 5:2 |
+|ἰσχυρός, ἰσχύς |**forte**, **força** |5:2; 5:12 |Distinta de δύναμις, "poder".
+|ἀρνίον |**cordeiro** |5:6, 8, 12, 13 |O cordeiro aparece pela primeira vez em 5:6.
+|σφάζω |**degolar** |5:6, 9, 12 |
+|κέρας |**chifre** |5:6 |
+|λαμβάνω |**tomar**; **receber** |5:7, 8, 9; 4:11; 5:12 |Ver a nota a 5:7.
+|κιθάρα, φιάλη, θυμίαμα |**cítara**, **taça**, **incenso** |5:8 |
+|ᾄδω, ᾠδή |**cantar**, **cântico** |5:9 |"Um cântico novo" (também 14:3).
+|ἀγοράζω |**comprar** |5:9 |
+|φυλή, γλῶσσα, λαός, ἔθνος |**tribo**, **língua**, **povo**, **nação** |5:9 |
+|βασιλεία, βασιλεύω |**reino**, **reinar** |5:10 |
+|μυριάς, χιλιάς |**miríade**, **milhar** |5:11 |Como em Dn 7:10.
+|κράτος |**soberania** |5:13 |
+|===
+
+[[trad-ap4-5-texto]]
+=== O Texto de Apocalipse 4–5
+
+[[trad-ap4-trono]]
+==== O trono (4:1–11)
+
+[[trad-ap4-v1]]
+[discrete]
+==== 4:1
+
+[.trad-voz]
+__Quem fala:__ João, que narra; depois, "a primeira voz", que se dirige a ele.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:4.1}}
+
+|TB (1917)
+|{{TB:4.1}}
+
+|Tradução
+|[.trad-nossa]
+**Depois destas coisas vi, e eis uma porta aberta no céu, e a primeira voz que ouvi, como de trombeta falando comigo, dizendo: Sobe aqui, e mostrar-te-ei as coisas que é preciso que aconteçam. Depois destas coisas,**
+
+|Notas
+|
+. μετὰ ταῦτα, "depois destas coisas": a fórmula de 1:19 (ver a nota ali e o Esclarecimento). Abre aqui a visão, e volta no fim do versículo.
+. "Uma porta aberta": ἠνεῳγμένη, particípio perfeito, a porta que foi aberta e permanece aberta, como em 3:8. Esta porta está "no céu".
+. "A primeira voz que ouvi": a de 1:10–11, "uma voz grande, como de trombeta". O grego tem "a voz, a primeira".
+. "Como de trombeta falando comigo": "falando" pode concordar com "trombeta" ou com "voz"; as duas palavras são femininas, em grego e em português.
+. "Dizendo": o particípio está no masculino, e "voz" é feminino. Ver <<trad-ap4-5-genero,Gênero e número>>.
+. ἀνάβα, "sobe": ἀναβαίνω é "subir" em todo o livro. Em 11:12, as duas testemunhas ouvem: "Subi aqui".
+. "Mostrar-te-ei as coisas que é preciso que aconteçam": as palavras de 1:1. Ver a nota ali.
+. "Depois destas coisas": no SBLGNT, a expressão abre a frase seguinte (4:2). Ver <<trad-ap4-5-pontuacao,A pontuação>>.
+|===
+
+[[trad-ap4-v2]]
+[discrete]
+==== 4:2
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:4.2}}
+
+|TB (1917)
+|{{TB:4.2}}
+
+|Tradução
+|[.trad-nossa]
+**imediatamente estive em espírito; e eis que um trono estava posto no céu, e sobre o trono ⸢um⸣ sentado,**
+
+|Notas
+|
+. "Estive em espírito": as palavras de 1:10. Ver a nota ali. RP lê "E imediatamente".
+. κεῖμαι, "estar posto": o verbo diz que o trono está ali, colocado. É imperfeito: "estava posto". Cf. Dn 7:9, "tronos foram colocados" (ver <<trad-dn7-v9,7:9>> de Daniel); o aramaico tem outro verbo, de outro sentido (רְמִיו, "foram lançados, colocados"), e o grego não o traduz.
+. καθήμενος, "sentado", sem artigo; o português exige "um". De 4:3 em diante, "o que está sentado". O texto não o nomeia. Cf. Is 6:1, "vi a Jeová sentado sobre um alto e elevado trono" (TB), e Dn 7:9, "e um antigo de dias se assentou".
+. ἐπί, "sobre", rege aqui o acusativo ("sobre o trono"); no v. 9, o dativo; no v. 10 e em 5:1, 7, o genitivo. O sentido não muda.
+|===
+
+[[trad-ap4-v3]]
+[discrete]
+==== 4:3
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:4.3}}
+
+|TB (1917)
+|{{TB:4.3}}
+
+|Tradução
+|[.trad-nossa]
+**e o que está sentado, semelhante, à vista, a pedra de jaspe e a sárdio; e um arco-íris ao redor do trono, semelhante, à vista, a esmeralda.**
+
+|Notas
+|
+. O versículo não tem verbo, como 1:14–16.
+. ὁράσει, "à vista": ὅρασις é o que se vê, a aparência para quem olha. É distinta de ὄψις, "aspecto" (1:16), e a tradução as conserva separadas. A TB tem "pelo que parecia".
+. "Semelhante a pedra de jaspe e a sárdio": o texto compara quem está sentado com duas pedras, e não descreve a figura. ἴασπις, "jaspe", volta na descrição da cidade (21:11, 18–19), onde é "pedra preciosíssima, como pedra de jaspe, clara como cristal" (21:11). σάρδιον, "sárdio", é uma pedra vermelha; volta em 21:20. A TB tem "sardônio", que é outra pedra (σαρδόνυξ, também em 21:20). Não se sabe com certeza a que pedras modernas correspondem os nomes antigos.
+. ἶρις, "arco-íris": cf. Ez 1:28, "Como a aparência do arco que se vê na nuvem no dia de chuva, assim era a aparência do resplendor em roda" (TB). Em 10:1, o arco-íris está sobre a cabeça de um anjo.
+. "A esmeralda": o grego tem um adjetivo, σμαράγδινος, "de esmeralda", "esmeraldino". O nome da pedra, σμάραγδος, está em 21:19. RP tem outra construção, com o mesmo sentido.
+. κυκλόθεν, "ao redor": distinto de κύκλῳ, "em roda" (4:6; 5:11).
+|===
+
+[[trad-ap4-v4]]
+[discrete]
+==== 4:4
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:4.4}}
+
+|TB (1917)
+|{{TB:4.4}}
+
+|Tradução
+|[.trad-nossa]
+**E ao redor do trono, vinte e quatro tronos; e sobre os tronos, vinte e quatro anciãos sentados, envoltos em vestes brancas, e sobre as suas cabeças coroas de ouro.**
+
+|Notas
+|
+. "Tronos" está no nominativo, e "anciãos", no acusativo, como objeto de "vi", que o grego não repete. Ver <<trad-ap4-5-gramatica,Construções que infringem a gramática>>. NA28 tem "tronos" também no acusativo. A TB supre "vi".
+. "Vinte e quatro tronos": cf. Dn 7:9, "tronos foram colocados", no plural, sem dizer quantos, nem quem se senta neles.
+. πρεσβύτερος, "ancião": "o mais velho", palavra que designava os chefes do povo e das comunidades. O texto não diz quem são os vinte e quatro.
+. "Envoltos em vestes brancas" e "coroas": as palavras das promessas ao que vence (3:4–5, 18; 2:10; 3:11). Ver as notas ali. WH não tem o "em".
+. στέφανοι χρυσοῖ, "coroas de ouro": a coroa dos vencedores, distinta do diadema (ver a nota a <<trad-ap2-v10,2:10>>).
+|===
+
+[[trad-ap4-v5]]
+[discrete]
+==== 4:5
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:4.5}}
+
+|TB (1917)
+|{{TB:4.5}}
+
+|Tradução
+|[.trad-nossa]
+**E do trono saem relâmpagos, e vozes, e trovões; e sete tochas de fogo ardendo diante do trono, que são os sete espíritos de Deus;**
+
+|Notas
+|
+. "Saem": presente, como "estão cheios" e "não têm descanso" (v. 8). Ver <<trad-ap4-5-tempos,Tempos e aspectos>>. ἐκπορεύομαι é o verbo do gládio que "sai" da boca (1:16).
+. "Relâmpagos, e vozes, e trovões": cf. Êx 19:16, no Sinai: "houve trovões e relâmpagos" (TB). φωνή é "voz" em todo o livro; aqui, as vozes estão junto dos trovões, e o texto não diz se são sons ou falas. A série volta, crescendo, em 8:5; 11:19; 16:18. Em Dn 10:6, o rosto do homem vestido de linhos é "como o aspecto do relâmpago" (ver <<trad-dn10-v6,10:6>>).
+. λαμπάς, "tocha": a chama que se leva na mão, distinta de λύχνος, "lâmpada" (18:23; 21:23; 22:5). A palavra corresponde ao hebraico לַפִּיד de Dn 10:6, "os seus olhos como tochas de fogo" (ver <<trad-dn10-v6,10:6>>), e a tradução lhe dá a palavra de Daniel. A TB tem "lâmpadas". Em 8:10, uma estrela cai "ardendo como tocha".
+. "Que são": o relativo é neutro e concorda com "espíritos". Ver <<trad-ap4-5-genero,Gênero e número>>.
+. "Os sete espíritos de Deus": ver a nota a <<trad-ap3-v1,3:1>>. Em 1:4, estão "diante do seu trono"; aqui, são as tochas; em 5:6, os olhos do cordeiro.
+|===
+
+[[trad-ap4-v6]]
+[discrete]
+==== 4:6
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:4.6}}
+
+|TB (1917)
+|{{TB:4.6}}
+
+|Tradução
+|[.trad-nossa]
+**e diante do trono, como mar de vidro, semelhante a cristal. E no meio do trono e em roda do trono, quatro viventes cheios de olhos por diante e por detrás.**
+
+|Notas
+|
+. "Como mar de vidro": o texto diz "como", e não que é um mar. Em 15:2, João vê "como mar de vidro mesclado com fogo", e de pé° sobre ele os que venceram a fera. Cf. Ez 1:22: "havia a semelhança do firmamento, como o brilho do cristal terrível" (TB).
+. κρύσταλλος, "cristal": a palavra pode designar o cristal de rocha ou o gelo. Volta em 22:1, no rio "resplandecente como cristal".
+. "No meio do trono e em roda do trono": o texto não diz como os viventes podem estar no meio e em roda. Já se propôs que estão um de cada lado do trono, ou sob ele, como em Ez 1, ou que "no meio" tem aqui o sentido de "na área do trono". Ver <<trad-ap4-5-pontuacao,A pontuação>>.
+. ζῷον, "vivente": o que vive, da família de ζάω, "viver" (v. 9). Cf. Ez 1:5, "a semelhança de quatro criaturas viventes" (TB), onde o hebraico tem חַיּוֹת, palavra da mesma raiz do aramaico חֵיוָה, que em Dn 7 designa as quatro feras (ver <<trad-dn7-v3,7:3>> de Daniel). O Apocalipse tem duas palavras: ζῷον, para os quatro diante do trono, e θηρίον, para as feras (13:1 etc.). A tradução dá a ζῷον "vivente" e a θηρίον "fera", para que o português não junte o que o grego separa. A TB tem "criaturas viventes".
+. "Cheios de olhos por diante e por detrás": cf. Ez 1:18, "as pinas das quatro eram cheias de olhos ao redor", e 10:12 (TB). ὄπισθεν, "por detrás", é a palavra do livro "escrito por dentro e por detrás" (5:1).
+|===
+
+[[trad-ap4-v7]]
+[discrete]
+==== 4:7
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:4.7}}
+
+|TB (1917)
+|{{TB:4.7}}
+
+|Tradução
+|[.trad-nossa]
+**E o primeiro vivente, semelhante a leão; e o segundo vivente, semelhante a novilho; e o terceiro vivente, tendo o rosto como de homem; e o quarto vivente, semelhante a águia voando.**
+
+|Notas
+|
+. Cf. Ez 1:10: "tinham a semelhança de homem; à mão direita tinham as quatro o rosto de leão; e à mão esquerda o rosto de boi; também tinham o rosto de águia" (TB). Em Ezequiel, cada um tem os quatro rostos; aqui, cada um é semelhante a um só.
+. Três vezes "semelhante a" (ὅμοιος), uma vez "como" (ὡς), e só no terceiro se fala de rosto. A tradução conserva a diferença.
+. μόσχος, "novilho": o animal jovem do gado, o bezerro. Só aqui no livro.
+. "Tendo": masculino, com "vivente", neutro. Ver <<trad-ap4-5-genero,Gênero e número>>. RP lê "tendo rosto de homem".
+. "Águia voando": a águia volta em 8:13, "voando no meio do céu", e em 12:14, as "duas asas da águia, a grande".
+. λέων, "leão": a palavra de 5:5, "o leão da tribo de Judá". Em 13:2, a boca da fera é "como boca de leão", e em Dn 7:4, a primeira fera é "como um leão" (ver <<trad-dn7-v4,7:4>> de Daniel).
+|===
+
+[[trad-ap4-v8]]
+[discrete]
+==== 4:8
+
+[.trad-voz]
+__Quem fala:__ os quatro viventes.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:4.8}}
+
+|TB (1917)
+|{{TB:4.8}}
+
+|Tradução
+|[.trad-nossa]
+**E os quatro viventes, cada um deles tendo seis asas, ao redor e por dentro estão cheios de olhos; e não têm descanso de dia e de noite, dizendo: Santo, santo, santo, Senhor, o Deus, o Soberano de tudo, o que era, e o que é, e o que vem.**
+
+|Notas
+|
+. "Seis asas": cf. Is 6:2, "Serafins estavam por cima dele: cada um tinha seis asas" (TB). Em Ez 1:6, cada vivente tem "quatro asas".
+. "Ao redor e por dentro": o texto não diz por dentro de quê: das asas ou do corpo. Ver a nota ao v. 6.
+. "Não têm descanso de dia e de noite": as mesmas palavras, em sentido oposto, dos que se prostram diante da fera: "e não têm descanso de dia e de noite" (14:11).
+. "Santo, santo, santo": cf. Is 6:3, "Santo, santo, santo, é Jeová dos exércitos; a terra toda está cheia da sua glória" (TB). ἅγιος é a palavra de "os santos" (5:8).
+. "Senhor, o Deus, o Soberano de tudo": as palavras de 1:8, separadas aqui por vírgulas no SBLGNT. Ver <<trad-ap4-5-pontuacao,A pontuação>>. A TB tem "o Senhor Deus, o Todo-poderoso".
+. "O que era, e o que é, e o que vem": o título de 1:4, 8, com os dois primeiros membros invertidos. Ver o Esclarecimento a <<trad-ap1-v4,1:4>>.
+. "Dizendo": masculino, com "viventes", neutro. Ver <<trad-ap4-5-genero,Gênero e número>>.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: O trono, os viventes e os profetas
+****
+A visão do trono tem traços de três visões do Antigo Testamento:
+
+[cols="1,2",options="header"]
+|===
+|Apocalipse 4 |Antigo Testamento (TB; Daniel na tradução desta obra)
+|"um trono estava posto no céu, e sobre o trono ⸢um⸣ sentado" (v. 2) |"vi a Jeová sentado sobre um alto e elevado trono" (Is 6:1); "havia a semelhança de trono…; e sobre a semelhança do trono, havia uma semelhança, como a aparência de homem" (Ez 1:26); "tronos foram colocados, e um antigo de dias se assentou" (Dn 7:9)
+|"um arco-íris ao redor do trono" (v. 3) |"Como a aparência do arco que se vê na nuvem no dia de chuva, assim era a aparência do resplendor em roda" (Ez 1:28)
+|"vinte e quatro tronos" (v. 4) |"tronos foram colocados" (Dn 7:9)
+|"do trono saem relâmpagos" (v. 5) |"um rio de fogo corria e saía de diante dele" (Dn 7:10)
+|"como mar de vidro, semelhante a cristal" (v. 6) |"a semelhança do firmamento, como o brilho do cristal terrível" (Ez 1:22)
+|"quatro viventes" (v. 6) |"a semelhança de quatro criaturas viventes" (Ez 1:5)
+|"cheios de olhos" (vv. 6, 8) |"cheias de olhos ao redor" (Ez 1:18; 10:12)
+|leão, novilho, homem, águia (v. 7) |homem, leão, boi, águia, os quatro rostos de cada um (Ez 1:10)
+|"seis asas" (v. 8) |"cada um tinha seis asas" (Is 6:2); "cada uma quatro asas" (Ez 1:6)
+|"Santo, santo, santo" (v. 8) |"Santo, santo, santo, é Jeová dos exércitos" (Is 6:3)
+|===
+
+O Apocalipse junta os traços e não segue nenhuma das três visões por inteiro. Em Daniel, os tronos são postos para o juízo, e "livros foram abertos" (Dn 7:10); em Apocalipse 5, o que se abre é um livro (5:1–5). O texto não diz como a visão se relaciona com as dos profetas.
+****
+
+[[trad-ap4-v9]]
+[discrete]
+==== 4:9
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:4.9}}
+
+|TB (1917)
+|{{TB:4.9}}
+
+|Tradução
+|[.trad-nossa]
+**E, quando os viventes derem glória, e honra, e ação de graças ao que está sentado sobre o trono, ao que vive pelos séculos dos séculos,**
+
+|Notas
+|
+. ὅταν δώσουσιν, "quando derem": ὅταν com o futuro do indicativo. Ver <<trad-ap4-5-gramatica,Construções que infringem a gramática>>. ὅταν pode ser "quando" ou "sempre que". Com os futuros do v. 10, a frase pode descrever o que acontece cada vez que os viventes dão glória (o que já é dito no v. 8: "não têm descanso") ou o que acontecerá. A tradução conserva os futuros.
+. "Dar glória": δίδωμι, "dar". τιμή, "honra", é a palavra que corresponde ao aramaico יְקָר de Dn 7:14, "e a ele foi dado domínio, e honra, e reino" (ver <<trad-dn7-v14,7:14>> de Daniel). εὐχαριστία, "ação de graças", volta em 7:12.
+. "Ao que vive pelos séculos dos séculos": cf. Dn 12:7, "e jurou por aquele que vive para sempre" (ver <<trad-dn12-v7,12:7>>). A mesma expressão no v. 10 e em 10:6; 15:7.
+|===
+
+[[trad-ap4-v10]]
+[discrete]
+==== 4:10
+
+[.trad-voz]
+__Quem fala:__ os vinte e quatro anciãos (até o v. 11).
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:4.10}}
+
+|TB (1917)
+|{{TB:4.10}}
+
+|Tradução
+|[.trad-nossa]
+**cairão os vinte e quatro anciãos diante do que está sentado sobre o trono, e prostrar-se-ão diante do que vive pelos séculos dos séculos, e lançarão as suas coroas diante do trono, dizendo:**
+
+|Notas
+|
+. "Cairão", "prostrar-se-ão", "lançarão": futuros. Ver a nota ao v. 9.
+. πίπτω, "cair": cair por terra, diante de alguém. O verbo de 1:17, "caí aos seus pés". Em 5:8, 14, os anciãos "caíram".
+. προσκυνέω, "prostrar-se diante de": ver <<tsa-ap-vocabulario,O vocabulário fixo>>. A TB tem "adorarão".
+. "Lançarão as suas coroas": βάλλω é "lançar" em todo o livro (ver a nota a <<trad-ap2-v10,2:10>>). O texto não diz o que o gesto significa.
+|===
+
+[[trad-ap4-v11]]
+[discrete]
+==== 4:11
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:4.11}}
+
+|TB (1917)
+|{{TB:4.11}}
+
+|Tradução
+|[.trad-nossa]
+**Digno és, Senhor e Deus nosso, de receber a glória, e a honra, e o poder, porque tu criaste todas as coisas, e por causa da tua vontade eram e foram criadas.**
+
+|Notas
+|
+. ἄξιος, "digno": a palavra que se repete em 5:2, 4, 9, 12. Aqui, o louvor é dirigido ao que está sentado sobre o trono; em 5:9, 12, ao cordeiro.
+. "Senhor e Deus nosso": o grego tem o nominativo com artigo, "o Senhor e o Deus nosso". Ver <<trad-ap4-5-gramatica,Construções que infringem a gramática>>. "Nosso" pode referir-se aos dois nomes ou só a "Deus". RP acrescenta "o santo".
+. λαμβάνω, "receber": ver a nota a 5:7.
+. "A glória, e a honra, e o poder": três palavras, cada uma com o seu artigo. Os viventes dão "glória, e honra, e ação de graças" (v. 9); os anciãos dizem que ele é digno de receber "a glória, e a honra, e o poder". Em 5:12, o cordeiro é digno de receber sete; em 5:13, quatro.
+. "Tu criaste": o pronome "tu" é enfático. κτίζω, "criar", volta em 10:6. RP não tem o artigo em "todas as coisas".
+. "Por causa da tua vontade": διά com acusativo indica a causa. A TB tem "pela tua vontade".
+. "Eram e foram criadas": ἦσαν, imperfeito de "ser", e ἐκτίσθησαν, aoristo passivo de "criar". A ordem surpreende: o existir vem antes do ser criado. O texto não explica a ordem. A TB tem "existiram, e foram criadas".
+|===
+
+[[trad-ap5-livro]]
+==== O livro e o cordeiro (5:1–14)
+
+[[trad-ap5-v1]]
+[discrete]
+==== 5:1
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:5.1}}
+
+|TB (1917)
+|{{TB:5.1}}
+
+|Tradução
+|[.trad-nossa]
+**E vi sobre a direita do que está sentado sobre o trono um livro escrito por dentro e por detrás, selado com sete selos.**
+
+|Notas
+|
+. "Sobre a direita": ἐπὶ τὴν δεξιάν. O livro está sobre a mão, aberta, ou na mão direita. Em 1:20, as estrelas estão "sobre a minha direita". A TB tem "na destra".
+. βιβλίον, "livro": na época, o livro tinha a forma de rolo (ver a nota a <<trad-ap1-v11,1:11>>). Cf. Dn 7:10, "livros foram abertos" (ver <<trad-dn7-v10,7:10>> de Daniel).
+. "Escrito por dentro e por detrás": cf. Ez 2:9–10, "o rolo dum livro… estava escrito por dentro e por fora" (TB); o hebraico tem פָּנִים וְאָחוֹר, "na face e no dorso". RP lê ἔξωθεν, "por fora". ἔσωθεν, "por dentro", e ὄπισθεν, "por detrás", são as palavras dos olhos dos viventes (4:6, 8). Ver <<trad-ap4-5-pontuacao,A pontuação>>.
+. κατεσφραγισμένον, "selado": o verbo é um composto de σφραγίζω, "selar", com o prefixo κατα-, que reforça. Só aqui no Novo Testamento. A TB tem "fechado e selado", no começo do v. 2.
+. σφραγίς, "selo": o sinal impresso em cera ou barro, que fecha o que só o dono do selo pode abrir. Os sete selos se abrem um a um em 6:1–8:1. Cf. Dn 12:4, "cerra as palavras e sela o livro até o tempo do fim", e 12:9 (ver <<trad-dn12-v4,12:4>>). Ver o Esclarecimento.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: O livro selado
+****
+O livro de Apocalipse 5 tem traços de três livros do Antigo Testamento:
+
+* o rolo que Ezequiel recebe de uma mão estendida, "escrito por dentro e por fora", com "lamentações, e suspiros e ais" (Ez 2:9–10, TB);
+* o livro que Daniel deve selar "até o tempo do fim" (Dn 12:4), porque as palavras estão "cerradas e seladas" (Dn 12:9);
+* "as palavras de um livro selado, que se dá ao que sabe ler, dizendo: Lê isto, peço-te; e ele responde: Não posso, porque está selado" (Is 29:11, TB).
+
+No fim do Apocalipse, a ordem é a contrária da de Daniel: "Não seles as palavras da profecia deste livro, porque o tempo está próximo" (22:10).
+
+O texto não diz o que está escrito no livro, nem se o que acontece quando se abre cada selo (6:1–8:1) é o seu conteúdo ou o que precede a sua leitura. Também a forma do livro foi entendida de vários modos: como um rolo escrito dos dois lados; como um documento duplo, com um texto aberto e outro fechado e selado, à maneira dos contratos e testamentos da época; como um códice. A tradução diz "livro", como em todo o Apocalipse.
+****
+
+[[trad-ap5-v2]]
+[discrete]
+==== 5:2
+
+[.trad-voz]
+__Quem fala:__ um anjo forte.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:5.2}}
+
+|TB (1917)
+|{{TB:5.2}}
+
+|Tradução
+|[.trad-nossa]
+**E vi um anjo forte proclamando em voz grande: Quem ⸢é⸣ digno de abrir o livro e desatar os seus selos?**
+
+|Notas
+|
+. ἰσχυρός, "forte", da família de ἰσχύς, "força" (v. 12). "Um anjo forte" volta em 10:1 e 18:21.
+. κηρύσσω, "proclamar": anunciar em público, como o arauto. Só aqui no livro.
+. "Em voz grande": ver a nota a <<trad-ap1-v10,1:10>>.
+. ⸢É⸣: o grego não tem verbo; RP tem.
+. λύω, "desatar": ver a nota a <<trad-ap1-v5,1:5>>. Os selos são desatados como um laço.
+|===
+
+[[trad-ap5-v3]]
+[discrete]
+==== 5:3
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:5.3}}
+
+|TB (1917)
+|{{TB:5.3}}
+
+|Tradução
+|[.trad-nossa]
+**E ninguém podia, no céu, nem sobre a terra, nem debaixo da terra, abrir o livro, nem vê-lo.**
+
+|Notas
+|
+. "No céu, nem sobre a terra, nem debaixo da terra": as três regiões, que voltam em 5:13 com uma quarta, "sobre o mar". RP acrescenta "em cima", depois de "no céu".
+. "Nem vê-lo": βλέπω, "ver" (ver a nota a <<trad-ap1-v11,1:11>>). Ver o livro é ver o que nele está escrito. A TB tem "nem olhar para ele".
+|===
+
+[[trad-ap5-v4]]
+[discrete]
+==== 5:4
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:5.4}}
+
+|TB (1917)
+|{{TB:5.4}}
+
+|Tradução
+|[.trad-nossa]
+**E eu chorava muito, porque ninguém foi achado digno de abrir o livro, nem de vê-lo.**
+
+|Notas
+|
+. ἔκλαιον, "chorava": imperfeito. O choro dura até que o ancião fala (v. 5). NA28 não tem o "eu".
+. "Foi achado": o texto não diz quem procura.
+|===
+
+[[trad-ap5-v5]]
+[discrete]
+==== 5:5
+
+[.trad-voz]
+__Quem fala:__ um dos anciãos, a João.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:5.5}}
+
+|TB (1917)
+|{{TB:5.5}}
+
+|Tradução
+|[.trad-nossa]
+**E um dos anciãos diz-me: Não chores; eis que venceu o leão da tribo de Judá, a raiz de Davi, para abrir o livro e os seus sete selos.**
+
+|Notas
+|
+. "Diz-me": presente. Ver <<trad-ap4-5-tempos,Tempos e aspectos>>.
+. "O leão da tribo de Judá": cf. Gn 49:9, "Judá é leãozinho… Encurva-se, deita-se como um leão" (TB). O grego repete o artigo: "o leão, o da tribo de Judá".
+. "A raiz de Davi": cf. Is 11:1, "do tronco de Jessé sairá um rebento, e das suas raízes sairá um renovo", e 11:10, "a raiz de Jessé" (TB); Jessé é o pai de Davi. Em 22:16, quem fala diz de si: "eu sou a raiz e a descendência de Davi".
+. "Venceu… para abrir": νικάω, "vencer", com o infinitivo. A construção é rara: o vencer tem por resultado o poder abrir. O texto não diz o que foi vencido. RP lê "o que abre". Ver a nota a <<trad-ap2-v7,2:7>>.
+|===
+
+[[trad-ap5-v6]]
+[discrete]
+==== 5:6
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:5.6}}
+
+|TB (1917)
+|{{TB:5.6}}
+
+|Tradução
+|[.trad-nossa]
+**E vi, no meio do trono e dos quatro viventes, e no meio dos anciãos, um cordeiro de pé° como degolado, tendo sete chifres e sete olhos, que são os sete espíritos de Deus, enviados a toda a terra.**
+
+|Notas
+|
+. "No meio do trono e dos quatro viventes, e no meio dos anciãos": a repetição de "no meio" pode ser à maneira do hebraico, em que "no meio de… e no meio de…" significa "entre… e…". Então o cordeiro está entre o trono e os viventes, de um lado, e os anciãos, do outro. Ou está no centro de todos. O texto deixa as duas leituras, e a tradução também.
+. ἀρνίον, "cordeiro": a palavra aparece aqui pela primeira vez. É a mais frequente para Cristo no livro (29 vezes). O ancião anunciou um leão (v. 5), e João vê um cordeiro. Ver o Esclarecimento.
+. ἑστηκός, "de pé°": particípio perfeito de ἵστημι, o verbo-eixo. ἐσφαγμένον, "degolado": particípio perfeito de σφάζω, "degolar", o verbo do sacrifício. Os dois perfeitos estão juntos: o cordeiro está de pé° e está degolado. A TB tem "em pé, como se tivesse sido morto". Ver a nota a <<trad-ap13-v3,13:3>>, onde uma das cabeças da fera está "como degolada para a morte".
+. "Tendo": masculino, com "cordeiro", neutro. Ver <<trad-ap4-5-genero,Gênero e número>>.
+. "Sete chifres": κέρας é "chifre", como em Dn 7–8, onde os chifres são reis (Dn 7:24; 8:20–22). Em 13:11, a segunda fera tem "dois chifres semelhantes a cordeiro".
+. "Sete olhos, que são os sete espíritos de Deus, enviados a toda a terra": cf. Zc 4:10, "estes sete, que são os olhos de Jeová; eles discorrem por toda a terra" (TB). "Enviados": ἀποστέλλω, "enviar". O particípio é masculino e nominativo. Ver <<trad-ap4-5-gramatica,Construções que infringem a gramática>>.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: O leão e o cordeiro
+****
+Em 5:5, um dos anciãos diz a João que "o leão da tribo de Judá, a raiz de Davi", venceu. Em 5:6, João olha e vê "um cordeiro de pé° como degolado". O que é anunciado e o que é visto têm imagens diferentes, e o texto não diz que sejam o mesmo; é o cordeiro que, no v. 7, toma o livro que só o vencedor podia abrir.
+
+As duas imagens vêm de lugares diferentes. O leão, de Gn 49:9 e, com a raiz, de Is 11:1, 10. O cordeiro degolado foi relacionado com o cordeiro da Páscoa (Êx 12) e com Is 53:7, "Como o cordeiro que é levado ao matadouro" (TB). O texto não cita nenhum dos dois.
+
+Os chifres e os olhos também são de dois lugares: os chifres, que em Daniel são reis (Dn 7:24; 8:20–22); os olhos, os "olhos de Jeová" que "discorrem por toda a terra" (Zc 4:10, TB).
+****
+
+[[trad-ap5-v7]]
+[discrete]
+==== 5:7
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:5.7}}
+
+|TB (1917)
+|{{TB:5.7}}
+
+|Tradução
+|[.trad-nossa]
+**E veio, e tomou da direita do que está sentado sobre o trono.**
+
+|Notas
+|
+. "Veio", aoristo, e "tomou", εἴληφεν, perfeito. O perfeito, entre aoristos, apresenta o tomar como fato cujo resultado permanece. O português não tem como mostrá-lo.
+. "Tomou": o objeto não é expresso. O v. 8 diz que era o livro. A TB tem "tirou o livro".
+. λαμβάνω, "tomar": em 5:7–9, o cordeiro toma o livro da mão de quem está sentado sobre o trono, e a tradução diz "tomar". Em 4:11 e 5:12, o louvor diz que Deus e o cordeiro são dignos de "receber" a glória e o poder. É o mesmo verbo; a tradução usa as duas palavras pelo sentido de cada lugar (ver a nota a <<trad-ap3-v11,3:11>>).
+. Cf. Dn 7:13–14: um como filho de homem chega até o antigo de dias, e "a ele foi dado domínio, e honra, e reino" (ver <<trad-dn7-v13,7:13>> de Daniel). Já se relacionou a cena com esta.
+|===
+
+[[trad-ap5-v8]]
+[discrete]
+==== 5:8
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:5.8}}
+
+|TB (1917)
+|{{TB:5.8}}
+
+|Tradução
+|[.trad-nossa]
+**E, quando tomou o livro, os quatro viventes e os vinte e quatro anciãos caíram diante do cordeiro, tendo cada um cítara e taças de ouro cheias de incensos, que são as orações dos santos;**
+
+|Notas
+|
+. "Caíram diante do cordeiro": como caem diante do que está sentado sobre o trono (4:10).
+. "Tendo cada um": o texto não diz se fala só dos anciãos ou também dos viventes. Ver <<trad-ap4-5-genero,Gênero e número>>.
+. κιθάρα, "cítara": o instrumento de cordas. A TB tem "harpa". Volta em 14:2 e 15:2.
+. φιάλη, "taça": o vaso largo e raso, usado nos sacrifícios. As mesmas taças de ouro, cheias da indignação de Deus, em 15:7 e 16:1–17.
+. θυμιάματα, "incensos": no plural, como no grego.
+. "Que são as orações dos santos": o relativo é feminino e pode referir-se às taças (feminino) ou aos incensos (neutro), concordando com "orações" (feminino). O texto não diz quais são as orações. Cf. Sl 141:2: "Apresente-se a minha oração como incenso diante de ti" (TB), e Ap 8:3–4. "Os santos": como em Dn 7:18–27 (ver <<tsa-ap-vocabulario,O vocabulário fixo>>). RP não tem o artigo em "as orações".
+|===
+
+[[trad-ap5-v9]]
+[discrete]
+==== 5:9
+
+[.trad-voz]
+__Quem fala:__ os que têm as cítaras (v. 8), ao cordeiro.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:5.9}}
+
+|TB (1917)
+|{{TB:5.9}}
+
+|Tradução
+|[.trad-nossa]
+**E cantam um cântico novo, dizendo: Digno és de tomar o livro e de abrir os seus selos, porque foste degolado e compraste para Deus, pelo teu sangue, de toda tribo, e língua, e povo, e nação,**
+
+|Notas
+|
+. "Cantam": presente. Ver <<trad-ap4-5-tempos,Tempos e aspectos>>.
+. "Um cântico novo": cf. Sl 96:1, "Cantai a Jeová um cântico novo" (TB). καινός, "novo", é a palavra de "nome novo" e "nova Jerusalém" (2:17; 3:12). O cântico novo volta em 14:3.
+. "Foste degolado": σφάζω, o verbo do v. 6.
+. ἀγοράζω, "comprar": o verbo de 3:18, "que compres de mim", e de 14:3–4, "os comprados da terra".
+. "Pelo teu sangue": ἐν indica o meio ou o preço, como em 1:5. Ver a nota ali.
+. "Compraste… de toda tribo": o objeto não é expresso; o grego diz "de" (ἐκ), partitivo. Treg e RP leem "compraste-nos", e então os que cantam se incluem entre os comprados. Com o texto do SBLGNT, e com "os" no v. 10, os que cantam falam de outros. A TB supre "homens".
+. "Tribo, e língua, e povo, e nação": as quatro palavras de Dn 3:4; 7:14, em outra ordem (ver <<tsa-ap-vocabulario,O vocabulário fixo>>). A série volta, com a ordem variando, em 7:9; 10:11; 11:9; 13:7; 14:6; 17:15.
+|===
+
+[[trad-ap5-v10]]
+[discrete]
+==== 5:10
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:5.10}}
+
+|TB (1917)
+|{{TB:5.10}}
+
+|Tradução
+|[.trad-nossa]
+**e os fizeste para o nosso Deus reino e sacerdotes, e reinam sobre a terra.**
+
+|Notas
+|
+. "Reino e sacerdotes": cf. 1:6, "fez-nos reino, sacerdotes" (ver a nota ali), e Êx 19:6. Aqui, os dois nomes estão unidos por "e". RP lê "reis e sacerdotes".
+. "Os fizeste": em terceira pessoa. Em 1:6, João diz "fez-nos". Ver a nota ao v. 9.
+. βασιλεύουσιν, "reinam": presente, com WH e Treg. NA28 e RP leem o futuro, "reinarão", como a TB. O presente apresenta o reinar como o que já acontece; o futuro, como o que acontecerá. Em 20:4, 6 e 22:5, o verbo está no aoristo e no futuro.
+. ἐπὶ τῆς γῆς, "sobre a terra": pode ser "na terra" ou "por sobre a terra", sobre ela como domínio. O português "sobre" conserva as duas leituras.
+|===
+
+[[trad-ap5-v11]]
+[discrete]
+==== 5:11
+
+[.trad-voz]
+__Quem fala:__ João, que narra; no v. 12, muitos anjos.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:5.11}}
+
+|TB (1917)
+|{{TB:5.11}}
+
+|Tradução
+|[.trad-nossa]
+**E vi, e ouvi voz de muitos anjos em roda do trono, e dos viventes, e dos anciãos, e era o número deles miríades de miríades e milhares de milhares,**
+
+|Notas
+|
+. "Voz de muitos anjos": "voz", no singular, para muitos. RP lê "como voz".
+. κύκλῳ, "em roda": ver a nota a 4:3.
+. "Miríades de miríades e milhares de milhares": cf. Dn 7:10, "mil milhares o ministravam, e miríade de miríades diante dele estavam de pé°" (ver <<trad-dn7-v10,7:10>> de Daniel). A tradução usa as palavras de Daniel. μυριάς, "miríade", é dez mil. Daniel tem primeiro os milhares; o Apocalipse, as miríades.
+. ἀριθμός, "número": a palavra de 13:17–18.
+|===
+
+[[trad-ap5-v12]]
+[discrete]
+==== 5:12
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:5.12}}
+
+|TB (1917)
+|{{TB:5.12}}
+
+|Tradução
+|[.trad-nossa]
+**dizendo em voz grande: Digno é o cordeiro degolado de receber o poder, e riqueza, e sabedoria, e força, e honra, e glória, e bênção.**
+
+|Notas
+|
+. "Dizendo": no nominativo, e "anjos", no genitivo. Ver <<trad-ap4-5-gramatica,Construções que infringem a gramática>>.
+. "O cordeiro degolado": o grego repete o artigo, "o cordeiro, o degolado". Como em 13:8.
+. "O poder, e riqueza, e sabedoria…": um só artigo rege as sete palavras, que formam um só conjunto. RP repete o artigo diante de "riqueza". Ver <<trad-ap4-5-genero,Gênero e número>>.
+. As sete palavras: δύναμις, "poder"; πλοῦτος, "riqueza"; σοφία, "sabedoria"; ἰσχύς, "força"; τιμή, "honra"; δόξα, "glória"; εὐλογία, "bênção". As mesmas, com "ação de graças" em lugar de "riqueza", em 7:12. ἰσχύς é distinta de δύναμις, "poder", e de κράτος, "soberania" (v. 13).
+. "Receber": λαμβάνω. Ver a nota a 5:7.
+|===
+
+[[trad-ap5-v13]]
+[discrete]
+==== 5:13
+
+[.trad-voz]
+__Quem fala:__ João, que narra; depois, toda criatura.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:5.13}}
+
+|TB (1917)
+|{{TB:5.13}}
+
+|Tradução
+|[.trad-nossa]
+**E toda criatura que ⸢está⸣ no céu, e sobre a terra, e debaixo da terra, e sobre o mar, e todas as coisas que ⸢estão⸣ neles, ouvi dizendo: Ao que está sentado sobre o trono e ao cordeiro, a bênção, e a honra, e a glória, e a soberania pelos séculos dos séculos.**
+
+|Notas
+|
+. κτίσμα, "criatura": o que foi criado, da família de κτίζω, "criar" (4:11). Volta em 8:9.
+. "Sobre o mar": a quarta região, que não estava no v. 3. A TB tem "no mar". WH e RP acrescentam "está" depois de "mar".
+. "Dizendo": masculino plural, com "criatura", neutro singular. Ver <<trad-ap4-5-genero,Gênero e número>>.
+. "Ao que está sentado sobre o trono e ao cordeiro": o louvor se dirige aos dois juntos.
+. "A bênção, e a honra, e a glória, e a soberania": cada palavra com o seu artigo, ao contrário do v. 12. κράτος, "soberania", como em 1:6; a TB tem "o domínio". RP acrescenta "Amém" no fim.
+|===
+
+[[trad-ap5-v14]]
+[discrete]
+==== 5:14
+
+[.trad-voz]
+__Quem fala:__ os quatro viventes; depois, João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:5.14}}
+
+|TB (1917)
+|{{TB:5.14}}
+
+|Tradução
+|[.trad-nossa]
+**E os quatro viventes diziam: Amém. E os anciãos caíram e prostraram-se.**
+
+|Notas
+|
+. ἔλεγον, "diziam": imperfeito. RP lê "dizendo o Amém".
+. "Prostraram-se": sem objeto, ao contrário de 4:10. A TB tem "adoraram".
+. Os louvores dos caps. 4–5 terminam como começaram: com os viventes (4:8) e os anciãos (4:10).
+|===

@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- GERADO por ferramentas/enlaces.py a partir de enlaces/enlaces.json e enlaces/grafo.template.html. Não editar à mão. -->
+<title>Enlaces da TSA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: cabeçalho curto; grafo em três colunas (Daniel · português · Apocalipse) com painel de leitura ao lado; regras embaixo. */
+:root{
+  --bg:#f5f6f3; --panel:#ffffff; --ink:#1c2220; --mute:#5d6762; --line:#d5dad6; --faint:#e9ece9;
+  --dan:#1f5f5a; --aram:#3d8a83; --grc:#7a3426;
+  --k-fixa:#9aa39e; --k-herda:#2867a8; --k-sentido:#7a4fb0; --k-barra:#c0392b; --k-cede:#d07a12; --k-pend:#9aa39e;
+  --c-disputa:#c0392b; --c-coincid:#b8860b; --c-sentido:#7a4fb0; --c-corresp:#4f8079; --c-heranca:#2867a8; --c-simples:#8a938e;
+  --serif:"EB Garamond", Georgia, "Times New Roman", serif;
+  --heb:"Noto Serif Hebrew","SBL Hebrew","Ezra SIL","Times New Roman",serif;
+  --ui:"IBM Plex Sans", system-ui, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#141917; --panel:#1c2220; --ink:#e6ebe8; --mute:#9aa6a0; --line:#34403b; --faint:#232b28;
+  --dan:#7cc4bb; --aram:#a3dbd3; --grc:#e39a86;
+  --k-fixa:#5f6b66; --k-herda:#6aa8e8; --k-sentido:#b58ae8; --k-barra:#ef6b5b; --k-cede:#f0a640; --k-pend:#5f6b66;
+  --c-disputa:#ef6b5b; --c-coincid:#e2b33a; --c-sentido:#b58ae8; --c-corresp:#7fb8b0; --c-heranca:#6aa8e8; --c-simples:#7d8a84;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141917; --panel:#1c2220; --ink:#e6ebe8; --mute:#9aa6a0; --line:#34403b; --faint:#232b28;
+  --dan:#7cc4bb; --aram:#a3dbd3; --grc:#e39a86;
+  --k-fixa:#5f6b66; --k-herda:#6aa8e8; --k-sentido:#b58ae8; --k-barra:#ef6b5b; --k-cede:#f0a640; --k-pend:#5f6b66;
+  --c-disputa:#ef6b5b; --c-coincid:#e2b33a; --c-sentido:#b58ae8; --c-corresp:#7fb8b0; --c-heranca:#6aa8e8; --c-simples:#7d8a84;
+  color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.5}
+.wrap{max-width:1320px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header h1{font-weight:500;font-size:2.1rem;margin:0;letter-spacing:.01em;text-wrap:balance}
+header p{margin:.35rem 0 0;color:var(--mute);max-width:70ch}
+.he{font-family:var(--heb);direction:rtl;unicode-bidi:isolate}
+.gr{font-family:var(--serif)}
+.tr{font-style:italic}
+.ui{font-family:var(--ui)}
+.stats{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 6px;font-family:var(--ui);font-size:.82rem;color:var(--mute)}
+.stats b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.bar{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 10px;font-family:var(--ui)}
+.bar button{font:inherit;font-size:.82rem;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:6px 12px;border-radius:999px;cursor:pointer}
+.bar button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar button:focus-visible{outline:2px solid var(--k-herda);outline-offset:2px}
+.bar .sep{width:1px;background:var(--line);margin:0 6px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:20px;align-items:start}
+@media (max-width:1000px){.main{grid-template-columns:minmax(0,1fr)}}
+.graphbox{background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow-x:auto;min-width:0}
+svg{display:block;width:100%;min-width:760px;height:auto}
+.colhead{font-family:var(--ui);font-size:11px;letter-spacing:.12em;text-transform:uppercase;fill:var(--mute)}
+.edge{fill:none;stroke-width:1.6;transition:opacity .15s}
+.edge.fixa,.edge.propria{stroke:var(--k-fixa)}
+.edge.herda{stroke:var(--k-herda);stroke-width:2.6}
+.edge.sentido{stroke:var(--k-sentido);stroke-width:2.2}
+.edge.barra{stroke:var(--k-barra);stroke-dasharray:6 5;stroke-width:2}
+.edge.cede{stroke:var(--k-cede);stroke-dasharray:6 5;stroke-width:2.2}
+.edge.pend{stroke:var(--k-pend);stroke-dasharray:2 4;stroke-width:2}
+.xmark{stroke:var(--k-barra);stroke-width:2}
+.xmark.cede{stroke:var(--k-cede)}
+.node{cursor:pointer}
+.node text{transition:opacity .15s}
+.term .form{font-size:21px;fill:var(--ink)}
+.term .form.gr{font-size:19px}
+.term .tl{font-size:12.5px;font-style:italic;fill:var(--mute)}
+.term .lang{font-family:var(--ui);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase}
+.lang.heb{fill:var(--dan)} .lang.arc{fill:var(--aram)} .lang.grc{fill:var(--grc)}
+.pt rect{fill:var(--panel);stroke-width:2}
+.pt text{font-size:17px;fill:var(--ink);font-weight:500}
+.pt.disputa rect{stroke:var(--c-disputa)} .pt.coincid rect{stroke:var(--c-coincid)} .pt.sentido rect{stroke:var(--c-sentido)} .pt.heranca rect{stroke:var(--c-heranca)} .pt.corresp rect{stroke:var(--c-corresp)} .pt.simples rect{stroke:var(--c-simples)}
+.pt.disputa rect,.pt.coincid rect{stroke-width:2.6}
+.node:focus{outline:none}
+.node:focus-visible rect,.node:focus-visible .hit{stroke:var(--ink);stroke-width:2;stroke-dasharray:3 2}
+.hit{fill:transparent}
+svg.focus .edge:not(.on){opacity:.08}
+svg.focus .node:not(.on) text{opacity:.22}
+svg.focus .node:not(.on) rect{opacity:.35}
+.node.sel rect{fill:var(--faint)}
+.node.sel .hit{fill:var(--faint)}
+aside{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px 20px;position:sticky;top:max(12px,env(safe-area-inset-top,0px));max-height:calc(100vh - 24px);overflow:auto;min-width:0}
+@media (max-width:1000px){aside{position:static;max-height:none}}
+aside .eyebrow{font-family:var(--ui);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+aside h2{font-weight:500;font-size:1.8rem;margin:.1rem 0 .4rem;line-height:1.15}
+aside h2 .he{font-size:1.6rem}
+.reading{border-left:3px solid var(--line);padding:2px 0 2px 12px;margin:10px 0 16px;color:var(--ink)}
+.reading.disputa{border-color:var(--c-disputa)} .reading.coincid{border-color:var(--c-coincid)} .reading.sentido{border-color:var(--c-sentido)} .reading.heranca{border-color:var(--c-heranca)} .reading.corresp{border-color:var(--c-corresp)}
+.link{padding:10px 0;border-top:1px solid var(--faint)}
+.link .top{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.link .f{font-size:1.25rem}
+.link .f.he{font-size:1.2rem}
+.link .meta{font-family:var(--ui);font-size:.74rem;color:var(--mute)}
+.link .sense{margin:.15rem 0}
+.link .refs{font-family:var(--ui);font-size:.78rem;color:var(--mute)}
+.chip{display:inline-block;font-family:var(--ui);font-size:.7rem;font-weight:600;letter-spacing:.03em;padding:2px 8px;border-radius:999px;border:1.5px solid currentColor}
+.chip.fixa,.chip.propria{color:var(--mute)} .chip.herda{color:var(--k-herda)} .chip.sentido{color:var(--k-sentido)} .chip.barra{color:var(--k-barra)} .chip.cede{color:var(--k-cede)} .chip.pend{color:var(--mute);border-style:dotted}
+.link .note{font-size:.95rem;color:var(--mute);margin-top:.2rem}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px 24px;margin:18px 0 0;font-family:var(--ui);font-size:.8rem;color:var(--mute)}
+.legend div{display:flex;gap:10px;align-items:center}
+.legend svg{min-width:0;width:44px;height:14px;flex:none}
+.legend .sw{width:26px;height:16px;border:2.4px solid;border-radius:4px;flex:none;margin:0 9px}
+section.rules{margin-top:44px}
+section.rules h2{font-weight:500;font-size:1.5rem;margin:0 0 .3rem}
+section.rules > p{color:var(--mute);max-width:72ch;margin:.2rem 0 1rem}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.rule{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 16px}
+.rule h3{margin:0;font-weight:600;font-size:1.08rem}
+.rule .d{font-family:var(--ui);font-size:.72rem;color:var(--mute);letter-spacing:.04em}
+.rule p{margin:.4rem 0 0;font-size:.98rem}
+.rule .n{font-family:var(--ui);font-size:.75rem;color:var(--mute);margin-top:.5rem}
+.rule button{font:inherit;font-family:var(--ui);font-size:.75rem;background:none;border:0;color:var(--k-herda);cursor:pointer;padding:0;text-decoration:underline}
+footer{margin-top:36px;font-family:var(--ui);font-size:.78rem;color:var(--mute);max-width:80ch}
+@media (prefers-reduced-motion:reduce){.edge,.node text{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Enlaces da TSA</h1>
+  <p>Cada palavra portuguesa no centro; à esquerda, os termos de Daniel (hebraico e aramaico) que a recebem; à direita, os do Apocalipse. A cor da ligação diz por que regra ela existe. Passe o cursor sobre um nó para isolar os seus enlaces; clique para ler.</p>
+</header>
+
+<div class="stats" id="stats"></div>
+
+<div class="bar" id="campos" role="group" aria-label="Campo semântico"></div>
+<div class="bar" id="filtros" role="group" aria-label="Filtro"></div>
+
+<div class="main">
+  <div class="graphbox"><svg id="g" role="img" aria-label="Grafo dos enlaces entre os termos de Daniel, as palavras portuguesas e os termos do Apocalipse"></svg></div>
+  <aside id="panel" aria-live="polite"></aside>
+</div>
+
+<div class="legend" id="legend"></div>
+
+<section class="rules">
+  <h2>As regras</h2>
+  <p>A primeira regra é o próprio método da tradução. As outras resolvem os casos em que ela não basta. Abaixo de cada regra está o número de ligações do grafo que ela produz.</p>
+  <div class="rgrid" id="rules"></div>
+</section>
+
+<footer>Os dados vêm dos glossários de Daniel e da tabela “O vocabulário fixo” do Apocalipse, nesta obra. Os versículos indicados em cada termo são os principais; a lista completa está nos glossários. O grafo mostra só as palavras portuguesas que tocam mais de uma língua ou alguma regra.</footer>
+</div>
+
+<script>
+const D={"leia-me":"Dados dos enlaces da TSA. Fonte única das marcas nos versos, do modal e do grafo completo. Gerar com: python -I ferramentas/enlaces.py. Termos: [língua, forma, transliteração, sentido no original, versículos, grupo (raiz comum ou convenção), lemas]. Os lemas de Daniel são os números do OSHB; os do Apocalipse, os lemas do MorphGNT. Palavras: [palavra, campo, formas (expressão regular)]. Ligações: [termo, palavra, tipo, regra, nota, de quem herda]. Todo texto aqui fala com o leitor final.","regras":{"base":["Mão dupla","Cada termo do original recebe sempre a mesma palavra portuguesa, e cada palavra portuguesa serve a um só termo. Assim o leitor não vê no português um vínculo que o original não tem."],"R1":["Precedência do sentido","Se a palavra fixa distorcer o sentido num lugar, usa-se ali outra palavra, e a nota o diz."],"R2":["Limite da precedência","A palavra fixa só muda quando, naquele lugar, faria o português dizer o que o original não diz, ou criaria ou apagaria um vínculo. Uma conotação que o próprio contexto desfaz não basta."],"R3":["Herança de Daniel","Quando o Apocalipse retoma Daniel e a palavra grega corresponde à de Daniel, ela recebe a mesma palavra portuguesa, e a conserva no livro inteiro."],"R3b":["Fora das retomadas, vale o Apocalipse","Uma palavra grega que não corresponde à de Daniel recebe a palavra que melhor transpõe o seu sentido no Apocalipse, mesmo num lugar paralelo a Daniel."],"R4":["Capítulo ainda não traduzido","Quando o Apocalipse retoma um capítulo de Daniel ainda não traduzido nesta obra, a palavra é escolhida pelo Apocalipse. Se a tradução de Daniel escolher outra, o Apocalipse se ajusta."],"R5":["Exclusividade nas retomadas","Nos lugares que retomam Daniel, uma palavra grega não pode receber a palavra portuguesa que Daniel dá a outro termo. Nesse caso recebe outra palavra, e a conserva no livro inteiro."],"R6":["Fórmula antes de alusão","Quando a mesma palavra grega retoma dois termos de Daniel, vale a palavra do lugar em que o Apocalipse repete a frase de Daniel. No outro lugar, a nota mostra o termo de Daniel."]},"tipos":{"fixa":"palavra fixa do termo","propria":"escolhida pelo sentido no Apocalipse","herda":"herdada de Daniel","sentido":"só em alguns lugares, pelo sentido","barra":"afastada desta palavra","cede":"fica com outra palavra; a nota mostra esta","pend":"a decidir quando o capítulo for traduzido"},"classes":{"disputa":["Com afastamento","um termo foi afastado desta palavra, ou recebeu esta palavra por ter sido afastado de outra"],"coincid":["Mesma palavra, termos diferentes","termos diferentes do mesmo livro recebem esta mesma palavra"],"sentido":["Só em alguns lugares","um termo recebe esta palavra só onde o sentido a pede"],"heranca":["Vínculo explicado","vários termos, ligados por herança, raiz comum ou convenção"],"simples":["Simples","um só termo"],"corresp":["Correspondência entre os livros","um termo de Daniel e um do Apocalipse recebem a mesma palavra, sem que o Apocalipse retome ali o texto de Daniel"]},"grupos":{"gbr":"o mesmo termo nas duas línguas de Daniel","npl":"o mesmo verbo nas duas línguas de Daniel","hzh":"a mesma raiz, חזה, “ver”","qds":"a mesma raiz, קדשׁ, “ser santo”","hmh":"o mesmo termo nas duas línguas de Daniel","eixo":"o verbo-eixo, marcado com °","msl":"a mesma raiz, משׁל, “dominar”","rwh":"o mesmo termo nas duas línguas de Daniel","bn":"a mesma palavra: בַּר é o singular aramaico, בְּנֵי o plural, e בֵּן o hebraico","hyh":"a mesma raiz, חיה, “viver”","hyy":"a mesma raiz, חיה, “viver”","tqp":"o mesmo termo nas duas línguas de Daniel","vr":"um só verbo em grego: βλέπω no presente, as formas de ὁράω nos outros tempos","hyl":"o mesmo termo nas duas línguas de Daniel","zw":"a mesma família: ζάω, “viver”, e ζωή, “vida”","dhb":"o mesmo termo nas duas línguas de Daniel","apol":"a mesma família: ἀπόλλυμι, “perder”, e ἀπώλεια, “perdição”","pent":"a mesma família: πένθος, “luto”, e πενθέω, “estar de luto”","qs":"a mesma raiz, קצץ, nas duas línguas de Daniel","htm":"o mesmo verbo nas duas línguas de Daniel","yd":"a mesma raiz, ידע, “conhecer”"},"campos":[["T","Tempo"],["P","Poder e domínio"],["S","Seres"],["G","Sagrado"],["V","Ver e espírito"],["I","Ira"],["A","Ações e objetos"],["J","Juízo e castigo"]],"termos":{"d_iddan":["arc","עִדָּן","ʿiddān","período de tempo","Dn 7:12, 25; 4:16, 23, 25, 32","",["5732"]],"d_et":["heb","עֵת","ʿēt","tempo, ocasião; “tempo do fim”","Dn 8:17; 11:6, 13, 14, 24, 35, 40; 12:4, 9","",["6256"]],"d_zeman":["arc","זְמַן","zᵉman","momento determinado","Dn 7:12, 22, 25","",["2166"]],"d_moed":["heb","מוֹעֵד","môʿēd","tempo fixado, encontro marcado","Dn 8:19; 11:27, 29, 35; 12:7","",["4150"]],"d_sop":["arc","סוֹף","sôp̄","fim; o verbo da mesma raiz, “pôr fim” (2:44)","Dn 7:26, 28","",["5491","5487"]],"d_qes":["heb","קֵץ","qēṣ","fim, extremidade","Dn 8:17, 19; 9:26; 11:6, 13, 27, 35, 40, 45; 12:4, 6, 9, 13","qs",["7093"]],"d_soltan":["arc","שָׁלְטָן","šolṭān","domínio, autoridade","Dn 7:6, 12, 14, 26, 27","",["7985"]],"d_slt":["arc","שְׁלֵט","šᵉlēṭ","dominar; da mesma raiz de šolṭān, “domínio”","Dn 2:38, 39, 48; šallîṭ, “dominador”: 2:10, 15","",["7981","7990"]],"d_msl":["heb","מָשַׁל","māšal","dominar, governar; de outra raiz","Dn 11:3, 4, 5, 39, 43","msl",["4910"]],"d_hisen":["arc","חִסֶן","ḥisen","poder","Dn 2:37","",["2632"]],"d_yad":["heb","יָד","yād","mão; daí, poder","Dn 12:7 (como “poder”)","",["3027"]],"d_teqop":["arc","תְּקֹף","tᵉqōp̄","força","Dn 2:37","tqp",["8632"]],"d_koah":["heb","כֹּחַ","kōaḥ","força","Dn 8:6, 7, 22, 24","",["3581"]],"d_ykl":["arc","יְכִל","yᵉkil","poder com alguém, prevalecer","Dn 7:21","",["3202"]],"d_gbr":["heb","גָּבַר","gābar","fazer prevalecer; da raiz de geber, “varão”","Dn 9:27","",["1396"]],"d_hewa":["arc","חֵיוָה","ḥêwâ","fera, animal vivo","Dn 7:3, 5, 6, 7, 11, 12, 17, 19, 23; 2:38","hyh",["2423"]],"d_gebar":["arc","גְּבַר","gᵉbar","varão","Dn 2:25; 3:8, 12, 13, 20–25, 27","gbr",["1400"]],"d_geber":["heb","גֶּבֶר","geber","varão","Dn 8:15","gbr",["1397"]],"d_bar":["arc","בַּר","bar","filho; no plural, בְּנֵי, “filhos”","Dn 7:13; plural: 2:25, 38","bn",["1247","1123"]],"d_attiq":["arc","עַתִּיק","ʿattîq","antigo (“antigo de dias”)","Dn 7:9, 13, 22","",["6268"]],"d_qados":["heb","קָדוֹשׁ","qādôš","santo (pessoa)","Dn 8:13, 24","qds",["6918"]],"d_qaddisin":["arc","קַדִּישִׁין","qaddîšîn","santos","Dn 7:18, 21, 22, 25, 27","qds",["6922"]],"d_qodes":["heb","קֹדֶשׁ","qōdeš","santidade, coisa sagrada","Dn 8:13, 14; 9:16, 20, 24, 26; 11:28, 30","qds",["6944"]],"d_miqdas":["heb","מִקְדָּשׁ","miqdāš","santuário","Dn 8:11; 9:17; 11:31","",["4720"]],"d_hazon":["heb","חָזוֹן","ḥāzôn","visão","Dn 8:1, 2, 13, 15, 17, 26","hzh",["2377"]],"d_hezwa":["arc","חֶזְוָא","ḥezwāʾ","visão; o aspecto de uma figura","Dn 7:1, 2, 7, 13, 15; 7:20","hzh",["2376"]],"d_mareh":["heb","מַרְאֶה","marʾeh","aparição; o aspecto de uma figura","Dn 8:15, 16, 26, 27; 10:1, 6, 7, 8, 16, 18","",["4758","4759"]],"d_ruah":["arc","רוּחַ","rûaḥ","vento; espírito","Dn 7:2; 7:15","rwh",["7308"]],"d_af":["heb","אַף","ʾap̄","ira (literalmente, “nariz”)","Dn 9:16; 11:20","",["639"]],"d_hema":["arc","חֱמָא","ḥĕmāʾ","furor","Dn 3:13, 19","hmh",["2528"]],"d_hemah":["heb","חֵמָה","ḥēmâ","furor","Dn 9:16","hmh",["2534"]],"d_regaz":["arc","רְגַז","rᵉgaz","cólera","Dn 3:13","",["7266"]],"d_zaam":["heb","זַעַם","zaʿam","indignação","Dn 8:19; 11:30, 36","",["2195"]],"d_qsp":["arc","קְצַף","qᵉṣap̄","irar-se","Dn 2:12","",["7108"]],"d_rema":["arc","רְמָה","rᵉmâ","lançar (em 7:9, “colocar”)","Dn 3:6, 11, 15, 20, 21, 24; 7:9","",["7412"]],"d_slk":["heb","שׁלך","šlk","lançar","Dn 8:7, 11, 12","",["7993"]],"d_akal":["arc","אָכַל","ʾăkal","devorar","Dn 7:5, 7, 19, 23","",["399"]],"d_rpas":["arc","רְפַס","rᵉpas","pisotear","Dn 7:7, 19","",["7512"]],"d_rms":["heb","רָמַס","rāmas","pisotear; mirmās, “pisoteio”","Dn 8:7, 10, 13","",["7429","4823"]],"d_npla":["arc","נְפַל","nᵉp̄al","cair","Dn 3:5, 6, 7, 10, 11, 15, 23; 7:20","npl",["5308"]],"d_nplh":["heb","נָפַל","nāp̄al","cair","Dn 8:10, 17; 11:12, 19, 26","npl",["5307"]],"d_sgd":["arc","סְגִד","sᵉgid","prostrar-se","Dn 3:5–7, 10–12, 14, 15, 18, 28","",["5457"]],"d_slm":["arc","צְלֵם","ṣᵉlēm","imagem","Dn 2:31–35; 3:1–19","",["6755"]],"d_htm":["heb","חָתַם","ḥātam","selar","Dn 9:24; 12:4, 9","htm",["2856"]],"d_kala":["heb","כָּלָה","kālâ","consumar, acabar","Dn 9:27; 11:36; 12:7","",["3615","3617"]],"d_sb":["heb","שָׁבַע","šāḇaʿ","jurar","Dn 12:7","",["7650"]],"d_lappid":["heb","לַפִּיד","lappîd","tocha","Dn 10:6","",["3940"]],"d_amad":["heb","עָמַד","ʿāmad","erguer-se, ficar de pé","Dn 8 (10 vezes); 10–12 (29 vezes)","eixo",["5975"]],"d_qum":["arc","קוּם","qûm","erguer-se, ficar de pé","Dn 2:21, 31, 39, 44; 3 (11 vezes); 7 (8 vezes)","eixo",["6966"]],"d_yhb":["arc","יְהַב","yᵉhab","dar; no passivo, “foi dado”; o imperfeito vem de נְתַן","Dn 7:4, 6, 11, 12, 14, 22, 25, 27","",["3052","5415"]],"d_hay":["heb","חַי","ḥay","vivo: “aquele que vive pela eternidade”","Dn 12:7","hyy",["2416"]],"g_kairos":["grc","καιρός","kairos","tempo oportuno, ocasião, período","Ap 1:3; 11:18; 12:12, 14 (três vezes)","",["καιρός"]],"g_chronos":["grc","χρόνος","chronos","duração, tempo que corre","Ap 2:21; 6:11; 10:6; 20:3","",["χρόνος"]],"g_exousia":["grc","ἐξουσία","exousia","autoridade, poder concedido","21 vezes; 13:2, 4, 5, 7 etc.","",["ἐξουσία"]],"g_kratos":["grc","κράτος","kratos","força soberana","Ap 1:6; 5:13","",["κράτος"]],"g_dynamis":["grc","δύναμις","dynamis","poder","Ap 1:16; 12:10; 13:2 etc.","",["δύναμις"]],"g_ischys":["grc","ἰσχύς","ischys","força","Ap 5:12 etc.","",["ἰσχύς"]],"g_ischyo":["grc","ἰσχύω","ischyō","ter força, prevalecer","Ap 12:8","",["ἰσχύω"]],"g_nikao":["grc","νικάω","nikaō","vencer","as sete cartas; 13:7 etc.","",["νικάω"]],"g_therion":["grc","θηρίον","thērion","fera, animal selvagem","39 vezes; 11:7; 13:1 etc.","",["θηρίον"]],"g_zoon":["grc","ζῷον","zōon","ser vivo","Ap 4:6–9; 5:6 etc.","",["ζῷον"]],"g_arsen":["grc","ἄρσην","arsēn","macho","Ap 12:5, 13","",["ἄρσην"]],"g_archaios":["grc","ἀρχαῖος","archaios","do princípio, antigo","Ap 12:9; 20:2","",["ἀρχαῖος"]],"g_huios":["grc","υἱός","huios","filho","Ap 1:13; 12:5; 14:14","",["υἱός"]],"g_teknon":["grc","τέκνον","teknon","filho, criança","Ap 12:4, 5","",["τέκνον"]],"g_hagioi":["grc","ἅγιοι","hagioi","santos","Ap 13:7 etc.","",["ἅγιος"]],"g_naos":["grc","ναός","naos","santuário","Ap 3:12; 7:15; 11:1, 2, 19","",["ναός"]],"g_opsis":["grc","ὄψις","opsis","aspecto","Ap 1:16","",["ὄψις"]],"g_anemos":["grc","ἄνεμος","anemos","vento","Ap 7:1","",["ἄνεμος"]],"g_pneuma":["grc","πνεῦμα","pneuma","espírito","Ap 1:10 etc.","",["πνεῦμα"]],"g_orge":["grc","ὀργή","orgē","ira","6 vezes","",["ὀργή"]],"g_orgizomai":["grc","ὀργίζομαι","orgizomai","irar-se; da família de ὀργή, “ira”","Ap 11:18; 12:17","",["ὀργίζομαι","ὀργίζω"]],"g_thymos":["grc","θυμός","thymos","fúria","10 vezes","",["θυμός"]],"g_ballo":["grc","βάλλω","ballō","lançar","Ap 2:10, 14, 22, 24; 12:4, 9, 10, 13, 15, 16 etc.","",["βάλλω","ἐκβάλλω"]],"g_katesthio":["grc","κατεσθίω","katesthiō","devorar","Ap 10:9, 10; 11:5","",["κατεσθίω"]],"g_pateo":["grc","πατέω","pateō","pisotear","Ap 11:2; 14:20; 19:15","",["πατέω"]],"g_pipto":["grc","πίπτω","piptō","cair","Ap 4:10; 5:14 etc.","",["πίπτω","ἐπιπίπτω"]],"g_proskyneo":["grc","προσκυνέω","proskyneō","prostrar-se diante de alguém","Ap 4:10; 5:14; 13:4 etc.","",["προσκυνέω"]],"g_eikon":["grc","εἰκών","eikōn","imagem","Ap 13:14, 15 etc.","",["εἰκών"]],"g_sphragizo":["grc","σφραγίζω","sphragizō","selar","Ap 7:3 etc.","",["σφραγίζω","κατασφραγίζω"]],"g_teleo":["grc","τελέω","teleō","consumar","Ap 10:7; 11:7; 15:1, 8; 17:17; 20:3, 5, 7","",["τελέω"]],"g_omnymi":["grc","ὄμνυμι","omnymi","jurar","Ap 10:6","",["ὀμνύω","ὄμνυμι"]],"g_lampas":["grc","λαμπάς","lampas","tocha","Ap 4:5; 8:10","",["λαμπάς"]],"g_histemi":["grc","ἵστημι","histēmi","ficar de pé","21 vezes; 10:5, 8","",["ἵστημι"]],"g_didomi":["grc","δίδωμι","didōmi","dar; ἐδόθη, “foi dado”","ἐδόθη 21 vezes; 13:5, 7 etc.","",["δίδωμι"]],"g_zao":["grc","ζάω","zaō","viver","Ap 4:9, 10; 10:6","zw",["ζάω"]],"d_memsal":["heb","מֶמְשָׁל","memšāl","domínio; da raiz de māšal, “dominar”","Dn 11:3, 5","msl",["4474","4475"]],"d_ruahh":["heb","רוּחַ","rûaḥ","vento; espírito","Dn 2:1, 3; 8:8; 11:4","rwh",["7307"]],"d_ben":["heb","בֵּן","bēn","filho","Dn 8:17; 9:1; 10:16; 11:10, 14, 41; 12:1","bn",["1121"]],"d_hayya":["heb","חַיָּה","ḥayyâ","animal, fera","Dn 8:4","hyh",["2416"]],"d_hayil":["heb","חַיִל","ḥayil","força; exército","Dn 11:7, 10, 13, 25, 26","hyl",["2428"]],"d_saba":["heb","צָבָא","ṣābāʾ","exército","Dn 8:10, 11, 12, 13","",["6635"]],"d_toqep":["heb","תֹּקֶף","tōqep̄","força, poder","Dn 11:17","tqp",["8633"]],"d_hzq":["heb","חָזַק","ḥāzaq","ser forte; prevalecer","Dn 10:18, 19; 11:5, 6, 7, 21, 32","",["2388"]],"d_ntn":["heb","נָתַן","nātan","dar","Dn 8:12, 13; 11:17, 21 etc.","",["5414"]],"d_hya":["arc","חֲיָא","ḥăyāʾ","viver; vivo","Dn 2:4, 30; 3:9; 4:17, 34; 5:10, 19; 6:6, 20, 21, 26; 7:12","hyy",["2417","2418"]],"d_hbl":["arc","חֲבַל","ḥăbal","arruinar","Dn 2:44; 3:25; 6:22, 23, 26; 7:14","",["2255","2257","2248"]],"d_sht":["heb","שׁחת","šḥt","arruinar","Dn 8:24, 25; 9:26; 11:17","",["7843"]],"d_enas":["arc","אֱנָשׁ","ʾĕnāš","homem, ser humano","Dn 2:10, 38, 43; 3:10; 7:4, 8, 13","",["606"]],"d_adam":["heb","אָדָם","ʾādām","homem, ser humano","Dn 8:16, 17; 10:16, 18","",["120"]],"d_is":["heb","אִישׁ","ʾîš","homem, varão","Dn 9:7, 21; 10:5, 7, 11, 19; 12:6, 7","",["376"]],"d_milla":["arc","מִלָּה","millâ","palavra, assunto","Dn 2 (12 vezes); 3:22, 28; 7:1, 11, 16, 25, 28","",["4406"]],"d_dabar":["heb","דָּבָר","dābār","palavra, assunto","Dn 9:2, 12, 23, 25; 10:1, 6, 9, 11, 12, 15; 12:4, 9","",["1697"]],"d_mta":["arc","מְטָא","mᵉṭāʾ","chegar","Dn 7:13, 22","",["4291"]],"d_nga":["heb","נָגַע","nāgaʿ","tocar; chegar","Dn 8:5, 7, 18; 9:21; 10:10, 16, 18; 12:12","",["5060"]],"d_hza":["arc","חֲזָה","ḥăzâ","ver","Dn 2; 3; 7 (a fórmula “eu estava vendo”)","",["2370"]],"d_rah":["heb","ראה","rʾh","ver; no passivo, aparecer","Dn 8:1–7, 15, 20; 9:18; 10:5, 7, 8; 12:5","",["7200"]],"g_strateuma":["grc","στράτευμα","strateuma","exército","Ap 9:16; 19:14, 19","",["στράτευμα"]],"g_telos":["grc","τέλος","telos","fim","Ap 2:26 etc.","",["τέλος"]],"g_anthropos":["grc","ἄνθρωπος","anthrōpos","homem, ser humano","“filho de homem” (1:13; 14:14) e outros lugares","",["ἄνθρωπος"]],"g_logos":["grc","λόγος","logos","palavra","Ap 1:2, 3, 9 etc.","",["λόγος"]],"g_heko":["grc","ἥκω","hēkō","chegar","Ap 2:25; 3:3, 9; 15:4; 18:8","",["ἥκω"]],"g_blepo":["grc","βλέπω, ὁράω","blepō, horaō","ver","Ap 1:2, 11, 12 etc.","vr",["βλέπω","ὁράω"]],"d_hayila":["arc","חַיִל","ḥayil","força; exército","Dn 3:20","hyl",["2429"]],"g_zoe":["grc","ζωή","zōē","vida","“o lenho da vida” (2:7); “o livro da vida” (3:5; 13:8) etc.","zw",["ζωή"]],"d_din":["arc","דִּין","dîn","juízo: o tribunal e a sentença","Dn 7:10, 22, 26","",["1780"]],"d_teem":["arc","טְעֵם","ṭᵉʿēm","decreto; discernimento; juízo","Dn 2:14; 3:10, 12, 29","",["2942"]],"d_dehab":["arc","דְּהַב","dᵉhab","ouro","Dn 2:32, 35, 38, 45; 3 (9 vezes)","dhb",["1722"]],"d_zahab":["heb","זָהָב","zāhāb","ouro","Dn 11:8, 38, 43","dhb",["2091"]],"d_ketem":["heb","כֶּתֶם","ketem","ouro fino","Dn 10:5","",["3800"]],"d_abad":["arc","אֲבַד","ʾăbad","destruir","Dn 2:12, 18, 24; 7:11, 26","",["7"]],"d_smm":["heb","שׁמם","šmm","desolar; no reflexivo, ficar atônito","Dn 8:13, 27; 9:26, 27; 11:31; 12:11","",["8074"]],"d_siqqus":["heb","שִׁקּוּץ","šiqqûṣ","abominação","Dn 9:27; 11:31; 12:11","",["8251"]],"d_argwan":["arc","אַרְגְּוָן","ʾargᵉwān","púrpura","Dn 5:7, 16, 29","",["711"]],"g_krima":["grc","κρίμα","krima","juízo, sentença","Ap 17:1; 18:20; 20:4","",["κρίμα"]],"g_krisis":["grc","κρίσις","krisis","julgamento","Ap 14:7; 16:7; 18:10; 19:2","",["κρίσις"]],"g_chrysos":["grc","χρυσός","chrysos","ouro","Ap 9:7; 18:12","",["χρυσός"]],"g_chrysion":["grc","χρυσίον","chrysion","ouro; objeto de ouro","Ap 3:18; 17:4; 18:16; 21:18, 21","",["χρυσίον"]],"g_diaphtheiro":["grc","διαφθείρω","diaphtheirō","destruir","Ap 8:9; 11:18","",["διαφθείρω"]],"g_apollymi":["grc","ἀπόλλυμι","apollymi","perder; perecer","Ap 18:14","apol",["ἀπόλλυμι"]],"g_apoleia":["grc","ἀπώλεια","apōleia","perdição","Ap 17:8, 11","apol",["ἀπώλεια"]],"g_eremoo":["grc","ἐρημόω","erēmoō","desolar, tornar deserto","Ap 17:16; 18:17, 19","",["ἐρημόομαι","ἐρημόω"]],"g_bdelygma":["grc","βδέλυγμα","bdelygma","abominação","Ap 17:4, 5; 21:27","",["βδέλυγμα"]],"g_kopto":["grc","κόπτομαι","koptomai","lamentar-se, batendo no peito","Ap 1:7; 18:9","",["κόπτω"]],"g_pentheo":["grc","πενθέω","pentheō","estar de luto","Ap 18:11, 15, 19","pent",["πενθέω"]],"g_penthos":["grc","πένθος","penthos","luto","Ap 18:7, 8; 21:4","pent",["πένθος"]],"g_porphyra":["grc","πορφύρα, πορφυροῦς","porphyra, porphyrous","púrpura; de púrpura","Ap 17:4; 18:12, 16","",["πορφύρα","πορφυροῦς"]],"d_ytb":["arc","יְתִב","yᵉtib","assentar-se","Dn 7:9, 10, 26","",["3488"]],"g_kathizo":["grc","καθίζω","kathizō","assentar-se, tomar assento","Ap 3:21 (2); 20:4","",["καθίζω"]],"d_qesat":["arc","קְצָת","qᵉṣāt","fim; parte","Dn 2:42; 4:29, 34","qs",["7118"]],"d_rbh":["arc","רְבָה","rᵉḇâ","crescer; no causativo, engrandecer","Dn 2:48; 4:11, 20, 22, 33","",["7236"]],"d_gdl":["heb","גָּדַל","gādal","crescer; no causativo, engrandecer-se","Dn 8:4, 8, 9, 10, 11, 25; 11:36, 37","",["1431"]],"d_hekal":["arc","הֵיכַל","hêkal","a casa grande: palácio; templo","Dn 4:4, 29; 5:2, 3, 5","",["1965"]],"d_aa":["arc","אָע","ʾāʿ","lenho, madeira","Dn 5:4, 23","",["636"]],"d_shra":["arc","שְׁרָא","šᵉrāʾ","soltar, desatar; pousar","Dn 2:22; 3:25; 5:6, 12, 16","",["8271"]],"g_xylon":["grc","ξύλον","xylon","lenho, madeira; árvore","Ap 2:7; 9:20 (ξύλινος); 18:12; 22:2, 14, 19","",["ξύλον","ξύλινος"]],"g_lyo":["grc","λύω","lyō","desatar","Ap 1:5; 5:2; 9:14–15; 20:3, 7","",["λύω"]],"d_htma":["arc","חֲתַם","ḥăṯam","selar","Dn 6:17","htm",["2857"]],"d_pll":["heb","פָּלַל","pālal","orar (no reflexivo)","Dn 9:4, 20","",["6419"]],"d_sla":["arc","צְלָא","ṣᵉlāʾ","orar","Dn 6:10","",["6739"]],"d_qesath":["heb","קְצָת","qᵉṣāṯ","fim; parte","Dn 1:2, 5, 15, 18","qs",["7117"]],"d_yayin":["heb","יַיִן","yayin","vinho","Dn 1:5, 8, 16; 10:3","",["3196"]],"d_hamar":["arc","חֲמַר","ḥămar","vinho","Dn 5:1, 2, 4, 23","",["2562"]],"g_oinos":["grc","οἶνος","oinos","vinho","Ap 6:6; 14:8, 10; 16:19; 17:2; 18:3, 13; 19:15","",["οἶνος"]],"d_daat":["heb","דַּעַת","daʿaṯ","conhecimento","Dn 1:4; 12:4","yd",["1847"]],"d_manda":["arc","מַנְדַּע","mandaʿ","conhecimento","Dn 2:21; 4:34, 36; 5:12","yd",["4486"]],"d_madda":["heb","מַדָּע","maddāʿ","conhecimento, saber; a forma hebraica do aramaico מַנְדַּע","Dn 1:4, 17","yd",["4093"]],"d_nasa":["heb","נָסָה","nāsâ","pôr à prova","Dn 1:12, 14","",["5254"]],"g_peirazo":["grc","πειράζω","peirazō","pôr à prova; πειρασμός, “prova”","Ap 2:2, 10; 3:10","",["πειράζω","πειρασμός"]],"g_kerannymi":["grc","κεράννυμι","kerannymi","misturar; verter","Ap 14:10; 18:6","",["κεράννυμι"]],"g_mignymi":["grc","μίγνυμι","mignymi","misturar, mesclar","Ap 8:7; 15:2","",["μίγνυμι"]],"g_hosios":["grc","ὅσιος","hosios","piedoso, fiel ao que é devido","Ap 15:4; 16:5","",["ὅσιος"]],"g_deuro":["grc","δεῦρο","deuro","para cá; vem cá","Ap 17:1; 21:9","",["δεῦρο"]],"g_erchou":["grc","ἔρχου","erchou","vem (imperativo de ἔρχομαι)","Ap 6:1, 3, 5, 7; 22:17, 20","",["ἔρχομαι"]]},"palavras":{"tempo":["tempo","T","tempos?"],"prazo":["prazo","T","prazos?"],"prazom":["prazo marcado","T","prazos? marcados?"],"espaco":["espaço","T","espaços?"],"fim":["fim","T","fim"],"dominio":["domínio","P","domínios?"],"soberania":["soberania","P","soberania"],"dominar":["dominar","P","domin(?:ar|ará|ou|ava|am|aram|arão|ador|adores)"],"poder":["poder","P","poder"],"forca":["força","P","forças?"],"prevalecer":["prevalecer","P","prevalec\\w*"],"vencer":["vencer","P","venc\\w*"],"fera":["fera","S","feras?"],"vivente":["vivente","S","viventes?"],"varao":["varão","S","var(?:ão|ões)"],"macho":["macho","S","machos?"],"filho":["filho","S","filhos?"],"antigo":["antigo","S","antigo"],"princ":["do princípio","S","do princípio"],"viver":["viver","S","viv(?!ente)\\w*|vida"],"santo":["santo(s)","G","sant[oa]s?"],"sagrado":["sagrado","G","sagrados?"],"santuario":["santuário","G","santuários?"],"visao":["visão","V","vis(?:ão|ões)"],"aparicao":["aparição","V","apariç(?:ão|ões)"],"aspecto":["aspecto","V","aspecto"],"vento":["vento","V","ventos?"],"espirito":["espírito","V","espíritos?"],"ira":["ira","I","ira"],"furor":["furor","I","furor"],"colera":["cólera","I","cólera"],"indign":["indignação","I","indignação"],"furia":["fúria","I","fúria"],"irarse":["irar-se","I","ir(?:ar|ou|ado|ada)(?:-se)?"],"lancar":["lançar","A","lanç\\w*"],"devorar":["devorar","A","devor\\w*"],"pisotear":["pisotear","A","pisote\\w*"],"cair":["cair","A","ca(?:ir|iu|íram|ia|irá)"],"prostrar":["prostrar-se","A","prostr\\w*"],"imagem":["imagem","A","imagem"],"selar":["selar","A","sel(?:ar|ou|ado|ada)"],"consumar":["consumar","A","consum\\w*"],"jurar":["jurar","A","jur(?:ar|ou)"],"tocha":["tocha","A","tochas?"],"depe":["ficar de pé°","A","de pé°"],"dado":["dar","A","d(?:ad[oa]s?|ar|eu|ará|aram|eram|á)"],"exercito":["exército","P","exércitos?"],"arruinar":["arruinar","A","arruin\\w*"],"homem":["homem","S","hom(?:em|ens)"],"palavra":["palavra","V","palavras?"],"chegar":["chegar","A","cheg\\w*"],"ver":["ver","V","v(?:er|ê|ede|eem|eja|ejo|ês|i|iu|ia|imos|iram|iste|istes|isto(?! que)|ista(?! de)|endo)"],"juizo":["juízo","J","juízos?"],"julgamento":["julgamento","J","julgamentos?"],"ouro":["ouro","A","ouro"],"destruir":["destruir","J","destru\\w*"],"perder":["perder","J","perd\\w*"],"desolar":["desolar","J","desol\\w*"],"abominacao":["abominação","J","abominaç(?:ão|ões)"],"lamentar":["lamentar-se","I","lament\\w*(?:-se)?"],"luto":["luto","I","luto"],"purpura":["púrpura","A","púrpura"],"assentar":["assentar-se","J","assent\\w*(?:-se|-me)?"],"crescer":["crescer","A","cresc\\w*"],"engrandecer":["engrandecer","A","engrandec\\w*"],"palacio":["palácio","A","palácios?"],"templo":["templo","G","templos?"],"lenho":["lenho","A","lenhos?"],"desatar":["desatar","A","desat\\w*"],"orar":["orar","S","or(?:ar|ei|ando|ou|ava|avam|e|em)"],"vinho":["vinho","A","vinhos?"],"conhecimento":["conhecimento","A","conhecimentos?"],"saber":["saber","A","saber"],"prova":["pôr à prova","A","prova"],"criar":["criar","A","criad\\w*|cri(?:ar|ou)"],"misturar":["misturar","A","mistur\\w*"],"mesclar":["mesclar","A","mescl\\w*"],"piedoso":["piedoso","G","piedos[oa]s?"],"vem":["vem","A","vem(?! cá)"]},"ligacoes":[["d_iddan","tempo","fixa","base","“Um tempo, e tempos, e metade de um tempo” (7:25)."],["d_et","tempo","fixa","base","É o hebraico de Dn 8–12: “tempo do fim”. É outra palavra, de outra língua, mas recebe a mesma palavra portuguesa que עִדָּן."],["g_kairos","tempo","herda","R3","Em 12:14, o Apocalipse repete a frase de Dn 7:25: “um tempo, e tempos, e metade de um tempo”.","d_iddan"],["d_zeman","prazo","fixa","base","Distinto de עִדָּן, “tempo”: “até um prazo e um tempo” (7:12)."],["g_kairos","prazo","cede","R6","Em 11:18, “o tempo dos mortos” lembra Dn 7:22, onde Daniel diz “o prazo chegou” (זְמַן). Mas em 12:14 o Apocalipse repete a frase de Dn 7:25, que tem “tempo”. Por isso καιρός é “tempo” também em 11:18, e a nota mostra o “prazo” de Daniel."],["g_chronos","prazo","barra","R5","Nesta obra, “prazo” é o aramaico זְמַן de Dn 7. Se χρόνος também fosse “prazo”, o leitor ligaria dois termos que o original não liga."],["d_moed","prazom","fixa","base","Distinto de עֵת, “tempo”: “para um prazo marcado, prazos marcados e metade” (12:7)."],["g_chronos","prazom","barra","R5","Ap 10:5–7 retoma Dn 12:7, onde está מוֹעֵד, “prazo marcado”. χρόνος não pode ter a palavra de outro termo nesse lugar."],["g_chronos","espaco","propria","R5","“Dei-lhe espaço para que se arrependesse” (2:21). Em 10:6, “espaço já não haverá” permite duas leituras: “não haverá mais tempo” e “não haverá mais demora”."],["d_sop","fim","fixa","base","É o aramaico de Dn 7: “até aqui, o fim da palavra” (7:28)."],["d_qes","fim","fixa","base","É o hebraico de Dn 8–12: “tempo do fim”. É outra palavra, mas recebe a mesma palavra portuguesa que סוֹף."],["d_soltan","dominio","fixa","base","“O seu domínio é domínio de eternidade” (7:14)."],["g_exousia","dominio","herda","R3","“Foi-lhe dado domínio” (13:5, 7), como em Dn 7:6.","d_soltan"],["g_kratos","dominio","barra","base","“Domínio” já é ἐξουσία. Se κράτος também fosse “domínio”, as duas palavras gregas pareceriam uma só."],["g_kratos","soberania","propria","base","“Poderio” sugeriria vínculo com δύναμις, “poder”, e “senhorio”, com κύριος, “Senhor”. “Soberania” não sugere nenhum dos dois. Da mesma raiz, παντοκράτωρ é “Soberano de tudo”."],["d_slt","dominar","fixa","base","É da mesma raiz de שָׁלְטָן, “domínio”. Aqui o parentesco entre “dominar” e “domínio” existe também no original."],["d_msl","dominar","fixa","base","É de outra raiz. Em português, “dominar” o aproxima de “domínio” (שָׁלְטָן), mas no hebraico esse parentesco não existe."],["d_hisen","poder","fixa","base","“O reino, o poder, e a força, e a honra” (2:37)."],["g_dynamis","poder","propria","R3b","Distinto de ἐξουσία, “domínio”, e de κράτος, “soberania”. Nesta obra, não é tratado como retomada de חִסֶן."],["d_yad","poder","sentido","R1","Literalmente “mão”. Em 12:7, “o despedaçar do poder do povo santo”: a mão é o poder de quem a tem."],["d_teqop","forca","fixa","base","Em 2:37, ao lado de “poder”."],["d_koah","forca","fixa","base","“Não com a força dele” (8:22, 24)."],["g_ischys","forca","propria","R3b","Distinta de δύναμις, “poder”, e de κράτος, “soberania”. Nesta obra, não é tratada como retomada de nenhum termo de Daniel."],["d_ykl","prevalecer","sentido","R1","Só em 7:21, “fazendo guerra com os santos e prevalecendo sobre eles”. Nos outros lugares, “poder”, ser capaz (2:10, 27, 47; 3:29; 4:18, 37)."],["d_gbr","prevalecer","fixa","base","“Fará prevalecer aliança para os muitos” (9:27). É outro verbo, de outra língua, mas recebe a mesma palavra portuguesa que יְכִל."],["g_ischyo","prevalecer","herda","R3","“E não prevaleceu” (12:8), única vez no Apocalipse.","d_ykl"],["g_nikao","prevalecer","barra","R3b","Ap 13:7, “fazer guerra com os santos e vencê-los”, é paralelo a Dn 7:21. Mas o verbo grego não corresponde ao aramaico יְכִל. Por isso fica “vencer”, e a nota registra o paralelo."],["g_nikao","vencer","propria","R3b","Palavra-chave do livro: está no fim de cada uma das sete cartas e em 12:11, “e eles o venceram”."],["d_hewa","fera","fixa","R2","Também em “as feras do campo” (2:38). Ali “fera” soa mais forte que “animal”, mas o contexto desfaz essa impressão, e a palavra fica a mesma."],["g_therion","fera","herda","R3","A fera que sobe do mar (13:1), como as quatro feras de Dn 7:3.","d_hewa"],["g_zoon","fera","barra","base","Os quatro seres de Ap 4 vêm de Ez 1:5, onde a palavra é da mesma raiz de חֵיוָה. Se ζῷον fosse “fera” ou “animal”, o leitor o confundiria com θηρίον."],["g_zoon","vivente","propria","base","Da família de ζάω, “viver”: “os quatro viventes”."],["d_gebar","varao","fixa","base","É o aramaico: “esses varões” (3:12)."],["d_geber","varao","fixa","base","É o hebraico: “como o aspecto de um varão” (8:15). Da mesma raiz vem o nome Gabriel."],["g_arsen","varao","barra","base","Nesta obra, “varão” é גְּבַר/גֶּבֶר. Se ἄρσην também fosse “varão”, o leitor ligaria termos que o original não liga."],["g_arsen","macho","propria","base","“Deu à luz um filho, macho” (12:5)."],["d_bar","filho","fixa","base","“Como um filho de homem” (7:13)."],["g_huios","filho","herda","R3","“Semelhante a filho de homem”, sem artigo (1:13; 14:14), como “um como filho de homem” em Dn 7:13.","d_bar"],["g_teknon","filho","propria","R3b","O grego tem duas palavras (τέκνον, υἱός), e o português, uma só. A nota a 12:5 mostra a diferença."],["d_attiq","antigo","fixa","base","“Um antigo de dias” (7:9)."],["g_archaios","antigo","barra","base","Nesta obra, “antigo” é עַתִּיק, título de Deus em Dn 7. Se a serpente fosse “a antiga”, o leitor veria um vínculo que o original não tem."],["g_archaios","princ","propria","base","Da família de ἀρχή, “princípio”: “a serpente, a do princípio” (12:9)."],["d_hay","viver","fixa","base","“Jurou por aquele que vive pela eternidade” (12:7)."],["g_zao","viver","herda","R3","“Aquele que vive pelos séculos dos séculos” (4:9–10; 10:6), como em Dn 12:7.","d_hay"],["d_qados","santo","fixa","base","Para pessoas: “ouvi um santo falando” (8:13)."],["d_qaddisin","santo","fixa","base","“Os santos do Altíssimo” (7:18)."],["d_qodes","santo","sentido","R1","Só onde o português pede um adjetivo: “o teu monte santo” (9:16, 20), “a aliança santa” (11:28, 30). Nos outros lugares, “sagrado”."],["g_hagioi","santo","herda","R3","“Fazer guerra com os santos” (13:7), como em Dn 7:21.","d_qaddisin"],["d_qodes","sagrado","fixa","R1","“Sagrado de sagrados” (9:24); “o sagrado” (8:14; 9:26). “O santo” faria pensar numa pessoa."],["d_miqdas","santuario","fixa","base","Distinto de קֹדֶשׁ, “sagrado”."],["g_naos","santuario","propria","R3b","Nesta obra, não é tratado como retomada de מִקְדָּשׁ."],["d_hazon","visao","fixa","base","É o hebraico de Dn 8."],["d_hezwa","visao","fixa","base","É o aramaico de Dn 7, onde não descreve a figura."],["d_mareh","aparicao","fixa","base","“A aparição da tarde e da manhã” (8:26)."],["d_hezwa","aspecto","sentido","R1","Só quando descreve a figura: “o seu aspecto ⸢era⸣ maior que o das suas companheiras” (7:20)."],["d_mareh","aspecto","sentido","R1","Só quando descreve a figura: “como o aspecto de um varão” (8:15); também 10:6, 18."],["g_opsis","aspecto","propria","R3b","“O seu aspecto, como o sol brilha no seu poder” (1:16). Distinto de πρόσωπον, “rosto”."],["d_ruah","vento","sentido","R1","“Os quatro ventos dos céus” (7:2)."],["d_ruah","espirito","sentido","R1","“Angustiou-se o meu espírito” (7:15)."],["g_anemos","vento","herda","R3","“Os quatro ventos da terra” (7:1), como em Dn 7:2. Onde o aramaico tem uma palavra, o grego tem duas.","d_ruah"],["g_pneuma","espirito","herda","R3","Como רוּחַ em Dn 7:15.","d_ruah"],["d_af","ira","fixa","base","“A tua ira e o teu furor” (9:16)."],["g_orge","ira","propria","R3b","Nesta obra, não é tratada como retomada de אַף."],["d_hema","furor","fixa","base","É o aramaico: o furor do rei (3:13, 19)."],["d_hemah","furor","fixa","base","É o hebraico: “a tua ira e o teu furor” (9:16)."],["g_thymos","furor","barra","base","Nesta obra, “furor” é חֵמָה/חֱמָא. θυμός precisa de outra palavra."],["d_regaz","colera","fixa","base","Em 3:13, ao lado de “furor”."],["g_thymos","colera","barra","base","Nesta obra, “cólera” é רְגַז."],["d_zaam","indign","fixa","base","“O termo da indignação” (8:19)."],["g_thymos","indign","barra","base","Nesta obra, “indignação” é זַעַם."],["g_thymos","furia","propria","base","Distinta de ὀργή, “ira”, e das três palavras de Daniel: “furor”, “cólera”, “indignação”."],["d_qsp","irarse","fixa","base","“O rei enraiveceu-se e irou-se muito” (2:12)."],["g_orgizomai","irarse","propria","R3b","É da família de ὀργή, “ira” (11:18; 12:17). Em Daniel, “irar-se” (קְצַף) e “ira” (אַף) não são da mesma família."],["d_rema","lancar","fixa","base","Lançar na fornalha (Dn 3). Em 7:9, onde se trata de tronos, “foram colocados”."],["d_slk","lancar","fixa","base","É o hebraico: “lançou-o por terra” (8:7)."],["g_ballo","lancar","propria","R3b","Nesta obra, não é tratado como retomada de nenhum termo de Daniel."],["d_akal","devorar","fixa","base","A fera que devora (7:5, 7)."],["g_katesthio","devorar","propria","R3b","Distinto de ἐσθίω, “comer” (10:9–10)."],["d_rpas","pisotear","fixa","base","O que a quarta fera faz com o resto (7:7, 19)."],["d_rms","pisotear","fixa","base","É o hebraico: “pisoteio” (8:13)."],["g_pateo","pisotear","herda","R3","“A cidade, a santa, pisotearão” (11:2). Retoma dois termos de Daniel, um aramaico e um hebraico.","d_rpas d_rms"],["d_npla","cair","fixa","base","“Cair e prostrar-se” diante da imagem (3:5–7)."],["d_nplh","cair","fixa","base","É o hebraico."],["g_pipto","cair","herda","R3","O par “cair e prostrar-se” (4:10; 5:14), como em Dn 3.","d_npla"],["d_sgd","prostrar","fixa","base","Diante da imagem (Dn 3)."],["g_proskyneo","prostrar","herda","R3","4:10; 5:14; 13:4.","d_sgd"],["d_slm","imagem","fixa","base","A imagem de ouro (Dn 3)."],["g_eikon","imagem","herda","R3","A imagem da fera (13:14–15).","d_slm"],["d_htm","selar","fixa","base","9:24; 12:4, 9."],["g_sphragizo","selar","herda","R3","Como חָתַם em Daniel (9:24; 12:4, 9) e o aramaico חֲתַם, a pedra selada sobre a cova (6:17): “e selou sobre ele” (20:3).","d_htm"],["d_kala","consumar","fixa","base","9:27; 11:36; 12:7."],["g_teleo","consumar","herda","R3","“Foi consumado o mistério de Deus” (10:7).","d_kala"],["d_sb","jurar","fixa","base","12:7."],["g_omnymi","jurar","herda","R3","10:6, como em Dn 12:7.","d_sb"],["d_lappid","tocha","fixa","base","“Os seus olhos como tochas de fogo” (10:6)."],["g_lampas","tocha","herda","R3","Distinta de λύχνος, “lâmpada”.","d_lappid"],["d_amad","depe","fixa","base","O verbo-eixo do hebraico."],["d_qum","depe","fixa","base","O verbo-eixo do aramaico."],["g_histemi","depe","herda","R3","O anjo “de pé°” sobre o mar e sobre a terra (10:5), como em Dn 12:5–7.","d_amad"],["d_yhb","dado","fixa","base","O refrão “foi dado” (Dn 7)."],["g_didomi","dado","herda","R3","“Foi dado”, sem dizer por quem, 21 vezes.","d_yhb"],["d_memsal","dominio","fixa","base","É o hebraico de Dn 11:3, 5, da mesma raiz de מָשַׁל, “dominar”. O aramaico de Dn 7 tem outro termo, שָׁלְטָן, e o português dá aos dois a mesma palavra."],["d_ruahh","vento","sentido","R1","É o hebraico: “os quatro ventos dos céus” (8:8; 11:4), como no aramaico de Dn 7:2."],["d_ruahh","espirito","sentido","R1","Em 2:1, 3, o espírito do rei, perturbado pelo sonho."],["d_ben","filho","fixa","base","É o hebraico: “Compreende, filho de homem” (8:17), dito a Daniel."],["d_hayya","fera","fixa","base","É o hebraico de Dn 8:4, da mesma raiz do aramaico חֵיוָה."],["d_hayil","forca","sentido","R1","Só em 11:10, no plural: “forças”."],["d_hayil","exercito","sentido","R1","Em 11:7, 13, 25, 26: o exército de um rei."],["d_saba","exercito","fixa","base","“O exército dos céus” (8:10). É outro termo hebraico, mas recebe a mesma palavra portuguesa que חַיִל."],["g_strateuma","exercito","propria","R3b","Nesta obra, não é tratado como retomada de nenhum termo de Daniel."],["d_toqep","poder","fixa","base","É o hebraico de 11:17. É o mesmo termo do aramaico תְּקֹף, que em 2:37 é “força”: aqui o português separa o que o original une."],["d_hzq","prevalecer","sentido","R1","Só em 11:7, “prevalecerá”. Nos outros lugares, “fortalecer-se” (10:18, 19; 11:5) e “firme” (11:32)."],["d_ntn","dado","fixa","base","É o hebraico de Dn 8–12 (8:12, 13; 11:17, 21). O aramaico de Dn 7 tem outro verbo, יְהַב, e o português dá aos dois a mesma palavra."],["d_hya","viver","fixa","base","É o aramaico: “Ó rei, vive por eternidades!” (2:4); “o que vive pela eternidade” (4:34)."],["d_hbl","arruinar","fixa","base","“Um reino que por eternidades não será arruinado” (2:44)."],["d_sht","arruinar","fixa","base","É o hebraico: “arruinará” (8:24, 25; 9:26). É outro verbo, de outra língua, mas recebe a mesma palavra portuguesa que חֲבַל."],["d_enas","homem","fixa","base","“Como um filho de homem” (7:13)."],["d_adam","homem","fixa","base","É o hebraico de 8:16, 17 e 10:16, 18."],["d_is","homem","fixa","base","É outro termo hebraico: “o homem vestido de linhos” (12:7). Recebe a mesma palavra portuguesa que אָדָם."],["g_anthropos","homem","herda","R3","“Filho de homem” (1:13; 14:14), como em Dn 7:13.","d_enas"],["d_milla","palavra","fixa","base","“A cabeça das palavras” (7:1); “o fim da palavra” (7:28)."],["d_dabar","palavra","fixa","base","É o hebraico de Dn 9–12: “a saída de palavra” (9:25). É outro termo, de outra língua, mas recebe a mesma palavra portuguesa que מִלָּה."],["g_logos","palavra","propria","R3b","Nesta obra, não é tratado como retomada de nenhum termo de Daniel."],["d_mta","chegar","fixa","base","“O prazo chegou” (7:22); também 7:13."],["d_nga","chegar","sentido","R1","Em geral “tocar” (8:18; 10:10, 16, 18); “chegar” em 8:7 e 12:12."],["g_heko","chegar","propria","R3b","Distinto de ἔρχομαι, “vir” (2:25; 3:3, 9)."],["d_hza","ver","fixa","base","A fórmula da visão em aramaico: “eu estava vendo” (Dn 7)."],["d_rah","ver","fixa","base","É o hebraico de Dn 8–12: “vi”; no passivo, “apareceu” (8:1). É outro verbo, de outra língua, mas recebe a mesma palavra portuguesa que חֲזָה."],["g_blepo","ver","propria","R3b","Nesta obra, não é tratado como retomada de Daniel."],["g_telos","fim","propria","R3b","“Até o fim” (2:26). Nesta obra, não é tratado como retomada de סוֹף nem de קֵץ."],["d_hayila","exercito","fixa","base","É o aramaico: “varões, valentes de vigor, que ⸢havia⸣ no seu exército” (3:20). É o mesmo termo do hebraico חַיִל."],["d_msl","dominio","sentido","R1","Só em 11:4, onde o infinitivo vale como substantivo: “segundo o domínio com que dominou”."],["g_zoe","viver","propria","R3b","“O lenho da vida” (2:7); “o livro da vida” (3:5; 13:8). Da mesma família de ζάω, “viver”."],["d_din","juizo","fixa","base","“O juízo se assentou” (7:10); “o juízo foi dado aos santos do Altíssimo” (7:22)."],["d_teem","juizo","sentido","R1","Só em 3:12, “não puseram sobre ti, ó rei, juízo”. Nos outros lugares, “decreto” (3:10, 29) e “discernimento” (2:14). É outro termo, e recebe a mesma palavra portuguesa que דִּין."],["g_krima","juizo","herda","R3","Em 20:4, o juízo dado aos que se assentam nos tronos retoma Dn 7:22. Também 17:1; 18:20.","d_din"],["g_krisis","juizo","barra","base","“Juízo” é κρίμα. κρίσις, da família de κρίνω, “julgar”, recebe outra palavra, para que as duas não pareçam uma só."],["g_krisis","julgamento","propria","base","“Numa ⸢só⸣ hora veio o teu julgamento” (18:10)."],["d_dehab","ouro","fixa","base","A imagem de ouro (Dn 2:32; 3:1)."],["d_zahab","ouro","fixa","base","É o hebraico de Dn 11:8, 38, 43, o mesmo termo do aramaico דְּהַב."],["d_ketem","ouro","fixa","base","É outro termo hebraico: “cingidos de ouro fino de Ufaz” (10:5). O português o distingue só pelo adjetivo."],["g_chrysos","ouro","propria","R3b","“Carga de ouro” (18:12); 9:7. O grego tem duas palavras (χρυσός, χρυσίον), e o português, uma só. A nota a 17:4 o diz."],["g_chrysion","ouro","propria","R3b","“Ouro afogueado pelo fogo” (3:18); “dourada de ouro” (17:4)."],["d_abad","destruir","fixa","base","“A fera foi morta, e o seu corpo foi destruído” (7:11)."],["g_diaphtheiro","destruir","propria","R3b","“A terça ⸢parte⸣ dos navios foram destruídos” (8:9); 11:18."],["g_apollymi","destruir","barra","base","“Destruir” é διαφθείρω (8:9; 11:18). ἀπόλλυμι recebe “perder”, e a sua família, ἀπώλεια, “perdição”."],["g_apollymi","perder","propria","base","“Perderam-se de ti” (18:14)."],["g_apoleia","perder","propria","base","“Vai para a perdição” (17:8, 11), da família de ἀπόλλυμι."],["d_smm","desolar","fixa","base","“A abominação desoladora” (11:31; 12:11); “o desolador” (9:27). Em 8:27, no reflexivo, “fiquei atônito”."],["g_eremoo","desolar","propria","R3b","“A farão desolada e nua” (17:16). Da família de ἔρημος, “deserto”. Nesta obra, o lugar não é tratado como retomada de Daniel; ver a nota a 17:16."],["d_siqqus","abominacao","fixa","base","“A abominação desoladora” (11:31; 12:11)."],["g_bdelygma","abominacao","propria","R3b","“Cheio de abominações” (17:4); 17:5; 21:27. Ver a nota a 17:4."],["g_kopto","lamentar","propria","R3b","Bater no peito em sinal de luto: “lamentar-se-ão sobre ele todas as tribos da terra” (1:7); 18:9."],["g_pentheo","lamentar","barra","base","“Lamentar-se” é κόπτομαι. πενθέω recebe “estar de luto”, da família de πένθος, “luto”."],["g_pentheo","luto","propria","base","“Choram e estão de luto” (18:11)."],["g_penthos","luto","propria","base","“E luto de modo nenhum verei” (18:7)."],["d_argwan","purpura","fixa","base","“De púrpura se vestirá” (5:7; também 5:16, 29)."],["g_porphyra","purpura","propria","R3b","“Envolta em púrpura e escarlate” (17:4); 18:12, 16. Daniel 5 tem a mesma palavra (5:7, 16, 29)."],["d_ytb","assentar","fixa","base","“Um antigo de dias se assentou” (7:9); “o juízo se assentou” (7:10)."],["g_kathizo","assentar","herda","R3","“E vi tronos, e assentaram-se sobre eles” (20:4), como em Dn 7:9. Também 3:21. Distinto de κάθημαι, “estar sentado”.","d_ytb"],["d_qesat","fim","sentido","R1","É o aramaico: “ao fim de doze meses” (4:29); “ao fim dos dias” (4:34). Da mesma raiz do hebraico קֵץ. Em 2:42, “em parte”."],["d_rbh","crescer","sentido","R1","“Cresceu a árvore e tornou-se forte” (4:11)."],["d_gdl","crescer","sentido","R1","É o hebraico, na forma simples: “cresceu até o exército dos céus” (8:10). É outro verbo, de outra língua, mas recebe a mesma palavra portuguesa que רְבָה."],["d_rbh","engrandecer","sentido","R1","No causativo: “o rei engrandeceu Daniel” (2:48)."],["d_gdl","engrandecer","sentido","R1","No causativo: “engrandeceu-se” (8:4, 8, 11, 25); “engrandecer-se-á sobre todo deus” (11:36–37)."],["d_hekal","palacio","sentido","R1","“Florescente no meu palácio” (4:4); “o palácio do rei” (5:5)."],["d_hekal","templo","sentido","R1","Onde é a casa de Deus em Jerusalém: “o templo que ⸢estava⸣ em Jerusalém” (5:2–3). É a mesma palavra do palácio do rei (5:5)."],["d_aa","lenho","fixa","base","“Os deuses… de lenho e de pedra” (5:4, 23)."],["g_xylon","lenho","herda","R3","“Os ídolos de ouro… e de lenho” (9:20), como em Dn 5:4, 23. Também “o lenho da vida” (2:7).","d_aa"],["d_shra","desatar","sentido","R1","“Os nós dos seus lombos se desatavam” (5:6); “desatar nós” (5:12, 16). Em 3:25, “soltos”; em 2:22, “a luz com ele pousa”."],["g_lyo","desatar","propria","R3b","“Desata os quatro anjos” (9:14); “é preciso que ele seja desatado” (20:3)."],["d_htma","selar","fixa","base","“O rei a selou com o seu anel” (6:17). Como o hebraico חָתַם (9:24; 12:4, 9)."],["d_pll","orar","fixa","base","“E orei a YHWH, meu Deus” (9:4); “e ainda eu falando, e orando” (9:20)."],["d_sla","orar","fixa","base","“Ajoelhando-se sobre os seus joelhos, e orando” (6:10). É outro verbo, o aramaico, distinto do hebraico de 9:4, 20; cada um é a palavra comum para orar na sua língua."],["d_qesath","fim","sentido","R1","“Ao fim deles” (1:5); “ao fim de dez dias” (1:15). Em 1:2 a mesma palavra é “parte”: “parte dos objetos da casa de Deus”."],["d_yayin","vinho","fixa","base","“O vinho da sua bebida” (1:5, 8, 16); “carne e vinho não entraram na minha boca” (10:3). É o hebraico."],["d_hamar","vinho","fixa","base","“Diante dos mil bebia vinho” (5:1; também 5:2, 4, 23). É outra palavra, a aramaica; cada uma é a palavra comum para vinho na sua língua."],["g_oinos","vinho","propria","R3b","“O vinho da fúria da sua prostituição” (14:8; 18:3)."],["d_daat","conhecimento","fixa","base","“Conhecedores de conhecimento” (1:4); “o conhecimento se multiplicará” (12:4)."],["d_manda","conhecimento","fixa","base","“O conhecimento aos que conhecem compreensão” (2:21); “o meu conhecimento sobre mim voltava” (4:34)."],["d_madda","conhecimento","barra","R1","É a forma hebraica do aramaico מַנְדַּע, “conhecimento”; mas em 1:4 está ao lado de דַּעַת, “conhecimento”, e a mesma palavra apagaria a diferença."],["d_madda","saber","sentido","R1","“Compreendedores de saber” (1:4); “deu-lhes Deus saber e entender” (1:17)."],["d_nasa","prova","fixa","base","“Põe à prova, por favor, os teus servos dez dias” (1:12); “e pô-los à prova dez dias” (1:14)."],["g_peirazo","prova","herda","R3","“Para que sejais postos à prova, e tereis tribulação de dez dias” (2:10), como em Dn 1:12, 14.","d_nasa"],["d_gdl","criar","sentido","R1","“E que fossem criados três anos” (1:5): educar. No resto do livro, “crescer” e “engrandecer(-se)”."],["g_kerannymi","misturar","propria","R3b","“No cálice em que misturou, misturai-lhe o dobro” (18:6); “do misturado sem mistura” (14:10)."],["g_mignymi","misturar","barra","R1","“Misturar” é κεράννυμι (14:10; 18:6); uma palavra para cada verbo."],["g_mignymi","mesclar","propria","R3b","“Saraiva e fogo, mesclados com sangue” (8:7); “como mar de vidro mesclado com fogo” (15:2)."],["g_hosios","santo","barra","R1","“Santo” é ἅγιος (4:8; 14:10; 16:6); ὅσιος é outra palavra, e recebe outra."],["g_hosios","piedoso","propria","R3b","“Porque só ⸢tu és⸣ piedoso” (15:4); “o que é e o que era, o piedoso” (16:5)."],["g_erchou","vem","propria","R3b","“E ouvi… dizendo: Vem” (6:1); “o espírito e a noiva dizem: Vem” (22:17); “vem, Senhor Jesus” (22:20)."],["g_deuro","vem","barra","R1","“Vem” é o imperativo de ἔρχομαι (6:1; 22:17, 20); δεῦρο é outra palavra, “para cá”, e recebe “Vem cá” (17:1; 21:9)."]]};
+const LANG={heb:"hebraico",arc:"aramaico",grc:"grego"};
+const RULES={};for(const k in D.regras)RULES[k]={n:D.regras[k][0],d:"",t:D.regras[k][1]};
+const KIND=D.tipos, CAMPOS=D.campos, T=D.termos, GRUPO=D.grupos, P=D.palavras, L=D.ligacoes;
+
+// ---- análise ----
+const edges=L.map(([t,p,k,r,n,from],i)=>({i,t,p,k,r,n,from:from?from.split(" "):[]}));
+const byP={},byT={};
+edges.forEach(e=>{(byP[e.p]??=[]).push(e);(byT[e.t]??=[]).push(e)});
+const lang=id=>T[id][0];
+function pairExplained(a,b){ // a,b: arestas positivas para o mesmo nó
+  const ga=T[a.t][5],gb=T[b.t][5];
+  if(ga&&ga===gb) return GRUPO[ga];
+  if(a.k==="herda"&&a.from.some(f=>f===b.t||(T[f][5]&&T[f][5]===gb))) return "herança";
+  if(b.k==="herda"&&b.from.some(f=>f===a.t||(T[f][5]&&T[f][5]===ga))) return "herança";
+  if(a.t===b.t) return "o mesmo termo";
+  return null;
+}
+const NODE={};
+for(const p in P){
+  const es=byP[p]||[];
+  const pos=es.filter(e=>["fixa","propria","herda","sentido"].includes(e.k));
+  const neg=es.filter(e=>["barra","cede"].includes(e.k));
+  const loose=[], cross=[];
+  const book=t=>lang(t)==="grc"?"ap":"dn";
+  for(let i=0;i<pos.length;i++)for(let j=i+1;j<pos.length;j++){
+    if(!pairExplained(pos[i],pos[j])) (book(pos[i].t)===book(pos[j].t)?loose:cross).push([pos[i].t,pos[j].t]);
+  }
+  let cls="simples";
+  const terms=new Set(pos.map(e=>e.t));
+  const refuge=pos.filter(e=>(byT[e.t]||[]).some(x=>x.k==="barra"||x.k==="cede"));
+  if(neg.length) cls="disputa";
+  else if(loose.length) cls="coincid";
+  else if(es.some(e=>e.k==="sentido")) cls="sentido";
+  else if(cross.length) cls="corresp";
+  else if(terms.size>1) cls="heranca";
+  if(["simples","corresp","heranca"].includes(cls)&&refuge.length) cls="disputa";
+  NODE[p]={cls,pos,neg,loose,cross,terms,refuge};
+}
+const CLS=D.classes;
+
+// ---- estatísticas ----
+(function(){
+  const c={};Object.values(NODE).forEach(n=>c[n.cls]=(c[n.cls]||0)+1);
+  const multi=Object.values(NODE).filter(n=>n.terms.size>1).length;
+  const s=document.getElementById("stats");
+  s.innerHTML=`<span><b>${Object.keys(P).length}</b> palavras portuguesas</span><span><b>${Object.keys(T).length}</b> termos-fonte</span><span><b>${multi}</b> palavras com mais de um termo</span>`+
+   ["disputa","coincid","sentido","corresp","heranca"].map(k=>`<span><i class="dot" style="background:var(--c-${k})"></i><b>${c[k]||0}</b> ${CLS[k][0].toLowerCase()}</span>`).join("");
+})();
+
+// ---- filtros ----
+let campo="all", filtro="all", sel={type:"p",id:(location.hash.slice(1) in P)?location.hash.slice(1):"prazo"};
+addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h in P)select("p:"+h)});
+const cb=document.getElementById("campos");
+cb.innerHTML=`<button data-c="all" aria-pressed="true">Todos os campos</button>`+CAMPOS.map(([k,n])=>`<button data-c="${k}" aria-pressed="false">${n}</button>`).join("");
+cb.onclick=e=>{const b=e.target.closest("button");if(!b)return;campo=b.dataset.c;cb.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()};
+const fb=document.getElementById("filtros");
+fb.innerHTML=[["all","Todas as palavras"],["multi","Só as que têm mais de um termo ou algum afastamento"],["prob","Só as com afastamento ou com termos sem vínculo"]].map(([k,n],i)=>`<button data-f="${k}" aria-pressed="${i===0}">${n}</button>`).join("");
+fb.onclick=e=>{const b=e.target.closest("button");if(!b)return;filtro=b.dataset.f;fb.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()};
+
+// ---- desenho ----
+const NS="http://www.w3.org/2000/svg";
+const svg=document.getElementById("g");
+function el(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e}
+const W=1000, XL=262, XC=500, XR=738, ROW=44, TOP=56;
+function visibleP(){
+  const order=CAMPOS.map(c=>c[0]);
+  return Object.keys(P).filter(p=>{
+    if(campo!=="all"&&P[p][1]!==campo) return false;
+    const n=NODE[p];
+    if(filtro==="multi") return n.terms.size>1||n.neg.length;
+    if(filtro==="prob") return n.cls==="disputa"||n.cls==="coincid";
+    return true;
+  }).sort((a,b)=>order.indexOf(P[a][1])-order.indexOf(P[b][1]));
+}
+function draw(){
+  svg.innerHTML="";svg.classList.remove("focus");
+  const ps=visibleP();
+  const pIdx={};ps.forEach((p,i)=>pIdx[p]=i);
+  const es=edges.filter(e=>e.p in pIdx);
+  const tSet={};es.forEach(e=>{(tSet[e.t]??=[]).push(pIdx[e.p])});
+  const bary=id=>tSet[id].reduce((a,b)=>a+b,0)/tSet[id].length;
+  const D=Object.keys(tSet).filter(t=>lang(t)!=="grc").sort((a,b)=>bary(a)-bary(b));
+  const G=Object.keys(tSet).filter(t=>lang(t)==="grc").sort((a,b)=>bary(a)-bary(b));
+  const n=Math.max(ps.length,D.length,G.length,1);
+  const H=TOP+n*ROW+24;
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  const yOf=(i,len)=>TOP+(i+.5)*(n*ROW/len);
+  const Y={};ps.forEach((p,i)=>Y["p:"+p]=yOf(i,ps.length));D.forEach((t,i)=>Y["t:"+t]=yOf(i,D.length));G.forEach((t,i)=>Y["t:"+t]=yOf(i,G.length));
+  el("text",{x:XL,y:28,"text-anchor":"end",class:"colhead"},svg).textContent="Daniel";
+  el("text",{x:XC,y:28,"text-anchor":"middle",class:"colhead"},svg).textContent="Português";
+  el("text",{x:XR,y:28,class:"colhead"},svg).textContent="Apocalipse";
+  if(!ps.length){el("text",{x:XC,y:TOP+20,"text-anchor":"middle",class:"colhead"},svg).textContent="Nada neste filtro";return}
+  const gE=el("g",{},svg), gN=el("g",{},svg);
+  // nós portugueses (primeiro, para medir larguras)
+  const PW={};
+  ps.forEach(p=>{
+    const y=Y["p:"+p];
+    const g=el("g",{class:`node pt ${NODE[p].cls}`,"data-k":"p:"+p,tabindex:0,role:"button","aria-label":P[p][0]},gN);
+    const r=el("rect",{x:XC-50,y:y-15,width:100,height:30,rx:15},g);
+    const tx=el("text",{x:XC,y:y+5.5,"text-anchor":"middle"},g);tx.textContent=P[p][0];
+    const w=Math.max(70,tx.getComputedTextLength()+30);PW[p]=w;
+    r.setAttribute("x",XC-w/2);r.setAttribute("width",w);
+  });
+  // termos
+  [...D,...G].forEach(t=>{
+    const [lg,form,tl]=T[t], y=Y["t:"+t], left=lg!=="grc";
+    const g=el("g",{class:"node term","data-k":"t:"+t,tabindex:0,role:"button","aria-label":`${tl}, ${LANG[lg]}`},gN);
+    el("rect",{class:"hit",x:left?60:XR-6,y:y-20,width:left?XL-54:206,height:40,rx:6},g);
+    const x=left?XL-8:XR+8, anc=left?"end":"start";
+    const f=el("text",{x,y:y+2,"text-anchor":anc,class:"form "+(lg==="grc"?"gr":"he")},g);f.textContent=form;
+    if(lg!=="grc"){f.setAttribute("style","font-family:var(--heb)");}
+    const t2=el("text",{x,y:y+17,"text-anchor":anc,class:"tl"},g);t2.textContent=tl;
+    const lb=el("text",{x:left?66:W-10,y:y+4,"text-anchor":left?"start":"end",class:"lang "+lg},g);lb.textContent=lg==="heb"?"heb":lg==="arc"?"aram":"";
+  });
+  // arestas
+  es.forEach(e=>{
+    const left=lang(e.t)!=="grc", y1=Y["t:"+e.t], y2=Y["p:"+e.p], w=PW[e.p]/2;
+    const x1=left?XL:XR, x2=left?XC-w:XC+w, mx=(x1+x2)/2;
+    const path=el("path",{d:`M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}`,class:`edge ${e.k}`,"data-e":e.i},gE);
+    if(e.k==="barra"||e.k==="cede"){
+      const cx=x2+(left?-9:9), s=4.5;
+      const g=el("g",{class:"edge-x","data-e":e.i},gE);
+      el("path",{d:`M${cx-s},${y2-s} L${cx+s},${y2+s} M${cx+s},${y2-s} L${cx-s},${y2+s}`,class:"xmark "+e.k},g);
+    }
+  });
+  // interação
+  gN.querySelectorAll(".node").forEach(nd=>{
+    const k=nd.dataset.k;
+    nd.addEventListener("mouseenter",()=>focusOn(k));
+    nd.addEventListener("mouseleave",()=>focusOn(null));
+    nd.addEventListener("focus",()=>focusOn(k));
+    nd.addEventListener("blur",()=>focusOn(null));
+    nd.addEventListener("click",()=>select(k));
+    nd.addEventListener("keydown",ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();select(k)}});
+  });
+  markSel();
+}
+function related(k){
+  const [type,id]=k.split(":");
+  const es=type==="p"?(byP[id]||[]):(byT[id]||[]);
+  const nodes=new Set([k]);es.forEach(e=>{nodes.add("p:"+e.p);nodes.add("t:"+e.t)});
+  return {es:new Set(es.map(e=>String(e.i))),nodes};
+}
+function focusOn(k){
+  if(!k){ if(sel&&svg.querySelector(`[data-k="${sel.type}:${sel.id}"]`)) return applyFocus(sel.type+":"+sel.id,false); svg.classList.remove("focus");return}
+  applyFocus(k,true);
+}
+function applyFocus(k){
+  const r=related(k);svg.classList.add("focus");
+  svg.querySelectorAll(".edge").forEach(p=>p.classList.toggle("on",r.es.has(p.dataset.e)));
+  svg.querySelectorAll(".edge-x path").forEach(p=>p.classList.toggle("on",r.es.has(p.parentNode.dataset.e)));
+  svg.querySelectorAll(".edge-x").forEach(g=>g.style.opacity=r.es.has(g.dataset.e)?1:.08);
+  svg.querySelectorAll(".node").forEach(n=>n.classList.toggle("on",r.nodes.has(n.dataset.k)));
+}
+function markSel(){
+  svg.querySelectorAll(".node").forEach(n=>n.classList.toggle("sel",sel&&n.dataset.k===sel.type+":"+sel.id));
+  if(sel&&svg.querySelector(`[data-k="${sel.type}:${sel.id}"]`)) applyFocus(sel.type+":"+sel.id); else {svg.classList.remove("focus");svg.querySelectorAll(".edge-x").forEach(g=>g.style.opacity=1)}
+}
+function select(k){const [type,id]=k.split(":");sel={type,id};markSel();panel()}
+
+// ---- painel ----
+const esc=s=>String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+function formHTML(t,cls){const [lg,f]=T[t];return lg==="grc"?`<span class="gr ${cls||""}">${f}</span>`:`<span class="he ${cls||""}">${f}</span>`}
+function tname(t){return `${formHTML(t)} <span class="tr">${T[t][2]}</span>`}
+function linkHTML(e,showP){
+  const [lg,,tl,sense,refs]=T[e.t];
+  const head=showP?`<span class="f">${esc(P[e.p][0])}</span>`:`${formHTML(e.t,"f")} <span class="tr">${tl}</span>`;
+  const from=e.from.length?` de ${e.from.map(tname).join(" e ")}`:"";
+  return `<div class="link"><div class="top">${head}<span class="chip ${e.k}">${KIND[e.k]}${from}</span></div>
+   <div class="meta">${LANG[lg]} · regra: ${RULES[e.r].n}</div>
+   ${showP?"":`<div class="sense">“${esc(sense)}”</div><div class="refs">${esc(refs)}</div>`}
+   <div class="note">${e.n}</div></div>`;
+}
+function reading(p){
+  const n=NODE[p], w=`“${esc(P[p][0])}”`, out=[];
+  n.neg.forEach(e=>out.push(e.k==="cede"
+    ? `${tname(e.t)} também lembra o termo de Daniel que tem ${w}, mas fica com outra palavra: noutro lugar, o Apocalipse repete a frase de Daniel, e essa retomada prevalece.`
+    : `${tname(e.t)} não recebe ${w}, para que o leitor não ligue termos que o original não liga.`));
+  n.refuge.forEach(e=>{const o=(byT[e.t]||[]).filter(x=>x.k==="barra"||x.k==="cede").map(x=>`“${esc(P[x.p][0])}”`);out.push(`${tname(e.t)} recebe ${w} porque foi afastado de ${o.join(" e ")}.`)});
+  if(n.loose.length) out.push(`São termos diferentes no original, do mesmo livro, e recebem a mesma palavra, ${w}: ${n.loose.map(([a,b])=>`${tname(a)} e ${tname(b)}`).join("; ")}. Quem lê só o português pode supor que o original repete o mesmo termo.`);
+  if(n.cross.length) out.push(`Recebem ${w} termos de livros diferentes, cada um pelo seu sentido no próprio livro: ${n.cross.map(([a,b])=>`${tname(a)} e ${tname(b)}`).join("; ")}. Nesta obra, esses lugares do Apocalipse não são tratados como retomada de Daniel.`);
+  n.pos.forEach(e=>{const g=T[e.t][5];if(!g)return;edges.forEach(x=>{if(x.p!==p&&x.t!==e.t&&["fixa","propria","herda","sentido"].includes(x.k)&&T[x.t][5]===g&&!n.pos.some(y=>y.t===x.t))out.push(`${tname(e.t)} é o mesmo termo que ${tname(x.t)}, que recebe “${esc(P[x.p][0])}”. Aqui o português separa o que o original une.`)})});
+  n.pos.filter(e=>e.k==="herda").forEach(e=>out.push(`${tname(e.t)} herda ${w} de ${e.from.map(tname).join(" e ")}, porque o Apocalipse retoma ali o texto de Daniel.`));
+  n.pos.filter(e=>e.k==="sentido").forEach(e=>out.push(`${tname(e.t)} recebe ${w} só em alguns lugares, onde o sentido a pede.`));
+  const cog=[];for(let i=0;i<n.pos.length;i++)for(let j=i+1;j<n.pos.length;j++){const x=pairExplained(n.pos[i],n.pos[j]);if(x&&x!=="herança"&&x!=="o mesmo termo")cog.push(`${tname(n.pos[i].t)} e ${tname(n.pos[j].t)}: ${x}`)}
+  if(cog.length) out.push(`Ligados pela origem: ${cog.join("; ")}.`);
+  if(!out.length) out.push(`Um só termo recebe ${w}.`);
+  return out.map(x=>`<p style="margin:.2rem 0 .5rem">${x}</p>`).join("");
+}
+function panel(){
+  const a=document.getElementById("panel");
+  if(sel.type==="p"){
+    const p=sel.id,n=NODE[p],es=byP[p]||[];
+    const order={fixa:0,sentido:1,herda:2,propria:3,cede:4,barra:5,pend:6};
+    const ds=es.filter(e=>lang(e.t)!=="grc").sort((a,b)=>order[a.k]-order[b.k]);
+    const gs=es.filter(e=>lang(e.t)==="grc").sort((a,b)=>order[a.k]-order[b.k]);
+    a.innerHTML=`<div class="eyebrow"><i class="dot" style="background:var(--c-${n.cls})"></i>${CLS[n.cls][0]} · ${CLS[n.cls][1]}</div>
+      <h2>${esc(P[p][0])}</h2>
+      <div class="reading ${n.cls}">${reading(p)}</div>
+      ${ds.length?`<div class="eyebrow">De Daniel</div>${ds.map(e=>linkHTML(e)).join("")}`:""}
+      ${gs.length?`<div class="eyebrow" style="margin-top:14px">Do Apocalipse</div>${gs.map(e=>linkHTML(e)).join("")}`:""}`;
+  } else {
+    const t=sel.id,[lg,f,tl,sense,refs]=T[t],es=byT[t]||[];
+    a.innerHTML=`<div class="eyebrow">${LANG[lg]}${T[t][5]?" · "+GRUPO[T[t][5]]:""}</div>
+      <h2>${formHTML(t)} <span class="tr" style="font-size:1.1rem">${tl}</span></h2>
+      <div class="reading"><p style="margin:.2rem 0">“${esc(sense)}”</p><p class="ui" style="margin:.2rem 0;font-size:.8rem;color:var(--mute)">${esc(refs)}</p></div>
+      <div class="eyebrow">Palavras portuguesas</div>${es.map(e=>linkHTML(e,true)).join("")}`;
+  }
+}
+
+// ---- legenda e regras ----
+document.getElementById("legend").innerHTML=
+ [["herda","herdada de Daniel (regra 3)"],["fixa","palavra fixa do termo"],["sentido","por sentido, em parte dos lugares (regra 1)"],["barra","afastada desta palavra"],["cede","cedeu a outra retomada (regra 6)"],["pend","pendente (capítulo não traduzido)"]]
+ .map(([k,t])=>`<div><svg viewBox="0 0 44 14" aria-hidden="true"><path d="M2,7 L42,7" class="edge ${k}"/>${k==="barra"||k==="cede"?`<path d="M34,3 L42,11 M42,3 L34,11" class="xmark ${k}"/>`:""}</svg>${t}</div>`).join("")+
+ ["disputa","coincid","sentido","corresp","heranca"].map(k=>`<div><span class="sw" style="border-color:var(--c-${k})"></span>${CLS[k][0]}: ${CLS[k][1]}</div>`).join("");
+(function(){
+  const cnt={};edges.forEach(e=>cnt[e.r]=(cnt[e.r]||0)+1);
+  document.getElementById("rules").innerHTML=Object.entries(RULES).map(([k,r])=>{
+    const ex=edges.find(e=>e.r===k&&e.k!=="fixa")||edges.find(e=>e.r===k);
+    return `<div class="rule"><h3>${r.n}</h3><p>${r.t}</p>
+     <div class="n">${cnt[k]||0} ligação${(cnt[k]||0)===1?"":"ões"} no grafo${ex?` · <button data-p="${ex.p}">ver um exemplo: ${esc(P[ex.p][0])}</button>`:""}</div></div>`}).join("");
+  document.getElementById("rules").onclick=e=>{const b=e.target.closest("button[data-p]");if(!b)return;
+    campo="all";filtro="all";cb.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c==="all"));fb.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.f==="all"));
+    draw();select("p:"+b.dataset.p);document.querySelector(".graphbox").scrollIntoView({behavior:"smooth",block:"start"})};
+})();
+
+function boot(){draw();panel()}
+(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(boot);
+</script>
+</body>
+</html>

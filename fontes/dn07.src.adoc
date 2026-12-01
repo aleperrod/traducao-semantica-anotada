@@ -1,0 +1,1026 @@
+[[tsa-dn7]]
+== Daniel 7
+
+[[trad-dn7-divisao]]
+=== A Divisão do Texto e as Vozes
+
+Daniel 7 é o último capítulo em aramaico do livro e a primeira das visões de Daniel. Tem quatro partes:
+
+. **7:1**, o título, em terceira pessoa;
+. **7:2–14**, a visão: Daniel narra o que "estava vendo";
+. **7:15–27**, a interpretação: Daniel narra a sua perturbação e o seu pedido, e um dos que estavam de pé° diante do trono lhe responde (vv. 17–18 e 23–27);
+. **7:28**, o fecho.
+
+O Códice de Leningrado abre parágrafo antes de 7:1 e depois de 7:14 e de 7:28. O corte do v. 14 separa a visão da interpretação.
+
+O texto não dá nome a quem interpreta. Diz só que é "um dos que estavam de pé°" (v. 16), isto é, um dos que, segundo o v. 10, estavam de pé° diante do antigo de dias. Nas rubricas o chamamos **o intérprete**, pela função que exerce: "a interpretação das palavras me fazia conhecer" (v. 16).
+
+[[trad-dn7-estruturas]]
+=== O Aramaico de Daniel 7
+
+[[trad-dn7-tempos]]
+==== Tempos e aspectos
+
+Como o hebraico, o aramaico bíblico marca sobretudo o __aspecto__: o __perfeito__ apresenta a ação como concluída; o __imperfeito__, como ainda não concluída, no futuro ou em curso. O __particípio__ exprime estado ou ação que dura, sem tempo próprio. Em Daniel 7 as três formas têm funções nítidas:
+
+* **A visão é narrada com particípios.** A fórmula חָזֵה הֲוֵית (__ḥāzēh hăwêt__), particípio de "ver" com o perfeito de "ser", quer dizer "eu estava vendo". Aparece nove vezes (vv. 2, 4, 6, 7, 9, 11 duas vezes, 13, 21), e mais uma com outro verbo, "eu estava considerando" (v. 8). Depois dela, o que Daniel vê também vem em particípios: os ventos "agitando" o mar, as feras "subindo" (vv. 2–3), a quarta fera "devorando e esmigalhando" (v. 7), o chifre "fazendo guerra" (v. 21). O português os recebe no gerúndio, e a fórmula recebe tradução fixa.
+* **O imperfeito tem dois usos.** Na fala do intérprete, aponta para o futuro: os reis "se erguerão°" (v. 17), os santos "receberão o reino" (v. 18). Na narrativa da visão, descreve o que durava: "o ministravam", "estavam de pé°" (v. 10), "me perturbavam" (vv. 15, 28). A tradução usa o futuro no primeiro caso e o imperfeito no segundo. O imperfeito aramaico não distingue, por si, o que virá do que já está em curso.
+* **O perfeito** marca os acontecimentos pontuais da visão: o chifre "subiu" (vv. 8, 20), o antigo de dias "se assentou" (v. 9), "chegou" e "veio" (vv. 13, 22).
+
+[[trad-dn7-passivos]]
+==== Passivos sem agente e plurais impessoais
+
+Daniel 7 está cheio de ações cujo autor o texto não nomeia:
+
+* **passivos:** as asas "foram arrancadas", a fera "foi levantada", "foi posta de pé°" (v. 4); tronos "foram colocados" (v. 9); livros "foram abertos" (v. 10); a fera "foi morta", o seu corpo "foi destruído" (v. 11); três chifres "foram desarraigados" (v. 8);
+* **o refrão "foi dado"** (יְהַב, __yᵉhab__, no passivo): coração de homem (v. 4), domínio (vv. 6, 14), prolongamento em vida (v. 12), o juízo (v. 22), o reino (v. 27); a fera "foi dada" ao fogo (v. 11); "serão dados na sua mão" (v. 25);
+* **plurais sem sujeito:** "assim lhe diziam" (v. 5), "removeram o seu domínio" (v. 12), "o fizeram aproximar-se" (v. 13), "o seu domínio removerão" (v. 26).
+
+A tradução conserva todas essas formas e não supre o agente. Quem dá, quem remove, quem faz aproximar-se: o texto cala, e a tradução também.
+
+[[trad-dn7-graus]]
+==== Os graus do verbo
+
+O aramaico também deriva de uma raiz formas ativas, passivas, reflexivas e causativas. As que pesam em Daniel 7:
+
+[cols="1,1,3",options="header"]
+|===
+|Raiz |Forma |Sentido
+|קוּם |simples |"erguer-se°, ficar de pé°" (vv. 5, 10, 16, 17, 24)
+|קוּם |causativa passiva |"ser posta de pé°" (vv. 4, 5)
+|שְׁנָא |simples |"ser diferente" (vv. 3, 19, 23, 24)
+|שְׁנָא |intensiva passiva |"tornada diferente" (v. 7)
+|שְׁנָא |causativa |"mudar" (v. 25)
+|שְׁנָא |reflexiva |"mudar-se" (v. 28)
+|עֲדָא |simples |"passar" (v. 14)
+|עֲדָא |causativa |"fazer passar, remover" (vv. 12, 26)
+|קְרֵב |simples |"aproximar-se" (v. 16)
+|קְרֵב |causativa |"fazer aproximar-se" (v. 13)
+|===
+
+Procuramos deixar visível em português que se trata da mesma raiz: "diferente" e "mudar"; "passar" e "remover"; "aproximar-se" e "fazer aproximar-se". Quando o português obriga a mudar de palavra, o glossário registra a família.
+
+[[trad-dn7-genero]]
+==== Gênero e número
+
+* "Fera" (חֵיוָה, __ḥêwâ__) é feminino em aramaico e em português; os pronomes concordam nas duas línguas.
+* "Chifre" (קֶרֶן, __qeren__) e "reino" (מַלְכוּ, __malkû__) são femininos em aramaico e masculinos em português. Os pronomes portugueses ("diante dele", v. 8; "dele, do reino", v. 24) não podem conservar o feminino, e as notas o registram quando importa.
+* O aramaico tem __dual__, a forma dos pares: "dois pés" (v. 4). Usa-o também para dentes e chifres (vv. 7, 20), onde o português diz simplesmente "dentes" e "chifres".
+
+[[trad-dn7-ketiv]]
+==== O que está escrito e o que se lê
+
+O texto massorético de Daniel 7 tem quinze divergências entre o que __está escrito__ (__ketiv__) e o que __se lê__ (__qere__): vv. 5, 6, 7 (duas), 8 (três), 10 (duas), 19 (duas), 20 (duas), 23 e 25. Todas são de grafia: a forma feminina dos sufixos e dos verbos onde a escrita tem a masculina, ou a terminação aramaica onde a escrita tem a hebraica. Nenhuma altera o sentido. O texto aramaico das tabelas reproduz o que está escrito, como os manuscritos; a tradução segue o que se lê.
+
+[[trad-dn7-glossario]]
+=== Glossário de Daniel 7
+
+[[trad-dn7-qum]]
+==== O verbo-eixo em aramaico: קוּם, __qûm__ (marcado com °)
+
+Em hebraico, o verbo que marca as visões de Daniel 10–12 é עָמַד (__ʿāmad__), "erguer-se, ficar de pé": os reis "se erguem°" e "não ficam de pé°", e a fala se fecha com "se erguerá° Miguel" (12:1). Em aramaico, a mesma função cabe a קוּם (__qûm__), com o mesmo par de sentidos e o causativo "pôr de pé°". Ocorre oito vezes em Daniel 7 (vv. 4, 5 duas vezes, 10, 16, 17, 24 duas vezes) e 34 vezes na parte aramaica do livro. Os pontos altos:
+
+* 2:21: Deus "remove reis e **põe de pé°** reis";
+* 2:44: "o Deus dos céus **porá de pé°** um reino… e ele **ficará de pé°** para sempre";
+* Dn 3: a estátua que o rei "**pôs de pé°**" (nove vezes);
+* 7:17: "quatro reis **se erguerão°** da terra", como os reis de 11:2–3 "se erguem°";
+* 7:24: "dez reis **se erguerão°**, e outro **se erguerá°** depois deles".
+
+[cols="2,3",options="header"]
+|===
+|Uso em aramaico |Português
+|aparecimento |"erguer-se°"
+|permanência |"ficar de pé°", "estar de pé°"
+|forma causativa |"pôr de pé°"; passiva: "ser posta de pé°"
+|===
+
+[[trad-dn7-termos]]
+==== Termos-chave
+
+[.trad-glossario,cols="2,2,3,2,4",options="header"]
+|===
+|Aramaico |Transliteração |Português |Em Dn 7 |Observação
+|חֲזָה |__ḥăzâ__ |**ver**; __ḥāzēh hăwêt__ = **eu estava vendo** |1, 2, 4, 6, 7, 9, 11, 13, 21 |A fórmula da visão.
+|חֵלֶם |__ḥēlem__ |**sonho** |1 |Cf. Dn 2; 4:5–19 (aram. 4:2–16).
+|חֶזְוָא |__ḥezwāʾ__ |**visão**; **aspecto**, quando descreve a figura |1, 2, 7, 13, 15; 20 |
+|רֵאשׁ |__rēʾš__ |**cabeça** |1, 6, 9, 15, 20 |Também "o principal" e "o começo" (v. 1).
+|מִלָּה |__millâ__ |**palavra** |1, 11, 16, 25, 28 |"A cabeça das palavras" (v. 1) / "o fim da palavra" (v. 28).
+|סוֹף |__sôp̄__ |**fim** |26, 28 |
+|חֵיוָה |__ḥêwâ__ |**fera** |3, 5, 6, 7, 11, 12, 17, 19, 23 |Feminino. Em Dn 4: "coração de fera" (4:16 [aram. 4:13]).
+|יַמָּא |__yammāʾ__ |**mar** |2, 3 |Só aqui no aramaico de Daniel.
+|רוּחַ |__rûaḥ__ |**vento**; **espírito** |2; 15 |Ver a nota ao v. 2.
+|רַב, רַבְרְבָן |__rab__, __rabrᵉbān__ |**grande**, **maior**; **grandes**, **coisas grandes** |2, 20; 3, 7, 8, 11, 17, 20 |Liga as "feras grandes" (v. 3) às "coisas grandes" que o chifre fala (vv. 8, 11, 20).
+|שְׁנָא |__šᵉnāʾ__ |**ser diferente**; causativo: **mudar** |3, 7, 19, 23, 24, 25, 28 |Ver <<trad-dn7-graus,Os graus do verbo>>.
+|סְלֵק |__sᵉlēq__ |**subir** |3, 8, 20 |
+|אֱנָשׁ |__ʾĕnāš__ |**homem** |4, 8, 13 |"Como um homem" (v. 4); "como um filho de homem" (v. 13).
+|בַּר |__bar__ |**filho** |13 |Ver o Esclarecimento ao v. 13.
+|יְהַב |__yᵉhab__ |**dar**; passivo: **ser dado** |4, 6, 11, 12, 14, 22, 25, 27 |O refrão "foi dado".
+|שָׁלְטָן |__šolṭān__ |**domínio** |6, 12, 14, 26, 27 |
+|מַלְכוּ |__malkû__ |**reino** |14, 18, 22, 23, 24, 27 |
+|מֶלֶךְ |__melek__ |**rei** |1, 17, 24 |V. 17 "reis"; v. 23 "reino".
+|אָכַל, דְּקַק, רְפַס, דּוּשׁ |__ʾăkal__, __dᵉqaq__, __rᵉpas__, __dûš__ |**devorar**, **esmigalhar**, **pisotear**, **trilhar** |5, 7, 19, 23 |"Esmigalhar" é o verbo da pedra e do quarto reino em Dn 2 (2:34, 40, 44, 45).
+|שְׁאָר |__šᵉʾār__ |**resto** |7, 12, 19 |"O resto ela pisoteava" (vv. 7, 19); "o resto das feras" (v. 12).
+|דְּחִיל, יַתִּיר, תַּקִּיף |__dᵉḥîl__, __yattîr__, __taqqîp̄__ |**temível**, **extraordinário**, **forte** |7, 19 |As palavras da estátua e do quarto reino de Dn 2 (2:31, 40). Ver o Esclarecimento ao v. 7.
+|פַּרְזֶל, נְחָשׁ |__parzel__, __nᵉḥāš__ |**ferro**, **bronze** |7, 19 |Os metais da estátua (2:32–45).
+|קֶרֶן |__qeren__ |**chifre** |7, 8, 11, 20, 21, 24 |Feminino em aramaico.
+|עֲקַר |__ʿăqar__ |**desarraigar** |8 |Como o hebraico de 11:4, "desarraigado".
+|נְפַל |__nᵉp̄al__ |**cair** |20 |Como o hebraico __nāp̄al__ em Dn 11.
+|שְׁפַל |__šᵉp̄al__ |causativo: **rebaixar** |24 |Cf. 4:37 [aram. 4:34]; 5:19, 22. Par de "exaltar" (5:19).
+|עַתִּיק יוֹמִין |__ʿattîq yômîn__ |**antigo de dias**; com artigo: **o antigo dos dias** |9, 13, 22 |
+|יְתִב |__yᵉtib__ |**assentar-se** |9, 10, 26 |
+|דִּין |__dîn__ |**juízo** |10, 22, 26 |O tribunal e a sentença.
+|שְׁמַשׁ |__šᵉmaš__ |**ministrar** |10 |Distinto de __pᵉlaḥ__, "servir".
+|פְּלַח |__pᵉlaḥ__ |**servir** |14, 27 |Em todas as outras ocorrências do livro, quem recebe esse serviço é um deus.
+|עֲדָא |__ʿădāʾ__ |**passar**; causativo: **remover** |12, 14, 26 |Cf. 2:21.
+|אֲבַד, שְׁמַד |__ʾăbad__, __šᵉmad__ |**destruir**, **exterminar** |11, 26 |__šmd__ como o hebraico de 11:44, "exterminar".
+|חֲבַל |__ḥăbal__ |**arruinar** |14 |Cf. 2:44; 6:26 [aram. 6:27].
+|זְמַן |__zᵉman__ |**prazo** |12, 22, 25 |Distinto de __ʿiddān__. Cf. o hebraico __môʿēd__, "prazo marcado" (Dn 11–12).
+|עִדָּן |__ʿiddān__ |**tempo** |12, 25 |"Sete tempos" (4:16, 23, 25, 32 [aram. 4:13, 20, 22, 29]).
+|עָלַם |__ʿālam__ |**eternidade** |14, 18, 27 |"Domínio de eternidade", "reino de eternidade".
+|קַדִּישִׁין |__qaddîšîn__ |**santos** |18, 21, 22, 25, 27 |Ver o Esclarecimento ao v. 18.
+|עֶלְיוֹנִין, עִלָּי |__ʿelyônîn__, __ʿillāy__ |**o Altíssimo** |18, 22, 25, 27; 25 |Duas palavras para o mesmo título. Ver o Esclarecimento ao v. 18.
+|יְקָר, רְבוּ |__yᵉqār__, __rᵉbû__ |**honra**, **grandeza** |14; 27 |Cf. 5:18.
+|קְרֵב |__qᵉrēb__ |**aproximar-se**; causativo: **fazer aproximar-se** |13, 16 |
+|אֲתָה, מְטָא |__ʾătâ__, __mᵉṭāʾ__ |**vir**, **chegar** |13, 22 |O v. 22 retoma os dois verbos do v. 13.
+|יַצִּיב |__yaṣṣîb__ |**o certo**; verbo: **certificar-se** |16, 19 |
+|פְּשַׁר |__pᵉšar__ |**interpretação** |16 |A palavra de Dn 2, 4 e 5.
+|זִיו |__zîw__ |**brilho** |28 |O brilho da estátua (2:31) e do rosto (5:6, 9, 10).
+|===
+
+[[trad-dn7-texto]]
+=== O Texto de Daniel 7
+
+[[trad-dn7-v1]]
+[discrete]
+==== 7:1
+
+[.trad-voz]
+__Quem fala:__ Narrador, em terceira pessoa.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:1}}
+
+|TB (1917)
+|{{TB:1}}
+
+|Tradução
+|[.trad-nossa]
+**No ano primeiro de Belsazar, rei da Babilônia, Daniel viu um sonho e visões da sua cabeça sobre o seu leito. Então escreveu o sonho ⸢e⸣ disse a cabeça das palavras.**
+
+|Notas
+|
+. בִּשְׁנַת חֲדָה, "no ano um": o aramaico usa o cardinal. É a construção de 11:1 em hebraico (בִּשְׁנַת אַחַת, "no ano primeiro") e de 10:1 ("no ano terceiro").
+. חֵלֶם חֲזָה, "viu um sonho": o verbo é "ver", o da fórmula "eu estava vendo" (v. 2). A TB tem "teve um sonho", o que apaga o primeiro elo da cadeia.
+. "Visões da sua cabeça" é expressão de 2:28 e 4:5, 10, 13 (aram. 4:2, 7, 10): o que se vê de olhos fechados, no leito.
+. רֵאשׁ מִלִּין, "a cabeça das palavras": ver o Esclarecimento.
+. Não há conjunção entre "escreveu" e "disse"; daí ⸢e⸣.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: A cabeça e o fim das palavras
+****
+רֵאשׁ (__rēʾš__) é "cabeça", e o versículo usa a palavra duas vezes: "visões da sua **cabeça**" e "disse a **cabeça** das palavras". Na segunda, o sentido é figurado, e há duas leituras:
+
+* **"o essencial, a suma"**: Daniel escreveu o sonho e relatou os seus pontos principais. Assim a TB: "a soma das coisas";
+* **"o princípio"**: Daniel começou a narrar. O que segue apoia essa leitura: no versículo seguinte começa a narrativa em primeira pessoa.
+
+O capítulo fecha com a palavra oposta: "Até aqui **o fim** da palavra" (7:28). "Cabeça" e "fim" emolduram o relato. Por isso conservamos "cabeça", que em português também designa "o principal" e "o começo" (cabeça de lista, cabeça de capítulo), e deixamos as duas leituras abertas.
+****
+
+[[trad-dn7-v2]]
+[discrete]
+==== 7:2
+
+[.trad-voz]
+__Quem fala:__ Daniel, em primeira pessoa.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:2}}
+
+|TB (1917)
+|{{TB:2}}
+
+|Tradução
+|[.trad-nossa]
+**Daniel pronunciou-se e disse: Eu estava vendo, na minha visão, durante a noite; e eis os quatro ventos dos céus agitando o grande mar.**
+
+|Notas
+|
+. עָנֵה … וְאָמַר, literalmente "respondendo… e disse", é a fórmula com que o aramaico de Daniel abre uma fala. Ocorre 30 vezes em Dn 2–7, e esta é a última. O verbo __ʿănâ__ designa o tomar a vez de falar diante de uma situação, haja ou não pergunta. Aqui não há pergunta alguma, e a fórmula marca a passagem da voz do narrador (v. 1) para a de Daniel. "Respondeu" acrescentaria em português uma pergunta que o texto não tem; "tomou a palavra" criaria um eco falso com "palavra" (__millâ__, vv. 1 e 28). Daí "pronunciou-se", em todas as ocorrências da fórmula.
+. חָזֵה הֲוֵית, "eu estava vendo": a fórmula da visão (ver <<trad-dn7-tempos,Tempos e aspectos>>). A TB a reduz a "vi".
+. עִם־לֵילְיָא, literalmente "com a noite", isto é, "durante a noite".
+. "Os quatro ventos dos céus" é a expressão de 8:8 e 11:4 em hebraico. Mantemos "céus" no plural, como lá; a TB tem "do céu".
+. מְגִיחָן, particípio causativo de __gîaḥ__, "agitar, fazer irromper". O mar é o objeto: os ventos agitam o mar. A TB tem "irrompiam sobre".
+. רוּחַ é "vento" e também "espírito": no v. 15, "angustiou-se o meu **espírito**". O português não tem uma palavra para os dois sentidos; a nota registra o eco.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: O grande mar
+****
+יַמָּא רַבָּא, "o grande mar", só aparece aqui e no v. 3 em todo o aramaico de Daniel. Em hebraico, "o Mar Grande" é o nome do Mediterrâneo (Nm 34:6–7; Js 1:4; Ez 47:10). Mas a cena não tem costa nem lugar: os quatro ventos de todos os quadrantes convergem sobre um único mar, de onde sobem as feras. Por isso muitos leem nele também o mar das origens, o abismo de Gn 1:2 e de Is 27:1, de onde vêm os monstros. O texto não decide entre o mar da geografia e o mar dos símbolos, e "o grande mar" deixa as duas leituras abertas. O v. 17 dirá que as feras são reis que "se erguerão° da **terra**".
+****
+
+[[trad-dn7-v3]]
+[discrete]
+==== 7:3
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:3}}
+
+|TB (1917)
+|{{TB:3}}
+
+|Tradução
+|[.trad-nossa]
+**E quatro feras grandes subindo do mar, diferentes uma da outra.**
+
+|Notas
+|
+. A frase continua o "e eis" do v. 2, e os dois verbos são particípios: "subindo", "diferentes".
+. חֵיוָה, **fera**, e não "animal". A palavra designa o ser vivo selvagem; é feminina, e todos os pronomes que se referem às feras são femininos ("as suas asas", "foi levantada", v. 4). "Fera" conserva o conceito e o gênero; é também a palavra de Dn 4 ("coração de fera", 4:16 [aram. 4:13]).
+. רַבְרְבָן, "grandes", é a palavra das "coisas grandes" que o chifre fala (vv. 8, 11, 20).
+. שָׁנְיָן, "diferentes", é da raiz de "mudar" no v. 25 ("mudar os prazos e a lei").
+|===
+
+[[trad-dn7-v4]]
+[discrete]
+==== 7:4
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:4}}
+
+|TB (1917)
+|{{TB:4}}
+
+|Tradução
+|[.trad-nossa]
+**A primeira, como um leão, e asas de águia ⸢eram⸣ dela. Eu estava vendo, até que lhe foram arrancadas as asas, e foi levantada da terra, e sobre dois pés, como um homem, foi posta de pé°, e um coração de homem lhe foi dado.**
+
+|Notas
+|
+. "A primeira" (קַדְמָיְתָא) é feminino: a primeira **fera**. "Leão" (אַרְיֵה) é masculino, mas os pronomes que seguem são femininos, porque se referem à fera. A TB passa tudo ao masculino ("o primeiro", "ele foi levantado").
+. נְשַׁר, "águia" (talvez o abutre-grifo, que a palavra também designa). Só aparece aqui e em 4:33 [aram. 4:30].
+. מְּרִיטוּ, "foram arrancadas": o verbo é o de arrancar penas ou cabelos (cf. Ed 9:3; Ne 13:25, em hebraico).
+. Quatro passivos sem agente: "foram arrancadas", "foi levantada", "foi posta de pé°", "foi dado" (ver <<trad-dn7-passivos,Passivos sem agente>>). O último, "foi dado" (יְהִיב), é o refrão do capítulo.
+. הֳקִימַת, "foi posta de pé°", é o causativo passivo de __qûm__, o verbo-eixo (ver <<trad-dn7-qum,O verbo-eixo>>).
+. רַגְלַיִן, dual: "dois pés".
+. כֶּאֱנָשׁ, "como um homem", e לְבַב אֱנָשׁ, "coração de homem": a palavra é __ʾĕnāš__, a de "como um filho de homem" no v. 13. Ver o Esclarecimento.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: A fera que recebe coração de homem
+****
+O leitor que vem do cap. 4 reconhece neste versículo as palavras do castigo de Nabucodonosor, agora em ordem inversa:
+
+[cols="1,1",options="header"]
+|===
+|Dn 4 |Dn 7:4
+|"o seu coração de homem seja mudado, e **coração de fera lhe seja dado**" (4:16 [aram. 4:13]) |"**coração de homem lhe foi dado**"
+|"o seu cabelo cresceu como ⸢as penas⸣ das **águias**" (4:33 [aram. 4:30]) |"asas de **águia** ⸢eram⸣ dela"
+|"dentre os **homens** foi expulso" (4:33 [aram. 4:30]) |"como um **homem**"
+|"eu, Nabucodonosor, **levantei** os meus olhos aos céus" (4:34 [aram. 4:31]) |"foi **levantada** da terra"
+|===
+
+Duas dessas palavras só ocorrem nestes dois lugares em todo o aramaico do livro: נְשַׁר, "águia", e נְטַל, "levantar". Em Dn 4, o homem recebe coração de fera; aqui, a fera recebe coração de homem.
+
+A palavra __ʾĕnāš__, "homem", volta no v. 8 ("olhos como olhos de homem", no chifre) e no v. 13 ("como um filho de homem"). A primeira fera é posta de pé "como um homem"; no fim da visão, vem "como um filho de homem" com as nuvens dos céus. Por isso a tradução mantém "como um homem" e "coração de homem", em vez de "humano".
+****
+
+[[trad-dn7-v5]]
+[discrete]
+==== 7:5
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:5}}
+
+|TB (1917)
+|{{TB:5}}
+
+|Tradução
+|[.trad-nossa]
+**E eis outra fera, uma segunda, semelhante a um urso; e para um lado foi posta de pé°; e três costelas ⸢havia⸣ na sua boca, entre os seus dentes; e assim lhe diziam: Ergue-te°, devora muita carne.**
+
+|Notas
+|
+. וְלִשְׂטַר־חַד הֳקִמַת, "e para um lado foi posta de pé°": a mesma forma passiva de __qûm__ do v. 4. O sentido da imagem (um lado mais alto que o outro?) é obscuro, e a tradução não o resolve. A TB tem "se levantou sobre um dos seus lados", na voz ativa, que o texto não tem.
+. "Três costelas" (עִלְעִין) entre os dentes: presa já tomada.
+. אָמְרִין לַהּ, "lhe diziam": particípio plural sem sujeito. O texto não diz quem fala (ver <<trad-dn7-passivos,Plurais sem sujeito>>).
+. קוּמִי, "ergue-te°", imperativo feminino de __qûm__, dirigido à fera. "Devora" (אֲכֻלִי) é o verbo da quarta fera nos vv. 7, 19 e 23.
+|===
+
+[[trad-dn7-v6]]
+[discrete]
+==== 7:6
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6}}
+
+|TB (1917)
+|{{TB:6}}
+
+|Tradução
+|[.trad-nossa]
+**Depois disto eu estava vendo, e eis outra, como um leopardo, e dela ⸢eram⸣ quatro asas de ave sobre o seu dorso; e quatro cabeças ⸢eram⸣ da fera, e domínio lhe foi dado.**
+
+|Notas
+|
+. בָּאתַר דְּנָה, "depois disto", abre as aparições da terceira e da quarta fera (vv. 6, 7).
+. עוֹף, "ave", a palavra das "aves dos céus" de 2:38.
+. רֵאשִׁין, "cabeças": a palavra de 7:1 (ver o Esclarecimento ao <<trad-dn7-v1,v. 1>>).
+. "Domínio lhe foi dado" (שָׁלְטָן יְהִיב לַהּ): primeira ocorrência de __šolṭān__, "domínio", que volta nos vv. 12, 14, 26 e 27, sempre como coisa dada ou removida.
+|===
+
+[[trad-dn7-v7]]
+[discrete]
+==== 7:7
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:7}}
+
+|TB (1917)
+|{{TB:7}}
+
+|Tradução
+|[.trad-nossa]
+**Depois disto eu estava vendo, nas visões da noite, e eis uma quarta fera, temível, e aterradora, e forte extraordinariamente; e dentes de ferro ⸢eram⸣ dela, grandes; devorando e esmigalhando, e o resto pisoteando com os seus pés; e ela ⸢era⸣ diferente de todas as feras que ⸢foram⸣ diante dela; e dez chifres ⸢eram⸣ dela.**
+
+|Notas
+|
+. Os adjetivos e os verbos da quarta fera repetem os da estátua e do quarto reino de Dn 2. Ver o Esclarecimento.
+. אֵימְתָנִי, "aterradora", só aparece aqui no Antigo Testamento.
+. אָכְלָה וּמַדֱּקָה … רָפְסָה, "devorando e esmigalhando… pisoteando": três particípios. "Esmigalhar" (__dᵉqaq__) é o verbo da pedra e do quarto reino em Dn 2.
+. וּשְׁאָרָא, "o resto": a palavra do v. 12, "o resto das feras".
+. מְשַׁנְּיָה, "diferente", é um particípio passivo, "tornada diferente". A raiz é a do v. 3 (ver <<trad-dn7-graus,Os graus do verbo>>).
+. דִּי קָדָמַיהּ, "que ⸢foram⸣ diante dela": __qŏdām__ é "diante" no espaço e no tempo. A TB lê o tempo, "que o precediam". O português "diante" conserva os dois sentidos.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: A quarta fera e a estátua de Daniel 2
+****
+O leitor que vem do cap. 2 reconhece na quarta fera as palavras da estátua e do quarto reino:
+
+[cols="1,1",options="header"]
+|===
+|Dn 2 |Dn 7
+|"o seu brilho ⸢era⸣ **extraordinário**… e o seu aspecto, **temível**" (2:31) |"**temível**… e forte **extraordinariamente**" (v. 7); "**temível extraordinariamente**" (v. 19)
+|"e **um quarto reino será** **forte** como o **ferro**" (2:40) |"**forte**" (v. 7); "**um quarto reino será** na terra" (v. 23)
+|"o ferro **esmigalha**… **esmigalhará**" (2:40); a pedra "**esmigalhou**" (2:34, 45) |"devorando e **esmigalhando**" (vv. 7, 19); "a **esmigalhará**" (v. 23)
+|pernas de **ferro**; ventre e coxas de **bronze** (2:32–33) |dentes de **ferro** (vv. 7, 19); unhas de **bronze** (v. 19)
+|===
+
+A frase do v. 23, "um quarto reino será na terra", reproduz a de 2:40 palavra por palavra no aramaico, mudando só o complemento.
+****
+
+[[trad-dn7-v8]]
+[discrete]
+==== 7:8
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:8}}
+
+|TB (1917)
+|{{TB:8}}
+
+|Tradução
+|[.trad-nossa]
+**Eu estava considerando os chifres, e eis outro chifre, pequeno, subiu entre eles, e três dos chifres primeiros foram desarraigados de diante dele; e eis olhos como olhos de homem neste chifre, e boca falando coisas grandes.**
+
+|Notas
+|
+. מִשְׂתַּכַּל הֲוֵית, "eu estava considerando": forma reflexiva de __śkl__, a raiz dos "entendidos" (__maśkîlîm__) de 11:33, 35 e 12:3, 10, e do "entendimento" de Daniel em 5:11, 12, 14.
+. וַאֲלוּ, "e eis", variante de וַאֲרוּ (vv. 2, 5–7).
+. "Subiu" (סִלְקָת) é perfeito: o chifre surge num momento; as feras estavam "subindo" (v. 3).
+. אֶתְעֲקַרָה, "foram desarraigados", de __ʿăqar__, "arrancar pela raiz"; o hebraico de 11:4 diz do reino de Javã que "será desarraigado". O agente não é dito; "de diante dele" diz só onde. No v. 20, os três "caíram"; no v. 24, o rei "rebaixará" três reis.
+. "Dele": em aramaico, "chifre" é feminino, e o pronome também (ver <<trad-dn7-genero,Gênero e número>>).
+. "Olhos como olhos de homem": __ʾĕnāš__, como nos vv. 4 e 13.
+. "Boca falando coisas grandes" (פֻם מְמַלִּל רַבְרְבָן): particípio; volta nos vv. 11, 20 e, como verbo, no v. 25. Cf. 11:36, em hebraico: "falará coisas espantosas".
+|===
+
+[[trad-dn7-v9]]
+[discrete]
+==== 7:9
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:9}}
+
+|TB (1917)
+|{{TB:9}}
+
+|Tradução
+|[.trad-nossa]
+**Eu estava vendo, até que tronos foram colocados, e um antigo de dias se assentou; a sua veste ⸢era⸣ branca como a neve, e o cabelo da sua cabeça, como lã pura; o seu trono, chamas de fogo; as suas rodas, fogo flamejante.**
+
+|Notas
+|
+. כָרְסָוָן, "tronos", no plural; o texto não diz para quem são os outros.
+. רְמִיו, "foram colocados", é passivo de __rᵉmâ__, "lançar": o verbo dos três jovens "lançados" na fornalha (3:6, 11, 15, 20, 21, 24) e de Daniel "lançado" na cova (6:7, 12, 16, 24 [aram. 6:8, 13, 17, 25]). Aqui o sentido é "pôr, colocar", e a TB tem "foram postos".
+. עַתִּיק יוֹמִין, "um antigo de dias", sem artigo: é a primeira menção. Nos vv. 13 e 22, com artigo: "o antigo dos dias". A TB tem "um que era antigo de dias".
+. יְתִב, "se assentou": o verbo do juízo, que "se assentou" (v. 10) e "se assentará" (v. 26).
+. "Branca como a neve… como lã pura": cf. Is 1:18.
+. גַּלְגִּלּוֹהִי, "as suas rodas": a palavra das rodas do carro do trono em Ez 10:2, 6, 13. O trono tem rodas.
+. "Fogo flamejante" (נוּר דָּלִק) distingue-se da "queima do fogo" do v. 11, que é outra raiz.
+|===
+
+[[trad-dn7-v10]]
+[discrete]
+==== 7:10
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:10}}
+
+|TB (1917)
+|{{TB:10}}
+
+|Tradução
+|[.trad-nossa]
+**Um rio de fogo corria e saía de diante dele; mil milhares o ministravam, e miríade de miríades diante dele estavam de pé°; o juízo se assentou, e livros foram abertos.**
+
+|Notas
+|
+. נָגֵד, "corria", só aparece aqui.
+. יְשַׁמְּשׁוּנֵּהּ, "o ministravam", e יְקוּמוּן, "estavam de pé°": imperfeitos que descrevem o que durava na cena (ver <<trad-dn7-tempos,Tempos e aspectos>>).
+. "Ministrar" (__šᵉmaš__) é o serviço de quem assiste; distingue-se de "servir" (__pᵉlaḥ__), dos vv. 14 e 27.
+. "Miríade de miríades": __ribbô__ é dez mil.
+. "Os que estavam de pé°" voltam no v. 16: é um deles que interpreta a visão.
+. דִּינָא יְתִב, "o juízo se assentou": __dîn__ é ao mesmo tempo o tribunal e a sentença. "Juízo" tem em português os dois sentidos, e a tradução o mantém nos vv. 22 e 26.
+. "Livros foram abertos": passivo sem agente.
+|===
+
+[[trad-dn7-v11]]
+[discrete]
+==== 7:11
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:11}}
+
+|TB (1917)
+|{{TB:11}}
+
+|Tradução
+|[.trad-nossa]
+**Eu estava vendo então, por causa da voz das palavras grandes que o chifre falava; eu estava vendo até que a fera foi morta, e o seu corpo foi destruído, e ela foi dada à queima do fogo.**
+
+|Notas
+|
+. בֵּאדַיִן, "então", a palavra de 7:1. Pode ligar-se a "eu estava vendo" ou à "voz" que segue.
+. מִן־קָל, "por causa da voz": __min__ é causal ("por causa de") ou de ponto de partida ("desde"). Daniel continua olhando por causa da voz do chifre, ou a partir dela.
+. "Palavras grandes": __rabrᵉbān__, como "coisas grandes" (v. 8).
+. קְטִילַת, "foi morta"; וְהוּבַד, "foi destruído": passivos sem agente. "Destruir" (__ʾăbad__) volta no v. 26.
+. גִּשְׁמַהּ, "o seu corpo": a palavra dos corpos dos três jovens, sobre os quais o fogo da fornalha "não teve poder" (3:27–28), e do corpo de Nabucodonosor molhado pelo orvalho (4:33 [aram. 4:30]).
+. לִיקֵדַת אֶשָּׁא, "à queima do fogo": a raiz __yqd__, "arder", é a da "fornalha de fogo ardente" de Dn 3 (3:6, 11, 15, 17, 20, 21, 23, 26). Em Dn 3, os corpos dados ao fogo saem dele intactos; aqui, o corpo da fera "foi dado" ao fogo.
+|===
+
+[[trad-dn7-v12]]
+[discrete]
+==== 7:12
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:12}}
+
+|TB (1917)
+|{{TB:12}}
+
+|Tradução
+|[.trad-nossa]
+**E o resto das feras: removeram o seu domínio, e prolongamento em vida lhes foi dado até um prazo e um tempo.**
+
+|Notas
+|
+. "O resto" (שְׁאָר, __šᵉʾār__) tem dois usos no aramaico bíblico. É "os demais" de um grupo, tirado um membro já nomeado: "o resto dos sábios de Babel" (2:18), "o resto das nações" (Ed 4:10). E é a sobra de um todo, o que fica depois que algo foi tirado ou consumido: "o resto ela pisoteava" (vv. 7, 19), o que a fera não devorou; "o resto da prata e do ouro" (Ed 7:18), o que sobra depois dos gastos ordenados. Em hebraico, com o nome de um povo, é o que sobrevive de uma nação depois da queda: o reino cessa de Damasco, e fica "o resto de Arã" (Is 17:3).
+. Aqui cabem os dois usos: "as demais feras", as três que não são a quarta; ou "o que restou das feras", o que delas sobrevive depois de perderem o domínio. Com um plural, como aqui, os outros casos do aramaico bíblico são do primeiro uso (2:18; Ed 4:9, 10, 17; 6:16). Mas o próprio verso descreve uma sobra: o domínio é removido, a vida é prolongada. "O resto" deixa as duas leituras abertas e conserva o eco dos vv. 7 e 19. A TB tem "os outros animais", que fica só com a primeira.
+. הֶעְדִּיו, "removeram": plural sem sujeito, como "lhe diziam" (v. 5). É o causativo de __ʿădāʾ__, "passar": o domínio de que o v. 14 diz que "não passará". A TB tem "foi-lhes tirado". O perfeito diz que a remoção aconteceu, não quando: o texto não diz se ela vem antes ou depois da morte da quarta fera (v. 11), que o verso segue na narração.
+. אַרְכָה בְחַיִּין, "prolongamento em vida": __ʾarkâ__ só aparece aqui e em 4:27 [aram. 4:24] ("um prolongamento da tua tranquilidade").
+. עַד־זְמַן וְעִדָּן, "até um prazo e um tempo": as duas palavras de tempo do capítulo. __Zᵉman__ volta nos vv. 22 e 25; __ʿiddān__, no v. 25 (ver o Esclarecimento ao <<trad-dn7-v25,v. 25>>). A TB tem "uma estação e um tempo".
+|===
+
+[[trad-dn7-v13]]
+[discrete]
+==== 7:13
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:13}}
+
+|TB (1917)
+|{{TB:13}}
+
+|Tradução
+|[.trad-nossa]
+**Eu estava vendo nas visões da noite, e eis, com as nuvens dos céus, um como filho de homem estava vindo; e até o antigo dos dias chegou, e diante dele o fizeram aproximar-se.**
+
+|Notas
+|
+. עִם־עֲנָנֵי שְׁמַיָּא, "com as nuvens dos céus": __ʿim__ é "com", "em companhia de", como em "com a noite" (v. 2).
+. כְּבַר אֱנָשׁ, "como um filho de homem": ver o Esclarecimento.
+. אָתֵה הֲוָה, "estava vindo": particípio com o verbo "ser", como a fórmula "eu estava vendo".
+. "O antigo dos dias", com artigo: o do v. 9.
+. מְטָה, "chegou": o verbo do v. 22, "o prazo chegou".
+. הַקְרְבוּהִי, "o fizeram aproximar-se": plural sem sujeito (ver <<trad-dn7-passivos,Plurais sem sujeito>>). É o causativo da raiz do v. 16, "aproximei-me".
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Um como filho de homem
+****
+בַּר (__bar__) é "filho", e em aramaico serve também para dizer a que classe alguém pertence. Daniel usa o idiotismo mais duas vezes:
+
+* em 3:25, o quarto homem na fornalha é "semelhante a um **filho dos deuses**";
+* em 5:31 [aram. 6:1], Dario recebe o reino "**como filho de sessenta e dois anos**", isto é, com essa idade.
+
+"Filho de homem" (__bar ʾĕnāš__) designa, portanto, alguém da classe dos homens, um ser humano. A tradução conserva "filho de homem", que o português bíblico entende assim (Ez 2:1; Sl 8:4), porque a forma preserva duas relações do texto: com o "filho dos deuses" de 3:25 e com o "como um homem" do v. 4.
+
+A partícula "como" (__kᵉ__) é a mesma que descreve as feras: "como um leão" (v. 4), "como um leopardo" (v. 6). As feras sobem do mar (v. 3); este vem "com as nuvens dos céus".
+
+A cena é retomada nos Evangelhos, na resposta de Jesus ao sumo sacerdote: "vereis o Filho do homem… vindo sobre as nuvens do céu" (Mt 26:64; Mc 14:62).
+****
+
+[[trad-dn7-v14]]
+[discrete]
+==== 7:14
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:14}}
+
+|TB (1917)
+|{{TB:14}}
+
+|Tradução
+|[.trad-nossa]
+**E a ele foi dado domínio, e honra, e reino; e todos os povos, nações e línguas a ele servirão; o seu domínio ⸢é⸣ domínio de eternidade, que não passará, e o seu reino, que não será arruinado.**
+
+|Notas
+|
+. "Foi dado": o refrão do capítulo (ver <<trad-dn7-passivos,Passivos sem agente>>).
+. "Povos, nações e línguas" é a fórmula com que os reis de Daniel se dirigem aos seus súditos (3:4, 7; 4:1 [aram. 3:31]; 5:19; 6:25 [aram. 6:26]).
+. יִפְלְחוּן, "servirão": a TB tem "o servissem", com uma finalidade que o texto não tem. Em todas as outras ocorrências do verbo no livro, quem recebe esse serviço é um deus (3:12, 14, 17, 18, 28; 6:16, 20 [aram. 6:17, 21]).
+. "Domínio de eternidade" (שָׁלְטָן עָלַם): __ʿālam__ é "eternidade"; a TB tem "domínio sempiterno". Ver o Esclarecimento.
+. "Não passará" (לָא יֶעְדֵּה): __ʿădāʾ__, o verbo cujo causativo é "removeram" (v. 12) e "removerão" (v. 26).
+. "Não será arruinado" (לָא תִתְחַבַּל): o verbo de 2:44 e 6:26 [aram. 6:27].
+. Depois deste versículo, o Códice de Leningrado abre parágrafo: acaba a visão.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: O domínio que não passa
+****
+O leitor que vem dos caps. 2 a 6 já ouviu as fórmulas deste versículo e do v. 27. Ali, reis e profeta as dizem do Deus de Daniel:
+
+[cols="1,1",options="header"]
+|===
+|Dn 2–6 |Dn 7
+|"o Deus dos céus porá de pé° um reino que para sempre **não será arruinado**" (2:44) |"o seu reino, que **não será arruinado**" (v. 14)
+|"o seu reino ⸢é⸣ **reino de eternidade**" (4:3 [aram. 3:33]) |"o seu reino ⸢é⸣ **reino de eternidade**" (v. 27)
+|"o seu domínio ⸢é⸣ **domínio de eternidade**" (4:34 [aram. 4:31]) |"o seu domínio ⸢é⸣ **domínio de eternidade**" (v. 14)
+|"o seu reino ⸢é⸣ o que **não será arruinado**, e o seu domínio, até o fim" (6:26 [aram. 6:27]) |"o seu reino, que **não será arruinado**" (v. 14)
+|"o Deus Altíssimo **deu** a Nabucodonosor **o reino, e a grandeza, e a honra**, e a majestade" (5:18) |"a ele **foi dado** domínio, e **honra**, e **reino**" (v. 14); "**o reino**… e **a grandeza**… **foi dado** ao povo" (v. 27)
+|===
+
+Nos caps. 2 a 6, essas palavras descrevem o reino de Deus. Em Dn 7, descrevem o que "foi dado" ao que vem como filho de homem (v. 14) e ao povo dos santos do Altíssimo (v. 27).
+****
+
+[[trad-dn7-v15]]
+[discrete]
+==== 7:15
+
+[.trad-voz]
+__Quem fala:__ Daniel.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:15}}
+
+|TB (1917)
+|{{TB:15}}
+
+|Tradução
+|[.trad-nossa]
+**Angustiou-se o meu espírito — eu, Daniel — dentro da bainha, e as visões da minha cabeça me perturbavam.**
+
+|Notas
+|
+. רוּחִי, "o meu espírito": a mesma palavra dos "ventos" do v. 2.
+. בְּגוֹא נִדְנֶה, "dentro da bainha": __nᵉdān__ é a bainha da espada (1Cr 21:27, em hebraico). O corpo é a bainha do espírito. A TB tem "no meio do meu corpo", que dá o sentido e perde a imagem.
+. "Eu, Daniel" é aposto ao "meu" de "o meu espírito".
+. "As visões da minha cabeça me perturbavam" é a frase de Nabucodonosor em 4:5 [aram. 4:2]. O verbo volta no v. 28.
+|===
+
+[[trad-dn7-v16]]
+[discrete]
+==== 7:16
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:16}}
+
+|TB (1917)
+|{{TB:16}}
+
+|Tradução
+|[.trad-nossa]
+**Aproximei-me de um dos que estavam de pé°, e o certo pedi-lhe sobre tudo isto; e ele me disse, e a interpretação das palavras me fazia conhecer:**
+
+|Notas
+|
+. קִרְבֵת, "aproximei-me": a raiz do v. 13, "o fizeram aproximar-se".
+. קָאֲמַיָּא, "os que estavam de pé°": particípio de __qûm__; são os do v. 10.
+. יַצִּיבָא, "o certo", de __yᵉṣab__, "ser firme": o que é seguro e verdadeiro (2:8, 45; 3:24; 6:12 [aram. 6:13]). No v. 19, "certificar-me" é a mesma raiz. A TB tem "a verdade".
+. פְּשַׁר, "interpretação": a palavra de Dn 2, 4 e 5, onde é Daniel quem a dá. Aqui ele a recebe.
+. יְהוֹדְעִנַּנִי, "me fazia conhecer": imperfeito.
+|===
+
+[[trad-dn7-v17]]
+[discrete]
+==== 7:17
+
+[.trad-voz]
+__Quem fala:__ O intérprete, "um dos que estavam de pé°" (v. 16), até 7:18.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:17}}
+
+|TB (1917)
+|{{TB:17}}
+
+|Tradução
+|[.trad-nossa]
+**Estas feras grandes, que ⸢são⸣ quatro: quatro reis se erguerão° da terra.**
+
+|Notas
+|
+. A frase tem sujeito destacado: "estas feras grandes, que ⸢são⸣ quatro", e então a afirmação.
+. "Quatro reis": no v. 23, a quarta fera é "um quarto reino". O texto alterna entre "rei" e "reino".
+. יְקוּמוּן, "se erguerão°": imperfeito de __qûm__ (ver <<trad-dn7-tempos,Tempos e aspectos>>). Os reis de 11:2–3 também "se erguem°".
+. "Da terra" (אַרְעָא): as feras sobem do mar (v. 3), e os reis se erguem da terra. É a palavra de "levantada da terra" (v. 4).
+|===
+
+[[trad-dn7-v18]]
+[discrete]
+==== 7:18
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:18}}
+
+|TB (1917)
+|{{TB:18}}
+
+|Tradução
+|[.trad-nossa]
+**E receberão o reino os santos do Altíssimo, e possuirão o reino até a eternidade, e até a eternidade das eternidades.**
+
+|Notas
+|
+. וִיקַבְּלוּן מַלְכוּתָא, "receberão o reino": a expressão de 5:31 [aram. 6:1], "Dario… recebeu o reino".
+. "Os santos do Altíssimo": ver o Esclarecimento.
+. וְיַחְסְנוּן, "possuirão", tomar posse como de herança; volta no v. 22.
+. "Até a eternidade, e até a eternidade das eternidades": __ʿālam__ três vezes.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Os santos do Altíssimo
+****
+**"Santos"** (קַדִּישִׁין, __qaddîšîn__). Em Dn 4, a palavra designa seres celestes: "um vigia, um santo, descia dos céus" (4:13, 23 [aram. 4:10, 20]); "a sentença ⸢é⸣ por decreto dos vigias, e a decisão, por palavra dos santos" (4:17 [aram. 4:14]); e "os deuses santos" (4:8, 9, 18 [aram. 4:5, 6, 15]; 5:11). Em Dn 7, volta seis vezes (vv. 18, 21, 22, 25, 27), e no v. 27 se fala do "**povo** dos santos do Altíssimo", como em 8:24, em hebraico, do "povo dos santos". "Santos" é a palavra que o português tem para as duas coisas, e a tradução não decide entre elas.
+
+**"O Altíssimo"**. O aramaico de Daniel tem duas palavras:
+
+* עִלָּי (__ʿillāy__), adjetivo aramaico, em "o Deus Altíssimo" (3:26; 4:2 [aram. 3:32]; 5:18, 21) e em "o Altíssimo" (4:17, 24, 25, 32, 34 [aram. 4:14, 21, 22, 29, 31]);
+* עֶלְיוֹנִין (__ʿelyônîn__), o título hebraico __ʿelyôn__, "Altíssimo", com terminação de plural aramaica, só em Dn 7 e só na expressão "santos do Altíssimo" (vv. 18, 22, 25, 27).
+
+O v. 25 usa as duas: "palavras contra o Altíssimo (__ʿillāyāʾ__)… os santos do Altíssimo (__ʿelyônîn__)". O plural de __ʿelyônîn__ é entendido como o de __ʾĕlōhîm__, plural de majestade, e designa o mesmo Altíssimo; já se propôs também ler "os santos das alturas", isto é, dos lugares ou seres mais altos. As duas palavras recebem a mesma tradução, porque nomeiam o mesmo título, e esta nota registra a diferença.
+****
+
+[[trad-dn7-v19]]
+[discrete]
+==== 7:19
+
+[.trad-voz]
+__Quem fala:__ Daniel.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:19}}
+
+|TB (1917)
+|{{TB:19}}
+
+|Tradução
+|[.trad-nossa]
+**Então quis certificar-me acerca da quarta fera, que era diferente de todas elas, temível extraordinariamente: os seus dentes, de ferro, e as suas unhas, de bronze; devorando, esmigalhando, e o resto pisoteando com os seus pés;**
+
+|Notas
+|
+. לְיַצָּבָא, "certificar-me": a raiz de "o certo" (v. 16).
+. "Temível extraordinariamente", "dentes de ferro", "devorando, esmigalhando", "o resto pisoteando": as palavras do v. 7 (ver o Esclarecimento ao <<trad-dn7-v7,v. 7>>).
+. "As suas unhas, de bronze" (טִפְרַיהּ דִּי־נְחָשׁ) não estavam no v. 7. "Unhas" só aparece aqui e em 4:33 [aram. 4:30] (as unhas de Nabucodonosor, "como ⸢as⸣ das aves"). "Bronze" é o metal da estátua (2:32, 35, 39, 45). A TB tem "cobre".
+|===
+
+[[trad-dn7-v20]]
+[discrete]
+==== 7:20
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:20}}
+
+|TB (1917)
+|{{TB:20}}
+
+|Tradução
+|[.trad-nossa]
+**e acerca dos dez chifres que ⸢estavam⸣ na sua cabeça, e do outro que subiu, e diante do qual caíram três — e aquele chifre, olhos ⸢eram⸣ dele, e boca falando coisas grandes, e o seu aspecto ⸢era⸣ maior que o das suas companheiras.**
+
+|Notas
+|
+. בְרֵאשַׁהּ, "na sua cabeça": __rēʾš__ (v. 1).
+. וּנְפַלָה, "caíram": no v. 8, os três "foram desarraigados"; aqui, "caíram". Os dois verbos são distintos e ficam distintos.
+. וְחֶזְוַהּ, "o seu aspecto", é a palavra "visão" (vv. 1, 2, 7, 13, 15), aqui no sentido de aparência. "Maior" traduz __rab__, "grande".
+. חַבְרָתַהּ, "as suas companheiras": os outros chifres, femininos em aramaico. A TB tem "os seus companheiros".
+|===
+
+[[trad-dn7-v21]]
+[discrete]
+==== 7:21
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:21}}
+
+|TB (1917)
+|{{TB:21}}
+
+|Tradução
+|[.trad-nossa]
+**Eu estava vendo, e aquele chifre fazendo guerra com os santos, e prevalecendo sobre eles,**
+
+|Notas
+|
+. עָבְדָה קְרָב … וְיָכְלָה, "fazendo guerra… prevalecendo": particípios.
+. A guerra do chifre contra os santos não aparece na narrativa da visão (vv. 7–14). Daniel a acrescenta ao contar o que viu.
+. "Com os santos" (עִם־קַדִּישִׁין): __ʿim__ indica com quem se combate.
+|===
+
+[[trad-dn7-v22]]
+[discrete]
+==== 7:22
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:22}}
+
+|TB (1917)
+|{{TB:22}}
+
+|Tradução
+|[.trad-nossa]
+**até que veio o antigo dos dias, e o juízo foi dado aos santos do Altíssimo, e o prazo chegou, e os santos possuíram o reino.**
+
+|Notas
+|
+. "Veio" (אֲתָה) e "chegou" (מְטָה) são os dois verbos do v. 13: lá, o como filho de homem "estava vindo" e "chegou" até o antigo dos dias; aqui, o antigo dos dias "veio", e "o prazo chegou".
+. וְדִינָא יְהִב לְקַדִּישֵׁי עֶלְיוֹנִין, "o juízo foi dado aos santos do Altíssimo": a sentença dada em favor deles, ou o poder de julgar dado a eles. "Foi dado aos santos" conserva as duas leituras.
+. וְזִמְנָא, "o prazo": __zᵉman__ (vv. 12, 25).
+. הֶחֱסִנוּ, "possuíram": o verbo do v. 18.
+|===
+
+[[trad-dn7-v23]]
+[discrete]
+==== 7:23
+
+[.trad-voz]
+__Quem fala:__ Daniel, e, depois de "Assim disse", o intérprete, até 7:27.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:23}}
+
+|TB (1917)
+|{{TB:23}}
+
+|Tradução
+|[.trad-nossa]
+**Assim disse: A quarta fera — um quarto reino será na terra, que será diferente de todos os reinos; e devorará toda a terra, e a trilhará, e a esmigalhará.**
+
+|Notas
+|
+. "A quarta fera —": sujeito destacado, como no v. 17. Ali as feras são "reis"; aqui, a quarta fera é "um quarto reino".
+. "Um quarto reino será" reproduz 2:40 (ver o Esclarecimento ao <<trad-dn7-v7,v. 7>>).
+. "Terra" (אַרְעָא) duas vezes: o reino é "na terra" e devora "toda a terra".
+. וּתְדוּשִׁנַּהּ, "a trilhará": __dûš__ é pisar o grão na eira para debulhá-lo. Distingue-se de "pisotear" (__rᵉpas__, vv. 7, 19). A TB tem "a pisará aos pés".
+|===
+
+[[trad-dn7-v24]]
+[discrete]
+==== 7:24
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:24}}
+
+|TB (1917)
+|{{TB:24}}
+
+|Tradução
+|[.trad-nossa]
+**E os dez chifres: dele, do reino, dez reis se erguerão°; e outro se erguerá° depois deles, e ele será diferente dos primeiros, e três reis rebaixará.**
+
+|Notas
+|
+. מִנַּהּ מַלְכוּתָה, "dele, do reino": o pronome é retomado pelo nome. Em aramaico, os dois são femininos.
+. Duas formas de __qûm__: "se erguerão°", "se erguerá°".
+. "Outro" (אָחֳרָן) é aqui masculino: um rei. No v. 8, "outro chifre", feminino.
+. "Diferente": a raiz dos vv. 3, 7, 19 e 23. A quarta fera é "diferente" das outras; este rei é "diferente dos primeiros".
+. וּתְלָתָה מַלְכִין יְהַשְׁפִּל, "e três reis rebaixará": o objeto vem antes do verbo, e o sujeito é o "ele" da frase anterior. O verbo está no singular e na forma causativa ativa; o aramaico tem também a causativa passiva ("foi posta de pé°", v. 4; "foi deposto", 5:20), que o texto não usa aqui.
+. "Rebaixar" é o causativo de __šᵉp̄al__, "ser baixo": tornar baixo. O verbo diz que o sujeito é a causa do rebaixamento, não por que meio o causa. Em 5:19, Nabucodonosor "a quem queria exaltava, e a quem queria rebaixava": por sua vontade de rei. Em 4:37 [aram. 4:34], Deus "pode rebaixar os que andam na soberba"; em 5:22, Belsazar "não rebaixou o seu coração". A TB tem "abaterá", que em português sugere o golpe; "rebaixar" mantém aberto o meio.
+. A visão não diz quem desarraiga os três chifres nem como: eles "foram desarraigados de diante dele" (v. 8) e "caíram" diante dele (v. 20). A interpretação dá ao rei o papel de causa, sem dizer o meio.
+|===
+
+[[trad-dn7-v25]]
+[discrete]
+==== 7:25
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:25}}
+
+|TB (1917)
+|{{TB:25}}
+
+|Tradução
+|[.trad-nossa]
+**E palavras contra o Altíssimo falará, e os santos do Altíssimo desgastará; e intentará mudar os prazos e a lei; e serão dados na sua mão até um tempo, e tempos, e metade de um tempo.**
+
+|Notas
+|
+. לְצַד, "contra", literalmente "para o lado de" (cf. 6:4 [aram. 6:5], "da parte do reino").
+. "O Altíssimo… o Altíssimo": duas palavras diferentes no aramaico (ver o Esclarecimento ao <<trad-dn7-v18,v. 18>>).
+. יְבַלֵּא, "desgastará": o verbo de gastar uma roupa pelo uso. A TB tem "consumirá".
+. וְיִסְבַּר, "intentará": pensar em, propor-se.
+. "Mudar os prazos e a lei": ver o Esclarecimento.
+. וְדָת, "e a lei": __dāt__ é "a lei dos medos e dos persas" (6:8, 12, 15 [aram. 6:9, 13, 16]) e também "a lei do seu Deus" (6:5 [aram. 6:6]).
+. וְיִתְיַהֲבוּן בִּידֵהּ, "e serão dados na sua mão": o refrão "dar". O sujeito não é dito: pode ser "os santos" ou "os prazos e a lei". O português "serão dados" concorda com os dois.
+. "Na sua mão": "mão" é poder. Em 12:7, em hebraico, o fim vem "quando se consumar o despedaçar do poder (literalmente 'da mão') do povo santo".
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Mudar os prazos; um tempo, tempos e metade de um tempo
+****
+**Mudar os prazos.** Em 2:21, Daniel bendiz a Deus com estas palavras: "e ele **muda** os **tempos** e os **prazos**, **remove** reis e **põe de pé°** reis". Quatro palavras-chave de Dn 7 estão nesse versículo: "mudar" (__šᵉnāʾ__, v. 25), "tempo" (__ʿiddān__, vv. 12, 25), "prazo" (__zᵉman__, vv. 12, 22, 25), "remover" (__ʿădāʾ__, vv. 12, 26), e ainda "pôr de pé°" (__qûm__). O que em Dn 2 é obra de Deus, o rei do v. 25 "intentará" fazer.
+
+**Um tempo, tempos e metade de um tempo** (עַד־עִדָּן וְעִדָּנִין וּפְלַג עִדָּן). __ʿIddān__ é "tempo" no sentido de período: em Dn 4, "sete tempos passarão sobre ele" (4:16, 23, 25, 32 [aram. 4:13, 20, 22, 29]). A segunda palavra, __ʿiddānîn__, está no plural, e não no dual, a forma que o aramaico usa para os pares, como em "dois pés" (v. 4); a vocalização massorética é de plural. "Metade" é __pᵉlag__.
+
+Em 12:7, em hebraico, o homem vestido de linhos jura que o fim será "para um prazo marcado, prazos marcados e metade". A estrutura é a mesma; a palavra é outra (__môʿēd__, "prazo marcado"), e a tradução as mantém distintas.
+****
+
+[[trad-dn7-v26]]
+[discrete]
+==== 7:26
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:26}}
+
+|TB (1917)
+|{{TB:26}}
+
+|Tradução
+|[.trad-nossa]
+**E o juízo se assentará, e o seu domínio removerão, para exterminar e para destruir até o fim.**
+
+|Notas
+|
+. "O juízo se assentará": o verbo do v. 10.
+. יְהַעְדּוֹן, "removerão": plural sem sujeito, como no v. 12.
+. לְהַשְׁמָדָה וּלְהוֹבָדָה, "para exterminar e para destruir": os dois infinitivos não têm objeto expresso. A TB supre "para o consumir e destruir". "Exterminar" (__šᵉmad__) é a raiz de 11:44, em hebraico; "destruir" (__ʾăbad__) é o verbo do corpo da fera (v. 11).
+. עַד־סוֹפָא, "até o fim": __sôp̄__, a palavra de 7:28. Em 6:26 [aram. 6:27], o domínio de Deus dura "até o fim".
+|===
+
+[[trad-dn7-v27]]
+[discrete]
+==== 7:27
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:27}}
+
+|TB (1917)
+|{{TB:27}}
+
+|Tradução
+|[.trad-nossa]
+**E o reino, e o domínio, e a grandeza dos reinos debaixo de todos os céus foi dado ao povo dos santos do Altíssimo; o seu reino ⸢é⸣ reino de eternidade, e todos os domínios a ele servirão e obedecerão.**
+
+|Notas
+|
+. יְהִיבַת, "foi dado": singular, concordando com o primeiro dos três sujeitos. A TB tem "serão dados", no futuro; o aramaico tem o perfeito, como "foi dado" no v. 22: o que se anuncia é dado como feito.
+. "A grandeza" (רְבוּתָא) é a de Nabucodonosor (4:22, 36 [aram. 4:19, 33]; 5:18, 19).
+. "O povo dos santos do Altíssimo": ver o Esclarecimento ao <<trad-dn7-v18,v. 18>>.
+. "O seu reino… a ele": ver o Esclarecimento.
+. "Servirão" (__pᵉlaḥ__): o verbo do v. 14. וְיִשְׁתַּמְּעוּן, "obedecerão", literalmente "far-se-ão ouvintes".
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: De quem é o reino de eternidade?
+****
+"O seu reino" (מַלְכוּתֵהּ) e "a ele" (לֵהּ) são pronomes masculinos singulares. Há dois antecedentes possíveis na própria frase:
+
+* **"o povo"** (עַם), masculino singular: o reino de eternidade é o do povo, e a ele os domínios servirão;
+* **"o Altíssimo"** (__ʿelyônîn__): o reino é o do Altíssimo, e a ele os domínios servirão.
+
+O português "o seu reino… a ele" admite os dois antecedentes, como o aramaico, e a tradução o mantém. O v. 14 diz o mesmo do que vem como filho de homem: "o seu reino… a ele servirão". E Dn 4:3 [aram. 3:33] diz o mesmo de Deus: "o seu reino ⸢é⸣ reino de eternidade" (ver o Esclarecimento ao <<trad-dn7-v14,v. 14>>).
+****
+
+[[trad-dn7-v28]]
+[discrete]
+==== 7:28
+
+[.trad-voz]
+__Quem fala:__ Daniel. A primeira frase, "Até aqui o fim da palavra", pode ser também a do narrador de 7:1.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:28}}
+
+|TB (1917)
+|{{TB:28}}
+
+|Tradução
+|[.trad-nossa]
+**Até aqui, o fim da palavra. Eu, Daniel — muito os meus pensamentos me perturbavam, e o meu brilho se mudou em mim; e a palavra no meu coração guardei.**
+
+|Notas
+|
+. סוֹפָא דִי־מִלְּתָא, "o fim da palavra", fecha o que "a cabeça das palavras" abriu (v. 1; ver o Esclarecimento ao <<trad-dn7-v1,v. 1>>). A TB tem "o fim do assunto".
+. "Eu, Daniel —": sujeito destacado, e a frase muda de construção.
+. רַעְיוֹנַי, "os meus pensamentos": a palavra dos pensamentos de Nabucodonosor (2:29, 30) e de Belsazar (5:6, 10).
+. וְזִיוַי יִשְׁתַּנּוֹן עֲלַי, "e o meu brilho se mudou em mim": é a frase de Belsazar diante da escrita na parede (5:6, 9, 10). __Zîw__ é o brilho do rosto, e também o da estátua (2:31). O verbo é a raiz de "diferente" e "mudar" (vv. 3, 25). A TB tem "o meu semblante se me mudou". Em hebraico, 10:8 diz o mesmo com outra palavra: "o meu esplendor se transformou em mim em ruína".
+. "A palavra no meu coração guardei": __millâ__, como no começo do versículo.
+. Aqui termina o aramaico do livro. O cap. 8 volta ao hebraico.
+|===

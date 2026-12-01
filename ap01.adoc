@@ -1,0 +1,747 @@
+[[tsa-ap1]]
+== Apocalipse 1
+
+[[trad-ap1-divisao]]
+=== A Divisão do Texto e as Vozes
+
+O capítulo tem três partes:
+
+. **1:1–3**, o prólogo: o título da obra e a primeira bem-aventurança;
+. **1:4–8**, a saudação às sete igrejas:
+.. 1:4–5a, de quem vêm a graça e a paz;
+.. 1:5b–6, um louvor;
+.. 1:7, um anúncio;
+.. 1:8, uma fala de Deus;
+. **1:9–20**, a primeira visão:
+.. 1:9–11, o lugar, o dia e a ordem de escrever;
+.. 1:12–16, o que João vê;
+.. 1:17–20, o que lhe é dito.
+
+O prólogo fala de João em terceira pessoa (vv. 1–2), e o texto não diz de quem é a voz. Em 1:4 o próprio João passa a falar, como quem escreve uma carta, e em 1:9 começa a narrar em primeira pessoa: "Eu, João". O v. 7 não tem voz identificada. O v. 8 é a primeira fala de Deus no livro, em primeira pessoa: "diz o Senhor Deus". Dentro da visão falam a voz que João ouve atrás de si (v. 11) e aquele que ele vê (vv. 17–20). O texto não dá nome a nenhum dos dois, nem diz se a voz é a daquele que ele vê.
+
+[[trad-ap1-estruturas]]
+=== O Grego de Apocalipse 1
+
+[[trad-ap1-tempos]]
+==== Tempos e aspectos
+
+Sobre os aspectos do verbo grego, ver <<trad-ap13-tempos,Tempos e aspectos>> de Apocalipse 13. Em Apocalipse 1:
+
+* **O prólogo narra no aoristo:** "deu", "significou", "testemunhou", "viu" (vv. 1–2).
+* **No louvor, o presente e o aoristo lado a lado:** "ao que nos ama", particípio presente, e "nos desatou", particípio aoristo; depois, "fez", indicativo aoristo (vv. 5–6). O amar é apresentado em curso; o desatar e o fazer, como fatos acabados. A tradução conserva a diferença.
+* **No anúncio do v. 7, um presente e dois futuros:** "vem"; "verá", "lamentar-se-ão". A vinda é apresentada em curso; o ver e o lamentar, como o que ainda virá.
+* **O título de Deus** (vv. 4, 8) junta um particípio presente ("o que é"), um imperfeito ("o que era") e outro particípio presente ("o que vem"). Ver o Esclarecimento ao v. 4.
+* **Na visão, os particípios perfeitos descrevem estados:** "vestido", "cingido" (v. 13), "afogueada" (v. 15).
+* **No v. 18,** "estive morto", aoristo, e "estou vivendo", presente: a morte, como fato passado; a vida, como estado que dura.
+
+[[trad-ap1-passivos]]
+==== Sujeitos e objetos não expressos
+
+* **v. 1,** "e significou": o sujeito pode ser Deus ou Jesus Cristo, os dois nomeados antes. "Enviando por meio do seu anjo": o texto não diz o que foi enviado.
+* **v. 7,** "eis que vem": o sujeito não é nomeado. O último nomeado é aquele a quem se dá glória no v. 6, que é Jesus Cristo (v. 5).
+* **v. 11,** "o que vês, escreve… e manda": o objeto dos dois verbos é "o que vês", e o texto não o repete.
+* **vv. 11–13,** a voz e a figura: João ouve uma voz, volta-se "para ver a voz" e vê "semelhante a filho de homem". O texto não nomeia a figura em todo o capítulo; ela se apresenta pelo que diz de si (vv. 17–18).
+
+A tradução não supre o sujeito, nem o objeto, nem o nome.
+
+[[trad-ap1-genero]]
+==== Gênero e número
+
+* **"O que lê"**, no singular, e **"os que ouvem"**, no plural (v. 3): um lê em voz alta, os demais ouvem. Um só artigo rege "os que ouvem" e "guardam": são os mesmos.
+* **"O Deus e Pai dele"** (v. 6): um só artigo para os dois nomes.
+* **"Na tribulação, e reino, e perseverança"** (v. 9): um só artigo para as três palavras.
+* **"Afogueada"** (v. 15): o particípio é feminino e concorda com "fornalha" no gênero, mas não no caso (ver <<trad-ap1-gramatica,Construções que infringem a gramática>>).
+
+[[trad-ap1-gramatica]]
+==== Construções que infringem a gramática
+
+Segundo a regra exposta em <<tsa-ap-lingua,O grego do Apocalipse>>:
+
+* **v. 4,** "da parte de o que é, e o que era, e o que vem": a preposição pede o genitivo, e o título está no nominativo; "o era" dá artigo a um verbo pessoal. A infração produz sentido: o título não se declina, como um nome que não se altera. A tradução deixa "de o" sem contração, para mostrá-lo.
+* **v. 5,** "de Jesus Cristo, a testemunha fiel, o primogênito dos mortos e o governante dos reis da terra": os três títulos estão no nominativo, depois de um genitivo. É a mesma infração do v. 4, e o português não tem como mostrá-la. A nota a registra.
+* **vv. 5–6,** "ao que nos ama, e nos desatou… e fez-nos reino": depois de dois particípios, o grego passa ao indicativo, e a frase se interrompe antes de "a ele a glória". A construção produz sentido, e a tradução a conserva, com os travessões do SBLGNT.
+* **v. 13,** "semelhante a filho de homem": depois de ὅμοιος, "semelhante", a gramática pede o dativo, e o texto tem o acusativo, como em 14:14. A forma não muda o sentido. A tradução usa a construção normal, e a nota registra o acusativo.
+* **v. 15,** "como em fornalha afogueada": o particípio está no genitivo, e "fornalha", no dativo. A tradução segue o gênero, que liga o particípio a "fornalha", e a nota registra o caso.
+* **v. 16,** "tendo": a descrição começa no acusativo, como objeto de "vi" (vv. 12–13), e passa ao nominativo. O português não mostra a passagem. A nota a registra.
+* **v. 20,** "o mistério das sete estrelas… e os sete candelabros": o grego passa do genitivo ao acusativo. A mudança produz sentido, porque deixa duas leituras (ver <<trad-ap1-pontuacao,A pontuação>>), e a tradução a conserva: "e os", não "e dos".
+
+[[trad-ap1-pontuacao]]
+==== A pontuação
+
+A pontuação é dos editores (ver <<tsa-ap-texto,O texto grego e as suas fontes>>). Em Apocalipse 1 ela pesa em quatro lugares:
+
+* **vv. 5–6,** os travessões do SBLGNT marcam a frase interrompida (ver acima);
+* **v. 9,** "em Jesus" pode ligar-se só a "perseverança" ou às três palavras: "tribulação, e reino, e perseverança";
+* **v. 18,** os travessões isolam "e estive morto, e eis que estou vivendo pelos séculos dos séculos", que interrompe a enumeração "o primeiro e o último, e o que vive… e tenho as chaves";
+* **vv. 19–20,** "o mistério das sete estrelas… e os sete candelabros" pode ser ainda objeto de "escreve" (v. 19) ou começar uma frase nova, sem verbo, que a explicação completa.
+
+[[trad-ap1-glossario]]
+=== Glossário de Apocalipse 1
+
+As palavras são as do vocabulário fixo do livro (ver <<tsa-ap-vocabulario,O vocabulário fixo>>). Aqui ficam as que pesam no capítulo, com os lugares em que aparecem. As contagens são do texto do SBLGNT.
+
+[[trad-ap1-termos]]
+==== Termos-chave
+
+[.trad-glossario,cols="2,2,2,5",options="header"]
+|===
+|Grego |Português |Em Ap 1 |Observação
+|ἀποκάλυψις |**revelação** |1 |O nome do livro. Só aqui.
+|δείκνυμι |**mostrar** |1 |O verbo do que é mostrado a João (4:1; 17:1; 21:9–10; 22:1, 6, 8).
+|δεῖ |**é preciso** |1 |"As coisas que é preciso que aconteçam" (também 4:1; 22:6).
+|ἐν τάχει |**em breve** |1 |Também 22:6.
+|σημαίνω |**significar** |1 |Da família de σημεῖον, "sinal".
+|ἄγγελος |**anjo** |1, 20 |Ver o Esclarecimento ao v. 20.
+|ἀποστέλλω, πέμπω |**enviar**, **mandar** |1; 11 |Dois verbos, duas palavras.
+|μαρτυρέω, μαρτυρία, μάρτυς |**testemunhar**, **testemunho**, **testemunha** |2, 9; 5 |A mesma família nas três palavras.
+|λόγος |**palavra** |2, 3, 9 |
+|μακάριος |**bem-aventurado** |3 |A primeira de sete bem-aventuranças.
+|τηρέω |**guardar** |3 |Conservar e cumprir.
+|καιρός |**tempo** |3 |Como em "um tempo, e tempos, e metade de um tempo" (12:14).
+|ἐκκλησία |**igreja** |4, 11, 20 |A comunidade reunida.
+|ἔρχομαι |**vir** |4, 7, 8 |"O que vem" (vv. 4, 8) e "eis que vem" (v. 7).
+|λύω |**desatar** |5 |Ver a nota ao v. 5.
+|βασιλεία, ἱερεύς |**reino**, **sacerdote** |6, 9; 6 |Cf. 5:10; 20:6.
+|κράτος |**soberania** |6 |Distinto de ἐξουσία, "domínio", e de δύναμις, "poder".
+|παντοκράτωρ |**Soberano de tudo** |8 |Da raiz de κράτος.
+|νεφέλη |**nuvem** |7 |"Com as nuvens", como em Dn 7:13.
+|κόπτομαι |**lamentar-se** |7 |Bater no peito em sinal de luto.
+|θλῖψις, ὑπομονή |**tribulação**, **perseverança** |9 |
+|γίνομαι |**acontecer**; ἐγενόμην, **estive** |1, 19; 9, 10, 18 |Ver a nota ao v. 9.
+|πνεῦμα |**espírito** |4, 10 |"Em espírito", sem artigo (v. 10).
+|φωνή |**voz** |10, 12, 15 |Ver a nota ao v. 15.
+|βλέπω, ὁράω |**ver** |11, 12; 2, 7, 12, 17, 19, 20 |Ver a nota ao v. 11.
+|λαλέω, λέγω |**falar**, **dizer** |12; 8, 11, 17 |
+|λυχνία |**candelabro** |12, 13, 20 |Distinto de λύχνος, "lâmpada".
+|ὅμοιος, ὡς |**semelhante**, **como** |13, 15; 10, 14–17 |Ver a nota ao v. 13.
+|υἱὸς ἀνθρώπου |**filho de homem** |13 |Sem artigo, como em Dn 7:13.
+|ποδήρης |**talar** |13 |A veste que desce até os pés.
+|φλόξ |**chama** |14 |"Chama de fogo" (também 2:18; 19:12).
+|χαλκολίβανον |**calcolíbano** |15 |Ver a nota ao v. 15.
+|ῥομφαία |**gládio** |16 |Distinto de μάχαιρα, "espada". Ver a nota ao v. 16.
+|ὄψις |**aspecto** |16 |Distinto de πρόσωπον, "rosto".
+|δύναμις |**poder** |16 |"Como o sol brilha no seu poder".
+|ζάω, νεκρός |**viver**, **morto** |18; 5, 17, 18 |
+|ᾅδης |**Hades** |18 |Ver a nota ao v. 18.
+|μυστήριον |**mistério** |20 |
+|ἀστήρ |**estrela** |16, 20 |
+|===
+
+[[trad-ap1-texto]]
+=== O Texto de Apocalipse 1
+
+[[trad-ap1-v1]]
+[discrete]
+==== 1:1
+
+[.trad-voz]
+__Quem fala:__ o prólogo, que fala de João em terceira pessoa. O texto não diz de quem é a voz.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Ἀποκάλυψις Ἰησοῦ Χριστοῦ, ἣν ἔδωκεν αὐτῷ ὁ θεὸς δεῖξαι τοῖς δούλοις αὐτοῦ, ἃ δεῖ γενέσθαι ἐν τάχει, καὶ ἐσήμανεν ἀποστείλας διὰ τοῦ ἀγγέλου αὐτοῦ τῷ δούλῳ αὐτοῦ Ἰωάννῃ,
+
+|TB (1917)
+|A revelação de Jesus Cristo, que Deus lhe concedeu para manifestar aos seus servos as coisas que cedo devem acontecer, as quais ele, enviando-as por intermédio do seu anjo, significou ao seu servo João,
+
+|Tradução
+|[.trad-nossa]
+**Revelação de Jesus Cristo, que Deus lhe deu para mostrar aos seus servos as coisas que é preciso que aconteçam em breve; e significou, enviando por meio do seu anjo, ao seu servo João,**
+
+|Notas
+|
+. ἀποκάλυψις, "revelação": o ato de descobrir o que estava encoberto. É a palavra que dá nome ao livro, e só aparece aqui.
+. "De Jesus Cristo": o genitivo pode indicar quem revela ou quem é revelado. O que segue, "que Deus lhe deu", apresenta Jesus Cristo como quem recebe a revelação para mostrá-la. O português "de" conserva as duas leituras.
+. δείκνυμι, "mostrar": o verbo volta quando se mostra a João o que vem (4:1; 17:1; 21:9–10; 22:1, 6, 8).
+. ἃ δεῖ γενέσθαι, "as coisas que é preciso que aconteçam": δεῖ exprime necessidade, não probabilidade. A fórmula volta em 4:1 e 22:6. Cf. as palavras de Daniel a Nabucodonosor: Deus "tem feito saber ao rei Nabucodonozor o que há de acontecer nos últimos dias" (Dn 2:28, TB; em aramaico, מָה דִּי לֶהֱוֵא, "o que há de ser"; cf. 2:29, 45). Onde Daniel tem "no termo dos dias" (בְּאַחֲרִית יוֹמַיָּא), o Apocalipse tem "em breve".
+. ἐν τάχει, "em breve". A mesma expressão em 22:6.
+. ἐσήμανεν, "significou": deu a conhecer por sinais. O verbo é da família de σημεῖον, "sinal" (12:1, 3; 13:13–14). O sujeito pode ser Deus ou Jesus Cristo.
+. "Enviando por meio do seu anjo": o texto não diz o que foi enviado. A tradução não supre o objeto.
+. ἄγγελος, "anjo", significa "mensageiro". Ver o Esclarecimento ao v. 20.
+. δοῦλος, "servo": ver a nota a <<trad-ap13-v16,13:16>>.
+|===
+
+[[trad-ap1-v2]]
+[discrete]
+==== 1:2
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+ὃς ἐμαρτύρησεν τὸν λόγον τοῦ θεοῦ καὶ τὴν μαρτυρίαν Ἰησοῦ Χριστοῦ, ὅσα εἶδεν.
+
+|TB (1917)
+|que testificou a palavra de Deus, e o testemunho de Jesus Cristo, sim tudo quanto viu.
+
+|Tradução
+|[.trad-nossa]
+**o qual testemunhou a palavra de Deus e o testemunho de Jesus Cristo, quanto viu.**
+
+|Notas
+|
+. μαρτυρέω, "testemunhar", μαρτυρία, "testemunho", e μάρτυς, "testemunha" (v. 5), são da mesma família. A tradução os conserva juntos.
+. "O testemunho de Jesus Cristo": o testemunho que Jesus Cristo dá, ou o que se dá a respeito dele. O genitivo deixa as duas leituras, e o português "de" também. A expressão volta em 1:9; 12:17; 19:10; 20:4.
+. "Testemunhou", aoristo, pode referir-se ao próprio livro, visto do momento em que os destinatários o leem: as cartas gregas usavam assim o aoristo.
+. ὅσα εἶδεν, "quanto viu": em aposição ao que precede. A palavra e o testemunho são o que João viu.
+|===
+
+[[trad-ap1-v3]]
+[discrete]
+==== 1:3
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+μακάριος ὁ ἀναγινώσκων καὶ οἱ ἀκούοντες τοὺς λόγους τῆς προφητείας καὶ τηροῦντες τὰ ἐν αὐτῇ γεγραμμένα, ὁ γὰρ καιρὸς ἐγγύς.
+
+|TB (1917)
+|Bem-aventurado o que lê e bem-aventurados os que ouvem as palavras desta profecia e guardam as coisas que nela estão escritas; pois o tempo está próximo.
+
+|Tradução
+|[.trad-nossa]
+**Bem-aventurado o que lê, e os que ouvem as palavras da profecia e guardam as coisas nela escritas; porque o [.enl.enl-w-tempo.enl-coincid]#^2^tempo^1^# ⸢está⸣ próximo.**
+
+|Notas
+|
+. μακάριος, "bem-aventurado": a primeira de sete bem-aventuranças do livro (as outras em 14:13; 16:15; 19:9; 20:6; 22:7, 14).
+. "O que lê", no singular, e "os que ouvem", no plural: um lê em voz alta, os demais ouvem. Um só artigo rege "ouvem" e "guardam": os que ouvem são os que guardam.
+. τηρέω, "guardar": conservar e cumprir. Cf. 22:7: "bem-aventurado o que guarda as palavras da profecia deste livro".
+. "Da profecia": o grego não tem demonstrativo. A TB tem "desta profecia".
+. γεγραμμένα, "escritas", particípio perfeito: o que foi escrito permanece escrito (cf. 13:8).
+. καιρός, "tempo", é a palavra de "um tempo, e tempos, e metade de um tempo" (12:14), que retoma Dn 7:25. A mesma frase, "o tempo ⸢está⸣ próximo", volta em 22:10.
+|===
+
+[[trad-ap1-v4]]
+[discrete]
+==== 1:4
+
+[.trad-voz]
+__Quem fala:__ João, que escreve às sete igrejas.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Ἰωάννης ταῖς ἑπτὰ ἐκκλησίαις ταῖς ἐν τῇ Ἀσίᾳ· χάρις ὑμῖν καὶ εἰρήνη ἀπὸ ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος, καὶ ἀπὸ τῶν ἑπτὰ πνευμάτων ἃ ἐνώπιον τοῦ θρόνου αὐτοῦ,
+
+|TB (1917)
+|às sete igrejas que estão na Ásia: Graça a vós e paz da parte daquele que é, que era e que há de vir; e da dos sete espíritos que estão diante do seu trono;
+
+|Tradução
+|[.trad-nossa]
+**João, às sete igrejas que ⸢estão⸣ na Ásia: graça a vós e paz da parte de o que é, e o que era, e o que [.enl.enl-w-vem.enl-disputa]#vem^2^#, e da parte dos sete espíritos que ⸢estão⸣ diante do seu trono,**
+
+|Notas
+|
+. "Ásia" é a província romana desse nome, no oeste da atual Turquia. As sete cidades estão nomeadas no v. 11.
+. ἐκκλησία, "igreja": a assembleia, a comunidade reunida. No Apocalipse, designa sempre as comunidades locais (caps. 1–3; 22:16).
+. "Graça a vós e paz": a ordem é a do grego.
+. "Da parte de o que é": ἀπό, "da parte de", exige o genitivo, e o título está no nominativo; "o era" (ὁ ἦν) dá artigo a um verbo pessoal, o que o grego não admite. A tradução deixa "de o" sem contração, para mostrar que a preposição não altera o título (ver <<tsa-ap-lingua,O grego do Apocalipse>>). O português exige "que" em "o que era"; o grego não tem relativo, e "o era" é tão anômalo em grego quanto em português.
+. RP lê "da parte de Deus, o que é…": com o nome de Deus no genitivo, o título fica em aposição, e a infração desaparece.
+. "O que vem": particípio presente. A TB tem "que há de vir". É o verbo de "eis que vem" (v. 7). Ver o Esclarecimento.
+. "Os sete espíritos" voltam em 3:1; 4:5; 5:6. O texto não diz o que são.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: O que é, o que era e o que vem
+****
+O título aparece cinco vezes no livro, com variações:
+
+[cols="1,3",options="header"]
+|===
+|Lugar |Forma
+|1:4 |"o que é, e o que era, e o que vem", depois de "da parte de"
+|1:8 |"o que é, e o que era, e o que vem", depois de "o Senhor Deus" e antes de "o Soberano de tudo"
+|4:8 |"o que era, e o que é, e o que vem": a ordem dos dois primeiros se inverte
+|11:17 |"o que é, e o que era", sem o terceiro membro
+|16:5 |"o que é, e o que era", sem o terceiro membro
+|===
+
+Dois dos três membros são formas do verbo "ser": um particípio presente, "o que é", e um imperfeito, "o que era". O terceiro não é um futuro do verbo "ser", "o que será", mas o presente de outro verbo, "vir".
+
+Já se relacionou o título com o nome que Deus dá a si mesmo diante de Moisés: "EU SOU O QUE SOU" (Êx 3:14, TB).
+****
+
+[[trad-ap1-v5]]
+[discrete]
+==== 1:5
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἀπὸ Ἰησοῦ Χριστοῦ, ὁ μάρτυς ὁ πιστός, ὁ πρωτότοκος τῶν νεκρῶν καὶ ὁ ἄρχων τῶν βασιλέων τῆς γῆς. Τῷ ἀγαπῶντι ἡμᾶς καὶ λύσαντι ἡμᾶς ἐκ τῶν ἁμαρτιῶν ἡμῶν ἐν τῷ αἵματι αὐτοῦ—
+
+|TB (1917)
+|e da de Jesus Cristo, que é a testemunha fiel, o primogênito dos mortos e o príncipe dos reis da terra. Àquele que nos ama, e nos libertou dos nossos pecados pelo seu sangue,
+
+|Tradução
+|[.trad-nossa]
+**e da parte de Jesus Cristo, a testemunha fiel, o primogênito dos mortos e o governante dos reis da terra. Ao que nos ama e nos desatou dos nossos pecados pelo seu sangue —**
+
+|Notas
+|
+. "A testemunha fiel, o primogênito…, o governante…": os três títulos estão no nominativo, depois do genitivo "de Jesus Cristo". É a infração do v. 4, que o português não tem como mostrar.
+. μάρτυς, "testemunha": o que viu e declara. Em 2:13 e 17:6, as testemunhas são as que morrem por isso; "mártir" vem desta palavra. Cf. Sl 89:37: "Fiel é a Testemunha no céu" (TB).
+. πρωτότοκος τῶν νεκρῶν, "o primogênito dos mortos": o primeiro a nascer dentre eles.
+. ἄρχων, "governante": quem está à frente e governa. Só aqui no livro. Cf. Sl 89:27: "o mais excelso dos reis da terra" (TB). A TB tem "príncipe", palavra que nesta obra traduz o hebraico שַׂר de Daniel (10:13, 20–21; 12:1). A tradução a evita, para não sugerir um vínculo que o texto não marca.
+. "Ao que nos ama", particípio presente, e "nos desatou", particípio aoristo: ver <<trad-ap1-tempos,Tempos e aspectos>>.
+. λύω, "desatar": o verbo de "desatar os selos" (5:2), dos anjos "desatados" (9:14–15) e de Satanás "desatado" (20:3, 7). O pecado é apresentado como laço.
+. RP lê λούσαντι, "nos lavou", em lugar de λύσαντι, "nos desatou". As duas formas diferem por uma letra.
+. ἐν τῷ αἵματι αὐτοῦ, "pelo seu sangue": a preposição ἐν, "em", indica aqui o meio ou o preço, à maneira do hebraico. A mesma construção em 5:9: "compraste… pelo teu sangue". "Pelo" conserva os dois sentidos.
+. O travessão é do SBLGNT: a frase se interrompe aqui (ver o v. 6).
+|===
+
+[[trad-ap1-v6]]
+[discrete]
+==== 1:6
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἐποίησεν ἡμᾶς βασιλείαν, ἱερεῖς τῷ θεῷ καὶ πατρὶ αὐτοῦ— αὐτῷ ἡ δόξα καὶ τὸ κράτος εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν.
+
+|TB (1917)
+|e nos fez reino, sacerdotes para Deus e seu Pai, a ele a glória e o domínio pelos séculos dos séculos. Amém.
+
+|Tradução
+|[.trad-nossa]
+**e fez-nos reino, sacerdotes para o Deus e Pai dele —, a ele a glória e a [.enl.enl-w-soberania.enl-disputa]#soberania^1^# pelos séculos dos séculos. Amém.**
+
+|Notas
+|
+. "E fez-nos": depois de dois particípios ("ao que nos ama e nos desatou"), o grego passa ao indicativo. A frase, começada como louvor "ao que nos ama", interrompe-se e recomeça com "a ele". Ver <<trad-ap1-gramatica,Construções que infringem a gramática>>.
+. "Reino, sacerdotes": cf. Êx 19:6, "reino de sacerdotes" (TB). O Apocalipse põe os dois nomes lado a lado. Em 5:10, unidos por "e": "reino e sacerdotes".
+. "O Deus e Pai dele": um só artigo para "Deus" e "Pai". "Dele", de Jesus Cristo, pode referir-se aos dois nomes ou só a "Pai", e a tradução conserva a ambiguidade. A TB tem "para Deus e seu Pai".
+. κράτος, "soberania": o poder de quem prevalece e governa. É distinto de ἐξουσία, "domínio" (13:2), e de δύναμις, "poder" (v. 16). A TB tem "domínio".
+. εἰς τοὺς αἰῶνας τῶν αἰώνων, "pelos séculos dos séculos": αἰών é uma era, uma longa duração, e a repetição a intensifica. A fórmula aparece 12 vezes no livro, e uma vez sem os artigos (14:11).
+. ἀμήν, "amém": palavra hebraica, "é firme, assim seja", conservada no grego.
+|===
+
+[[trad-ap1-v7]]
+[discrete]
+==== 1:7
+
+[.trad-voz]
+__Quem fala:__ uma voz que não se identifica.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Ἰδοὺ ἔρχεται μετὰ τῶν νεφελῶν, καὶ ὄψεται αὐτὸν πᾶς ὀφθαλμὸς καὶ οἵτινες αὐτὸν ἐξεκέντησαν, καὶ κόψονται ἐπ’ αὐτὸν πᾶσαι αἱ φυλαὶ τῆς γῆς. ναί, ἀμήν.
+
+|TB (1917)
+|Ei-lo que vem com as nuvens. Todo o olho o verá, e aqueles que o traspassaram; e todas as tribos da terra se lamentarão sobre ele. Sim. Amém.
+
+|Tradução
+|[.trad-nossa]
+**Eis que [.enl.enl-w-vem.enl-disputa]#vem^2^# com as nuvens, e vê-lo-á todo olho, e os que o traspassaram; e [.enl.enl-w-lamentar.enl-disputa]#lamentar-se^2^#-ão sobre ele todas as tribos da terra. Sim, amém.**
+
+|Notas
+|
+. "Vem com as nuvens": em Dn 7:13, um como filho de homem vem "com as nuvens dos céus" (ver <<trad-dn7-v13,7:13>> de Daniel). A preposição é "com", como em Daniel. O sujeito não é expresso.
+. ἔρχεται, "vem", presente; "verá" e "lamentar-se-ão", futuro. Ver <<trad-ap1-tempos,Tempos e aspectos>>.
+. "Os que o traspassaram" e "lamentar-se-ão": cf. Zc 12:10, "Olharão para mim, a quem traspassaram: e farão pranto sobre mim", e 12:12, "A terra pranteará, cada família à parte" (TB). O verbo grego ἐκκεντέω, "traspassar", é o de Jo 19:37, que cita Zacarias.
+. κόπτομαι, "lamentar-se": bater no peito em sinal de luto. O texto não diz se o luto é de arrependimento ou de pavor. O verbo volta em 18:9, no luto dos reis por Babilônia.
+. "As tribos da terra": γῆ pode ser a terra inteira ou uma terra determinada, como a de Zc 12:12. O português "terra" conserva as duas leituras.
+. ναί, ἀμήν, "sim, amém": a afirmação em grego e em hebraico. Cf. 22:20.
+|===
+
+[[trad-ap1-v8]]
+[discrete]
+==== 1:8
+
+[.trad-voz]
+__Quem fala:__ Deus, em primeira pessoa: "diz o Senhor Deus".
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Ἐγώ εἰμι τὸ Ἄλφα καὶ τὸ Ὦ, λέγει κύριος, ὁ θεός, ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος, ὁ παντοκράτωρ.
+
+|TB (1917)
+|Eu sou o Alfa e o Omega, diz o Senhor Deus, aquele que é, que era e que há de vir, o Todo-poderoso.
+
+|Tradução
+|[.trad-nossa]
+**Eu sou o Alfa e o Ômega, diz o Senhor Deus, o que é, e o que era, e o que [.enl.enl-w-vem.enl-disputa]#vem^2^#, o Soberano de tudo.**
+
+|Notas
+|
+. Alfa e ômega são a primeira e a última letra do alfabeto grego. O texto escreve o nome da primeira, Ἄλφα, e a última como letra, Ὦ. A mesma fala em 21:6, com "o princípio e o fim", e em 22:13, com "o primeiro e o último, o princípio e o fim".
+. κύριος ὁ θεός, "o Senhor Deus": κύριος, sem artigo, funciona como nome próprio.
+. O título do v. 4 volta aqui, agora no nominativo regular, em aposição ao sujeito. Ver o Esclarecimento ao v. 4.
+. ὁ παντοκράτωρ, "o Soberano de tudo": a palavra é formada de πᾶς, "tudo", e da raiz de κράτος, "soberania" (v. 6). A TB tem "o Todo-poderoso". Aparece 9 vezes no livro.
+|===
+
+[[trad-ap1-v9]]
+[discrete]
+==== 1:9
+
+[.trad-voz]
+__Quem fala:__ João, que narra a visão.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Ἐγὼ Ἰωάννης, ὁ ἀδελφὸς ὑμῶν καὶ συγκοινωνὸς ἐν τῇ θλίψει καὶ βασιλείᾳ καὶ ὑπομονῇ ἐν Ἰησοῦ, ἐγενόμην ἐν τῇ νήσῳ τῇ καλουμένῃ Πάτμῳ διὰ τὸν λόγον τοῦ θεοῦ καὶ τὴν μαρτυρίαν Ἰησοῦ.
+
+|TB (1917)
+|Eu João, vosso irmão e companheiro na tribulação, no reino e na paciência em Jesus, estive na ilha que se chama Pátmos, por causa da palavra de Deus e por causa do testemunho de Jesus.
+
+|Tradução
+|[.trad-nossa]
+**Eu, João, o vosso irmão e coparticipante na tribulação, e reino, e perseverança em Jesus, estive na ilha chamada Patmos, por causa da palavra de Deus e do testemunho de Jesus.**
+
+|Notas
+|
+. Um só artigo rege "tribulação", "reino" e "perseverança": as três coisas formam uma só condição, partilhada. "Na tribulação, e reino, e perseverança" conserva o artigo único.
+. συγκοινωνός, "coparticipante": quem tem parte, com outros, na mesma coisa. A TB tem "companheiro".
+. θλῖψις, "tribulação": a aflição de quem é apertado. Cf. 2:9–10; 7:14.
+. "Em Jesus" pode ligar-se só a "perseverança" ou às três palavras (ver <<trad-ap1-pontuacao,A pontuação>>).
+. ἐγενόμην, "estive", é de γίνομαι, "vir a ser, vir a estar", e não de εἰμί, "ser, estar". A mesma forma está no v. 10 ("estive em espírito"), no v. 18 ("estive morto") e em 4:2, e a tradução lhe dá sempre "estive".
+. Patmos é uma ilha do mar Egeu, diante da costa da Ásia.
+. "Por causa da palavra de Deus": o texto não diz se João está em Patmos por ter anunciado a palavra, desterrado, por exemplo, ou para recebê-la. As duas leituras já se propuseram.
+. "O testemunho de Jesus": ver a nota ao v. 2.
+|===
+
+[[trad-ap1-v10]]
+[discrete]
+==== 1:10
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+ἐγενόμην ἐν πνεύματι ἐν τῇ κυριακῇ ἡμέρᾳ, καὶ ἤκουσα ὀπίσω μου φωνὴν μεγάλην ὡς σάλπιγγος
+
+|TB (1917)
+|Fui arrebatado pelo Espírito no dia do Senhor, e ouvi por detrás de mim uma grande voz como de trombeta,
+
+|Tradução
+|[.trad-nossa]
+**Estive em espírito no dia do Senhor, e ouvi atrás de mim uma voz grande, como de trombeta,**
+
+|Notas
+|
+. ἐν πνεύματι, "em espírito", sem artigo: o estado de quem é tomado pela visão. O texto não diz se é o espírito de João ou o Espírito de Deus. A expressão volta em 4:2; 17:3; 21:10.
+. ἡ κυριακὴ ἡμέρα, "o dia do Senhor": κυριακός é adjetivo, "pertencente ao Senhor", como em 1Co 11:20, κυριακὸν δεῖπνον, "a ceia do Senhor". Só aqui no livro. Pode ser o primeiro dia da semana, que os cristãos depois chamaram "dia do Senhor" (em latim, __dominica__, de onde "domingo"), ou o dia do juízo anunciado pelos profetas. "Dia do Senhor" conserva as duas leituras.
+. φωνὴ μεγάλη, "voz grande": fórmula do livro (5:2, 12; 6:10 etc.). A tradução conserva a ordem do grego, como em "domínio grande" (13:2).
+. "Como de trombeta": cf. 4:1, onde a mesma voz volta a falar.
+|===
+
+[[trad-ap1-v11]]
+[discrete]
+==== 1:11
+
+[.trad-voz]
+__Quem fala:__ a voz que João ouve atrás de si. O texto não diz de quem é.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+λεγούσης· Ὃ βλέπεις γράψον εἰς βιβλίον καὶ πέμψον ταῖς ἑπτὰ ἐκκλησίαις, εἰς Ἔφεσον καὶ εἰς Σμύρναν καὶ εἰς Πέργαμον καὶ εἰς Θυάτειρα καὶ εἰς Σάρδεις καὶ εἰς Φιλαδέλφειαν καὶ εἰς Λαοδίκειαν.
+
+|TB (1917)
+|que dizia: O que vês, escreve-o em um livro e envia-o às sete igrejas: a Éfeso, a Esmirna, a Pérgamo, a Tiatira, a Sardes, a Filadélfia e a Laodicéia.
+
+|Tradução
+|[.trad-nossa]
+**dizendo: O que vês, escreve em livro e manda às sete igrejas: a Éfeso, e a Esmirna, e a Pérgamo, e a Tiatira, e a Sardes, e a Filadélfia, e a Laodiceia.**
+
+|Notas
+|
+. λεγούσης, "dizendo", concorda com "voz" (v. 10): é a voz que diz.
+. "O que vês" é o objeto de "escreve" e de "manda", e o texto não o repete. A tradução também não.
+. "Vês" e "vi" (v. 12): o grego usa βλέπω no presente e as formas de ὁράω nos outros tempos. Os dois funcionam como um só verbo, e a tradução lhes dá "ver".
+. πέμπω, "mandar", é distinto de ἀποστέλλω, "enviar" (v. 1). Os dois voltam juntos no fim do livro (22:6, 16).
+. βιβλίον, "livro": na época, o livro tinha a forma de rolo. Cf. 5:1; 22:7, 18–19.
+. A preposição se repete diante de cada uma das sete cidades.
+|===
+
+[[trad-ap1-v12]]
+[discrete]
+==== 1:12
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ ἐπέστρεψα βλέπειν τὴν φωνὴν ἥτις ἐλάλει μετ’ ἐμοῦ· καὶ ἐπιστρέψας εἶδον ἑπτὰ λυχνίας χρυσᾶς,
+
+|TB (1917)
+|Voltei-me para ver a voz que falava comigo; assim voltado, vi sete candeeiros de ouro
+
+|Tradução
+|[.trad-nossa]
+**E voltei-me para ver a voz que falava comigo; e, voltando-me, vi sete candelabros de ouro,**
+
+|Notas
+|
+. "Ver a voz": João volta-se para ver quem fala, e o texto diz "a voz". A tradução conserva a estranheza.
+. ἐλάλει, "falava", imperfeito: a voz falava enquanto ele se voltava. λαλέω, "falar", é distinto de λέγω, "dizer" (v. 11).
+. λυχνία, "candelabro": o suporte da lâmpada, distinto de λύχνος, "lâmpada" (18:23; 21:23; 22:5). Cf. Zc 4:2, onde o profeta vê "um candeeiro todo de ouro" com sete lâmpadas (TB); aqui são sete candelabros. Em 11:4, são dois.
+|===
+
+[[trad-ap1-v13]]
+[discrete]
+==== 1:13
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἐν μέσῳ τῶν λυχνιῶν ὅμοιον υἱὸν ἀνθρώπου, ἐνδεδυμένον ποδήρη καὶ περιεζωσμένον πρὸς τοῖς μαστοῖς ζώνην χρυσᾶν·
+
+|TB (1917)
+|e no meio dos candeeiros um semelhante a filho de homem, vestido de uma roupa talar e cingido pelos peitos com uma cinta de ouro;
+
+|Tradução
+|[.trad-nossa]
+**e, no meio dos candelabros, ⸢um⸣ semelhante a [.enl.enl-w-filho.enl-coincid]#^2^filho^2^# de homem, vestido de ⸢veste⸣ talar e cingido junto aos seios com cinto de ouro.**
+
+|Notas
+|
+. ὅμοιον υἱὸν ἀνθρώπου, "semelhante a filho de homem": cf. Dn 7:13, "um como filho de homem" (ver <<trad-dn7-v13,7:13>> de Daniel e o Esclarecimento ali), e Dn 10:16, "um com a semelhança dos filhos de homem" (ver <<trad-dn10-v16,10:16>>). O grego tem ὅμοιος, "semelhante", e não ὡς, "como", e a tradução mantém a distinção (ver <<tsa-ap-alusoes,As alusões a Daniel e o vocabulário>>). "Filho de homem" vai sem artigo, como em Daniel. A mesma expressão em 14:14.
+. Depois de ὅμοιος, a gramática pede o dativo, e o texto tem o acusativo, υἱόν, como em 14:14. Treg e RP leem o dativo. A forma não muda o sentido.
+. ποδήρης, "talar": a veste que desce até os pés. O grego tem só o adjetivo. O homem de Dn 10:5 está "vestido de linhos" (ver <<trad-dn10-v5,10:5>>); aqui o texto não diz o tecido.
+. "Cingido junto aos seios": μαστός, "seio", a palavra grega do peito que amamenta, que se usa também para o peito do homem. Em 15:6, os sete anjos estão cingidos "ao redor dos peitos" com cintos de ouro, com outra palavra, στῆθος, "peito"; a tradução dá uma palavra a cada uma. Em Dn 10:5, são "os seus lombos" que estão "cingidos de ouro fino de Ufaz".
+. μαστοί, "peitos", no plural, como no grego.
+. ⸢Um⸣: o grego continua o objeto de "vi" (v. 12) e não tem artigo. O português exige o pronome.
+|===
+
+[[trad-ap1-v14]]
+[discrete]
+==== 1:14
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+ἡ δὲ κεφαλὴ αὐτοῦ καὶ αἱ τρίχες λευκαὶ ὡς ἔριον λευκόν, ὡς χιών, καὶ οἱ ὀφθαλμοὶ αὐτοῦ ὡς φλὸξ πυρός,
+
+|TB (1917)
+|a cabeça e os cabelos eram brancos como lã branca, como a neve; os olhos eram como uma chama de fogo;
+
+|Tradução
+|[.trad-nossa]
+**e a sua cabeça e os cabelos ⸢eram⸣ brancos como lã branca, como neve; e os seus olhos, como chama de fogo;**
+
+|Notas
+|
+. Cf. Dn 7:9, onde é o antigo de dias que tem "a sua veste ⸢era⸣ branca como a neve, e o cabelo da sua cabeça, como lã pura" (ver <<trad-dn7-v9,7:9>> de Daniel). Daniel compara a veste com a neve e o cabelo com a lã; aqui as duas comparações vão para os cabelos. Ver o Esclarecimento ao v. 17.
+. φλὸξ πυρός, "chama de fogo". Em Dn 7:9, "chamas de fogo" (aramaico שְׁבִיבִין דִּי נוּר) são o trono; em Dn 10:6, os olhos do homem vestido de linhos são "como tochas de fogo". A expressão volta em 2:18 e 19:12.
+|===
+
+[[trad-ap1-v15]]
+[discrete]
+==== 1:15
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ οἱ πόδες αὐτοῦ ὅμοιοι χαλκολιβάνῳ, ὡς ἐν καμίνῳ πεπυρωμένης, καὶ ἡ φωνὴ αὐτοῦ ὡς φωνὴ ὑδάτων πολλῶν,
+
+|TB (1917)
+|os pés eram semelhantes ao latão polido como se fosse derretido na fornalha, e a voz era como a voz de muitas águas.
+
+|Tradução
+|[.trad-nossa]
+**e os seus pés, semelhantes a calcolíbano, como em fornalha afogueada; e a sua voz, como voz de muitas águas;**
+
+|Notas
+|
+. χαλκολίβανον, "calcolíbano": a palavra só aparece aqui e em 2:18, e não se conhece fora do Apocalipse. Designa um metal ou uma liga. O primeiro elemento é χαλκός, "bronze"; o segundo é incerto. A tradução conserva a palavra, como conserva o nome da pedra társis em Dn 10:6. Em Daniel, os braços e as pernas do homem vestido de linhos são "como o brilho do bronze polido" (ver <<trad-dn10-v6,10:6>>). A TB tem "latão polido".
+. πεπυρωμένης, "afogueada", particípio perfeito, é feminino e concorda com "fornalha" (κάμινος) no gênero, mas não no caso: "fornalha" está no dativo, e o particípio, no genitivo. A tradução segue o gênero. RP tem πεπυρωμένοι, nominativo masculino plural, que concorda com "pés": "os seus pés…, como em fornalha, afogueados". O verbo volta em 3:18, no ouro afogueado pelo fogo, isto é, refinado.
+. "Voz de muitas águas": cf. Ez 43:2, "a sua voz era como o ruído de muitas águas" (TB). Em Dn 10:6, "o som das suas palavras" é "como o som de uma multidão". A imagem do Apocalipse é a de Ezequiel, e a de Daniel é outra; em 19:6, as duas se juntam. φωνή é "voz" em todo o livro.
+|===
+
+[[trad-ap1-v16]]
+[discrete]
+==== 1:16
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ἔχων ἐν τῇ δεξιᾷ χειρὶ αὐτοῦ ἀστέρας ἑπτά, καὶ ἐκ τοῦ στόματος αὐτοῦ ῥομφαία δίστομος ὀξεῖα ἐκπορευομένη, καὶ ἡ ὄψις αὐτοῦ ὡς ὁ ἥλιος φαίνει ἐν τῇ δυνάμει αὐτοῦ.
+
+|TB (1917)
+|Ele tinha na destra sete estrelas; da boca saía uma espada de dois gumes, e o rosto era como o sol quando brilha na sua força.
+
+|Tradução
+|[.trad-nossa]
+**e tendo na sua mão direita sete estrelas, e da sua boca saindo um gládio de dois gumes, afiado; e o seu aspecto, como o sol brilha no seu poder.**
+
+|Notas
+|
+. ἔχων, "tendo", está no nominativo. A descrição começou no acusativo, como objeto de "vi" (vv. 12–13). O português não mostra a mudança.
+. ῥομφαία, "gládio": uma espada grande. O Apocalipse tem duas palavras para "espada": ῥομφαία, a que sai da boca (também 2:12, 16; 19:15, 21) e a de 6:8, e μάχαιρα (6:4; 13:10, 14). A tradução dá "espada" a μάχαιρα e "gládio" a ῥομφαία, para que as duas não se confundam. "Gládio" é em português nome literário da espada; aqui não designa a espada curta dos romanos.
+. δίστομος, "de dois gumes", é literalmente "de duas bocas": em hebraico, o gume da espada se diz "boca". O texto junta "da sua boca" e "de duas bocas".
+. ὄψις, "aspecto": o que se vê de alguém, o rosto e a aparência. É distinta de πρόσωπον, "rosto" (em 10:1, "o seu rosto, como o sol"). Em Dn 10:6, "o seu rosto como o aspecto do relâmpago".
+. "Como o sol brilha no seu poder": cf. Jz 5:31, "como quando o sol se levanta na sua força" (TB). δύναμις é "poder" em todo o livro.
+|===
+
+[[trad-ap1-v17]]
+[discrete]
+==== 1:17
+
+[.trad-voz]
+__Quem fala:__ João; de "Não temas" ao fim do capítulo, aquele que é semelhante a filho de homem.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+Καὶ ὅτε εἶδον αὐτόν, ἔπεσα πρὸς τοὺς πόδας αὐτοῦ ὡς νεκρός· καὶ ἔθηκεν τὴν δεξιὰν αὐτοῦ ἐπ’ ἐμὲ λέγων· Μὴ φοβοῦ· ἐγώ εἰμι ὁ πρῶτος καὶ ὁ ἔσχατος,
+
+|TB (1917)
+|Quando o vi, caí aos seus pés como morto; e ele pôs a sua destra sobre mim, dizendo: Não temas; eu sou o primeiro e o último
+
+|Tradução
+|[.trad-nossa]
+**E, quando o vi, caí aos seus pés como morto; e pôs a sua direita sobre mim, dizendo: Não temas; eu sou o primeiro e o último,**
+
+|Notas
+|
+. "Caí aos seus pés como morto": cf. Dn 10:9, "eu estava em sono profundo sobre o meu rosto" (ver <<trad-dn10-v9,10:9>>).
+. "Pôs a sua direita sobre mim": cf. Dn 10:10, "uma mão me tocou" (ver <<trad-dn10-v10,10:10>>).
+. μὴ φοβοῦ, "não temas", como em Dn 10:12, 19 (ver <<trad-dn10-v12,10:12>>).
+. "O primeiro e o último": cf. Is 44:6, "Eu sou o primeiro e eu sou o último" (TB), palavras de Deus. Volta em 2:8 e 22:13.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Aquele que é semelhante a filho de homem, e Daniel
+****
+A figura de Ap 1:13–17 é descrita com palavras de três figuras de Daniel:
+
+[cols="1,1",options="header"]
+|===
+|Daniel |Apocalipse 1
+|"com as nuvens dos céus, um como filho de homem estava vindo" (7:13) |"eis que vem com as nuvens" (v. 7); "semelhante a filho de homem" (v. 13)
+|o antigo de dias: "a sua veste ⸢era⸣ branca como a neve, e o cabelo da sua cabeça, como lã pura; o seu trono, chamas de fogo" (7:9) |"a sua cabeça e os cabelos ⸢eram⸣ brancos como lã branca, como neve; e os seus olhos, como chama de fogo" (v. 14)
+|"um homem vestido de linhos, e os seus lombos cingidos de ouro fino de Ufaz" (10:5) |"vestido de ⸢veste⸣ talar e cingido junto aos seios com cinto de ouro" (v. 13)
+|"os seus olhos como tochas de fogo" (10:6) |"os seus olhos, como chama de fogo" (v. 14)
+|"os seus braços e as suas pernas como o brilho do bronze polido" (10:6) |"os seus pés, semelhantes a calcolíbano" (v. 15)
+|"o seu rosto como o aspecto do relâmpago" (10:6) |"o seu aspecto, como o sol brilha no seu poder" (v. 16)
+|"um com a semelhança dos filhos de homem" (10:16) |"semelhante a filho de homem" (v. 13)
+|"eu estava em sono profundo sobre o meu rosto" (10:9) |"caí aos seus pés como morto" (v. 17)
+|"uma mão me tocou" (10:10) |"pôs a sua direita sobre mim" (v. 17)
+|"Não temas, Daniel" (10:12) |"Não temas" (v. 17)
+|===
+
+Daniel apresenta três figuras distintas: o "como filho de homem", que vem com as nuvens até o antigo de dias (7:13), o antigo de dias (7:9) e o homem vestido de linhos (10:5–6). O Apocalipse descreve uma só, com traços das três, e João reage diante dela como Daniel diante do homem vestido de linhos. O texto não diz como as figuras de Daniel se relacionam com esta.
+****
+
+[[trad-ap1-v18]]
+[discrete]
+==== 1:18
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+καὶ ὁ ζῶν— καὶ ἐγενόμην νεκρὸς καὶ ἰδοὺ ζῶν εἰμι εἰς τοὺς αἰῶνας τῶν αἰώνων— καὶ ἔχω τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου.
+
+|TB (1917)
+|e o que vivo; fui morto, mas eis que estou vivo pelos séculos dos séculos, e tenho as chaves da morte e do Hades.
+
+|Tradução
+|[.trad-nossa]
+**e o que vive — e estive morto, e eis que estou vivendo pelos séculos dos séculos —, e tenho as chaves da morte e do Hades.**
+
+|Notas
+|
+. ὁ ζῶν, "o que vive": cf. 4:9–10 e 10:6, "aquele que vive pelos séculos dos séculos", e Dn 12:7, "aquele que vive pela eternidade" (ver <<trad-dn12-v7,12:7>>; cf. Dn 4:34).
+. "Estive morto": ἐγενόμην, o verbo do v. 9. Cf. 2:8.
+. ζῶν εἰμι, "estou vivendo": o particípio com o verbo "ser" apresenta a vida como estado que dura. É o mesmo particípio de "o que vive".
+. ᾅδης, "Hades": o lugar dos mortos, que corresponde ao hebraico שְׁאוֹל (__šᵉʾôl__). Fica na forma grega, como nome próprio. Em 6:8 e 20:13–14, a morte e o Hades aparecem como figuras. "As chaves da morte e do Hades" podem ser as que lhes pertencem ou as que abrem a sua porta.
+|===
+
+[[trad-ap1-v19]]
+[discrete]
+==== 1:19
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+γράψον οὖν ἃ εἶδες καὶ ἃ εἰσὶν καὶ ἃ μέλλει γίνεσθαι μετὰ ταῦτα.
+
+|TB (1917)
+|Escreve, pois, as coisas que viste, e as que são, e as que hão de suceder depois destas.
+
+|Tradução
+|[.trad-nossa]
+**Escreve, pois, as coisas que viste, e as que são, e as que estão para acontecer depois destas coisas.**
+
+|Notas
+|
+. "As que são": εἰσίν pode ser "existem" ou "significam", como no v. 20: "as sete estrelas são anjos". Ver o Esclarecimento.
+. μέλλει γίνεσθαι, "estão para acontecer": μέλλω é "estar para", "haver de". O infinitivo presente apresenta o acontecer em curso. NA28 tem o aoristo, γενέσθαι, como em 1:1 e 4:1.
+. μετὰ ταῦτα, "depois destas coisas": a fórmula que abre a visão do cap. 4 (4:1). Cf. Dn 2:29, 45: מָה דִּי לֶהֱוֵא אַחֲרֵי דְנָה, "o que há de ser depois disto" (a TB tem "o que há de acontecer no futuro").
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: O que viste, o que é e o que está para acontecer
+****
+A frase admite mais de uma divisão:
+
+* **três coisas:** o que João já viu (a visão do cap. 1), o que é (as igrejas, caps. 2–3) e o que está para acontecer "depois destas coisas", com as mesmas palavras que abrem o cap. 4 (4:1);
+* **duas coisas:** "o que viste" abrange o resto, que se divide em "o que é" e "o que está para acontecer";
+* **"as que são" no sentido de "o que significam"**, como no v. 20, onde "são" introduz a explicação das estrelas e dos candelabros.
+
+Já se observou também que os três membros lembram o título dos vv. 4 e 8: "o que é, e o que era, e o que vem". O texto não diz qual divisão tem em vista.
+****
+
+[[trad-ap1-v20]]
+[discrete]
+==== 1:20
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+τὸ μυστήριον τῶν ἑπτὰ ἀστέρων οὓς εἶδες ἐπὶ τῆς δεξιᾶς μου, καὶ τὰς ἑπτὰ λυχνίας τὰς χρυσᾶς· οἱ ἑπτὰ ἀστέρες ἄγγελοι τῶν ἑπτὰ ἐκκλησιῶν εἰσίν, καὶ αἱ λυχνίαι αἱ ἑπτὰ ἑπτὰ ἐκκλησίαι εἰσίν.
+
+|TB (1917)
+|Eis aqui o mistério das sete estrelas que viste na minha destra, e dos sete candeeiros de ouro: as sete estrelas são os anjos das sete igrejas, e os sete candeeiros são as sete igrejas.
+
+|Tradução
+|[.trad-nossa]
+**O mistério das sete estrelas que viste sobre a minha direita, e os sete candelabros de ouro: as sete estrelas são anjos das sete igrejas, e os sete candelabros são sete igrejas.**
+
+|Notas
+|
+. μυστήριον, "mistério": o que estava oculto e agora se dá a conhecer. Em 10:7 e 17:5, 7, o mistério também é seguido da sua explicação. Cf. Dn 2:18–19, 27–30, 47, onde Deus revela a Daniel o "segredo" (TB; aramaico רָז) do sonho do rei.
+. "E os sete candelabros": o grego passa do genitivo ("das sete estrelas") ao acusativo ("os sete candelabros"). A tradução conserva a mudança, que deixa duas leituras: os candelabros fazem parte do mistério, ou são, com ele, objeto de "escreve" (v. 19). Ver <<trad-ap1-pontuacao,A pontuação>>.
+. ἐπὶ τῆς δεξιᾶς μου, "sobre a minha direita"; no v. 16, ἐν τῇ δεξιᾷ χειρί, "na mão direita".
+. "Anjos das sete igrejas", sem artigo. Ver o Esclarecimento.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Os anjos das sete igrejas
+****
+ἄγγελος significa "mensageiro", e no Apocalipse designa quase sempre seres celestes: o anjo por meio de quem a revelação é dada (1:1; 22:6, 16), os sete anjos que estão diante de Deus com as trombetas (8:2), os das sete chagas (15:1). A palavra aparece 67 vezes no livro. Cada uma das cartas dos caps. 2–3 é dirigida "ao anjo da igreja em…" (2:1, 8, 12, 18; 3:1, 7, 14), e o que se diz a ele se diz à igreja inteira.
+
+Os "anjos das sete igrejas" foram entendidos de vários modos:
+
+* como seres celestes, um para cada igreja, como em Daniel os povos têm os seus "príncipes" (Dn 10:13, 20–21; 12:1);
+* como homens que estão à frente de cada comunidade, ou que levam a ela o livro;
+* como a própria comunidade, figurada numa só pessoa.
+
+A tradução diz "anjo", como em todo o livro. O português não conserva o sentido de "mensageiro", e esta nota o registra.
+****

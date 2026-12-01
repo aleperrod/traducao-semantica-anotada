@@ -1,0 +1,972 @@
+[[tsa-ap10-11]]
+== Apocalipse 10–11
+
+[[trad-ap10-11-divisao]]
+=== A Divisão do Texto e as Vozes
+
+Entre a sexta trombeta (9:13) e a sétima (11:15), como entre o sexto selo e o sétimo, o texto se detém. João deixa de só ver e passa a agir: come um livrinho, mede o santuário, e ouve falar de duas testemunhas:
+
+. **10:1–7**, o anjo forte, de pé° sobre o mar e sobre a terra; os sete trovões; o juramento;
+. **10:8–11**, o livrinho que João devora;
+. **11:1–2**, a medição do santuário;
+. **11:3–14**, as duas testemunhas; o segundo ai;
+. **11:15–19**, a sétima trombeta: as vozes no céu, o louvor dos anciãos, o santuário aberto.
+
+As falas:
+
+[cols="1,2,3",options="header"]
+|===
+|Lugar |Quem fala |A quem, ou de quem
+|10:4, 8 |"voz do céu" |a João: "Sela"; "Vai, toma o livro"
+|10:6–7 |o anjo forte, que jura |sem destinatário dito: "espaço já não haverá"
+|10:9 |o anjo |a João: "Toma e devora-o"
+|10:11 |"dizem-me", sem sujeito |a João: "É preciso que de novo profetizes"
+|11:1–13 |alguém não nomeado ("dizendo") |a João: "Levanta-te, e mede"; fala de "minhas duas testemunhas" (v. 3)
+|11:12 |"voz grande do céu" |às duas testemunhas: "Subi aqui"
+|11:15 |"vozes grandes no céu" |"Tornou-se o reino do mundo do nosso Senhor"
+|11:17–18 |os vinte e quatro anciãos |a Deus: "Damos-te graças"
+|===
+
+Em 11:1, o grego não diz quem fala; o que fala diz "minhas duas testemunhas" (11:3) e, logo depois, "o Senhor deles" (11:8). O texto não diz até onde vai a fala: de 11:3 a 11:13 o relato passa do futuro ao presente e ao passado (ver <<trad-ap10-11-tempos,Tempos e aspectos>>), e já não se sabe se é ainda a voz de 11:1 ou João, que narra.
+
+[[trad-ap10-11-estruturas]]
+=== O Grego de Apocalipse 10–11
+
+[[trad-ap10-11-tempos]]
+==== Tempos e aspectos
+
+Sobre os aspectos do verbo grego, ver <<trad-ap13-tempos,Tempos e aspectos>> de Apocalipse 13. Em Apocalipse 10–11:
+
+* **10:4, um imperfeito:** "eu estava para escrever" (ἤμελλον). A ação começa e é interrompida.
+* **10:7, um aoristo depois de uma oração de futuro:** "nos dias da voz do sétimo anjo, quando estiver para tocar a trombeta, foi consumado o mistério de Deus". O que ainda vai acontecer é dito como já acontecido. A tradução conserva o aoristo. Ver a nota.
+* **10:9 e 10:11, presentes no meio da narrativa:** "e diz-me", "e dizem-me".
+* **11:1–13, o relato muda de tempo três vezes.** Primeiro o futuro: "darei", "profetizarão" (v. 3), "fará guerra… vencerá… matará" (v. 7). Depois o presente: "veem", "não deixam", "alegram-se" (vv. 9–10), com um futuro no meio, "mandarão presentes" (v. 10). Por fim o aoristo: "entrou", "ficaram de pé°", "subiram", "caiu" (vv. 11–13). O que começa como anúncio termina como coisa vista. A tradução conserva os três tempos. RP tem o futuro em "deixarão" e "regozijar-se-ão".
+* **11:4, um particípio perfeito de ἵστημι:** as oliveiras e os candelabros "que estão de pé°". Em 11:11, o aoristo, um ato: "ficaram de pé° sobre os seus pés".
+* **11:15, um aoristo e um futuro:** "tornou-se o reino do mundo… e reinará".
+* **11:17, um perfeito e um aoristo:** "tomaste o teu poder" (εἴληφας, perfeito: o poder tomado continua tomado) e "reinaste" (ἐβασίλευσας). O aoristo pode marcar o começo: "começaste a reinar". O português "reinaste" não mostra a diferença; a nota a registra.
+
+[[trad-ap10-11-passivos]]
+==== Passivos e sujeitos e objetos não expressos
+
+* **Passivos sem agente:** "foi consumado" (10:7); "foi amargado" (10:10); "foi-me dada" a cana (11:1); "foi dado às nações" (11:2); "que ele seja morto" (11:5); "foi crucificado" (11:8); "que sejam postos em sepulcro" (11:9); "foram mortos" (11:13); "foi aberto", "foi vista" (11:19).
+* **10:4 e 10:8,** "voz do céu": o texto não diz de quem é.
+* **10:11,** "e dizem-me": plural sem sujeito.
+* **11:1,** "dizendo": sem sujeito (ver <<trad-ap10-11-gramatica,Construções que infringem a gramática>>).
+* **11:3,** "darei": o que fala não se nomeia.
+* **11:9,** "dos povos, e tribos, e línguas, e nações veem": o sujeito é parte deles, e o texto não diz quantos.
+
+A tradução não supre o agente, nem o sujeito.
+
+[[trad-ap10-11-genero]]
+==== Gênero e número
+
+* **11:4,** "as duas oliveiras e os dois candelabros que estão de pé°": "oliveiras" e "candelabros" são femininos em grego, e o particípio está no masculino (ἑστῶτες): concorda com as testemunhas, e não com as figuras. RP tem o feminino. O português não mostra a diferença.
+* **11:8–9,** "o cadáver deles" duas vezes, no singular (τὸ πτῶμα), e depois "os seus cadáveres", no plural. A tradução conserva a troca.
+* **11:13,** "foram mortos… nomes de homens, sete milhares": ὄνομα, "nome", designa as pessoas, como em 3:4, "tens poucos nomes em Sardes".
+* **11:15,** "reinará", no singular, depois de "do nosso Senhor e do seu Cristo". Ver a nota.
+
+[[trad-ap10-11-gramatica]]
+==== Construções que infringem a gramática
+
+Segundo a regra exposta em <<tsa-ap-lingua,O grego do Apocalipse>>:
+
+* **10:2,** "e tendo na sua mão": o particípio está no nominativo, depois da descrição no acusativo (10:1), como em 1:16. O português não mostra o caso.
+* **10:7,** "e foi consumado": o grego tem καί, "e", antes da oração principal, à maneira hebraica. A tradução não o traduz e conserva o aoristo.
+* **10:8,** "E a voz que ouvi do céu, de novo falando comigo e dizendo": a frase começa e não tem verbo principal; os particípios estão no acusativo, como objeto de um "ouvi" que não vem. RP tem o nominativo. A tradução conserva a frase interrompida.
+* **11:1,** "foi-me dada cana…, dizendo": "dizendo" (λέγων) está no masculino nominativo e não concorda com nada na frase. Alguém fala, e o texto não diz quem.
+* **11:3,** "darei às minhas duas testemunhas que profetizem": o grego diz "darei às minhas duas testemunhas, e profetizarão", sem objeto para "darei". É construção hebraica; a tradução usa a portuguesa. Também "envoltos" está no nominativo; WH e Treg têm o acusativo.
+* **11:15,** "vozes grandes… dizendo": "dizendo" (λέγοντες) está no masculino, e "vozes" é feminino, como em 9:14. Treg e RP têm o feminino.
+* **11:17,** "Senhor Deus, o Soberano de tudo, o que é e o que era": títulos no nominativo, em lugar do vocativo, como em 4:11 e 6:10.
+* **11:18,** "aos que temem o teu nome, os pequenos e os grandes": depois dos dativos, "os pequenos e os grandes" está no acusativo. RP tem o dativo. O português não mostra o caso.
+
+[[trad-ap10-11-glossario]]
+=== Glossário de Apocalipse 10–11
+
+As palavras são as do vocabulário fixo do livro (ver <<tsa-ap-vocabulario,O vocabulário fixo>>). Aqui ficam as que pesam nos dois capítulos, com os lugares em que aparecem. As contagens são do texto do SBLGNT.
+
+[[trad-ap10-11-termos]]
+==== Termos-chave
+
+[.trad-glossario,cols="2,2,2,5",options="header"]
+|===
+|Grego |Português |Em Ap 10–11 |Observação
+|ἰσχυρός |**forte** |10:1 |"Anjo forte", como em 5:2.
+|νεφέλη, ἶρις |**nuvem**, **arco-íris** |10:1; 11:12; 10:1 |
+|βιβλαρίδιον, βιβλίον |**livrinho**, **livro** |10:2, 9, 10; 10:8 |βιβλαρίδιον é o diminutivo de βιβλίον.
+|ἵστημι |**estar de pé°**, **ficar de pé°** |10:5, 8; 11:4, 11 |
+|βροντή |**trovão** |10:3, 4 (2) |"Os sete trovões".
+|σφραγίζω |**selar** |10:4 |Como o hebraico חָתַם (Dn 12:4, 9).
+|ὄμνυμι, ζάω |**jurar**, **viver** |10:6 |Como em Dn 12:7.
+|χρόνος |**espaço** |10:6 |Ver a nota.
+|τελέω |**consumar** |10:7; 11:7 |Como o hebraico כָּלָה (Dn 12:7).
+|μυστήριον |**mistério** |10:7 |Como o aramaico רָז (Dn 2).
+|εὐαγγελίζω |**anunciar a boa-nova** |10:7 |Da família de εὐαγγέλιον, "boa-nova" (14:6).
+|δοῦλος, προφήτης |**servo**, **profeta** |10:7; 11:18; 10:7; 11:10, 18 |"Os seus servos, os profetas".
+|ὑπάγω, ἀπέρχομαι |**ir**, **ir-se** |10:8; 10:9; 11:14 |Dois verbos, duas palavras.
+|κατεσθίω, ἐσθίω |**devorar**, **comer** |10:9, 10; 11:5; 10:10 |Dois verbos, duas palavras.
+|πικραίνω |**amargar** |10:9, 10 |Como em 8:11.
+|προφητεύω, προφητεία |**profetizar**, **profecia** |10:11; 11:3; 11:6 |
+|κάλαμος, ῥάβδος |**cana**, **vara** |11:1 |
+|μετρέω |**medir** |11:1, 2 |Volta em 21:15–17.
+|ναός, θυσιαστήριον |**santuário**, **altar** |11:1, 2, 19 (2); 11:1 |
+|πατέω |**pisotear** |11:2 |Como o hebraico מִרְמָס, "pisoteio" (Dn 8:13).
+|μάρτυς, μαρτυρία |**testemunha**, **testemunho** |11:3; 11:7 |
+|ἐξουσία |**domínio** |11:6 (2) |
+|πατάσσω, πληγή |**golpear**, **chaga** |11:6 |πατάσσω é distinto de πλήσσω, "ferir" (8:12).
+|θηρίον, ἄβυσσος |**fera**, **abismo** |11:7 |A primeira vez que a fera aparece no livro.
+|πόλεμος, νικάω |**guerra**, **vencer** |11:7 |"Fará guerra com eles", como em Dn 7:21.
+|πτῶμα |**cadáver** |11:8, 9 (2) |
+|θεωρέω |**contemplar** |11:11, 12 |Distinto de βλέπω, ὁράω, "ver".
+|φόβος, ἔμφοβος, φοβέομαι |**temor**, **atemorizado**, **temer** |11:11; 11:13; 11:18 |A mesma família.
+|σεισμός |**abalo** |11:13 (2), 19 |
+|βασιλεία, βασιλεύω |**reino**, **reinar** |11:15; 11:15, 17 |
+|χριστός |**Cristo** |11:15 |Ver a nota.
+|ὀργίζομαι, ὀργή |**irar-se**, **ira** |11:18 |
+|καιρός |**tempo** |11:18 |Ver a nota.
+|διαφθείρω |**destruir** |11:18 (2) |Como em 8:9.
+|κιβωτός, διαθήκη |**arca**, **aliança** |11:19 |διαθήκη como o hebraico בְּרִית (Dn 9:27; 11:28).
+|===
+
+[[trad-ap10-11-texto]]
+=== O Texto de Apocalipse 10–11
+
+[[trad-ap10-anjo]]
+==== O anjo forte e o juramento (10:1–7)
+
+[[trad-ap10-v1]]
+[discrete]
+==== 10:1
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:10.1}}
+
+|TB (1917)
+|{{TB:10.1}}
+
+|Tradução
+|[.trad-nossa]
+**E vi outro anjo forte descendo do céu, envolto em nuvem, e o arco-íris sobre a sua cabeça, e o seu rosto como o sol, e os seus pés como colunas de fogo,**
+
+|Notas
+|
+. "Outro anjo forte": em 5:2, "um anjo forte" proclama "Quem é digno de abrir o livro?"; em 18:21, "um anjo forte" lança a pedra no mar. RP não tem "outro".
+. "Envolto em nuvem": περιβάλλω, "envolver" (ver <<tsa-ap-vocabulario,O vocabulário fixo>>). Em 1:7, "eis que vem com as nuvens"; em 14:14–16, um "semelhante a filho de homem" está sentado sobre a nuvem. Cf. Dn 7:13, "com as nuvens dos céus, um como filho de homem estava vindo" (ver <<trad-dn7-v13,7:13>> de Daniel).
+. "O arco-íris": ἶρις, com artigo, como se fosse conhecido; em 4:3, "um arco-íris ao redor do trono". NA28 e RP têm o genitivo, com o mesmo sentido.
+. "O seu rosto como o sol": em 1:16, do semelhante a filho de homem, "o seu aspecto, como o sol brilha no seu poder". Em Dn 10:6, do homem vestido de linhos: "o seu rosto como o aspecto do relâmpago" (ver o Esclarecimento ao v. 7).
+. "Colunas de fogo": στῦλος, "coluna", como em 3:12. Cf. Êx 13:21, a coluna de fogo (עַמּוּד אֵשׁ) que guiava Israel de noite.
+|===
+
+[[trad-ap10-v2]]
+[discrete]
+==== 10:2
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:10.2}}
+
+|TB (1917)
+|{{TB:10.2}}
+
+|Tradução
+|[.trad-nossa]
+**e tendo na sua mão um livrinho aberto. E pôs o seu pé, o direito, sobre o mar, e o esquerdo sobre a terra,**
+
+|Notas
+|
+. "E tendo": o nominativo (ver <<trad-ap10-11-gramatica,Construções que infringem a gramática>>).
+. βιβλαρίδιον, "livrinho": o diminutivo de βιβλίον, "livro", a palavra do livro selado de 5:1. Em 10:8 o texto diz βιβλίον, e em 10:9–10, de novo βιβλαρίδιον. O texto não diz se é o mesmo livro de 5:1. RP tem aqui βιβλίον.
+. "Aberto": ἠνεῳγμένον, particípio perfeito, um estado. O livro de 5:1 estava "selado com sete selos". Ver o Esclarecimento ao v. 7.
+. "Sobre o mar… sobre a terra": o céu (v. 1), a terra e o mar são os três âmbitos da criação no v. 6; cf. 5:13; 14:7. Em 13:1 e 13:11, uma fera sobe do mar, e outra da terra.
+|===
+
+[[trad-ap10-v3]]
+[discrete]
+==== 10:3
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:10.3}}
+
+|TB (1917)
+|{{TB:10.3}}
+
+|Tradução
+|[.trad-nossa]
+**e clamou com voz grande, como leão ruge. E, quando clamou, os sete trovões falaram as suas vozes.**
+
+|Notas
+|
+. μυκάομαι, "rugir", só aqui no livro: é o mugir do gado, dito também do leão. Cf. Am 3:8, "Rugiu o leão, quem não terá medo? falou o Senhor Jeová, quem não profetizará?" (TB). Em 5:5, "o leão da tribo de Judá".
+. "Os sete trovões": com artigo, como se fossem conhecidos, e o texto não os apresentou. βροντή, "trovão": os trovões saem do trono em 4:5; em 6:1, um vivente fala "como em voz de trovão".
+. "Falaram as suas vozes": λαλέω, "falar". Os trovões falam, e o que dizem é palavra, que João poderia escrever (v. 4).
+|===
+
+[[trad-ap10-v4]]
+[discrete]
+==== 10:4
+
+[.trad-voz]
+__Quem fala:__ João, que narra; depois, uma voz do céu.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:10.4}}
+
+|TB (1917)
+|{{TB:10.4}}
+
+|Tradução
+|[.trad-nossa]
+**E, quando os sete trovões falaram, eu estava para escrever; e ouvi voz do céu, dizendo: Sela as coisas que os sete trovões falaram, e não as escrevas.**
+
+|Notas
+|
+. "Eu estava para escrever": μέλλω no imperfeito (ver <<trad-ap10-11-tempos,Tempos e aspectos>>). Em 1:11, 19, a ordem foi "escreve".
+. "Sela": σφραγίζω, "selar", o verbo de Dn 12:4, "cerra as palavras e sela o livro até o tempo do fim", e 12:9, "cerradas e seladas ⸢estão⸣ as palavras" (ver <<trad-dn12-v4,12:4>> de Daniel). Em 22:10, ao contrário: "Não seles as palavras da profecia deste livro". O texto não diz o que os trovões falaram.
+|===
+
+[[trad-ap10-v5]]
+[discrete]
+==== 10:5
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:10.5}}
+
+|TB (1917)
+|{{TB:10.5}}
+
+|Tradução
+|[.trad-nossa]
+**E o anjo que vi de pé° sobre o mar e sobre a terra levantou a sua mão, a direita, ao céu,**
+
+|Notas
+|
+. "De pé°": ἑστῶτα, particípio perfeito de ἵστημι. Em Dn 12:5–7, dois estão de pé° nas margens do rio, e o homem vestido de linhos está "acima das águas do rio".
+. "Levantou a sua mão, a direita, ao céu": cf. Dn 12:7, "levantou a sua direita e a sua esquerda aos céus, e jurou por aquele que vive para sempre" (ver <<trad-dn12-v7,12:7>> de Daniel). Em Daniel, as duas mãos; aqui, a direita. "Céus", no plural em Daniel, é o plural do hebraico; o grego tem o singular, e a tradução conserva o número.
+|===
+
+[[trad-ap10-v6]]
+[discrete]
+==== 10:6
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:10.6}}
+
+|TB (1917)
+|{{TB:10.6}}
+
+|Tradução
+|[.trad-nossa]
+**e jurou por aquele que vive pelos séculos dos séculos, que criou o céu e as coisas que ⸢estão⸣ nele, e a terra e as coisas que ⸢estão⸣ nela, e o mar e as coisas que ⸢estão⸣ nele: que espaço já não haverá;**
+
+|Notas
+|
+. "Jurou por": ὄμνυμι com o dativo. WH, Treg e NA28 acrescentam ἐν, "em", com o mesmo sentido.
+. "Aquele que vive pelos séculos dos séculos": o título de 4:9–10. Em Dn 12:7, "aquele que vive para sempre".
+. "Que criou o céu… a terra… o mar": κτίζω, "criar", como em 4:11. Em 14:7, "o que fez o céu, e a terra, e mar, e fontes de águas".
+. "Espaço já não haverá": χρόνος, "espaço", o tempo concedido (ver a nota a <<trad-ap2-v21,2:21>> e a <<trad-ap6-v11,6:11>>). A frase admite duas leituras: o tempo concedido acabou, e não haverá mais demora; ou o próprio tempo deixará de existir. O português "espaço já não haverá" deixa as duas. Em 6:11, as almas recebem descanso "por pequeno espaço". Em Dn 12:6–7, à pergunta "Até quando?" o homem vestido de linhos responde: "para um prazo marcado, prazos marcados e metade". "Prazo marcado" traduz ali o hebraico מוֹעֵד, outro termo. A TB tem aqui "não haveria mais demora".
+|===
+
+[[trad-ap10-v7]]
+[discrete]
+==== 10:7
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:10.7}}
+
+|TB (1917)
+|{{TB:10.7}}
+
+|Tradução
+|[.trad-nossa]
+**mas, nos dias da voz do sétimo anjo, quando estiver para tocar a trombeta, foi consumado o mistério de Deus, como anunciou a boa-nova aos seus servos, os profetas.**
+
+|Notas
+|
+. "Foi consumado": τελέω, "consumar", no aoristo (ver <<trad-ap10-11-tempos,Tempos e aspectos>> e <<trad-ap10-11-gramatica,Construções que infringem a gramática>>). É o verbo de Dn 12:7, "quando se consumar o despedaçar do poder do povo santo, se consumarão todas estas ⸢coisas⸣" (כָּלָה). Por isso τελέω é "consumar" no livro inteiro: 11:7; 15:1, 8; 17:17; 20:3, 5, 7.
+. "O mistério de Deus": μυστήριον, como o aramaico רָז de Daniel 2, "o mistério foi revelado" (Dn 2:19), e "revelador de mistérios" (2:28, 47). No livro, também em 1:20 e 17:5, 7.
+. "Anunciou a boa-nova": εὐαγγελίζω, da família de εὐαγγέλιον, "boa-nova" (14:6, "uma boa-nova eterna"). O grego põe os servos no acusativo: Deus "anunciou a boa-nova aos seus servos". A TB tem "segundo ele anunciou".
+. "Aos seus servos, os profetas": cf. Am 3:7, "o Senhor Jeová não fará coisa alguma, sem revelar o seu segredo aos seus servos, os profetas" (TB), e Dn 9:6, 10, "os teus servos, os profetas" (ver <<trad-dn9-v6,9:6>> de Daniel). RP tem "os servos dele".
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: O anjo forte e o homem de Daniel 10–12
+****
+Apocalipse 10:1–7 retoma a visão final de Daniel. As palavras lado a lado (Daniel na TSA):
+
+[cols="1,1",options="header"]
+|===
+|Apocalipse 10 |Daniel 10–12
+|"outro anjo forte descendo do céu, envolto em nuvem… e o seu rosto como o sol" (v. 1) |"eis um homem vestido de linhos… e o seu rosto como o aspecto do relâmpago" (Dn 10:5–6)
+|"de pé° sobre o mar e sobre a terra" (vv. 2, 5) |"o homem vestido de linhos, que ⸢estava⸣ acima das águas do rio" (Dn 12:7)
+|"levantou a sua mão, a direita, ao céu, e jurou por aquele que vive pelos séculos dos séculos" (vv. 5–6) |"levantou a sua direita e a sua esquerda aos céus, e jurou por aquele que vive para sempre" (Dn 12:7)
+|"espaço já não haverá" (v. 6) |"Que ⸢será⸣ para um prazo marcado, prazos marcados e metade" (Dn 12:7)
+|"foi consumado o mistério de Deus" (v. 7) |"se consumarão todas estas ⸢coisas⸣" (Dn 12:7)
+|"Sela as coisas que os sete trovões falaram" (v. 4) |"cerra as palavras e sela o livro até o tempo do fim" (Dn 12:4); "cerradas e seladas ⸢estão⸣ as palavras até o tempo do fim" (Dn 12:9)
+|"um livrinho aberto" (v. 2) |"sela o livro" (Dn 12:4)
+|===
+
+Em Daniel, o livro é selado até o tempo do fim, e o juramento dá um prazo. No Apocalipse, o livrinho está aberto, o que se sela são as palavras dos trovões, e o juramento diz que espaço já não haverá. Em 22:10, a ordem é: "Não seles as palavras da profecia deste livro, porque o tempo está perto".
+
+O texto não diz que livro é o livrinho. Já se propôs que é o livro de 5:1, já aberto; que é uma parte dele; que é o livro selado de Daniel, agora aberto; ou que é a profecia que João recebe em seguida (10:11; 11:1–13).
+****
+
+[[trad-ap10-livrinho]]
+==== O livrinho (10:8–11)
+
+[[trad-ap10-v8]]
+[discrete]
+==== 10:8
+
+[.trad-voz]
+__Quem fala:__ João, que narra; depois, a voz do céu.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:10.8}}
+
+|TB (1917)
+|{{TB:10.8}}
+
+|Tradução
+|[.trad-nossa]
+**E a voz que ouvi do céu, de novo falando comigo e dizendo: Vai, toma o livro, o aberto, na mão do anjo, o que está de pé° sobre o mar e sobre a terra.**
+
+|Notas
+|
+. "E a voz que ouvi do céu, de novo falando comigo": a frase não tem verbo principal (ver <<trad-ap10-11-gramatica,Construções que infringem a gramática>>). É a voz do v. 4.
+. "Vai": ὑπάγω, "ir", distinto de ἀπέρχομαι, "ir-se" (v. 9).
+. "O livro": aqui βιβλίον, e não o diminutivo (ver a nota ao v. 2). RP tem outro diminutivo, βιβλιδάριον.
+|===
+
+[[trad-ap10-v9]]
+[discrete]
+==== 10:9
+
+[.trad-voz]
+__Quem fala:__ João, que narra; depois, o anjo.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:10.9}}
+
+|TB (1917)
+|{{TB:10.9}}
+
+|Tradução
+|[.trad-nossa]
+**E fui-me ao anjo, dizendo-lhe que me desse o livrinho. E diz-me: Toma e devora-o, e amargará o teu ventre, mas na tua boca será doce como mel.**
+
+|Notas
+|
+. "Fui-me": ἀπέρχομαι, "ir-se", como em 9:12. Treg e RP têm outra forma do mesmo verbo.
+. "E diz-me": o presente (ver <<trad-ap10-11-tempos,Tempos e aspectos>>).
+. "Devora-o": κατεσθίω, "devorar", distinto de ἐσθίω, "comer" (v. 10). É o verbo do fogo que "devora os seus inimigos" (11:5), do dragão que quer "devorar o filho" (12:4), e do fogo que os devora em 20:9.
+. Cf. Ez 2:8–3:3: "Abre a tua boca, e come o que eu te dou… eis que uma mão se estendia para mim, e nela se achava o rolo dum livro… come este rolo… Eu o comi; e ele era, na minha boca, doce como o mel" (TB). Em Ezequiel, o rolo é só doce; aqui, também amargo.
+. "Amargará o teu ventre": πικραίνω, "amargar", o verbo de 8:11. O anjo diz primeiro o ventre, depois a boca; no v. 10, João prova primeiro a boca, depois o ventre.
+|===
+
+[[trad-ap10-v10]]
+[discrete]
+==== 10:10
+
+[.trad-voz]
+__Quem fala:__ João, que narra.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:10.10}}
+
+|TB (1917)
+|{{TB:10.10}}
+
+|Tradução
+|[.trad-nossa]
+**E tomei o livrinho da mão do anjo e devorei-o, e era na minha boca doce como mel; e, quando o comi, foi amargado o meu ventre.**
+
+|Notas
+|
+. "Tomei": λαμβάνω, "tomar", onde o sujeito age (ver <<tsa-ap-vocabulario,O vocabulário fixo>>).
+. "Quando o comi": aqui ἐσθίω, "comer", depois de κατεσθίω, "devorar", na mesma frase.
+. "Foi amargado": passivo, sem agente.
+|===
+
+[[trad-ap10-v11]]
+[discrete]
+==== 10:11
+
+[.trad-voz]
+__Quem fala:__ João, que narra; depois, alguém não nomeado ("dizem-me").
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:10.11}}
+
+|TB (1917)
+|{{TB:10.11}}
+
+|Tradução
+|[.trad-nossa]
+**E dizem-me: É preciso que de novo profetizes sobre povos, e nações, e línguas, e reis muitos.**
+
+|Notas
+|
+. "Dizem-me": o plural sem sujeito (ver <<trad-ap10-11-passivos,Passivos e sujeitos e objetos não expressos>>).
+. "É preciso": δεῖ, a necessidade (ver <<tsa-ap-vocabulario,O vocabulário fixo>>). προφητεύω, "profetizar": em 1:3 e 22:7, 10, 18–19, o livro chama a si mesmo "profecia".
+. "Sobre povos": ἐπί com o dativo pode ser "acerca de", "contra" ou "diante de"; o português "sobre" deixa as três leituras.
+. "Povos, e nações, e línguas, e reis": a série de Dn 3:4; 7:14, "povos, nações e línguas", aqui com "reis" no lugar de "tribos" (5:9; 7:9). "Muitos" pode qualificar só os reis, ou a série inteira. RP repete "sobre" antes de "nações".
+|===
+
+[[trad-ap11-medir]]
+==== A medição do santuário (11:1–2)
+
+[[trad-ap11-v1]]
+[discrete]
+==== 11:1
+
+[.trad-voz]
+__Quem fala:__ João, que narra; depois, alguém que o texto não nomeia ("dizendo").
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.1}}
+
+|TB (1917)
+|{{TB:11.1}}
+
+|Tradução
+|[.trad-nossa]
+**E foi-me dada cana semelhante a vara, dizendo: Levanta-te, e mede o santuário de Deus, e o altar, e os que se prostram nele.**
+
+|Notas
+|
+. "Foi-me dada": sem agente. "Dizendo": sem sujeito (ver <<trad-ap10-11-gramatica,Construções que infringem a gramática>>).
+. κάλαμος, "cana": em 21:15–16, o anjo mede a cidade com "uma cana de ouro". ῥάβδος, "vara", a palavra de 2:27; 12:5; 19:15, "vara de ferro". Cf. Ez 40:3, "um homem… Ele tinha na mão um cordel de linho e uma cana de medir" (TB), e Zc 2:1–2, "um homem que tinha na mão um cordel de medir… Para medir a Jerusalém" (TB).
+. "Levanta-te": ἐγείρω, só aqui no livro. É distinto de ἵστημι, "ficar de pé°". RP tem outra forma do mesmo verbo.
+. μετρέω, "medir": volta em 21:15–17, a medição da cidade.
+. "O santuário de Deus, e o altar": ναός, "santuário" (ver a nota a <<trad-ap3-v12,3:12>>), e θυσιαστήριον, "altar" (6:9; 8:3). "Os que se prostram nele": "nele" pode ser o santuário ou o altar; o grego também não distingue.
+|===
+
+[[trad-ap11-v2]]
+[discrete]
+==== 11:2
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.2}}
+
+|TB (1917)
+|{{TB:11.2}}
+
+|Tradução
+|[.trad-nossa]
+**E o átrio, o de fora do santuário, lança-o fora, e não o meças, porque foi dado às nações; e a cidade, a santa, pisotearão quarenta e dois meses.**
+
+|Notas
+|
+. αὐλή, "átrio": o pátio em volta do santuário. Só aqui no livro.
+. "Lança-o fora": ἐκβάλλω, da família de βάλλω, "lançar", com ἔξωθεν, "fora". RP tem ἔξω, com o mesmo sentido.
+. "Foi dado às nações": sem agente. ἔθνος, "nação".
+. "A cidade, a santa": em 21:2, 10 e 22:19, "a cidade santa" é a nova Jerusalém.
+. "Pisotearão": πατέω. Cf. Dn 8:13, "Até quando ⸢é⸣ a visão… dar sagrado e exército ⸢a⸣ pisoteio?", e 8:10, "e pisoteou-os" (ver <<trad-dn8-v13,8:13>> de Daniel). Daniel também diz "pisoteando" do quarto animal (Dn 7:7, 19). Por isso πατέω é "pisotear" no livro inteiro: 14:20; 19:15. Cf. também Lc 21:24, "Jerusalém será pisada pelos gentios, até se completarem os tempos deles" (TB).
+. "Quarenta e dois meses": também em 13:5, o domínio da fera. Ver o Esclarecimento ao v. 14.
+|===
+
+[[trad-ap11-testemunhas]]
+==== As duas testemunhas (11:3–14)
+
+[[trad-ap11-v3]]
+[discrete]
+==== 11:3
+
+[.trad-voz]
+__Quem fala:__ A voz de 11:1, ainda sem nome.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.3}}
+
+|TB (1917)
+|{{TB:11.3}}
+
+|Tradução
+|[.trad-nossa]
+**E darei às minhas duas testemunhas que profetizem mil duzentos e sessenta dias, envoltos em sacos.**
+
+|Notas
+|
+. "Darei": quem fala não se nomeia; diz "minhas testemunhas". A construção grega é "darei às minhas duas testemunhas, e profetizarão" (ver <<trad-ap10-11-gramatica,Construções que infringem a gramática>>).
+. μάρτυς, "testemunha": em 1:5, Jesus Cristo é "a testemunha fiel"; em 2:13, Antipas é "a minha testemunha, o meu fiel"; em 17:6, a mulher está embriagada "do sangue das testemunhas de Jesus".
+. "Mil duzentos e sessenta dias": também em 12:6. Cf. Dn 12:11, "mil duzentos e noventa dias", e 12:12, "mil trezentos e trinta e cinco dias" (ver <<trad-dn12-v11,12:11>> de Daniel). Ver o Esclarecimento ao v. 14.
+. "Envoltos em sacos": σάκκος, "saco", o pano grosso de 6:12, "negro como saco de pelos", veste de luto e de penitência.
+|===
+
+[[trad-ap11-v4]]
+[discrete]
+==== 11:4
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.4}}
+
+|TB (1917)
+|{{TB:11.4}}
+
+|Tradução
+|[.trad-nossa]
+**Estes são as duas oliveiras e os dois candelabros que estão de pé° diante do Senhor da terra.**
+
+|Notas
+|
+. Cf. Zc 4:3, 11, 14: "Vi junto a ele duas oliveiras, uma à direita do vaso e a outra à sua esquerda… Que são estas duas oliveiras…? Disse ele: São os dois ungidos, que assistem junto ao Senhor de toda a terra" (TB). Em Zacarias há um só candeeiro, "todo de ouro" (Zc 4:2), e duas oliveiras; aqui, duas oliveiras e dois candelabros.
+. "Que estão de pé°": ἑστῶτες, particípio perfeito de ἵστημι, no masculino (ver <<trad-ap10-11-genero,Gênero e número>>). Em Zc 4:14, "que assistem" traduz o hebraico הָעֹמְדִים, de עָמַד, o verbo que, em Daniel, ° marca.
+. λυχνία, "candelabro": em 1:20, "os sete candelabros são sete igrejas".
+|===
+
+[[trad-ap11-v5]]
+[discrete]
+==== 11:5
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.5}}
+
+|TB (1917)
+|{{TB:11.5}}
+
+|Tradução
+|[.trad-nossa]
+**E, se alguém lhes quer causar dano, fogo sai da boca deles e devora os seus inimigos; e, se alguém quiser causar-lhes dano, assim é preciso que ele seja morto.**
+
+|Notas
+|
+. "Se alguém lhes quer… se alguém quiser": primeiro o indicativo, o caso dado como real; depois o subjuntivo, o caso possível. RP tem o indicativo nos dois.
+. "Fogo sai da boca deles": a boca, no singular, como em 9:19. Cf. Jr 5:14, "converterei em fogo as minhas palavras na tua boca, e em lenha este povo, e aquele os devorará" (TB), e 2 Rs 1:10, Elias: "desça do céu fogo e te devore a ti e aos teus cinqüenta" (TB).
+. "Devora": κατεσθίω, como em 10:9. ἐχθρός, "inimigo": também no v. 12.
+. "Assim": pelo fogo. "É preciso que ele seja morto": δεῖ, e o passivo, sem agente.
+|===
+
+[[trad-ap11-v6]]
+[discrete]
+==== 11:6
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.6}}
+
+|TB (1917)
+|{{TB:11.6}}
+
+|Tradução
+|[.trad-nossa]
+**Estes têm o domínio de fechar o céu, para que não caia chuva nos dias da sua profecia; e domínio têm sobre as águas, de convertê-las em sangue, e de golpear a terra com toda chaga, quantas vezes quiserem.**
+
+|Notas
+|
+. ἐξουσία, "domínio", duas vezes (ver a nota a <<trad-ap9-v3,9:3>>).
+. "Fechar o céu, para que não caia chuva": κλείω, "fechar", o verbo de 3:7–8. O grego diz "para que chuva não chova" (ὑετὸς βρέχῃ), com dois termos que o português não distingue. Cf. 1 Rs 17:1, Elias: "não haverá neste ano nem orvalho nem chuva, senão conforme a minha palavra" (TB).
+. "Convertê-las em sangue": στρέφω, "converter", só aqui no livro. Cf. Êx 7:20, Moisés e Arão: "todas as águas que estavam no rio tornaram-se em sangue" (TB). Ver também 8:8 e 16:3–4.
+. "Golpear": πατάσσω, distinto de πλήσσω, "ferir" (8:12), e de παίω, "picar" (9:5). Volta em 19:15, "para golpear com ele as nações". "Com toda chaga": πληγή, "chaga" (9:18, 20). RP tem outra ordem.
+|===
+
+[[trad-ap11-v7]]
+[discrete]
+==== 11:7
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.7}}
+
+|TB (1917)
+|{{TB:11.7}}
+
+|Tradução
+|[.trad-nossa]
+**E, quando consumarem o seu testemunho, a fera, a que sobe do abismo, fará guerra com eles, e os vencerá, e os matará.**
+
+|Notas
+|
+. "Quando consumarem": τελέω, "consumar" (ver a nota a <<trad-ap10-v7,10:7>>). μαρτυρία, "testemunho", como em 1:2, 9; 6:9.
+. "A fera, a que sobe do abismo": a primeira vez que a fera aparece no livro, e com artigo, como se fosse conhecida. Em 13:1, João vê "uma fera subindo do mar"; em 17:8, a fera "está para subir do abismo". ἀναβαίνω, "subir", como o aramaico סְלֵק de Dn 7:3, as quatro feras que "subiam do mar". ἄβυσσος, "abismo", como em 9:1–2, 11.
+. "Fará guerra com eles, e os vencerá": cf. Dn 7:21, "aquele chifre fazendo guerra com os santos, e prevalecendo sobre eles" (ver <<trad-dn7-v21,7:21>> de Daniel). "Prevalecer" traduz ali outro verbo; νικάω é "vencer" (ver <<tsa-ap-vocabulario,O vocabulário fixo>>). Em 13:7, à fera é dado "fazer guerra com os santos e vencê-los".
+. Os futuros: ver <<trad-ap10-11-tempos,Tempos e aspectos>>.
+|===
+
+[[trad-ap11-v8]]
+[discrete]
+==== 11:8
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.8}}
+
+|TB (1917)
+|{{TB:11.8}}
+
+|Tradução
+|[.trad-nossa]
+**E o cadáver deles sobre a praça da cidade, a grande, que se chama, espiritualmente, Sodoma e Egito, onde também o Senhor deles foi crucificado.**
+
+|Notas
+|
+. A frase não tem verbo, e por isso não tem tempo. πτῶμα, "cadáver", no singular (ver <<trad-ap10-11-genero,Gênero e número>>).
+. πλατεῖα, "praça": a rua larga, o lugar aberto. Volta em 21:21 e 22:2, "a praça da cidade".
+. "A cidade, a grande": em 16:19; 17:18; 18:10, 16, 18–19, 21, é Babilônia. Aqui, é "onde também o Senhor deles foi crucificado". O texto não a nomeia. Já se propôs que é Jerusalém; que é Babilônia, ou Roma; ou que é a cidade dos homens, em todo lugar.
+. "Espiritualmente": πνευματικῶς, da família de πνεῦμα, "espírito". Pode ser "em sentido figurado" ou "segundo o espírito". Cf. Is 1:10, a Jerusalém: "Ouvi a palavra de Jeová, governadores de Sodoma… povo de Gomorra" (TB). O Egito é a terra das chagas (ver o Esclarecimento ao fim do capítulo 9).
+. σταυρόω, "crucificar", só aqui no livro.
+|===
+
+[[trad-ap11-v9]]
+[discrete]
+==== 11:9
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.9}}
+
+|TB (1917)
+|{{TB:11.9}}
+
+|Tradução
+|[.trad-nossa]
+**E, dos povos, e tribos, e línguas, e nações, veem o cadáver deles três dias e meio, e não deixam que os seus cadáveres sejam postos em sepulcro.**
+
+|Notas
+|
+. "Dos povos… veem": o sujeito é parte deles (ver <<trad-ap10-11-passivos,Passivos e sujeitos e objetos não expressos>>). A série de 5:9; 7:9, como em Dn 3:4; 7:14.
+. "Veem… não deixam": o presente (ver <<trad-ap10-11-tempos,Tempos e aspectos>>). RP tem o futuro em "deixarão". ἀφίημι, "deixar", como em 2:20.
+. "Três dias e meio": também no v. 11. Ver o Esclarecimento ao v. 14.
+. "Postos em sepulcro": τίθημι, "pôr", e μνῆμα, "sepulcro", só aqui no livro. O cadáver, no singular, passa a "cadáveres", no plural.
+|===
+
+[[trad-ap11-v10]]
+[discrete]
+==== 11:10
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.10}}
+
+|TB (1917)
+|{{TB:11.10}}
+
+|Tradução
+|[.trad-nossa]
+**E os que habitam sobre a terra alegram-se sobre eles e regozijam-se, e mandarão presentes uns aos outros, porque estes dois profetas atormentaram os que habitam sobre a terra.**
+
+|Notas
+|
+. "Os que habitam sobre a terra": duas vezes no versículo (ver a nota a <<trad-ap8-v13,8:13>>).
+. χαίρω, "alegrar-se", e εὐφραίνω, "regozijar-se". Em 12:12 e 18:20, ao contrário, é o céu que se regozija. Em 19:7, "alegremo-nos e exultemos". RP tem o futuro, "regozijar-se-ão".
+. "Mandarão": πέμπω, "mandar", no futuro, entre presentes. RP tem "darão".
+. "Estes dois profetas": as testemunhas são chamadas profetas. βασανίζω, "atormentar", como em 9:5.
+|===
+
+[[trad-ap11-v11]]
+[discrete]
+==== 11:11
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.11}}
+
+|TB (1917)
+|{{TB:11.11}}
+
+|Tradução
+|[.trad-nossa]
+**E, depois dos três dias e meio, espírito de vida da parte de Deus entrou neles, e ficaram de pé° sobre os seus pés, e temor grande caiu sobre os que os contemplavam;**
+
+|Notas
+|
+. "Espírito de vida": πνεῦμα, "espírito", como o aramaico רוּחַ (Dn 7:15). Cf. Ez 37:10, os ossos secos: "o fôlego entrou neles, e viveram, e se levantaram sobre os seus pés" (TB). O hebraico tem ali רוּחַ, "espírito", e עָמַד, o verbo que ° marca em Daniel: "e se puseram de pé° sobre os seus pés". RP tem εἰς αὐτούς, com o mesmo sentido.
+. "Ficaram de pé°": ἔστησαν, aoristo de ἵστημι, um ato (ver <<trad-ap10-11-tempos,Tempos e aspectos>>).
+. "Temor grande caiu sobre": φόβος, "temor", e ἐπιπίπτω, "cair sobre", da família de πίπτω, "cair". RP tem πίπτω.
+. θεωρέω, "contemplar", só aqui e no v. 12, distinto de βλέπω, ὁράω, "ver" (v. 9).
+|===
+
+[[trad-ap11-v12]]
+[discrete]
+==== 11:12
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.12}}
+
+|TB (1917)
+|{{TB:11.12}}
+
+|Tradução
+|[.trad-nossa]
+**E ouviram voz grande do céu, dizendo-lhes: Subi aqui. E subiram ao céu na nuvem, e contemplaram-nos os seus inimigos.**
+
+|Notas
+|
+. "Ouviram": RP tem "ouvi", e então é João quem ouve.
+. "Subi aqui": como a João em 4:1, "Sobe aqui".
+. "Na nuvem": com artigo, como se fosse conhecida; o texto não diz qual. Ver a nota a <<trad-ap10-v1,10:1>>. Cf. 2 Rs 2:11, "Elias subiu ao céu por um redemoinho" (TB).
+|===
+
+[[trad-ap11-v13]]
+[discrete]
+==== 11:13
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.13}}
+
+|TB (1917)
+|{{TB:11.13}}
+
+|Tradução
+|[.trad-nossa]
+**E naquela hora aconteceu grande abalo, e a décima ⸢parte⸣ da cidade caiu, e foram mortos no abalo nomes de homens, sete milhares; e os demais ficaram atemorizados e deram glória ao Deus do céu.**
+
+|Notas
+|
+. "Naquela hora": RP tem "naquele dia". σεισμός, "abalo", como em 6:12; 8:5.
+. "A décima ⸢parte⸣": τὸ δέκατον, como "a terça ⸢parte⸣" de 8:7–12.
+. "Nomes de homens, sete milhares": ὄνομα designa as pessoas (ver <<trad-ap10-11-genero,Gênero e número>>). χιλιάς, "milhar", como em 7:4–8.
+. "Atemorizados": ἔμφοβος, da família de φόβος, "temor" (v. 11).
+. "Deram glória": em 14:7, "temei a Deus e dai-lhe glória"; em 16:9, os homens "não se arrependeram para lhe dar glória". Cf. 9:20–21. O texto não diz se dar glória é aqui arrependimento ou só reconhecimento.
+. "Ao Deus do céu": também em 16:11. Em Daniel 2, "o Deus dos céus" (Dn 2:18, 19, 37, 44; ver <<trad-dn2-v18,2:18>> de Daniel), no plural do aramaico; o grego tem o singular.
+|===
+
+[[trad-ap11-v14]]
+[discrete]
+==== 11:14
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.14}}
+
+|TB (1917)
+|{{TB:11.14}}
+
+|Tradução
+|[.trad-nossa]
+**O segundo ai se foi; eis que o terceiro ai vem depressa.**
+
+|Notas
+|
+. Cf. 9:12, "o primeiro ai se foi". Aqui o grego tem o ordinal, "o segundo".
+. "Vem depressa": ταχύ, "depressa", como em 2:16; 3:11; 22:7, 12, 20. O texto não volta a falar do terceiro ai pelo número; "ai" volta em 12:12, "ai da terra e do mar".
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: Os números do tempo
+****
+Os capítulos 11–13 medem um intervalo de três modos, e Daniel tem medidas parecidas:
+
+[cols="1,2,3",options="header"]
+|===
+|Lugar |Medida |O que dura
+|Ap 11:2 |"quarenta e dois meses" |a cidade santa pisoteada pelas nações
+|Ap 11:3 |"mil duzentos e sessenta dias" |as duas testemunhas profetizam
+|Ap 11:9, 11 |"três dias e meio" |os cadáveres das testemunhas na praça
+|Ap 12:6 |"mil duzentos e sessenta dias" |a mulher é alimentada no deserto
+|Ap 12:14 |"um tempo, e tempos, e metade de um tempo" |a mulher é alimentada no deserto
+|Ap 13:5 |"quarenta e dois meses" |o domínio dado à fera
+|Dn 7:25 |"até um tempo, e tempos, e metade de um tempo" |os santos são dados na mão do chifre
+|Dn 9:27 |"⸢na⸣ metade da semana" |fará cessar sacrifício e oferta
+|Dn 12:7 |"para um prazo marcado, prazos marcados e metade" |até que se consumem todas estas coisas
+|Dn 12:11 |"mil duzentos e noventa dias" |desde que for removido o contínuo
+|Dn 12:12 |"mil trezentos e trinta e cinco dias" |"Feliz o que espera e chega"
+|Dn 8:14 |"até tarde-manhã, duas mil e trezentas" |até o sagrado ser justificado
+|===
+
+Quarenta e dois meses de trinta dias são mil duzentos e sessenta dias, e são três anos e meio. O texto não faz a conta, e Daniel tem números que não coincidem com estes (Dn 8:14; 12:11–12). Os três dias e meio são a metade de sete, como a "metade da semana" de Dn 9:27.
+
+Já se leram estes números como tempo literal; como dias que valem anos; ou como figura de um tempo limitado, que tem fim marcado. A tradução conserva os números como estão.
+****
+
+[[trad-ap11-setima]]
+==== A sétima trombeta (11:15–19)
+
+[[trad-ap11-v15]]
+[discrete]
+==== 11:15
+
+[.trad-voz]
+__Quem fala:__ João, que narra; depois, vozes grandes no céu.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.15}}
+
+|TB (1917)
+|{{TB:11.15}}
+
+|Tradução
+|[.trad-nossa]
+**E o sétimo anjo tocou a trombeta; e aconteceram vozes grandes no céu, dizendo: Tornou-se o reino do mundo do nosso Senhor e do seu Cristo, e reinará pelos séculos dos séculos.**
+
+|Notas
+|
+. "O sétimo anjo tocou a trombeta": é o que anunciou 10:7, "nos dias da voz do sétimo anjo… foi consumado o mistério de Deus".
+. "Dizendo": o masculino (ver <<trad-ap10-11-gramatica,Construções que infringem a gramática>>).
+. "Tornou-se o reino do mundo do nosso Senhor": βασιλεία, "reino", no singular; κόσμος, "mundo", como em 13:8; 17:8. Cf. Dn 2:44, "o Deus dos céus porá de pé° um reino que por eternidades não será arruinado" (ver <<trad-dn2-v44,2:44>> de Daniel), e 7:14, 27, "o seu reino ⸢é⸣ reino de eternidade".
+. "Do seu Cristo": χριστός, o ungido. Cf. Sl 2:2, "contra Jeová e contra o seu ungido" (TB; o hebraico מְשִׁיחוֹ). Também em 12:10 e 20:4, 6. A palavra "Cristo" conserva o vínculo com "Jesus Cristo" (1:1, 2, 5); a nota mostra o sentido de "ungido".
+. "Reinará": no singular, depois de dois nomes. O texto não diz se o sujeito é o Senhor, o seu Cristo, ou os dois como um só. Cf. 22:3, "o trono de Deus e do cordeiro… e os seus servos lhe prestarão culto", também no singular.
+|===
+
+[[trad-ap11-v16]]
+[discrete]
+==== 11:16
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.16}}
+
+|TB (1917)
+|{{TB:11.16}}
+
+|Tradução
+|[.trad-nossa]
+**E os vinte e quatro anciãos, os que estão sentados diante de Deus sobre os seus tronos, caíram sobre os seus rostos e prostraram-se diante de Deus,**
+
+|Notas
+|
+. Os vinte e quatro anciãos e os seus tronos: 4:4, 10; 5:8, 14; 19:4.
+. Treg tem "que estão sentados"; RP, "diante do trono de Deus".
+|===
+
+[[trad-ap11-v17]]
+[discrete]
+==== 11:17
+
+[.trad-voz]
+__Quem fala:__ Os vinte e quatro anciãos.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.17}}
+
+|TB (1917)
+|{{TB:11.17}}
+
+|Tradução
+|[.trad-nossa]
+**dizendo: Damos-te graças, Senhor Deus, o Soberano de tudo, o que é e o que era, porque tomaste o teu poder, o grande, e reinaste.**
+
+|Notas
+|
+. εὐχαριστέω, "dar graças", da família de εὐχαριστία, "ação de graças" (4:9; 7:12).
+. "Senhor Deus, o Soberano de tudo, o que é e o que era": os títulos de 1:8 e 4:8, que dizem também "e o que vem". Aqui o texto não o diz; também em 16:5. Os títulos estão no nominativo (ver <<trad-ap10-11-gramatica,Construções que infringem a gramática>>).
+. "Tomaste": εἴληφας, perfeito; "reinaste": ἐβασίλευσας, aoristo, que pode ser "começaste a reinar" (ver <<trad-ap10-11-tempos,Tempos e aspectos>>). δύναμις, "poder".
+|===
+
+[[trad-ap11-v18]]
+[discrete]
+==== 11:18
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.18}}
+
+|TB (1917)
+|{{TB:11.18}}
+
+|Tradução
+|[.trad-nossa]
+**E as nações iraram-se, e veio a tua ira, e o tempo dos mortos serem julgados, e de dar a recompensa aos teus servos, os profetas, e aos santos, e aos que temem o teu nome, os pequenos e os grandes, e de destruir os que destroem a terra.**
+
+|Notas
+|
+. "Iraram-se… a tua ira": ὀργίζομαι, "irar-se", e ὀργή, "ira" (6:16–17), a mesma família. Cf. Sl 2:1, 5, "Por que se amotinam as nações…? Então lhes falará na sua ira" (TB).
+. "E o tempo dos mortos serem julgados": καιρός, "tempo". Cf. Dn 7:22, "até que veio o antigo dos dias, e o juízo foi dado aos santos do Altíssimo, e o prazo chegou, e os santos possuíram o reino" (ver <<trad-dn7-v22,7:22>> de Daniel). Em Daniel, "prazo" traduz o aramaico זְמַן; καιρός é no livro "tempo", a palavra de "um tempo, e tempos, e metade de um tempo" (12:14; Dn 7:25), que retoma outro termo, עִדָּן. O português não mostra o paralelo com Dn 7:22.
+. "Serem julgados": κρίνω, "julgar". Em 20:12–13, "foram julgados os mortos".
+. μισθός, "recompensa": também em 22:12, "a minha recompensa ⸢está⸣ comigo".
+. "Aos teus servos, os profetas": como em 10:7. "Os pequenos e os grandes": o acusativo (ver <<trad-ap10-11-gramatica,Construções que infringem a gramática>>); a expressão volta em 13:16; 19:5, 18; 20:12.
+. "De destruir os que destroem a terra": διαφθείρω, "destruir", duas vezes, como em 8:9. O grego repete o verbo, e a tradução também.
+|===
+
+[[trad-ap11-v19]]
+[discrete]
+==== 11:19
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Grego
+|[.grc]
+{{GRC:11.19}}
+
+|TB (1917)
+|{{TB:11.19}}
+
+|Tradução
+|[.trad-nossa]
+**E foi aberto o santuário de Deus, o que ⸢está⸣ no céu, e foi vista a arca da sua aliança no seu santuário; e aconteceram relâmpagos, e vozes, e trovões, e abalo, e saraiva grande.**
+
+|Notas
+|
+. "Foi aberto… foi vista": sem agente. Em 15:5, "foi aberto o santuário da tenda do testemunho no céu".
+. "Foi vista": ὤφθη, o verbo de 12:1, 3, "foi visto um grande sinal no céu". O versículo pode fechar a sétima trombeta ou abrir a visão do capítulo 12.
+. κιβωτός, "arca", e διαθήκη, "aliança", só aqui no livro. διαθήκη como o hebraico בְּרִית de Dn 9:27; 11:22, 28, 30, "aliança". RP tem "a arca da aliança do Senhor".
+. "Relâmpagos, e vozes, e trovões, e abalo, e saraiva grande": a série de 4:5 e 8:5, aqui com a saraiva (ver a nota a <<trad-ap8-v5,8:5>>). RP não tem "e abalo".
+|===

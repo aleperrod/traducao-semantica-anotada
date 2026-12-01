@@ -1,0 +1,803 @@
+[[tsa-dn6]]
+== Daniel 6
+
+[[trad-dn6-divisao]]
+=== A Divisão do Texto e as Vozes
+
+Daniel 6 está todo em aramaico. Nas Bíblias em português, o capítulo tem 28 versículos; no texto aramaico, tem 29, e o primeiro deles é, em português, 5:31 (ver <<tsa-convencoes,Convenções>>). O capítulo tem seis partes:
+
+. **6:1–3**, Daniel acima dos supervisores e dos sátrapas;
+. **6:4–9**, o pretexto e o interdito;
+. **6:10–15**, Daniel ora; a acusação;
+. **6:16–18**, a cova selada;
+. **6:19–24**, a manhã: Daniel tirado da cova, os acusadores lançados nela;
+. **6:25–28**, o escrito de Dario.
+
+O Códice de Leningrado abre parágrafo depois de 6:5 e 6:10, e no fim do capítulo.
+
+O narrador fala em terceira pessoa. Dentro da narrativa falam os supervisores e os sátrapas (6:5–8, 12–13, 15), o rei (6:12, 16, 20) e Daniel (6:21–22). Nos vv. 25–27, o rei escreve a todos os povos. As rubricas "Quem fala" marcam as mudanças.
+
+[[trad-dn6-estruturas]]
+=== O Aramaico de Daniel 6
+
+[[trad-dn6-repeticoes]]
+==== As repetições
+
+* **O interdito.** As palavras do interdito (v. 7) voltam quase iguais na boca dos acusadores (v. 12). "A lei da Média e da Pérsia, que não passa" volta três vezes (vv. 8, 12, 15).
+* **Pôr de pé°.** O verbo-eixo atravessa o capítulo: o rei "pôs de pé°" os sátrapas (v. 1) e pensava "pôr de pé°" Daniel sobre todo o reino (v. 3); os supervisores pedem que ele "ponha de pé° um estatuto" (v. 7), que "ponha de pé° o interdito" (v. 8); "o estatuto que o rei põe de pé°" (v. 15); de madrugada, o rei "ergue-se°" (v. 19). O Deus de Daniel é "permanente" (v. 26), da mesma raiz.
+* **Achar.** Os supervisores não conseguem "achar" pretexto (vv. 4–5); "acharam" Daniel orando (v. 11). Na cova, inocência "foi achada" nele (v. 22), e "nenhuma ruína foi achada" nele (v. 23).
+* **Salvar e livrar.** O rei põe a mente "para o salvar" e se esforça "para o livrar" (v. 14); diz que o Deus de Daniel "te salvará" (v. 16); pergunta se pôde "salvar-te" (v. 20); escreve que ele "salva e livra" e "salvou Daniel" (v. 27). Cf. 3:15, 17, 28–29.
+* **Daniel 3.** O capítulo tem as palavras de Dn 3: os sátrapas, os prefeitos e os governadores (3:2); "vive por eternidades" (3:9); "não puseram sobre ti juízo" (3:12); "enviou o seu anjo" (3:28); "ruína não há neles" (3:25); "a todos os povos, nações e línguas" (3:4; 4:1).
+
+[[trad-dn6-tempos]]
+==== Tempos e aspectos
+
+Sobre os tempos do aramaico, ver <<trad-dn7-tempos,Tempos e aspectos>> de Daniel 7. Em Daniel 6:
+
+* **O costume de Daniel:** "três prazos ao dia ele estava ajoelhando-se… e orando, e dando graças", "visto que estava fazendo ⸢assim⸣ desde antes disto" (v. 10): o verbo "ser" com particípios, o que acontecia sempre.
+* **O imperfeito na boca do rei:** "ele te salvará" (v. 16), que pode ser afirmação ou desejo.
+* **"Continuamente":** תְּדִירָא, duas vezes (vv. 16, 20), com o particípio "serves".
+
+[[trad-dn6-passivos]]
+==== Passivos e plurais impessoais
+
+* **plurais sem sujeito:** "trouxeram Daniel e o lançaram" (v. 16); "trouxeram aqueles varões… e os lançaram" (v. 24);
+* **passivos:** "será lançado" (vv. 7, 12); "foi trazida uma pedra e posta" (v. 17); "foi tirado" (v. 23); "foi achado", "foi achada" (vv. 4, 22, 23).
+
+A tradução não supre o agente.
+
+[[trad-dn6-genero]]
+==== Gênero e número
+
+* **"Os sátrapas" e "os supervisores"**: no v. 4 tramam juntos; nos vv. 5, 11 e 15, o texto diz só "estes varões", sem dizer se são todos os cento e vinte ou só os dois outros supervisores.
+* **"Ciro, o persa"** (v. 28): o que se lê é o singular, "o persa"; o que está escrito tem outra forma, que pode ser lida também como o plural.
+
+[[trad-dn6-ketiv]]
+==== O que está escrito e o que se lê
+
+Daniel 6 tem sete divergências entre o que __está escrito__ (__ketiv__) e o que __se lê__ (__qere__): vv. 13, 16, 20, 22, 25, 26 e 28. São de grafia ("sobre ti", "tu", "diante de ti", "habitam", "tremendo"), salvo a do v. 28. O texto das tabelas reproduz o que está escrito; a tradução segue o que se lê.
+
+[[trad-dn6-glossario]]
+=== Glossário de Daniel 6
+
+Os termos que Daniel 6 tem em comum com Daniel 2–5 e 7 conservam a tradução fixada lá: __ʾăḥašdarpᵉnîn__ "sátrapas"; __signîn__ "prefeitos"; __paḥăwāṯ__ "governadores"; __haddāḇrîn__ "conselheiros"; __qûm__ "erguer-se°", causativo "pôr de pé°"; __qayyām__ "permanente"; __malkû__ "reino"; __šolṭān__ "domínio"; __šᵉlēṭ__ "dominar"; __dāṯ__ "lei"; __ṭᵉʿēm__ "juízo", "decreto"; __zᵉmān__ "prazo"; __šᵉkaḥ__ "achar"; __mᵉhêman__ "fiel"; __šᵉḥîṯ__ "corrupto"; __šālû__ "erro"; __rûaḥ yattîrâ__ "espírito extraordinário"; __rᵉšam__ "registrar"; __kᵉtāḇ__ "escrito"; __šᵉnāʾ__ "mudar"; __ʿădāʾ__ "passar"; __bᵉʿāʾ__ "pedir, buscar", __bāʿû__ "pedido"; __ḥănan__ "favor"; __yᵉdāʾ__ "dar graças"; __pᵉlaḥ__ "servir"; __šêzîḇ__ "salvar"; __nᵉṣal__ "livrar"; __ḥăbal__ "arruinar", __ḥăḇāl__ "ruína"; __yaṣṣîḇ__ "certo"; __rᵉmâ__ "lançar"; __ʾaryēh__ "leão"; __mᵉṭāʾ__ "chegar"; __dᵉqaq__ "esmigalhar"; __zûaʿ__ "tremer"; __dᵉḥal__ "temer"; __ḥay__ "vivo"; __sôp̄__ "fim"; __ʾāṯîn wᵉṯimhîn__ "sinais e prodígios"; __hêkal__ "palácio".
+
+[[trad-dn6-termos]]
+==== Termos-chave
+
+[.trad-glossario,cols="2,2,3,2,4",options="header"]
+|===
+|Aramaico |Transliteração |Português |Em Dn 6 |Observação
+|סָרְכִין |__sārᵉḵîn__ |**supervisores** |2, 3, 4, 6, 7 |Só em Daniel 6.
+|אֱסָר, קְיָם |__ʾĕsār__, __qᵉyām__ |**interdito**, **estatuto** |7, 8, 9, 12, 13, 15; 7, 15 |__qᵉyām__ é da raiz do verbo-eixo: o rei "põe de pé° um estatuto" (v. 7).
+|עִלָּה |__ʿillâ__ |**pretexto** |4, 5 |
+|הֵימִן |__hêmin__ |**crer** |23 |Da raiz de __mᵉhêman__, "fiel" (2:45; 6:4). Distinto de __rᵉḥaṣ__, "confiar" (3:28).
+|זְמָן |__zᵉmān__ |**prazo** |10, 13 |"Três prazos ao dia" (ver a nota ao v. 10).
+|בְּרַךְ, צְלָא, חֲנַן |__bᵉrak__, __ṣᵉlāʾ__, __ḥănan__ |**ajoelhar-se**, **orar**, **suplicar** |10; 10; 11 |__bᵉrak__ é a raiz de "bendizer" (2:19–20); __ḥănan__, a de "favor" (4:27).
+|גֹּב, אַרְיֵה |__gōḇ__, __ʾaryēh__ |**cova**, **leão** |7, 12, 16–17, 19–20, 23–24; 7, 12, 16, 19–20, 22, 24, 27 |O leão é a primeira fera de 7:4.
+|חֲתַם, עִזְקָה |__ḥăṯam__, __ʿizqâ__ |**selar**, **anel** |17 |Como o hebraico __ḥāṯam__, "selar" (9:24; 12:4, 9).
+|זָכוּ |__zāḵû__ |**inocência** |22 |Só aqui.
+|===
+
+[[trad-dn6-texto]]
+=== O Texto de Daniel 6
+
+[[trad-dn6-v1]]
+[discrete]
+==== 6:1 [aram. 6:2]
+
+[.trad-voz]
+__Quem fala:__ Narrador, em terceira pessoa.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.2}}
+
+|TB (1917)
+|{{TB:1}}
+
+|Tradução
+|[.trad-nossa]
+**Pareceu bem diante de Dario, e pôs de pé° sobre o reino cento e vinte sátrapas, que estivessem em todo o reino;**
+
+|Notas
+|
+. "Pareceu bem diante de": __šᵉp̄ar__, como em 4:2, "pareceu bem diante de mim declarar".
+. "Pôs de pé°": o causativo do verbo-eixo, nomear. Ver <<trad-dn6-repeticoes,As repetições>>.
+. "Sátrapas": __ʾăḥašdarpᵉnîn__, a primeira das autoridades de 3:2.
+|===
+
+[[trad-dn6-v2]]
+[discrete]
+==== 6:2 [aram. 6:3]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.3}}
+
+|TB (1917)
+|{{TB:2}}
+
+|Tradução
+|[.trad-nossa]
+**e acima deles, três supervisores, dos quais Daniel ⸢era⸣ um, para que esses sátrapas lhes dessem conta, e o rei não sofresse dano.**
+
+|Notas
+|
+. "Supervisores": סָרְכִין, só em Daniel 6.
+. "Lhes dessem conta": literalmente "lhes dessem __ṭᵉʿēm__", a palavra do "decreto" (3:29; 6:26) e do "juízo" (3:12; 6:13); aqui, o relato do que faziam.
+. "Não sofresse dano": __nᵉzaq__, que em Esd 4:13, 15, 22 é o dano ao tesouro do rei.
+|===
+
+[[trad-dn6-v3]]
+[discrete]
+==== 6:3 [aram. 6:4]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.4}}
+
+|TB (1917)
+|{{TB:3}}
+
+|Tradução
+|[.trad-nossa]
+**Então esse Daniel se distinguia sobre os supervisores e os sátrapas, visto que espírito extraordinário ⸢havia⸣ nele; e o rei pensava em pô-lo de pé° sobre todo o reino.**
+
+|Notas
+|
+. "Se distinguia": particípio, o que acontecia continuamente. "Espírito extraordinário": como em 5:12.
+. "Pensava": __ʿăšit__, só aqui. "Pô-lo de pé° sobre todo o reino": cf. 2:48, "o fez dominar sobre toda a província".
+|===
+
+[[trad-dn6-v4]]
+[discrete]
+==== 6:4 [aram. 6:5]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.5}}
+
+|TB (1917)
+|{{TB:4}}
+
+|Tradução
+|[.trad-nossa]
+**Então os supervisores e os sátrapas estavam buscando achar pretexto contra Daniel do lado do reino; e nenhum pretexto ou corrupção eram capazes de achar, visto que ele ⸢era⸣ fiel, e nenhum erro ou corrupção foi achado nele.**
+
+|Notas
+|
+. "Estavam buscando": __bᵉʿāʾ__, "pedir, buscar", como em 2:13, "buscaram Daniel". "Pretexto": עִלָּה, a ocasião de acusar.
+. "Do lado do reino": no que tocava à administração.
+. "Corrupção": שְׁחִיתָה, da família de "corrupta" (2:9). "Fiel": __mᵉhêman__, como em 2:45, "fiel a sua interpretação". "Erro": __šālû__, como em 3:29.
+|===
+
+[[trad-dn6-v5]]
+[discrete]
+==== 6:5 [aram. 6:6]
+
+[.trad-voz]
+__Quem fala:__ Narrador; depois, os varões.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.6}}
+
+|TB (1917)
+|{{TB:5}}
+
+|Tradução
+|[.trad-nossa]
+**Então esses varões diziam: Não acharemos contra esse Daniel pretexto algum, a não ser que ⸢o⸣ achemos contra ele na lei do seu Deus.**
+
+|Notas
+|
+. "Na lei do seu Deus": __dāṯ__, "lei", a palavra da lei do rei (2:9, 13, 15) e, nos vv. 8, 12, 15, da "lei da Média e da Pérsia". Cf. 7:25, "intentará mudar os prazos e a lei".
+. O Códice de Leningrado abre parágrafo depois deste versículo.
+|===
+
+[[trad-dn6-v6]]
+[discrete]
+==== 6:6 [aram. 6:7]
+
+[.trad-voz]
+__Quem fala:__ Narrador; depois, os supervisores e os sátrapas.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.7}}
+
+|TB (1917)
+|{{TB:6}}
+
+|Tradução
+|[.trad-nossa]
+**Então esses supervisores e sátrapas vieram em tumulto ao rei, e assim lhe diziam: Dario, o rei, vive por eternidades!**
+
+|Notas
+|
+. "Vieram em tumulto": o causativo de __rᵉḡaš__ (também nos vv. 11 e 15). O verbo hebraico da mesma raiz está em Sl 2:1, "Por que se amotinam as nações?" (TB). Pode ser também "vieram juntos".
+. "Vive por eternidades!": a saudação de 2:4; 3:9; 5:10.
+|===
+
+[[trad-dn6-v7]]
+[discrete]
+==== 6:7 [aram. 6:8]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.8}}
+
+|TB (1917)
+|{{TB:7}}
+
+|Tradução
+|[.trad-nossa]
+**Deliberaram todos os supervisores do reino, os prefeitos e os sátrapas, os conselheiros e os governadores, que o rei ponha de pé° um estatuto e torne forte um interdito: que todo aquele que pedir um pedido de qualquer deus ou homem, até trinta dias, a não ser de ti, ó rei, seja lançado na cova dos leões.**
+
+|Notas
+|
+. "Todos os supervisores": eram três, e Daniel era um deles (v. 2). O texto não diz se Daniel foi consultado.
+. "Deliberaram": __yᵉʿaṭ__, distinto de "conselheiros", __haddāḇrîn__ (3:24; 4:36).
+. "Ponha de pé° um estatuto": o verbo-eixo e o substantivo da mesma raiz, __qᵉyām__. "Torne forte": __tᵉqēp̄__, como em 4:11; 5:20.
+. "Pedir um pedido": o verbo e o substantivo, __bᵉʿāʾ__ e __bāʿû__. "Seja lançado": __rᵉmâ__, como em 3:6, "lançado dentro da fornalha". "A cova dos leões": __gōḇ__, "cova", e __ʾaryēh__, "leão", a primeira fera de 7:4.
+|===
+
+[[trad-dn6-v8]]
+[discrete]
+==== 6:8 [aram. 6:9]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.9}}
+
+|TB (1917)
+|{{TB:8}}
+
+|Tradução
+|[.trad-nossa]
+**Agora, ó rei, põe de pé° o interdito e registra o escrito, para que não seja mudado, segundo a lei da Média e da Pérsia, que não passa.**
+
+|Notas
+|
+. "Registra o escrito": __rᵉšam__ e __kᵉtāḇ__, as palavras de 5:24–25.
+. "Que não passa": __ʿădāʾ__, "passar", o verbo de 7:14, "o seu domínio ⸢é⸣ domínio de eternidade, que não passará". O mesmo verbo, no causativo, é "remover" (2:21; 5:20).
+|===
+
+[[trad-dn6-v9]]
+[discrete]
+==== 6:9 [aram. 6:10]
+
+[.trad-voz]
+__Quem fala:__ Narrador.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.10}}
+
+|TB (1917)
+|{{TB:9}}
+
+|Tradução
+|[.trad-nossa]
+**Por causa disto, o rei Dario registrou o escrito e o interdito.**
+
+|Notas
+|
+. O rei faz o que lhe pediram, com as palavras do pedido.
+|===
+
+[[trad-dn6-v10]]
+[discrete]
+==== 6:10 [aram. 6:11]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.11}}
+
+|TB (1917)
+|{{TB:10}}
+
+|Tradução
+|[.trad-nossa]
+**E Daniel, quando conheceu que o escrito estava registrado, entrou na sua casa — e janelas abertas ⸢havia⸣ para ele na sua câmara alta, defronte de Jerusalém — e três prazos ao dia ele estava ajoelhando-se sobre os seus joelhos, e orando, e dando graças diante do seu Deus, visto que estava fazendo ⸢assim⸣ desde antes disto.**
+
+|Notas
+|
+. "Janelas abertas… defronte de Jerusalém": cf. 1 Rs 8:48, onde a oração se faz na direção da terra, da cidade e da casa. "Câmara alta": __ʿălîṯ__, o quarto sobre o terraço.
+. "Três prazos ao dia": __zᵉmān__, "prazo", o tempo marcado (2:16; 3:7; 7:12), aqui no plural: três vezes ao dia, em horas certas. Cf. Sl 55:17 [hebr. 55:18], a oração "à tarde, e de manhã, e ao meio-dia".
+. "Ajoelhando-se sobre os seus joelhos": __bᵉrak__, a raiz de "bendizer" (2:19–20), e __berek__, "joelho". "Dando graças": __yᵉdāʾ__, como em 2:23, "dou graças e louvo eu".
+. "Estava fazendo ⸢assim⸣ desde antes disto": o costume, não uma resposta ao interdito. O Códice de Leningrado abre parágrafo depois deste versículo.
+|===
+
+[[trad-dn6-v11]]
+[discrete]
+==== 6:11 [aram. 6:12]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.12}}
+
+|TB (1917)
+|{{TB:11}}
+
+|Tradução
+|[.trad-nossa]
+**Então esses varões vieram em tumulto e acharam Daniel pedindo e suplicando diante do seu Deus.**
+
+|Notas
+|
+. "Pedindo": __bᵉʿāʾ__, o verbo do interdito (v. 7). "Suplicando": o reflexivo de __ḥănan__, da raiz de "favor" (4:27, "com favor aos pobres"): pedir favor.
+|===
+
+[[trad-dn6-v12]]
+[discrete]
+==== 6:12 [aram. 6:13]
+
+[.trad-voz]
+__Quem fala:__ Narrador; os varões; depois, o rei.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.13}}
+
+|TB (1917)
+|{{TB:12}}
+
+|Tradução
+|[.trad-nossa]
+**Então aproximaram-se e diziam diante do rei, acerca do interdito do rei: Não registraste um interdito, que todo homem que pedir de qualquer deus ou homem, até trinta dias, a não ser de ti, ó rei, seja lançado na cova dos leões? Pronunciou-se o rei e disse: Certa ⸢é⸣ a palavra, segundo a lei da Média e da Pérsia, que não passa.**
+
+|Notas
+|
+. "Aproximaram-se": __qᵉrēḇ__, como em 3:8, onde os caldeus "aproximaram-se" para denunciar os judeus.
+. "Certa ⸢é⸣ a palavra": __yaṣṣîḇ__, "certo", como em 2:45, "certo ⸢é⸣ o sonho", e 3:24, "Certo, ó rei".
+|===
+
+[[trad-dn6-v13]]
+[discrete]
+==== 6:13 [aram. 6:14]
+
+[.trad-voz]
+__Quem fala:__ Os varões.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.14}}
+
+|TB (1917)
+|{{TB:13}}
+
+|Tradução
+|[.trad-nossa]
+**Então pronunciaram-se e diziam diante do rei: Daniel, que ⸢é⸣ dos filhos do exílio de Judá, não pôs sobre ti, ó rei, juízo, nem sobre o interdito que registraste; mas três prazos ao dia pede o seu pedido.**
+
+|Notas
+|
+. "Dos filhos do exílio de Judá": como em 2:25; 5:13. Os acusadores não dizem o nome que o rei lhe deu.
+. "Não pôs sobre ti, ó rei, juízo": __ṭᵉʿēm__, as palavras da acusação dos caldeus em 3:12, "não puseram sobre ti, ó rei, juízo". O que está escrito tem outra grafia de "sobre ti".
+|===
+
+[[trad-dn6-v14]]
+[discrete]
+==== 6:14 [aram. 6:15]
+
+[.trad-voz]
+__Quem fala:__ Narrador.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.15}}
+
+|TB (1917)
+|{{TB:14}}
+
+|Tradução
+|[.trad-nossa]
+**Então o rei, quando ouviu a palavra, foi-lhe muito mau, e sobre Daniel pôs a mente para o salvar; e até o pôr do sol esteve se esforçando para o livrar.**
+
+|Notas
+|
+. "Foi-lhe muito mau": __bᵉʾēš__, "ser mau", com "sobre ele". O contrário está no v. 23, "foi-lhe muito bom". Não se diz contra quem era o desgosto.
+. "Pôs a mente": __bāl__, só aqui. "Para o salvar… para o livrar": __šêzîḇ__, "salvar" (3:15, 17, 28), e o causativo de __nᵉṣal__, "livrar" (3:29); no v. 27, juntos.
+. "O pôr do sol": literalmente "as entradas do sol".
+|===
+
+[[trad-dn6-v15]]
+[discrete]
+==== 6:15 [aram. 6:16]
+
+[.trad-voz]
+__Quem fala:__ Narrador; depois, os varões.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.16}}
+
+|TB (1917)
+|{{TB:15}}
+
+|Tradução
+|[.trad-nossa]
+**Então esses varões vieram em tumulto ao rei e diziam ao rei: Conhece, ó rei, que ⸢é⸣ lei da Média e da Pérsia que nenhum interdito ou estatuto que o rei puser de pé° ⸢pode⸣ ser mudado.**
+
+|Notas
+|
+. "Conhece": __yᵉdaʿ__, no imperativo.
+. "Que o rei puser de pé°": o causativo do verbo-eixo. O que o rei pôs de pé° nem o rei pode mudar.
+|===
+
+[[trad-dn6-v16]]
+[discrete]
+==== 6:16 [aram. 6:17]
+
+[.trad-voz]
+__Quem fala:__ Narrador; depois, o rei.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.17}}
+
+|TB (1917)
+|{{TB:16}}
+
+|Tradução
+|[.trad-nossa]
+**Então o rei disse, e trouxeram Daniel e o lançaram na cova dos leões. Pronunciou-se o rei e disse a Daniel: O teu Deus, a quem tu serves continuamente, ele te salvará.**
+
+|Notas
+|
+. "Trouxeram… lançaram": plurais sem sujeito.
+. "A quem tu serves": __pᵉlaḥ__, "servir", como em 3:12, 17–18, 28 e 7:14, 27. "Continuamente": תְּדִירָא, também no v. 20. O que está escrito tem outra grafia de "tu".
+. "Ele te salvará": __šêzîḇ__, no imperfeito. Pode ser uma afirmação ou um desejo, "que ele te salve".
+|===
+
+[[trad-dn6-v17]]
+[discrete]
+==== 6:17 [aram. 6:18]
+
+[.trad-voz]
+__Quem fala:__ Narrador.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.18}}
+
+|TB (1917)
+|{{TB:17}}
+
+|Tradução
+|[.trad-nossa]
+**E foi trazida uma pedra e posta sobre a boca da cova; e o rei a selou com o seu anel e com o anel dos seus grandes, para que não fosse mudada a coisa acerca de Daniel.**
+
+|Notas
+|
+. "Uma pedra": __ʾeḇen ḥăḏâ__, "uma pedra", com o numeral. "Sobre a boca da cova": __pum__, "boca".
+. "A selou": __ḥăṯam__, "selar", como o hebraico de 9:24 ("para selar visão e profeta") e de 12:4, 9. Cf. Ap 20:3, "e fechou, e selou sobre ele".
+. "A coisa": __ṣᵉḇû__, da raiz de "querer" (4:17; 5:19). Pode ser "o assunto" ou "o propósito".
+|===
+
+[[trad-dn6-v18]]
+[discrete]
+==== 6:18 [aram. 6:19]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.19}}
+
+|TB (1917)
+|{{TB:18}}
+
+|Tradução
+|[.trad-nossa]
+**Então o rei foi para o seu palácio, e passou a noite em jejum, e diversões não fez entrar diante dele; e o seu sono fugiu de sobre ele.**
+
+|Notas
+|
+. "Palácio": __hêkal__ (4:4; 5:5).
+. "Diversões": דַּחֲוָן, só aqui; o sentido não é certo. Já se leu "mesas" ou "comida", "instrumentos de música", "concubinas", "diversões".
+. "O seu sono fugiu de sobre ele": cf. 2:1, "o seu sono se esgotou sobre ele", em hebraico.
+|===
+
+[[trad-dn6-v19]]
+[discrete]
+==== 6:19 [aram. 6:20]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.20}}
+
+|TB (1917)
+|{{TB:19}}
+
+|Tradução
+|[.trad-nossa]
+**Então o rei, na alvorada, ergueu-se° com a claridade, e com pressa foi à cova dos leões.**
+
+|Notas
+|
+. "Ergueu-se°": o verbo-eixo, no imperfeito. "Na alvorada… com a claridade": שְׁפַרְפָּר, "alvorada", e __nᵉḡah__, "claridade", só aqui.
+. "Com pressa": a expressão de 3:24, da raiz de "perturbar".
+|===
+
+[[trad-dn6-v20]]
+[discrete]
+==== 6:20 [aram. 6:21]
+
+[.trad-voz]
+__Quem fala:__ Narrador; depois, o rei.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.21}}
+
+|TB (1917)
+|{{TB:20}}
+
+|Tradução
+|[.trad-nossa]
+**E, ao aproximar-se da cova, a Daniel com voz aflita clamou. Pronunciou-se o rei e disse a Daniel: Daniel, servo do Deus vivo, o teu Deus, a quem tu serves continuamente, pôde salvar-te dos leões?**
+
+|Notas
+|
+. "Com voz aflita clamou": __ʿăṣîḇ__, "aflito", e __zᵉʿiq__, "clamar", só aqui.
+. "Servo do Deus vivo": __ḥay__, "vivo", como em 4:34, "o que vive pela eternidade". Volta no v. 26. Cf. Ap 7:2, "tendo selo de Deus vivo".
+. "Pôde": __yᵉkil__, "poder" (3:17, 29). O que está escrito tem outra grafia de "tu".
+|===
+
+[[trad-dn6-v21]]
+[discrete]
+==== 6:21 [aram. 6:22]
+
+[.trad-voz]
+__Quem fala:__ Narrador; depois, Daniel.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.22}}
+
+|TB (1917)
+|{{TB:21}}
+
+|Tradução
+|[.trad-nossa]
+**Então Daniel com o rei falou: Ó rei, vive por eternidades!**
+
+|Notas
+|
+. "Falou": __mallil__, como em 7:8, 11, 20, 25, onde o chifre "fala grandes ⸢coisas⸣". É a primeira e a única fala de Daniel no capítulo.
+|===
+
+[[trad-dn6-v22]]
+[discrete]
+==== 6:22 [aram. 6:23]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.23}}
+
+|TB (1917)
+|{{TB:22}}
+
+|Tradução
+|[.trad-nossa]
+**O meu Deus enviou o seu anjo e fechou a boca dos leões, e não me arruinaram, visto que diante dele inocência foi achada em mim; e também diante de ti, ó rei, ruína não fiz.**
+
+|Notas
+|
+. "Enviou o seu anjo": como em 3:28, "que enviou o seu anjo e salvou os seus servos". Cf. Ap 1:1, "enviando por meio do seu anjo". O texto não diz se quem "fechou" foi Deus ou o anjo.
+. "Fechou": __sᵉḡar__, só aqui. "A boca dos leões": __pum__, a palavra do v. 17.
+. "Não me arruinaram": __ḥăbal__, "arruinar", o verbo de 2:44 e 7:14, "que não será arruinado". "Ruína não fiz": חֲבוּלָה, da mesma raiz, o mal feito contra o rei. "Inocência": __zāḵû__, só aqui.
+. O que está escrito tem outra grafia de "diante de ti".
+|===
+
+[[trad-dn6-v23]]
+[discrete]
+==== 6:23 [aram. 6:24]
+
+[.trad-voz]
+__Quem fala:__ Narrador.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.24}}
+
+|TB (1917)
+|{{TB:23}}
+
+|Tradução
+|[.trad-nossa]
+**Então o rei, foi-lhe muito bom, e disse que fizessem Daniel subir da cova; e Daniel foi feito subir da cova, e nenhuma ruína foi achada nele, visto que creu no seu Deus.**
+
+|Notas
+|
+. "Foi-lhe muito bom": __ṭᵉʾēḇ__, o contrário do v. 14.
+. "Nenhuma ruína foi achada nele": __ḥăḇāl__, como em 3:25, "e ruína não há neles".
+. "Creu": __hêmin__, da raiz de "fiel" (v. 4; 2:45). Distinto de "confiaram", __rᵉḥaṣ__ (3:28).
+|===
+
+[[trad-dn6-v24]]
+[discrete]
+==== 6:24 [aram. 6:25]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.25}}
+
+|TB (1917)
+|{{TB:24}}
+
+|Tradução
+|[.trad-nossa]
+**E disse o rei, e trouxeram aqueles varões que tinham denunciado Daniel, e na cova dos leões os lançaram, eles, os seus filhos e as suas mulheres; e não chegaram ao fundo da cova, até que os leões dominaram sobre eles, e todos os seus ossos esmigalharam.**
+
+|Notas
+|
+. "Tinham denunciado": literalmente "comeram os pedaços de Daniel", a expressão de 3:8, "denunciaram os judeus".
+. "Ao fundo da cova": אַרְעִית, da família de "terra".
+. "Dominaram sobre eles": __šᵉlēṭ__, "dominar", como o domínio dado ao terceiro no reino (5:7, 16). "Esmigalharam": __dᵉqaq__, o verbo da pedra em 2:34, 45 e da quarta fera em 7:7, 19.
+|===
+
+[[trad-dn6-v25]]
+[discrete]
+==== 6:25 [aram. 6:26]
+
+[.trad-voz]
+__Quem fala:__ Narrador; depois, o rei, por escrito, até o v. 27.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.26}}
+
+|TB (1917)
+|{{TB:25}}
+
+|Tradução
+|[.trad-nossa]
+**Então Dario, o rei, escreveu a todos os povos, nações e línguas que habitam em toda a terra: A vossa paz se multiplique.**
+
+|Notas
+|
+. As palavras de 4:1, que abrem o escrito de Nabucodonosor. O que está escrito tem outra grafia de "habitam".
+|===
+
+[[trad-dn6-v26]]
+[discrete]
+==== 6:26 [aram. 6:27]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.27}}
+
+|TB (1917)
+|{{TB:26}}
+
+|Tradução
+|[.trad-nossa]
+**De diante de mim é posto decreto, que em todo o domínio do meu reino estejam tremendo e temendo diante do Deus de Daniel; porque ele ⸢é⸣ o Deus vivo e permanente pelas eternidades, e o seu reino, que não será arruinado, e o seu domínio, até o fim.**
+
+|Notas
+|
+. "É posto decreto": como em 3:29. "Estejam tremendo e temendo": as palavras de 5:19, ali diante de Nabucodonosor. O que está escrito tem outra grafia de "tremendo".
+. "Permanente": __qayyām__, da raiz do verbo-eixo, como em 4:26, "o teu reino a ti ⸢será⸣ permanente".
+. "O seu reino, que não será arruinado, e o seu domínio": as palavras de 7:14 e de 2:44. "Até o fim": __sôp̄__, como em 7:26.
+|===
+
+[[trad-dn6-v27]]
+[discrete]
+==== 6:27 [aram. 6:28]
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.28}}
+
+|TB (1917)
+|{{TB:27}}
+
+|Tradução
+|[.trad-nossa]
+**⸢Ele⸣ salva e livra, e faz sinais e prodígios nos céus e na terra; ⸢ele⸣ que salvou Daniel da mão dos leões.**
+
+|Notas
+|
+. "Salva e livra": os verbos do v. 14, juntos. "Sinais e prodígios": como em 4:2–3.
+. "Da mão dos leões": __yaḏ__, "mão", o poder.
+|===
+
+[[trad-dn6-v28]]
+[discrete]
+==== 6:28 [aram. 6:29]
+
+[.trad-voz]
+__Quem fala:__ Narrador.
+
+[.trad-verso,cols="1h,5a"]
+|===
+|Aramaico
+|[.heb]
+{{HEB:6.29}}
+
+|TB (1917)
+|{{TB:28}}
+
+|Tradução
+|[.trad-nossa]
+**E esse Daniel prosperou no reino de Dario e no reino de Ciro, o persa.**
+
+|Notas
+|
+. "Prosperou": o causativo de __ṣᵉlaḥ__, como em 3:30, "o rei fez prosperar".
+. "No reino de Dario e no reino de Ciro": o "e" pode somar dois reinados ou explicar o primeiro, "no reino de Dario, isto é, no reino de Ciro"; as duas leituras já se propuseram. Cf. 1:21; 10:1, "Ciro, rei da Pérsia".
+. "O persa": ver <<trad-dn6-genero,Gênero e número>>. O Códice de Leningrado abre parágrafo depois deste versículo.
+|===
+
+[.trad-esclarecimento]
+.Esclarecimento: o que não passa
+****
+Daniel 6 tem palavras que voltam em Daniel 2 e 7.
+
+[cols="1,1",options="header"]
+|===
+|Daniel 6 |Daniel 2 e 7
+|"segundo a lei da Média e da Pérsia, que não passa" (6:8, 12, 15) |"o seu domínio ⸢é⸣ domínio de eternidade, que não passará" (7:14)
+|"que o rei ponha de pé° um estatuto" (6:7) |"o Deus dos céus porá de pé° um reino" (2:44)
+|"o seu reino, que não será arruinado, e o seu domínio, até o fim" (6:26) |"e o seu reino, que não será arruinado" (7:14); "e o seu domínio removerão… até o fim" (7:26)
+|"para que não seja mudado, segundo a lei da Média e da Pérsia" (6:8) |"intentará mudar os prazos e a lei" (7:25)
+|===
+
+O texto não comenta a relação entre as duas leis; as palavras ficam lado a lado.
+****

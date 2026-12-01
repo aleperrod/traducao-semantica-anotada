@@ -1,0 +1,79 @@
+<!-- Estilo da tradução semântica anotada (TSA, 2026-10-25).
+     Herdado do apêndice de Dn 10–12 (../dn-11-12/docinfo.html). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
+<style>
+    body, p, li, td, th { font-family: "EB Garamond", Georgia, serif; }
+    body { background: #fbf8f1; color: #2b2116; }
+    #content, #header, #footnotes { max-width: 58rem; }
+    p, li { font-size: 1.12rem; line-height: 1.6; }
+    h1, h2, h3, #toctitle { font-family: "EB Garamond", Georgia, serif; color: #5a3d1c; }
+    .fontes p { font-size: 0.95rem; color: #6b5a3e; font-style: italic; }
+
+    /* [.trad-verso] tabela por versículo (rótulo | conteúdo); empilha no celular. */
+    table.trad-verso { margin-bottom: 0.6rem; background: #fff; }
+    table.trad-verso th.tableblock { width: 8.5rem; background: #f7f3ea; font-size: 0.92rem; vertical-align: top; }
+    table.trad-verso td.tableblock p { text-align: left; }
+    .heb, .heb p {
+        direction: rtl;
+        text-align: right !important;
+        font-family: "SBL Hebrew", "Ezra SIL", "Noto Serif Hebrew", "Times New Roman", serif;
+        font-size: 1.45rem;
+        line-height: 2;
+    }
+
+    /* [.grc] texto grego (Apocalipse, 2026-11-13). */
+    .grc, .grc p { font-family: "EB Garamond", "Gentium Plus", "Times New Roman", serif; font-size: 1.25rem; line-height: 1.7; }
+
+    .trad-nossa p { font-size: 1.12rem; line-height: 1.6; }
+    table.trad-verso td.tableblock ol { margin-bottom: 0; }
+    table.trad-verso td.tableblock ol li p { font-size: 1rem; line-height: 1.5; margin-bottom: 0.35rem; }
+
+
+
+    .trad-esclarecimento { margin-bottom: 2.2rem; }
+    .trad-esclarecimento > .content { background: #f7f3ea; border-color: #d8c9a8; }
+    .sidebarblock.trad-esclarecimento > .content > .title { font-family: "EB Garamond", Georgia, serif; font-size: 1.25rem; color: #5a3d1c; text-align: left; }
+    .trad-glossario { font-size: 0.95rem; }
+    .trad-voz p { font-size: 1rem; color: #6b5a3e; margin: 0 0 0.4rem; padding-left: 0.6rem; border-left: 3px solid #d8c9a8; }
+    /* Leitura corrida (leitura.adoc, gerado por ferramentas/leitura.py). */
+    .ler-p p { font-size: 1.22rem; line-height: 1.8; margin-bottom: 1.1rem; max-width: 40rem; }
+    a.vn { font: 600 0.62em "Segoe UI", system-ui, sans-serif; color: #9a8a6a; text-decoration: none; vertical-align: super; line-height: 0; padding: 0 0.12em 0 0.25em; }
+    a.vn:hover, a.vn:focus-visible { color: #5a3d1c; text-decoration: underline; }
+    .ler-voz p { font-size: 0.95rem; font-style: italic; color: #8a7652; margin: 1.4rem 0 0.3rem; }
+    .ler-links p { font: 0.85rem "Segoe UI", system-ui, sans-serif; color: #8a7652; margin-bottom: 1.2rem; }
+    .ler-links a { color: #5a3d1c; }
+    .ler-falta p { font-style: italic; color: #8a7652; margin: 1.6rem 0; }
+    .ler-nota p { font-size: 0.95rem; color: #8a7652; max-width: 40rem; margin-bottom: 0.4rem; }
+    .ler-alt { font: 500 0.8rem "Segoe UI", system-ui, sans-serif; padding: 0.3rem 0.75rem; margin: 0 0 1.1rem; border-radius: 999px; border: 1px solid #cdbf9f; background: #fffdf8; color: #5a3d1c; cursor: pointer; }
+    .ler-alt:focus-visible { outline: 2px solid #2867a8; outline-offset: 2px; }
+    .ler-run.bloco .paragraph, .ler-run.bloco .paragraph p { display: inline; }
+    .ler-run.bloco .paragraph::after { content: " "; }
+    .ler-run.bloco > .content { font-size: 1.22rem; line-height: 1.8; max-width: 40rem; }
+    .ler-intro { max-width: 40rem; margin-bottom: 2rem; }
+    .ler-intro p { font-size: 1.05rem; color: #4a3b28; }
+    @media (max-width: 700px) {
+        .ler-run.bloco > .content { font-size: 1.12rem; line-height: 1.7; }
+        .ler-p p { font-size: 1.12rem; line-height: 1.7; }
+        table.trad-verso, table.trad-verso tbody, table.trad-verso tr,
+        table.trad-verso th.tableblock, table.trad-verso td.tableblock { display: block; width: 100% !important; box-sizing: border-box; }
+        table.trad-verso { table-layout: auto; }
+        table.trad-verso colgroup { display: none; }
+        .heb, .heb p { overflow-wrap: anywhere; font-size: 1.3rem; }
+        table.trad-glossario { display: block; overflow-x: auto; font-size: 0.85rem; }
+    }
+</style>
+<script>
+/* Leitura corrida: alterna os trechos sem divisão nos manuscritos entre parágrafos e bloco único. */
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".openblock.ler-run").forEach(function (run) {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "ler-alt";
+    function rot() { var bl = run.classList.contains("bloco");
+      b.textContent = bl ? "Mostrar em parágrafos" : "Mostrar em bloco único, como nos manuscritos";
+      b.setAttribute("aria-pressed", bl); }
+    b.addEventListener("click", function () { run.classList.toggle("bloco"); rot(); });
+    rot(); run.parentNode.insertBefore(b, run);
+  });
+});
+</script>
