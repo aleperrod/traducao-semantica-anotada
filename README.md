@@ -8,9 +8,10 @@
 
 <br>
 
-**[Ler o texto corrido](docs/leitura.html)** &nbsp;·&nbsp;
-**[Abrir a tradução anotada](docs/tsa.html)** &nbsp;·&nbsp;
-**[Ver o grafo dos enlaces](docs/enlaces.html)** &nbsp;·&nbsp;
+**[Abrir o site](https://aleperrod.github.io/traducao-semantica-anotada/)** &nbsp;·&nbsp;
+**[Ler o texto corrido](https://aleperrod.github.io/traducao-semantica-anotada/leitura.html)** &nbsp;·&nbsp;
+**[Abrir a tradução anotada](https://aleperrod.github.io/traducao-semantica-anotada/tsa.html)** &nbsp;·&nbsp;
+**[Ver o grafo dos enlaces](https://aleperrod.github.io/traducao-semantica-anotada/enlaces.html)** &nbsp;·&nbsp;
 **[Ler as instruções do método](INSTRUCOES.md)**
 
 <br>
@@ -102,7 +103,7 @@ Dois sinais acompanham o texto: **⸢ ⸣** marcam palavras que o português exi
 <summary><b>Os enlaces entre as línguas</b>: 164 termos, 79 palavras, 192 ligações</summary>
 <br>
 
-Quatro línguas se encontram aqui, e elas não dividem os sentidos do mesmo modo. Quando dois termos diferentes caem na mesma palavra portuguesa, quando um termo precisa de duas palavras, ou quando uma palavra é negada a um termo para não criar um vínculo falso, a tradução marca a palavra com dois números pequenos: à esquerda, os termos de Daniel ligados a ela; à direita, os do Apocalipse. Assim, ¹prazo² diz que um termo de Daniel recebe "prazo" e que dois termos do Apocalipse se relacionam com essa palavra sem recebê-la. Um clique abre o quadro dos termos; o [grafo completo](docs/enlaces.html) mostra todas as ligações de uma vez.
+Quatro línguas se encontram aqui, e elas não dividem os sentidos do mesmo modo. Quando dois termos diferentes caem na mesma palavra portuguesa, quando um termo precisa de duas palavras, ou quando uma palavra é negada a um termo para não criar um vínculo falso, a tradução marca a palavra com dois números pequenos: à esquerda, os termos de Daniel ligados a ela; à direita, os do Apocalipse. Assim, ¹prazo² diz que um termo de Daniel recebe "prazo" e que dois termos do Apocalipse se relacionam com essa palavra sem recebê-la. Um clique abre o quadro dos termos; o [grafo completo](https://aleperrod.github.io/traducao-semantica-anotada/enlaces.html) mostra todas as ligações de uma vez.
 
 A fonte única dessas ligações é [`enlaces/enlaces.json`](enlaces/enlaces.json).
 </details>
