@@ -25,7 +25,7 @@ Depois das duas feras (cap. 13), João vê o cordeiro no monte Sião, ouve três
 .. 16:12–16, a sexta: o Eufrates e a reunião para a guerra;
 .. 16:17–21, a sétima: "Aconteceu".
 
-João narra; o que ele ouve vem em discurso direto. Falam os anjos (14:6–11, 15, 18; 16:5–6), uma voz do céu e o espírito (14:13), os que vencem (15:3–4), uma voz do santuário (16:1, 17) e o altar (16:7). Em 16:15, sem aviso, fala em primeira pessoa alguém que diz "venho como ladrão"; o texto não diz quem é (cf. 3:3). As rubricas "Quem fala" marcam as mudanças.
+João narra; o que ele ouve vem em discurso direto. Falam os anjos (14:6–11, 15, 18; 16:5–6), uma voz do céu e o espírito (14:13), os que vencem (15:3–4), uma voz do santuário (16:1, 17) e o altar (16:7). Em 16:15, sem aviso, fala em primeira pessoa Jesus: "venho como ladrão", como na carta a Sardes (3:3), e é a promessa que ele repete desde as cartas (2:16; 3:11; 22:7, 12, 20). As rubricas "Quem fala" marcam as mudanças.
 
 [[trad-ap14-16-estruturas]]
 === O Grego de Apocalipse 14–16
@@ -1153,7 +1153,7 @@ __Quem fala:__ João.
 ==== 16:15
 
 [.trad-voz]
-__Quem fala:__ Alguém em primeira pessoa; o texto não diz quem.
+__Quem fala:__ Jesus, em primeira pessoa, sem aviso: "venho como ladrão" (3:3; cf. 22:7, 12, 20).
 
 [.trad-verso,cols="1h,5a"]
 |===

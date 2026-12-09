@@ -75,7 +75,7 @@ Tradução semântica anotada de Daniel e (desde 2026-11-13) do Apocalipse, em A
 - ⸢ ⸣ marcam palavras que o português exige e o original não tem.
 - ° marca o verbo-eixo: עָמַד (ʿāmad) no hebraico, קוּם (qûm) no aramaico, ἵστημι (histēmi) no grego (decidido em 2026-11-13; a extensão está em `apocalipse.adoc`, não na abertura, que o vol. IV inclui).
 - Nomes próprios ficam na forma original quando ela difere da portuguesa (Javã, Quitim, Cuxe, Hidequel), sempre com explicação.
-- A rubrica "Quem fala" marca as mudanças de voz.
+- A rubrica "Quem fala" marca as mudanças de voz. Ela diz quem fala quando o livro o mostra, mesmo sem o nome no lugar (decidido pelo autor em 2026-12-09: Jesus em 1:10–20, nas cartas, em 4:1, 16:15 e 22:7–20); a tradução continua sem suprir o nome.
 - Os versículos se citam pela numeração portuguesa; em Dn 3–6, a aramaica vai entre colchetes: "4:16 [aram. 4:13]". No Apocalipse, pela das edições críticas (12:18 existe).
 - Fontes: o WLC com a morfologia do OSHB (github.com/openscriptures/morphhb) e a TB 1917 pela transcrição do Wikisource. Contar ocorrências por script, nunca de memória.
 - Âncoras: `trad-dnC-vN` / `trad-apC-vN` nos versículos, `trad-dnC-…` / `trad-apC-…` nas seções de cada capítulo, `tsa-…` na abertura e na introdução ao Apocalipse.

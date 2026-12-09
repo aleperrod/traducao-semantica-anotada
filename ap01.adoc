@@ -17,7 +17,7 @@ O capítulo tem três partes:
 .. 1:12–16, o que João vê;
 .. 1:17–20, o que lhe é dito.
 
-O prólogo fala de João em terceira pessoa (vv. 1–2), e o texto não diz de quem é a voz. Em 1:4 o próprio João passa a falar, como quem escreve uma carta, e em 1:9 começa a narrar em primeira pessoa: "Eu, João". O v. 7 não tem voz identificada. O v. 8 é a primeira fala de Deus no livro, em primeira pessoa: "diz o Senhor Deus". Dentro da visão falam a voz que João ouve atrás de si (v. 11) e aquele que ele vê (vv. 17–20). O texto não dá nome a nenhum dos dois, nem diz se a voz é a daquele que ele vê.
+O prólogo fala de João em terceira pessoa (vv. 1–2), e o texto não diz de quem é a voz. Em 1:4 o próprio João passa a falar, como quem escreve uma carta, e em 1:9 começa a narrar em primeira pessoa: "Eu, João". O v. 7 não tem voz identificada. O v. 8 é a primeira fala de Deus no livro, em primeira pessoa: "diz o Senhor Deus". Dentro da visão fala aquele que João vê, semelhante a filho de homem: primeiro como a voz que ele ouve atrás de si (v. 11), que ele se volta para ver (v. 12), depois face a face (vv. 17–20). O capítulo não lhe dá nome; o livro dá: é Jesus, o que esteve morto e vive (1:5, 18; cf. 2:8), que em 22:16 diz "Eu, Jesus".
 
 [[trad-ap1-estruturas]]
 === O Grego de Apocalipse 1
@@ -40,9 +40,9 @@ Sobre os aspectos do verbo grego, ver <<trad-ap13-tempos,Tempos e aspectos>> de 
 * **v. 1,** "e significou": o sujeito pode ser Deus ou Jesus Cristo, os dois nomeados antes. "Enviando por meio do seu anjo": o texto não diz o que foi enviado.
 * **v. 7,** "eis que vem": o sujeito não é nomeado. O último nomeado é aquele a quem se dá glória no v. 6, que é Jesus Cristo (v. 5).
 * **v. 11,** "o que vês, escreve… e manda": o objeto dos dois verbos é "o que vês", e o texto não o repete.
-* **vv. 11–13,** a voz e a figura: João ouve uma voz, volta-se "para ver a voz" e vê "semelhante a filho de homem". O texto não nomeia a figura em todo o capítulo; ela se apresenta pelo que diz de si (vv. 17–18).
+* **vv. 11–13,** a voz e a figura: João ouve uma voz, volta-se "para ver a voz" e vê "semelhante a filho de homem". O capítulo não nomeia a figura; ela se apresenta pelo que diz de si (vv. 17–18), e o livro a nomeia: Jesus (1:5; 22:16).
 
-A tradução não supre o sujeito, nem o objeto, nem o nome.
+A tradução não supre o sujeito, nem o objeto, nem o nome. As rubricas "Quem fala" dizem quem fala quando o livro o mostra.
 
 [[trad-ap1-genero]]
 ==== Gênero e número
@@ -443,7 +443,7 @@ __Quem fala:__ João, que narra a visão.
 ==== 1:11
 
 [.trad-voz]
-__Quem fala:__ a voz que João ouve atrás de si. O texto não diz de quem é.
+__Quem fala:__ a voz que João ouve atrás de si: a de Jesus, que ele vê ao voltar-se (v. 12; ver o v. 17).
 
 [.trad-verso,cols="1h,5a"]
 |===
@@ -600,7 +600,7 @@ __Quem fala:__ João, que narra.
 ==== 1:17
 
 [.trad-voz]
-__Quem fala:__ João; de "Não temas" ao fim do capítulo, aquele que é semelhante a filho de homem.
+__Quem fala:__ João; de "Não temas" ao fim do capítulo, Jesus, aquele que é semelhante a filho de homem (1:5, 18; 22:16).
 
 [.trad-verso,cols="1h,5a"]
 |===

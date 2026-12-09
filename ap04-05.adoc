@@ -20,7 +20,7 @@ João narra em primeira pessoa ("vi", "ouvi", "chorava"). Dentro da visão falam
 [cols="1,2,3",options="header"]
 |===
 |Lugar |Quem fala |A quem, ou de quem
-|4:1 |a primeira voz, "como de trombeta" |a João: "Sobe aqui"
+|4:1 |a primeira voz, "como de trombeta" (a de Jesus, 1:10–12) |a João: "Sobe aqui"
 |4:8 |os quatro viventes |"Santo, santo, santo, Senhor, o Deus, o Soberano de tudo"
 |4:10–11 |os vinte e quatro anciãos |ao Senhor e Deus: "Digno és… porque tu criaste"
 |5:2 |um anjo forte |a ninguém nomeado: "Quem ⸢é⸣ digno…?"
@@ -31,7 +31,7 @@ João narra em primeira pessoa ("vi", "ouvi", "chorava"). Dentro da visão falam
 |5:14 |os quatro viventes |"Amém"
 |===
 
-A voz de 4:1 é chamada "a primeira", a que João ouviu em 1:10; o texto não diz de quem é. Quem está sentado sobre o trono não fala nestes capítulos, e o texto não lhe dá nome: é "o que está sentado sobre o trono" (4:2, 9–10; 5:1, 7, 13). Os louvores o chamam "Senhor, o Deus, o Soberano de tudo" (4:8) e "Senhor e Deus nosso" (4:11).
+A voz de 4:1 é chamada "a primeira", a que João ouviu em 1:10: a de Jesus (1:10–12). Quem está sentado sobre o trono não fala nestes capítulos, e o texto não lhe dá nome: é "o que está sentado sobre o trono" (4:2, 9–10; 5:1, 7, 13). Os louvores o chamam "Senhor, o Deus, o Soberano de tudo" (4:8) e "Senhor e Deus nosso" (4:11).
 
 [[trad-ap4-5-estruturas]]
 === O Grego de Apocalipse 4–5

@@ -63,6 +63,8 @@ Commentary on the Book of Daniel* (Edimburgo, T. & T. Clark, 1927), archive.org,
 Baixado em 2026-12-01 (1,5 MB) para o prefácio da edição impressa. Domínio público (autor morto em 1949). O OCR
 estraga o hebraico e os números de versículo; conferir na imagem da página antes de citar números ou letras
 hebraicas. Dn 8:9: exposição na p. 333; nota textual na p. 338, continuada na 339 (correções de Graetz e Bevan).
-Imagens dessas páginas: `montgomery-p333.jpg`, `-p338.jpg`, `-p339.jpg` (largura 1600), de
+Dn 9:26b: pp. 383-384 ("Acc. to the modern interpretation he must be Ant. Epiph."; a correção עַם → עִם, rejeitada).
+Graetz (1871) e Bevan (1892) na resenha da literatura, p. 109.
+Imagens: `montgomery-p109.jpg`, `-p333.jpg`, `-p338.jpg`, `-p339.jpg`, `-p383.jpg`, `-p384.jpg` (largura 1600), de
 https://archive.org/download/criticalexegetic22montuoft/page/nNNN_w1600.jpg, com NNN = página impressa + 35
 (mapa em `criticalexegetic22montuoft_page_numbers.json`, no mesmo item).

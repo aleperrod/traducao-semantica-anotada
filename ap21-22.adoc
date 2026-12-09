@@ -888,7 +888,7 @@ __Quem fala:__ João; depois, o anjo.
 ==== 22:7
 
 [.trad-voz]
-__Quem fala:__ Alguém em primeira pessoa; o texto não diz quem (cf. 22:16).
+__Quem fala:__ Jesus, em primeira pessoa: "venho depressa" (2:16; 3:11; 22:12, 16, 20).
 
 [.trad-verso,cols="1h,5a"]
 |===
@@ -1009,7 +1009,7 @@ __Quem fala:__ João; depois, o anjo.
 ==== 22:12
 
 [.trad-voz]
-__Quem fala:__ Alguém em primeira pessoa, que no v. 16 se nomeia: Jesus.
+__Quem fala:__ Jesus, em primeira pessoa; no v. 16 ele se nomeia.
 
 [.trad-verso,cols="1h,5a"]
 |===
@@ -1152,7 +1152,7 @@ __Quem fala:__ O espírito e a noiva; o texto não marca onde a fala termina.
 ==== 22:18
 
 [.trad-voz]
-__Quem fala:__ Alguém em primeira pessoa; o v. 20 chama-o "o que testemunha estas coisas".
+__Quem fala:__ Jesus, em primeira pessoa: "o que testemunha estas coisas" (v. 20; cf. v. 16).
 
 [.trad-verso,cols="1h,5a"]
 |===
@@ -1199,7 +1199,7 @@ __Quem fala:__ Alguém em primeira pessoa; o v. 20 chama-o "o que testemunha est
 ==== 22:20
 
 [.trad-voz]
-__Quem fala:__ O que testemunha estas coisas; depois, João.
+__Quem fala:__ Jesus, o que testemunha estas coisas; depois, João.
 
 [.trad-verso,cols="1h,5a"]
 |===
