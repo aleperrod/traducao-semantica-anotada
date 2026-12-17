@@ -35,7 +35,6 @@ Tradução semântica anotada de Daniel e (desde 2026-11-13) do Apocalipse, em A
 - `ap19-20.adoc`: Apocalipse 19–20, grego, os aleluias, o cavaleiro do cavalo branco, os mil anos e o grande trono branco num só arquivo, primeira versão completa (2026-11-23). Âncoras `trad-ap19-vN`/`trad-ap20-vN` e `trad-ap19-20-…`. καθίζω passou a "assentar-se" no livro inteiro (20:4 retoma Dn 7:9; mudou 3:21). Caso aberto de Dn 6.
 - `ap21-22.adoc`: Apocalipse 21–22, grego, o céu novo, a cidade santa e o fim do livro num só arquivo, primeira versão completa (2026-11-23). Âncoras `trad-ap21-vN`/`trad-ap22-vN` e `trad-ap21-22-…`. Com ele, o Apocalipse está todo traduzido. δεῦρο = "Vem cá" (mudou 17:1); 22:10 inverte Dn 12:4, 9.
 - O que falta conferir em cada capítulo está no bloco `////` de pendências, no topo de cada arquivo.
-- Como descrever a revisão (decisão do autor, 2026-12-11; textos corrigidos em 2026-12-17): o trabalho é constante, com leitura atenta e crítica dos trechos novos; a conferência da obra inteira, numa leitura única, ainda está por fazer. Nunca afirmar revisão maior do que a feita. Está em `impresso/prefacio.tex` (e no rascunho), `aberto/README.md` e `abertura.adoc` ("Autoria").
 
 ## Arquivos
 

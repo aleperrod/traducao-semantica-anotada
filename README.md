@@ -121,9 +121,7 @@ Onde o Apocalipse retoma Daniel e a palavra grega corresponde à de Daniel, usa-
 
 ## Como foi feita
 
-A tradução foi produzida por um modelo de linguagem de grande escala, a partir do texto original e da sua análise morfológica, sob a direção do autor, que concebeu o projeto, definiu o método, fixou as convenções e faz a revisão. Na terminologia dos estudos de tradução, é tradução automática com pós-edição, com uma particularidade: os critérios foram estabelecidos antes.
-
-O trabalho de revisão é constante: o autor lê com atenção e senso crítico os trechos novos, e essa leitura já rendeu correções. A conferência da obra inteira, numa leitura única, ainda está por fazer.
+A tradução foi produzida por um modelo de linguagem de grande escala, a partir do texto original e da sua análise morfológica, sob a direção do autor, que concebeu o projeto, definiu o método, fixou as convenções e faz a revisão. Esse trabalho é constante. Na terminologia dos estudos de tradução, é tradução automática com pós-edição, com uma particularidade: os critérios foram estabelecidos antes.
 
 ```mermaid
 flowchart LR
